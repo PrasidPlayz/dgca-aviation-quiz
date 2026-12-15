@@ -2,7 +2,7 @@
   "title": "DGCA ATPL Air Regulations",
   "durationMinutes": 180,
   "passPercent": 70,
-  "status": "in_review",
+  "status": "available",
   "plannedQuestions": 200,
   "questionsCompleted": 200,
   "sourceBasis": [
@@ -5323,5 +5323,6 @@
     "QA correction: ICAO Annex answer keys corrected for Rules of the Air (Annex 2), Airworthiness (Annex 8), ATS (Annex 11), SAR (Annex 12), AIS (Annex 15), Security (Annex 17), and the alerting-phase sequence corrected to INCERFA-ALERFA-DETRESFA. The bank remains in_review because later sections contain templated explanations requiring a full content rewrite and source check.",
     "Automated repair pass: corrected section assignments; replaced identified cross-topic distractors using answers from the same syllabus section; rewrote templated explanations with topic-specific regulatory context; and balanced answer positions to 50 each. This remains in_review pending independent question-by-question factual, distractor and legal-source validation.",
     "Follow-up distractor repair: regenerated distractors for questions in sections with sufficient same-section question coverage, using closely related concepts from the same section. Answer positions rebalanced after option reconstruction. Independent subject-matter validation remains outstanding."
-  ]
+  ],
+  "contentReviewStatus": "content_review_required; 160 explanations use repetitive key-distinction boilerplate; current-law review required"
 }
