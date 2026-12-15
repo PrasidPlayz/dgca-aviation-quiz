@@ -961,7 +961,81 @@ html[data-level="atpl"] .support,html[data-level="atpl"] .site-footer{border-col
  .home-hero:after,.atpl-hero:after{animation:none}
 }
 
-</style></head><body><main class="wrap"><div id="slCinematicTransition" class="sl-cinematic-transition" aria-hidden="true" data-tone="cpl">
+
+/* SKYLEAD ENTRY EXPERIENCE */
+body:has(#welcomeGate:not([hidden])){overflow:hidden}
+.welcome-gate{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;overflow:hidden;padding:clamp(18px,3vw,42px) clamp(18px,5.2vw,78px) 20px;background:radial-gradient(ellipse at 74% 46%,rgba(19,102,161,.2),transparent 34%),radial-gradient(ellipse at 10% 0%,rgba(36,75,130,.22),transparent 38%),linear-gradient(135deg,#050a12 0%,#091523 52%,#060c15 100%);color:#eff8ff;isolation:isolate}
+.welcome-gate:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background-image:linear-gradient(rgba(105,171,218,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(105,171,218,.1) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(110deg,black,transparent 88%);pointer-events:none}
+.welcome-grain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E")}
+.welcome-orbit{position:absolute;z-index:-1;border:1px solid rgba(92,181,235,.12);border-radius:50%;pointer-events:none}
+.welcome-orbit-a{width:min(75vw,1000px);aspect-ratio:1;right:-22%;top:2%}.welcome-orbit-b{width:min(57vw,760px);aspect-ratio:1;right:-10%;top:15%;border-style:dashed;opacity:.65}
+.welcome-top{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:2}
+.welcome-brand{display:flex;align-items:center;gap:12px;color:#f2f8ff;text-decoration:none}.welcome-mark{width:43px;height:43px;display:grid;place-items:center;border:1px solid #4daee1;border-radius:14px;background:linear-gradient(145deg,#174b72,#0e263d);box-shadow:0 0 28px #279cdb30;font-size:23px}
+.welcome-brand b{display:block;font-size:14px;letter-spacing:.2em}.welcome-brand small{display:block;margin-top:2px;color:#7fabc8;font-size:9px;letter-spacing:.19em}
+.welcome-about{padding:9px 13px;border:1px solid #29445e;border-radius:9px;color:#b9d8ee;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.14em}.welcome-about span{margin-left:8px;color:#70caff}
+.welcome-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.92fr);align-items:center;gap:clamp(22px,5vw,84px);width:min(1360px,100%);margin:auto;flex:1;min-height:0}
+.welcome-copy{position:relative;z-index:2;max-width:650px;padding:26px 0}.welcome-status{display:flex;align-items:center;gap:9px;color:#7dcfff;font-size:10px;font-weight:800;letter-spacing:.18em}
+.welcome-status i{width:7px;height:7px;border-radius:50%;background:#51e2b0;box-shadow:0 0 12px #51e2b0;animation:welcomePulse 2s ease-in-out infinite}
+.welcome-status span{color:#52738c}.welcome-copy h1{margin:23px 0 17px;font-size:clamp(42px,6.3vw,82px);line-height:.99;letter-spacing:-.065em;font-weight:760}
+.welcome-copy h1 em{font-style:normal;color:#69caff;text-shadow:0 0 38px #2c9bdc32}.welcome-lead{max-width:540px;margin:0;color:#a9bacb;font-size:clamp(14px,1.3vw,17px);line-height:1.8}
+.welcome-tracks{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:29px 0 22px}
+.welcome-track{position:relative;min-width:0;min-height:116px;padding:14px 15px;border:1px solid #2b4862;border-radius:13px;background:linear-gradient(145deg,#102238d9,#0a1523e8);overflow:hidden}
+.welcome-track:after{content:"";position:absolute;inset:auto -22px -42px auto;width:105px;height:105px;border:1px solid #4ab7e526;border-radius:50%;box-shadow:0 0 0 13px #4ab7e50a,0 0 0 27px #4ab7e508}
+.track-code{display:block;margin-bottom:8px;color:#66c7f7;font-size:9px;font-weight:850;letter-spacing:.16em}.welcome-track strong{display:block;max-width:90%;font-size:13px;color:#eff7ff}
+.welcome-track small{display:block;margin-top:5px;color:#8fa7bd;font-size:10px;line-height:1.45}.welcome-track>i{position:absolute;right:13px;top:12px;color:#78cfff;font-style:normal}
+.welcome-track-atpl{border-color:#60413d;background:linear-gradient(145deg,#2a1b20d9,#14131ce8)}.welcome-track-atpl .track-code,.welcome-track-atpl>i{color:#ffad86}
+.welcome-track-atpl:after{border-color:#ff987d26;box-shadow:0 0 0 13px #ff987d0a,0 0 0 27px #ff987d08}
+.welcome-enter{display:flex;align-items:center;justify-content:space-between;gap:30px;width:min(100%,310px);min-height:57px;padding:0 18px 0 22px;border:1px solid #65c9f4;border-radius:10px;background:linear-gradient(105deg,#167cb2,#15527f);color:white;font-size:11px;font-weight:900;letter-spacing:.16em;box-shadow:0 12px 35px #087fbd35;transition:transform .2s,box-shadow .2s,filter .2s}
+.welcome-enter b{display:grid;place-items:center;width:29px;height:29px;border:1px solid #ffffff55;border-radius:50%;font-size:17px}.welcome-enter:hover{transform:translateY(-3px);filter:brightness(1.13);box-shadow:0 17px 42px #087fbd55}.welcome-enter:active{transform:translateY(0)}
+.welcome-footnote{margin-top:14px;color:#829bb0;font-size:10px;letter-spacing:.035em}.welcome-footnote span{color:#70caff;margin-right:6px}
+.welcome-visual{position:relative;display:grid;place-items:center;min-height:470px;isolation:isolate}
+.welcome-radar{position:absolute;width:min(38vw,490px);aspect-ratio:1;border:1px solid #4aa9dd2b;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 48px,#4aa9dd18 49px 50px),linear-gradient(90deg,transparent calc(50% - .5px),#5ab9e526 50%,transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),#5ab9e526 50%,transparent calc(50% + .5px));box-shadow:0 0 100px #167eb21a,inset 0 0 60px #167eb212;overflow:hidden}
+.welcome-radar:before,.welcome-radar:after{content:"";position:absolute;inset:12%;border:1px dashed #5ab9e526;border-radius:50%}.welcome-radar:after{inset:25%;border-style:solid;opacity:.65}
+.radar-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg,transparent 292deg,#42b9ed05 315deg,#42b9ed48 359deg,#42b9ed05 360deg);animation:welcomeRadar 9s linear infinite}
+.radar-center{position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:50%;background:#a9eaff;box-shadow:0 0 18px 6px #36b6f966;transform:translate(-50%,-50%)}
+.radar-dot{position:absolute;width:6px;height:6px;border-radius:50%;background:#6cceff;box-shadow:0 0 13px #53caff}.dot-one{left:28%;top:33%}.dot-two{right:24%;top:43%;background:#ffb18e;box-shadow:0 0 13px #ff9c76}.dot-three{left:39%;bottom:20%}
+.radar-crosshair{position:absolute;inset:48% 0 auto;border-top:1px solid #63c5ee2a}
+.welcome-aircraft{position:relative;z-index:2;width:100%;max-width:510px;overflow:visible;filter:drop-shadow(0 0 28px #38a9e85c);animation:welcomeAircraftFloat 6s ease-in-out infinite}
+.welcome-flightpath{fill:none;stroke:#77d6ff;stroke-width:2;stroke-dasharray:5 9;opacity:.48}
+.welcome-coordinate{position:absolute;z-index:3;color:#719bb7;font-size:9px;font-weight:800;letter-spacing:.16em}.welcome-coordinate span{color:#416a85;padding:0 5px}
+.coord-top{top:12%;left:4%}.coord-bottom{bottom:12%;right:2%;text-align:right}.coord-bottom b{color:#a7d9f3}
+.welcome-visual-tag{position:absolute;bottom:5%;left:4%;color:#b4d5e9;font-size:10px;font-weight:900;letter-spacing:.18em}.welcome-visual-tag span{display:block;margin-top:5px;color:#557991;font-size:8px;letter-spacing:.2em}
+.welcome-bottom{display:flex;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid #25405888;color:#5f7f98;font-size:8px;font-weight:800;letter-spacing:.14em}
+.welcome-gate.is-leaving{animation:welcomeExit .65s cubic-bezier(.7,0,.2,1) forwards;pointer-events:none}
+@keyframes welcomePulse{50%{opacity:.35;box-shadow:0 0 3px #51e2b0}}@keyframes welcomeRadar{to{transform:rotate(360deg)}}@keyframes welcomeAircraftFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}@keyframes welcomeExit{to{opacity:0;visibility:hidden;transform:scale(1.025);filter:blur(8px)}}
+@media(max-width:850px){.welcome-main{grid-template-columns:1fr minmax(250px,.72fr);gap:12px}.welcome-visual{min-height:390px}.welcome-radar{width:min(43vw,380px)}.welcome-copy h1{font-size:clamp(40px,6.5vw,62px)}.welcome-track{padding:12px;min-height:112px}}
+@media(max-width:620px){.welcome-gate{padding:17px 19px 14px}.welcome-main{display:block;position:relative;overflow:auto;padding:36px 0 22px}.welcome-copy{padding:0}.welcome-copy h1{font-size:clamp(43px,12vw,65px);margin:18px 0 13px}.welcome-lead{max-width:470px;font-size:13px;line-height:1.65}.welcome-tracks{margin:22px 0 17px;gap:8px}.welcome-track{min-height:105px;padding:11px}.welcome-track strong{font-size:11px}.welcome-track small{font-size:9px}.welcome-visual{position:absolute;right:-115px;top:3px;width:270px;min-height:270px;opacity:.24;pointer-events:none}.welcome-radar{width:270px}.welcome-aircraft{width:270px}.coord-top,.coord-bottom,.welcome-visual-tag{display:none}.welcome-bottom{font-size:7px;letter-spacing:.08em}.welcome-bottom span:nth-child(2){display:none}}
+@media(max-height:700px) and (min-width:621px){.welcome-main{gap:20px}.welcome-copy{padding:12px 0}.welcome-copy h1{font-size:clamp(39px,5.3vw,64px);margin:15px 0 11px}.welcome-tracks{margin:17px 0 14px}.welcome-visual{min-height:360px}.welcome-radar{width:min(34vw,390px)}}
+@media(prefers-reduced-motion:reduce){.welcome-status i,.radar-sweep,.welcome-aircraft{animation:none!important}.welcome-gate.is-leaving{animation:none!important;opacity:0;visibility:hidden}}
+</style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+ <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
+ <header class="welcome-top">
+  <a class="welcome-brand" href="#" aria-label="SkyLead Global home"><span class="welcome-mark">✈</span><span><b>SKYLEAD</b><small>GLOBAL · FLIGHT ACADEMY</small></span></a>
+  <a class="welcome-about" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT SKY​​LEAD <span>↗</span></a>
+ </header>
+ <div class="welcome-main">
+  <div class="welcome-copy">
+   <div class="welcome-status"><i></i> FLIGHT TRAINING ENVIRONMENT <span>·</span> INDIA</div>
+   <h1 id="welcomeTitle">Your aviation<br>journey <em>takes off here.</em></h1>
+   <p class="welcome-lead">A focused space to sharpen your knowledge, master the theory and prepare for the next stage of your flying career.</p>
+   <div class="welcome-tracks">
+    <div class="welcome-track welcome-track-cpl"><span class="track-code">01 / CPL</span><strong>Commercial Pilot Licence</strong><small>Build your foundations. Master the essentials.</small><i>↗</i></div>
+    <div class="welcome-track welcome-track-atpl"><span class="track-code">02 / ATPL</span><strong>Airline Transport Pilot</strong><small>Advance your knowledge. Think beyond.</small><i>↗</i></div>
+   </div>
+   <button class="welcome-enter" id="welcomeEnter" type="button"><span>ENTER SKY​​LEAD</span><b>→</b></button>
+   <div class="welcome-footnote"><span>✦</span> Free practice · No subscriptions · Learn at your pace</div>
+  </div>
+  <div class="welcome-visual" aria-hidden="true">
+   <div class="welcome-coordinate coord-top">12°58' N <span>/</span> 77°35' E</div>
+   <div class="welcome-radar"><div class="radar-sweep"></div><div class="radar-center"></div><span class="radar-dot dot-one"></span><span class="radar-dot dot-two"></span><span class="radar-dot dot-three"></span><div class="radar-crosshair"></div></div>
+   <svg class="welcome-aircraft" viewBox="0 0 520 300"><defs><linearGradient id="welcomePlaneGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f4ff"/><stop offset=".48" stop-color="#62caff"/><stop offset="1" stop-color="#2674b7"/></linearGradient></defs><path class="welcome-flightpath" d="M28 252 C110 228 128 174 218 166 S365 122 490 42"/><path d="M82 145 218 133 272 27Q280 13 289 27L278 133 436 145Q459 149 436 155L278 167 289 273Q280 287 272 273L218 167 82 155Q62 150 82 145Z" fill="url(#welcomePlaneGradient)" stroke="#c8efff" stroke-width="2"/><path d="M218 137 128 104M218 163 128 196" stroke="#e8f8ff" stroke-width="4" opacity=".5" fill="none"/></svg>
+   <div class="welcome-coordinate coord-bottom">ROUTE <b>ESTABLISHED</b><span>·</span> SYSTEMS NOMINAL</div>
+   <div class="welcome-visual-tag">SKYLEAD GLOBAL <span>FLIGHT DECK 01</span></div>
+  </div>
+ </div>
+ <footer class="welcome-bottom"><span>INDEPENDENT DGCA EXAM PRACTICE</span><span>PREPARE WITH PURPOSE. FLY WITH CONFIDENCE.</span><span>© SKYLEAD GLOBAL</span></footer>
+</section>
+<main class="wrap" inert><div id="slCinematicTransition" class="sl-cinematic-transition" aria-hidden="true" data-tone="cpl">
  <div class="sl-transition-grid"></div><div class="sl-transition-vignette"></div>
  <div class="sl-transition-top"><span>SKYLEAD <i>FLIGHT SYSTEMS</i></span><span class="sl-transition-phase">FLIGHT DECK INITIALISING</span></div>
  <div class="sl-transition-radar"><span></span><span></span><span></span><i></i></div>
@@ -1332,4 +1406,20 @@ async function skyleadTransition(title,tone,phase){
  document.addEventListener('pointerout',leave,{passive:true});
 })();
 
+
+/* Welcome gate: unlock the existing app without touching quiz state. */
+(function(){
+ const gate=document.getElementById('welcomeGate');
+ const app=document.querySelector('main.wrap');
+ const enter=document.getElementById('welcomeEnter');
+ if(!gate||!app||!enter)return;
+ enter.addEventListener('click',()=>{
+  if(enter.disabled)return;
+  enter.disabled=true;
+  app.removeAttribute('inert');
+  gate.setAttribute('aria-hidden','true');
+  gate.classList.add('is-leaving');
+  gate.addEventListener('animationend',()=>{gate.hidden=true;document.body.style.overflow=''}, {once:true});
+ });
+})();
 </script></body></html>
