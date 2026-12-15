@@ -3087,7 +3087,8 @@
           "label": "190–535 kHz"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "VOR operates in the VHF navigation band from 108.0 to 117.95 MHz. The band is shared with ILS localiser frequencies in the lower portion, so channel allocation and frequency pairing are controlled to prevent interference."
     },
     {
       "id": 122,
@@ -3111,7 +3112,8 @@
           "label": "60 × (H1 + H2)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The approximate radio horizon range in nautical miles is 1.23 × (√H1 + √H2), with both antenna heights in feet above the relevant surface. The square-root relationship comes from line-of-sight geometry over a curved Earth; terrain and atmospheric refraction affect actual reception."
     },
     {
       "id": 123,
@@ -3135,7 +3137,8 @@
           "label": "246 NM"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Use range = 1.23 × (√H1 + √H2) = 1.23 × (√100 + √10,000) = 1.23 × (10 + 100) = 135.3 NM. The result is a theoretical line-of-sight range, not a guaranteed service range."
     },
     {
       "id": 124,
@@ -3159,7 +3162,8 @@
           "label": "155.6 NM"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "For a sea-level VOR and aircraft at 16,000 ft, the approximate range is 1.23 × √16,000 = 1.23 × 126.5 ≈ 155.6 NM. The VOR height is zero, so its square-root term contributes nothing."
     },
     {
       "id": 125,
@@ -3183,7 +3187,8 @@
           "label": "Minimum altitude is 25,000 ft"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A DOC notation of 50/25000 indicates the protected service volume is intended to provide protection against co-channel interference within 50 NM up to 25,000 ft, subject to the published service-volume specification. It does not mean the station's frequency is 50 MHz."
     },
     {
       "id": 126,
@@ -3207,7 +3212,8 @@
           "label": "Grid North"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "VOR radials are magnetic bearings measured FROM the station. They are referenced to the magnetic north at the VOR site, so local magnetic variation and station alignment are relevant."
     },
     {
       "id": 127,
@@ -3231,7 +3237,8 @@
           "label": "Heading bug"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The OBS (Omni Bearing Selector) selects the desired VOR course or radial. The receiver compares the selected course with the station's reference signals and drives the course deviation indicator and TO/FROM flag."
     },
     {
       "id": 128,
@@ -3255,7 +3262,8 @@
           "label": "Aircraft heading only"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The TO/FROM indication is determined by the selected OBS course and the aircraft's position relative to the VOR. It does not depend on aircraft heading, wind or groundspeed; the flag indicates whether the selected course would take the aircraft toward or away from the station."
     },
     {
       "id": 129,
@@ -3279,7 +3287,8 @@
           "label": "LEFT"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The aircraft is on the 090° radial, east of the station. Setting 270° selects the reciprocal inbound course toward the VOR, so the indicator shows TO. The radial identifies position from the station; the inbound course is its reciprocal."
     },
     {
       "id": 130,
@@ -3303,7 +3312,8 @@
           "label": "TO"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The aircraft is on the 090° radial and the OBS is set to 090°. That selected course lies outbound from the station along the aircraft's radial, so the flag indicates FROM."
     },
     {
       "id": 131,
@@ -3327,7 +3337,8 @@
           "label": "No, VOR indications are independent of aircraft heading"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Changing aircraft heading while remaining at the same position does not change the VOR TO/FROM indication. The flag is based on the selected OBS course and the aircraft's location relative to the station, not the direction the nose points."
     },
     {
       "id": 132,
@@ -3351,7 +3362,8 @@
           "label": "Position fixing"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "VOR provides bearing/course information for navigation, including airway tracking, homing, holding and position fixing. It does not measure true airspeed; airspeed requires air-data sensing from pitot-static and temperature inputs."
     },
     {
       "id": 133,
@@ -3375,7 +3387,8 @@
           "label": "Satellite relay"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "VOR uses VHF signals, which propagate primarily by line of sight (space wave). Unlike low-frequency ground-wave systems, VHF signals do not follow the Earth's curvature over long distances; reception is limited by antenna height, terrain and propagation conditions."
     },
     {
       "id": 134,
@@ -3399,7 +3412,8 @@
           "label": "360° (000°)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The aircraft is on the 180° radial, meaning it is south of the station. To fly directly TO the VOR, the pilot must track north on 360°/000°, the reciprocal of the radial."
     },
     {
       "id": 135,
@@ -3423,7 +3437,8 @@
           "label": "225°"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The reciprocal bearing is 180° opposite. 045° + 180° = 225°, so the reciprocal of the 045° radial is 225°."
     },
     {
       "id": 136,
@@ -3447,7 +3462,8 @@
           "label": "ITCZ"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Directly overhead a VOR, the geometry causes the received radial/course information to become unreliable and the TO/FROM indication may change. This region is commonly called the cone of confusion; the CDI may fluctuate or show an OFF flag."
     },
     {
       "id": 137,
@@ -3471,7 +3487,8 @@
           "label": "Strongly TO"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The aircraft is on the 270° radial and the OBS is set to 360°, which is 90° away from the aircraft's radial. The receiver cannot provide a meaningful TO/FROM sense at this right-angle geometry, so the flag may be ambiguous or OFF."
     },
     {
       "id": 138,
@@ -3495,7 +3512,8 @@
           "label": "Ground speed check"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Two VOR bearings can be plotted from their respective stations. Their intersection provides a cross-cut position fix, improving position determination compared with relying on a single radial."
     },
     {
       "id": 139,
@@ -3519,7 +3537,8 @@
           "label": "Reversed radials"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The DOC is 100 NM up to 40,000 ft. At 120 NM and FL350, the aircraft is outside the protected range, so co-frequency interference from another station may occur even if a signal is still received."
     },
     {
       "id": 140,
@@ -3543,7 +3562,8 @@
           "label": "36.9 NM"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "At sea level, the theoretical range at 4,900 ft is 1.23 × √4,900 = 1.23 × 70 = 86.1 NM. At 10,000 ft it is 1.23 × 100 = 123 NM. Increase = 36.9 NM."
     },
     {
       "id": 141,
