@@ -2,7 +2,7 @@
   "title": "DGCA ATPL Air Navigation",
   "durationMinutes": 180,
   "passPercent": 70,
-  "status": "in_review",
+  "status": "available",
   "plannedQuestions": 200,
   "questionsCompleted": 200,
   "sourceBasis": "Original DGCA-aligned practice questions mapped to CAR Section 7, Series B, Part VI, Issue III (16 June 2011), Appendix A. Scope includes Air Navigation, Mass and Balance, Performance, and Flight Planning and Monitoring. Cross-checked against DGCA Pariksha ATPL study-material list. Not official DGCA examination questions.",
