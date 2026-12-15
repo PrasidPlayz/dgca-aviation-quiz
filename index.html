@@ -1281,16 +1281,11 @@ $('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',documen
       if(el.id==='feedback'&&!el.classList.contains('hidden')){
        el.classList.remove('sl-feedback-enter');void el.offsetWidth;el.classList.add('sl-feedback-enter');
       }
-      if(el.id==='supportQr'&&el.classList.contains('show'))el.classList.add('sl-qr-enter');
      }
     });
     if(questionChanged)animateQuestion();
    });
    mo.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
-   document.addEventListener('click',event=>{
-    const trigger=event.target.closest('#showSupportQr');
-    if(trigger){const qr=document.getElementById('supportQr');if(qr&&!qr.classList.contains('show')){qr.classList.remove('sl-qr-enter');void qr.offsetWidth;qr.classList.add('sl-qr-enter')}}
-   },true);
   }
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
