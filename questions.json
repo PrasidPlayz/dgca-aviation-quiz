@@ -2587,7 +2587,8 @@
           "label": "Aircraft acceleration"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "An INS uses accelerometers to measure specific force (aircraft acceleration) along its axes. After correcting for gravity and platform attitude, the system integrates acceleration to obtain velocity and integrates velocity to obtain position."
     },
     {
       "id": 102,
@@ -2611,7 +2612,8 @@
           "label": "Distance; Velocity"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Acceleration is integrated once with respect to time to obtain velocity. Integrating velocity a second time gives displacement or distance travelled. The sequence is acceleration → velocity → position/displacement."
     },
     {
       "id": 103,
@@ -2635,7 +2637,8 @@
           "label": "Temperature"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A pendulous accelerometer uses a torque motor to keep the pendulum at its null position. The feedback current required to balance the applied inertial force is proportional to the acceleration being measured, within the instrument's operating range."
     },
     {
       "id": 104,
@@ -2659,7 +2662,8 @@
           "label": "Platform tilt due to initial misalignment"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Initial platform tilt causes a bounded error in the direction of the measured acceleration: it introduces a small gravity component into the horizontal accelerometer channel. The resulting error is bounded/oscillatory in the simplified Schuler-tuned system, unlike gyro azimuth wander that can accumulate track error."
     },
     {
       "id": 105,
@@ -2683,7 +2687,8 @@
           "label": "Schuler damping"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Azimuth gyro wander rotates the INS platform's reference direction away from the intended north reference. This heading misalignment causes horizontal acceleration to be resolved along incorrect axes and can produce a cumulative, unbounded track-position error."
     },
     {
       "id": 106,
@@ -2707,7 +2712,8 @@
           "label": "84.4 minutes"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The Schuler period is approximately 84.4 minutes. Schuler tuning makes a platform behave as though it were suspended from the Earth's centre, causing tilt errors to oscillate with this period rather than grow without bound."
     },
     {
       "id": 107,
@@ -2731,7 +2737,8 @@
           "label": "Pointing Magnetic North"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "During gyro-compassing alignment, the aircraft must remain stationary and level. The gyros then sense the Earth's rotation without contamination from aircraft movement, allowing the system to establish its orientation relative to true north and the local vertical."
     },
     {
       "id": 108,
@@ -2755,7 +2762,8 @@
           "label": "1–2 mins, 1°"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The bank's stated alignment time is approximately 6–10 minutes with an accuracy of about 6 minutes of arc. Actual alignment time and achieved accuracy vary substantially with INS/IRS model, latitude, temperature and alignment procedure; use the aircraft manual for operational values."
     },
     {
       "id": 109,
@@ -2779,7 +2787,8 @@
           "label": "ALIGN"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "ATT REF mode can retain or provide attitude information such as heading reference, roll and pitch even when the navigation computer function is unavailable. It does not provide the full navigation solution, position and velocity outputs of a functioning INS."
     },
     {
       "id": 110,
@@ -2803,7 +2812,8 @@
           "label": "3 hours"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The question bank specifies an internal battery endurance of approximately 15 minutes. This is equipment-dependent; actual backup power availability and duration must be confirmed from the aircraft system documentation."
     },
     {
       "id": 111,
@@ -2827,7 +2837,8 @@
           "label": "1°"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The question bank gives 10° as the maximum manual latitude change accepted by the INS. This is a system-specific limitation, not a universal property of all inertial navigation systems."
     },
     {
       "id": 112,
@@ -2851,7 +2862,8 @@
           "label": "(GS × tan Lat) / 60"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Transport wander is the apparent change in the local north reference as an aircraft moves over the curved Earth. For an east-west component of ground speed, the simplified rate is (GS × tan latitude) / 60 degrees per hour when GS is in knots."
     },
     {
       "id": 113,
@@ -2875,7 +2887,8 @@
           "label": "2.89°/hr"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Transport wander = (GS × tan latitude) / 60 = (300 × 0.577) / 60 ≈ 2.885°/hr, or 2.89°/hr. Keep units consistent: knots divided by 60 converts nautical miles per hour into the per-minute form used by this rule."
     },
     {
       "id": 114,
@@ -2899,7 +2912,8 @@
           "label": "0°"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Rearrange the transport-wander formula: tan latitude = (TW × 60) / GS = (6.67 × 60) / 400 ≈ 1.0005. The latitude whose tangent is approximately 1 is 45°."
     },
     {
       "id": 115,
@@ -2923,7 +2937,8 @@
           "label": "Variation + Deviation"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Total gyro drift combines real drift, apparent drift due to Earth rotation and transport wander due to aircraft movement over the Earth. The algebraic signs depend on direction and convention, so each component must be applied with its correct direction."
     },
     {
       "id": 116,
@@ -2947,7 +2962,8 @@
           "label": "1°/s; 2°/s"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A Rate 1 turn is 3° per second, or 180° per minute. A Rate 2 turn is twice that rate, 6° per second or 360° per minute."
     },
     {
       "id": 117,
@@ -2971,7 +2987,8 @@
           "label": "27°"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Using the stated rule: bank angle = (TAS/10) + 7 = (400/10) + 7 = 47°. This is a rule-of-thumb estimate for a Rate 1 turn; actual required bank also depends on speed and coordinated-turn dynamics."
     },
     {
       "id": 118,
@@ -2995,7 +3012,8 @@
           "label": "Stalling"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A slip occurs when the aircraft is banked too steeply for the rate of turn, so the aircraft slides toward the inside of the turn. The ball moves to the inside, indicating the need for appropriate rudder correction toward the ball."
     },
     {
       "id": 119,
@@ -3019,7 +3037,8 @@
           "label": "Climbing"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A skid occurs when the aircraft's rate of turn is too high for the bank angle, causing the aircraft to swing outward. The ball moves to the outside of the turn; excessive rudder is a common cause."
     },
     {
       "id": 120,
@@ -3043,7 +3062,8 @@
           "label": "Pull back on the stick"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The standard rule is 'step on the ball': apply rudder on the same side as the ball to centre it. This corrects the yaw/slip-skid indication, but pilots must also maintain appropriate bank and coordinated control."
     },
     {
       "id": 121,
