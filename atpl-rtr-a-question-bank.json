@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 120,
+  "questionsCompleted": 160,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.8: Radio Telephony procedures, phraseology and communication failure",
     "ICAO radiotelephony phraseology principles"
@@ -165,6 +165,54 @@
       "title": "Area Control: Airways, Holding and Route Changes",
       "start": 116,
       "end": 120
+    },
+    {
+      "id": 27,
+      "title": "Surveillance and Data Link Services",
+      "start": 121,
+      "end": 125
+    },
+    {
+      "id": 28,
+      "title": "Area Control: Oceanic and Remote Operations",
+      "start": 126,
+      "end": 130
+    },
+    {
+      "id": 29,
+      "title": "Communication Failure: ATS Response and Pilot Actions",
+      "start": 131,
+      "end": 135
+    },
+    {
+      "id": 30,
+      "title": "Distress, Urgency and Emergency Handling",
+      "start": 136,
+      "end": 140
+    },
+    {
+      "id": 31,
+      "title": "Meteorological and Aerodrome Information",
+      "start": 141,
+      "end": 145
+    },
+    {
+      "id": 32,
+      "title": "Miscellaneous Flight Handling: Operational Hazards",
+      "start": 146,
+      "end": 150
+    },
+    {
+      "id": 33,
+      "title": "ACAS and Collision Avoidance",
+      "start": 151,
+      "end": 155
+    },
+    {
+      "id": 34,
+      "title": "Radio Principles and Practical Communication",
+      "start": 156,
+      "end": 160
     }
   ],
   "questions": [
@@ -3287,6 +3335,1046 @@
       ],
       "answer": "D",
       "explanation": "The pilot must comply with the specified crossing level and any associated restrictions. If unable to do so, the pilot should advise ATC and obtain revised instructions."
+    },
+    {
+      "id": 121,
+      "section": 27,
+      "topic": "Surveillance and Data Link Services",
+      "question": "What does ADS-B primarily allow an aircraft to do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Broadcast its identity, position and other surveillance information to equipped receivers"
+        },
+        {
+          "value": "B",
+          "label": "Receive an automatic landing clearance"
+        },
+        {
+          "value": "C",
+          "label": "Replace all voice communication in every airspace"
+        },
+        {
+          "value": "D",
+          "label": "Control another aircraft's transponder"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Automatic Dependent Surveillance-Broadcast uses aircraft-derived data, typically including position and identification, broadcast to ground stations and/or other aircraft. Its use and available services depend on equipment and airspace implementation."
+    },
+    {
+      "id": 122,
+      "section": 27,
+      "topic": "Surveillance and Data Link Services",
+      "question": "What is a key distinction between ADS-B and conventional primary radar?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ADS-B requires a ground radar antenna to illuminate the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "ADS-B broadcasts aircraft-derived surveillance data, whereas primary radar detects reflected radio energy"
+        },
+        {
+          "value": "C",
+          "label": "ADS-B works only when the aircraft is parked"
+        },
+        {
+          "value": "D",
+          "label": "Primary radar requires the aircraft to transmit its GPS position"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ADS-B broadcasts information derived from onboard systems. Primary surveillance radar detects reflected energy and does not depend on the aircraft transmitting its own position data."
+    },
+    {
+      "id": 123,
+      "section": 27,
+      "topic": "Surveillance and Data Link Services",
+      "question": "What is the purpose of a transponder IDENT function when requested by ATC?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transmit an emergency MAYDAY automatically"
+        },
+        {
+          "value": "B",
+          "label": "To change the aircraft's assigned altitude"
+        },
+        {
+          "value": "C",
+          "label": "To make the aircraft's surveillance return or data display easier to identify"
+        },
+        {
+          "value": "D",
+          "label": "To activate the aircraft's emergency locator transmitter"
+        }
+      ],
+      "answer": "C",
+      "explanation": "IDENT causes a distinctive indication in the surveillance system to help the controller identify the aircraft. It does not change the aircraft's route, altitude or emergency status."
+    },
+    {
+      "id": 124,
+      "section": 27,
+      "topic": "Surveillance and Data Link Services",
+      "question": "What should a pilot do if the assigned transponder code appears to be incorrect or cannot be selected?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Select a random code and continue without advising ATC"
+        },
+        {
+          "value": "B",
+          "label": "Switch the transponder off immediately"
+        },
+        {
+          "value": "C",
+          "label": "Select code 7700 for any equipment issue"
+        },
+        {
+          "value": "D",
+          "label": "Advise ATC and follow the applicable instructions, using an appropriate alternative if directed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The pilot should advise ATC of a transponder problem and follow the applicable procedures or instructions. Emergency codes should only be selected when the corresponding emergency condition exists."
+    },
+    {
+      "id": 125,
+      "section": 27,
+      "topic": "Surveillance and Data Link Services",
+      "question": "What is an important operational limitation of surveillance services based on aircraft-transmitted data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The service depends on suitable aircraft equipment, data quality, coverage and ground-system capability"
+        },
+        {
+          "value": "B",
+          "label": "It always provides perfect surveillance at every altitude"
+        },
+        {
+          "value": "C",
+          "label": "It removes the need for radio communication in all circumstances"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees separation without ATC involvement"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Surveillance services depend on equipage, coverage, data integrity and the receiving system. Pilots should not assume universal coverage or that surveillance eliminates communication and procedural requirements."
+    },
+    {
+      "id": 126,
+      "section": 28,
+      "topic": "Area Control: Oceanic and Remote Operations",
+      "question": "Why may HF communication be used on oceanic or remote routes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because HF is unaffected by solar or ionospheric conditions"
+        },
+        {
+          "value": "B",
+          "label": "Because HF can provide long-range communication beyond normal VHF line-of-sight coverage"
+        },
+        {
+          "value": "C",
+          "label": "Because HF is used only for ground taxi instructions"
+        },
+        {
+          "value": "D",
+          "label": "Because HF automatically provides aircraft separation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "HF propagation can support long-distance air-ground communication over remote areas where VHF line-of-sight coverage is unavailable. Propagation varies, so assigned frequencies and procedures must be followed."
+    },
+    {
+      "id": 127,
+      "section": 28,
+      "topic": "Area Control: Oceanic and Remote Operations",
+      "question": "What is the purpose of SELCAL?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transmit the aircraft's position to a weather satellite"
+        },
+        {
+          "value": "B",
+          "label": "To replace the aircraft's callsign"
+        },
+        {
+          "value": "C",
+          "label": "To alert the crew to an incoming ground-to-air communication without continuous audio monitoring of the HF/VHF channel"
+        },
+        {
+          "value": "D",
+          "label": "To provide automatic terrain warnings"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Selective Calling alerts a particular aircraft to an incoming communication, reducing the need for continuous listening to a noisy or busy frequency. The crew must still monitor and respond in accordance with procedures."
+    },
+    {
+      "id": 128,
+      "section": 28,
+      "topic": "Area Control: Oceanic and Remote Operations",
+      "question": "What should a crew do after receiving a SELCAL alert?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore it if the aircraft is in cruise"
+        },
+        {
+          "value": "B",
+          "label": "Change transponder code to 7600"
+        },
+        {
+          "value": "C",
+          "label": "Assume the message is a distress call"
+        },
+        {
+          "value": "D",
+          "label": "Establish or continue communication with the calling station in accordance with the procedure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A SELCAL alert indicates that a station is attempting to contact the aircraft. The crew should establish communication and obtain the message, following the applicable operating procedure."
+    },
+    {
+      "id": 129,
+      "section": 28,
+      "topic": "Area Control: Oceanic and Remote Operations",
+      "question": "What is the purpose of an oceanic position report when required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide ATS with the aircraft's position, time, level and relevant estimates for traffic management"
+        },
+        {
+          "value": "B",
+          "label": "To report the aircraft's cabin temperature"
+        },
+        {
+          "value": "C",
+          "label": "To request a runway inspection"
+        },
+        {
+          "value": "D",
+          "label": "To replace all navigation system monitoring"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Oceanic position reports provide information used for traffic planning and separation where surveillance coverage may be limited. The report format and reporting requirements depend on the applicable oceanic procedures."
+    },
+    {
+      "id": 130,
+      "section": 28,
+      "topic": "Area Control: Oceanic and Remote Operations",
+      "question": "Why must crews follow the specified communication and reporting procedures in remote airspace?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because no other aircraft may use the airspace"
+        },
+        {
+          "value": "B",
+          "label": "Because surveillance and communication coverage may be limited and procedural coordination becomes especially important"
+        },
+        {
+          "value": "C",
+          "label": "Because pilots are not permitted to use navigation systems"
+        },
+        {
+          "value": "D",
+          "label": "Because ATC clearances are not valid outside terminal areas"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In remote and oceanic airspace, surveillance or voice coverage may be limited. Accurate position reporting, clearances and procedural compliance support safe traffic separation."
+    },
+    {
+      "id": 131,
+      "section": 29,
+      "topic": "Communication Failure: ATS Response and Pilot Actions",
+      "question": "What transponder code is normally selected to indicate radio communication failure when the aircraft is equipped and the procedure requires it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "7500"
+        },
+        {
+          "value": "B",
+          "label": "7700"
+        },
+        {
+          "value": "C",
+          "label": "7600"
+        },
+        {
+          "value": "D",
+          "label": "7000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Code 7600 indicates radio communication failure. Code 7500 is associated with unlawful interference and 7700 with a general emergency. Pilots should follow the applicable State and airspace procedures."
+    },
+    {
+      "id": 132,
+      "section": 29,
+      "topic": "Communication Failure: ATS Response and Pilot Actions",
+      "question": "If an aircraft experiences a complete two-way radio failure, what should the pilot do first?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Immediately descend below the minimum safe altitude"
+        },
+        {
+          "value": "B",
+          "label": "Assume the last clearance is cancelled"
+        },
+        {
+          "value": "C",
+          "label": "Continue transmitting continuously without checking equipment"
+        },
+        {
+          "value": "D",
+          "label": "Maintain safe aircraft control, troubleshoot the equipment and follow the applicable communication-failure procedure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The pilot should aviate, assess the failure, check the equipment and follow the applicable procedures for the flight rules and airspace. The exact actions depend on the circumstances and published rules."
+    },
+    {
+      "id": 133,
+      "section": 29,
+      "topic": "Communication Failure: ATS Response and Pilot Actions",
+      "question": "Why might ATC request an aircraft experiencing communication failure to make a specified manoeuvre or transmit a specified signal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To determine whether the aircraft can receive ATC transmissions or otherwise acknowledge them"
+        },
+        {
+          "value": "B",
+          "label": "To force the aircraft to change its destination"
+        },
+        {
+          "value": "C",
+          "label": "To test the aircraft's fuel quantity"
+        },
+        {
+          "value": "D",
+          "label": "To cancel the aircraft's flight plan automatically"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ATC may use a specified manoeuvre or signal to establish whether the aircraft can receive instructions or acknowledge transmissions despite the apparent two-way communication failure."
+    },
+    {
+      "id": 134,
+      "section": 29,
+      "topic": "Communication Failure: ATS Response and Pilot Actions",
+      "question": "If a pilot can receive ATC but cannot transmit, which method may be used when prescribed and practicable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Switch off the receiver"
+        },
+        {
+          "value": "B",
+          "label": "Acknowledge by the specified manoeuvre or signal and follow the applicable procedure"
+        },
+        {
+          "value": "C",
+          "label": "Select code 7500"
+        },
+        {
+          "value": "D",
+          "label": "Continue as if two-way communication were normal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Where the aircraft can receive but not transmit, ATC may use a specified manoeuvre or signal for acknowledgement. The pilot should follow the published procedure and avoid assuming that the failure has been resolved."
+    },
+    {
+      "id": 135,
+      "section": 29,
+      "topic": "Communication Failure: ATS Response and Pilot Actions",
+      "question": "What should a pilot do when communication is restored after a failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Avoid mentioning the failure to ATC"
+        },
+        {
+          "value": "B",
+          "label": "Change the callsign to prevent confusion"
+        },
+        {
+          "value": "C",
+          "label": "Inform ATC of the failure and relevant actions taken, then obtain current instructions as appropriate"
+        },
+        {
+          "value": "D",
+          "label": "Cancel the flight plan without informing anyone"
+        }
+      ],
+      "answer": "C",
+      "explanation": "After communication is restored, the pilot should advise ATC of the failure and actions taken and obtain any necessary updated clearance or instructions."
+    },
+    {
+      "id": 136,
+      "section": 30,
+      "topic": "Distress, Urgency and Emergency Handling",
+      "question": "Which information is particularly useful in an initial distress message when time permits?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only the airline name"
+        },
+        {
+          "value": "B",
+          "label": "Only the aircraft type"
+        },
+        {
+          "value": "C",
+          "label": "Only the intended landing time"
+        },
+        {
+          "value": "D",
+          "label": "The distress signal, aircraft identification, nature of distress, position, level and intentions as available"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An initial distress message should provide the information needed to identify and locate the aircraft and understand the emergency. The order and detail may be adapted to the urgency and workload."
+    },
+    {
+      "id": 137,
+      "section": 30,
+      "topic": "Distress, Urgency and Emergency Handling",
+      "question": "What is the purpose of an emergency descent call or report?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To alert ATS and other traffic that the aircraft is making an emergency descent and allow appropriate assistance or traffic action"
+        },
+        {
+          "value": "B",
+          "label": "To request routine weather information"
+        },
+        {
+          "value": "C",
+          "label": "To cancel all other aircraft flight plans"
+        },
+        {
+          "value": "D",
+          "label": "To indicate that the aircraft has landed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An emergency descent may create an immediate traffic hazard. Prompt communication alerts ATS and other aircraft so that appropriate traffic action and assistance can be coordinated."
+    },
+    {
+      "id": 138,
+      "section": 30,
+      "topic": "Distress, Urgency and Emergency Handling",
+      "question": "When may an aircraft terminate distress communications or a distress condition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Whenever the frequency becomes congested"
+        },
+        {
+          "value": "B",
+          "label": "When the distress condition has ended and the appropriate station is informed in accordance with the applicable procedure"
+        },
+        {
+          "value": "C",
+          "label": "Only after landing at the departure aerodrome"
+        },
+        {
+          "value": "D",
+          "label": "Whenever another aircraft offers assistance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Distress traffic and any imposed silence should be terminated only when the distress condition has ended and the appropriate authority or controlling station is informed using the applicable phraseology."
+    },
+    {
+      "id": 139,
+      "section": 30,
+      "topic": "Distress, Urgency and Emergency Handling",
+      "question": "What is the purpose of an urgency message concerning fuel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To request a routine fuel price"
+        },
+        {
+          "value": "B",
+          "label": "To report a normal fuel quantity after take-off"
+        },
+        {
+          "value": "C",
+          "label": "To alert ATS that the fuel situation requires priority or assistance but does not necessarily meet the distress threshold"
+        },
+        {
+          "value": "D",
+          "label": "To confirm that the aircraft is carrying extra fuel"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A fuel-related urgency message alerts ATS that the aircraft's fuel state requires attention or priority. If the situation develops into grave and imminent danger, the distress criteria may apply."
+    },
+    {
+      "id": 140,
+      "section": 30,
+      "topic": "Distress, Urgency and Emergency Handling",
+      "question": "If a pilot hears an emergency transmission that appears to be blocked or unanswered, what is a suitable action when able?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transmit routine company messages over it"
+        },
+        {
+          "value": "B",
+          "label": "Change frequency without considering the emergency"
+        },
+        {
+          "value": "C",
+          "label": "Assume ATC has already handled it"
+        },
+        {
+          "value": "D",
+          "label": "Assist by relaying relevant information or taking appropriate action, provided it does not compromise the aircraft's own safety"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A pilot may assist by relaying distress or urgency information when appropriate, while maintaining the safety of their own flight and avoiding interference with the emergency frequency."
+    },
+    {
+      "id": 141,
+      "section": 31,
+      "topic": "Meteorological and Aerodrome Information",
+      "question": "What does RVR describe?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The range over which a pilot on the runway centreline can see runway surface markings or lights defining the runway"
+        },
+        {
+          "value": "B",
+          "label": "The horizontal distance between two aircraft"
+        },
+        {
+          "value": "C",
+          "label": "The height of the cloud base above mean sea level"
+        },
+        {
+          "value": "D",
+          "label": "The maximum range of a VHF radio"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Runway Visual Range is an assessment of the distance over which a pilot on the runway centreline can see runway surface markings or lights delineating the runway. It is particularly relevant to low-visibility operations."
+    },
+    {
+      "id": 142,
+      "section": 31,
+      "topic": "Meteorological and Aerodrome Information",
+      "question": "Why is RVR information important during low-visibility operations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It provides the aircraft's true airspeed"
+        },
+        {
+          "value": "B",
+          "label": "It helps assess whether visibility conditions meet applicable take-off or landing operating minima"
+        },
+        {
+          "value": "C",
+          "label": "It replaces all instrument approach requirements"
+        },
+        {
+          "value": "D",
+          "label": "It indicates the braking temperature of the runway"
+        }
+      ],
+      "answer": "B",
+      "explanation": "RVR is used with the applicable operational minima and procedures to assess runway visibility for take-off and landing. The reported value must be interpreted using the rules applicable to the operation."
+    },
+    {
+      "id": 143,
+      "section": 31,
+      "topic": "Meteorological and Aerodrome Information",
+      "question": "What is the purpose of a runway surface condition report?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide the aircraft's planned cruising level"
+        },
+        {
+          "value": "B",
+          "label": "To report the runway's magnetic bearing"
+        },
+        {
+          "value": "C",
+          "label": "To communicate information about runway contamination or surface condition relevant to aircraft performance and safety"
+        },
+        {
+          "value": "D",
+          "label": "To confirm that the runway lights are switched off"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Runway surface condition information helps flight crews assess braking, directional control and performance. Pilots should use current reports and aircraft-specific performance data."
+    },
+    {
+      "id": 144,
+      "section": 31,
+      "topic": "Meteorological and Aerodrome Information",
+      "question": "What should a pilot do if the reported runway surface condition is materially different from the expected condition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore the report if the runway is in sight"
+        },
+        {
+          "value": "B",
+          "label": "Use the take-off or landing performance from a different aircraft type"
+        },
+        {
+          "value": "C",
+          "label": "Assume the runway will improve before arrival"
+        },
+        {
+          "value": "D",
+          "label": "Reassess the operation using current reports and approved aircraft performance data, and advise ATC if unable to proceed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A material change in runway condition can affect stopping distance, controllability and performance. The crew should reassess using approved data and not continue on unsupported assumptions."
+    },
+    {
+      "id": 145,
+      "section": 31,
+      "topic": "Meteorological and Aerodrome Information",
+      "question": "What is the purpose of transmitting wind shear information to aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To warn crews of potentially hazardous changes in wind speed or direction that can affect aircraft flight path and performance"
+        },
+        {
+          "value": "B",
+          "label": "To provide the aircraft's assigned transponder code"
+        },
+        {
+          "value": "C",
+          "label": "To indicate a runway closure in every case"
+        },
+        {
+          "value": "D",
+          "label": "To replace the need for weather radar"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Wind shear can cause rapid changes in airspeed and flight path. Timely reports allow crews to apply the appropriate procedures and make informed decisions."
+    },
+    {
+      "id": 146,
+      "section": 32,
+      "topic": "Miscellaneous Flight Handling: Operational Hazards",
+      "question": "Why may ATC issue wake turbulence caution information?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate that the preceding aircraft has a radio failure"
+        },
+        {
+          "value": "B",
+          "label": "To alert pilots to possible wake vortices from another aircraft that may affect their flight path"
+        },
+        {
+          "value": "C",
+          "label": "To report that the runway is contaminated"
+        },
+        {
+          "value": "D",
+          "label": "To authorise reduced separation in all conditions"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wake vortices can persist behind aircraft and create hazards, particularly for following aircraft. Caution information alerts pilots, but applicable separation minima and pilot responsibilities remain in force."
+    },
+    {
+      "id": 147,
+      "section": 32,
+      "topic": "Miscellaneous Flight Handling: Operational Hazards",
+      "question": "What is the purpose of advising ATC before fuel dumping when required by procedure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To obtain a new aircraft registration"
+        },
+        {
+          "value": "B",
+          "label": "To request a different QNH"
+        },
+        {
+          "value": "C",
+          "label": "To allow ATS to coordinate traffic and protect areas that may be affected by the operation"
+        },
+        {
+          "value": "D",
+          "label": "To cancel the aircraft's flight plan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel dumping can affect other traffic and areas below the aircraft. Coordination allows ATS to manage traffic and provide relevant information or restrictions in accordance with procedures."
+    },
+    {
+      "id": 148,
+      "section": 32,
+      "topic": "Miscellaneous Flight Handling: Operational Hazards",
+      "question": "What should a pilot do if ATC provides a wind shear warning near the approach path?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore it if the runway is visible"
+        },
+        {
+          "value": "B",
+          "label": "Continue the approach regardless of aircraft handling"
+        },
+        {
+          "value": "C",
+          "label": "Assume the warning applies only to departing aircraft"
+        },
+        {
+          "value": "D",
+          "label": "Assess the warning, apply the aircraft/operator procedures and discontinue the approach if it is unsafe"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wind shear warnings indicate a potentially hazardous condition. The crew should use approved procedures and go around or take other appropriate action if the approach cannot be continued safely."
+    },
+    {
+      "id": 149,
+      "section": 32,
+      "topic": "Miscellaneous Flight Handling: Operational Hazards",
+      "question": "What is the main purpose of a direction-finding service?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To assist in determining the direction or bearing of a radio transmission source"
+        },
+        {
+          "value": "B",
+          "label": "To measure the aircraft's landing distance"
+        },
+        {
+          "value": "C",
+          "label": "To issue an instrument approach clearance"
+        },
+        {
+          "value": "D",
+          "label": "To determine the aircraft's fuel density"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Direction-finding equipment can determine the direction of a received radio signal and may assist ATS or pilots in locating a transmitting station, subject to equipment and procedural limitations."
+    },
+    {
+      "id": 150,
+      "section": 32,
+      "topic": "Miscellaneous Flight Handling: Operational Hazards",
+      "question": "What should a pilot understand about wake turbulence separation information from ATC?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It guarantees that wake turbulence cannot be encountered"
+        },
+        {
+          "value": "B",
+          "label": "It is one part of the safety system; the pilot must still assess the situation and apply applicable procedures"
+        },
+        {
+          "value": "C",
+          "label": "It permits the pilot to ignore aircraft performance limitations"
+        },
+        {
+          "value": "D",
+          "label": "It is relevant only when aircraft are parked"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ATC separation and caution information reduce risk but cannot guarantee that wake turbulence will not be encountered. Pilots must remain alert and follow applicable procedures."
+    },
+    {
+      "id": 151,
+      "section": 33,
+      "topic": "ACAS and Collision Avoidance",
+      "question": "What is the primary purpose of ACAS/TCAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide weather radar images"
+        },
+        {
+          "value": "B",
+          "label": "To replace the aircraft's navigation system"
+        },
+        {
+          "value": "C",
+          "label": "To provide airborne collision avoidance advisories based on surveillance of nearby transponder-equipped aircraft"
+        },
+        {
+          "value": "D",
+          "label": "To issue ATC route clearances"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ACAS/TCAS provides traffic information and, where fitted and applicable, resolution advisories to help prevent mid-air collisions. It supplements but does not replace ATC or see-and-avoid responsibilities."
+    },
+    {
+      "id": 152,
+      "section": 33,
+      "topic": "ACAS and Collision Avoidance",
+      "question": "What is a Resolution Advisory (RA) from ACAS/TCAS intended to provide?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A suggested taxi route"
+        },
+        {
+          "value": "B",
+          "label": "A weather avoidance heading"
+        },
+        {
+          "value": "C",
+          "label": "A request to change the radio frequency"
+        },
+        {
+          "value": "D",
+          "label": "A vertical manoeuvre instruction intended to resolve a potential collision threat"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An RA provides vertical manoeuvre guidance to resolve a collision threat. Pilots should respond promptly in accordance with the aircraft procedure and applicable regulations."
+    },
+    {
+      "id": 153,
+      "section": 33,
+      "topic": "ACAS and Collision Avoidance",
+      "question": "If an ACAS/TCAS Resolution Advisory conflicts with an ATC instruction, what is the general pilot response?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Follow the RA promptly in accordance with the applicable procedure and advise ATC when workload permits"
+        },
+        {
+          "value": "B",
+          "label": "Ignore the RA and follow ATC without exception"
+        },
+        {
+          "value": "C",
+          "label": "Ask ATC to repeat the instruction before responding"
+        },
+        {
+          "value": "D",
+          "label": "Switch off the transponder"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The pilot should respond promptly to an RA in accordance with approved procedures, even if it conflicts with an ATC instruction. ATC should be advised as soon as practicable."
+    },
+    {
+      "id": 154,
+      "section": 33,
+      "topic": "ACAS and Collision Avoidance",
+      "question": "What should a pilot generally do after an RA has ended?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Continue the RA manoeuvre indefinitely"
+        },
+        {
+          "value": "B",
+          "label": "Return to the previously cleared flight path when clear of conflict, following the system and ATC procedures"
+        },
+        {
+          "value": "C",
+          "label": "Descend to the lowest available altitude"
+        },
+        {
+          "value": "D",
+          "label": "Change the aircraft callsign"
+        }
+      ],
+      "answer": "B",
+      "explanation": "After the RA clear-of-conflict indication, the crew should return toward the previously cleared flight path in accordance with the aircraft procedure and inform ATC as required."
+    },
+    {
+      "id": 155,
+      "section": 33,
+      "topic": "ACAS and Collision Avoidance",
+      "question": "Which statement about ACAS/TCAS is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It detects every aircraft, including those without any cooperative equipment"
+        },
+        {
+          "value": "B",
+          "label": "It provides terrain clearance in all phases of flight"
+        },
+        {
+          "value": "C",
+          "label": "Its surveillance and advisories depend on compatible transponder responses and system capability"
+        },
+        {
+          "value": "D",
+          "label": "It replaces the need for an ATC clearance"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ACAS/TCAS relies on surveillance of cooperative aircraft and its capability is limited by equipage, geometry and system logic. It does not detect every possible traffic threat or replace ATC."
+    },
+    {
+      "id": 156,
+      "section": 34,
+      "topic": "Radio Principles and Practical Communication",
+      "question": "What is the main operational disadvantage of excessive microphone gain or speaking too close to a microphone?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases the aircraft's radio horizon"
+        },
+        {
+          "value": "B",
+          "label": "It automatically changes the selected frequency"
+        },
+        {
+          "value": "C",
+          "label": "It prevents the receiver from detecting any signal"
+        },
+        {
+          "value": "D",
+          "label": "It can cause distortion and reduce the intelligibility of the transmission"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Excessive audio level or poor microphone technique can distort speech and make a transmission harder to understand. Correct microphone position and clear, normal speech improve readability."
+    },
+    {
+      "id": 157,
+      "section": 34,
+      "topic": "Radio Principles and Practical Communication",
+      "question": "Why should a pilot avoid transmitting while another station is already speaking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The transmissions may overlap and block or corrupt important information"
+        },
+        {
+          "value": "B",
+          "label": "The radio will automatically issue a distress alert"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft may lose its navigation database"
+        },
+        {
+          "value": "D",
+          "label": "The transponder will switch to standby"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Simultaneous transmissions on a shared frequency can interfere with each other and make both messages unreadable. Listening before transmitting helps prevent blocked calls."
+    },
+    {
+      "id": 158,
+      "section": 34,
+      "topic": "Radio Principles and Practical Communication",
+      "question": "What is the purpose of a radio readability report?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To calculate the aircraft's distance from the station"
+        },
+        {
+          "value": "B",
+          "label": "To describe how clearly a transmission is being received"
+        },
+        {
+          "value": "C",
+          "label": "To report the runway surface condition"
+        },
+        {
+          "value": "D",
+          "label": "To confirm the aircraft's pressure altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A readability report indicates the quality or intelligibility of a received transmission. Standard readability scales should be used where prescribed."
+    },
+    {
+      "id": 159,
+      "section": 34,
+      "topic": "Radio Principles and Practical Communication",
+      "question": "What should a pilot do if a transmission is only partially understood?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read back the parts that seem likely and assume the rest"
+        },
+        {
+          "value": "B",
+          "label": "Continue without clarification to avoid frequency congestion"
+        },
+        {
+          "value": "C",
+          "label": "Request repetition or clarification of the missing or unclear information"
+        },
+        {
+          "value": "D",
+          "label": "Ask passengers to listen to the radio"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The pilot should request repetition or clarification rather than guess. This is particularly important for safety-critical items such as runway, level, heading, route and clearance limits."
+    },
+    {
+      "id": 160,
+      "section": 34,
+      "topic": "Radio Principles and Practical Communication",
+      "question": "What is a good reason to use plain language rather than forcing an unsuitable standard phrase?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To make every transmission informal"
+        },
+        {
+          "value": "B",
+          "label": "To avoid identifying the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "To replace all standard phraseology"
+        },
+        {
+          "value": "D",
+          "label": "When standard phraseology does not adequately cover the situation, while remaining clear, concise and unambiguous"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Standard phraseology should be used whenever it is appropriate. Plain language is necessary when the situation is not adequately covered, and should remain concise, clear and unambiguous."
     }
   ],
   "notes": [
@@ -3296,6 +4384,7 @@
     "QA repair: malformed option arrays in starter questions 21-40 were reconstructed into four separate A-D option objects. The bank is being realigned to DGCA CAR Section 7 Series G Part VI Issue I and the RTR Rules 2025; written MCQs will not be represented as the practical test. Bank remains in_progress.",
     "Answer-key audit of the 40-question starter set found mismatches in questions 6, 7, 22-25, 27-28, 30-32, 34-37, 39 and 40. These were corrected by aligning each key with the explanation-supported option and rebalancing the key positions. The bank remains in progress and is being expanded to the current DGCA RTR(A) syllabus.",
     "Expansion to 80/200: questions 41-80 cover radio electrical quantities and wave relationships, VHF/HF propagation, receiver/audio-panel operation, aeronautical Q-codes, METAR/TAF and pre-flight briefing, NOTAM/AIP/FIR, general RT procedures, and distress/urgency and maritime distress principles. This 40-question batch has 10 answers in each A/B/C/D position. Items are original supplementary practice questions; verify local procedures and frequencies against current AIP India and DGCA material.",
-    "Expansion to 120/200: questions 81-120 cover aerodrome ground movement, runway holding, take-off and landing clearances, circuit and approach control, surveillance identification/vectoring, IFR departure and arrival procedures, radar approaches, en-route reporting, airway joining and holding. This batch has 10 answer keys per letter. Local phraseology and procedures must be checked against current AIP India and applicable ATS instructions."
+    "Expansion to 120/200: questions 81-120 cover aerodrome ground movement, runway holding, take-off and landing clearances, circuit and approach control, surveillance identification/vectoring, IFR departure and arrival procedures, radar approaches, en-route reporting, airway joining and holding. This batch has 10 answer keys per letter. Local phraseology and procedures must be checked against current AIP India and applicable ATS instructions.",
+    "Expansion to 160/200: questions 121-160 cover ADS-B and transponder operation, oceanic/remote communications and SELCAL, communication-failure actions, distress/urgency handling, RVR and runway condition reporting, wind shear and wake turbulence, direction finding, ACAS/TCAS and practical transmission technique. The batch has 10 answer keys per letter. Check all State-specific procedures and operational details against current DGCA/AIP India material."
   ]
 }
