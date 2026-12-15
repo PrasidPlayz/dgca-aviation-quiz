@@ -94,7 +94,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "The ISA standard temperature lapse rate in the troposphere is 6.5°C per kilometre, equivalent to 1.98°C per 1,000 ft. This is a standard reference profile, not a guarantee of the actual environmental lapse rate on a particular day."
+      "explanation": "The ISA standard temperature lapse rate in the troposphere is 6.5°C per kilometre, equivalent to 1.98°C per 1,000 ft. This is a standard reference profile, not a guarantee of the actual environmental lapse rate on a particular day.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 2,
@@ -119,7 +120,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "ISA mean sea-level reference values are pressure 1013.25 hPa, temperature +15°C and density approximately 1.225 kg/m³. These values form the baseline for standard pressure-altitude and performance comparisons."
+      "explanation": "ISA mean sea-level reference values are pressure 1013.25 hPa, temperature +15°C and density approximately 1.225 kg/m³. These values form the baseline for standard pressure-altitude and performance comparisons.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 3,
@@ -144,7 +146,8 @@
         }
       ],
       "answer": "B",
-      "explanation": "With QNH set, the altimeter is referenced to mean sea level and should indicate the aerodrome elevation when the aircraft is on the aerodrome reference surface, subject to instrument and local pressure-setting accuracy. QFE, by contrast, is intended to indicate height above the selected datum."
+      "explanation": "With QNH set, the altimeter is referenced to mean sea level and should indicate the aerodrome elevation when the aircraft is on the aerodrome reference surface, subject to instrument and local pressure-setting accuracy. QFE, by contrast, is intended to indicate height above the selected datum.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 4,
@@ -169,7 +172,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "For dry air at the same pressure, the colder parcel has the greater density. From the ideal-gas relationship, density is proportional to pressure divided by absolute temperature. Holding pressure and gas composition constant, reducing temperature increases density."
+      "explanation": "For dry air at the same pressure, the colder parcel has the greater density. From the ideal-gas relationship, density is proportional to pressure divided by absolute temperature. Holding pressure and gas composition constant, reducing temperature increases density.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 5,
@@ -194,7 +198,8 @@
         }
       ],
       "answer": "B",
-      "explanation": "In an inversion, temperature increases with height over the layer. This strongly resists vertical displacement and tends to suppress convection and vertical mixing. It can trap haze, smoke and other pollutants below the inversion, although local wind shear may still occur near its boundaries."
+      "explanation": "In an inversion, temperature increases with height over the layer. This strongly resists vertical displacement and tends to suppress convection and vertical mixing. It can trap haze, smoke and other pollutants below the inversion, although local wind shear may still occur near its boundaries.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 6,
@@ -219,7 +224,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "An inversion is a layer in which temperature increases with height. It is statically stable and resists vertical displacement, often suppressing mixing and allowing pollutants, smoke or haze to accumulate beneath it."
+      "explanation": "An inversion is a layer in which temperature increases with height. It is statically stable and resists vertical displacement, often suppressing mixing and allowing pollutants, smoke or haze to accumulate beneath it.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 7,
@@ -244,7 +250,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "Near the surface in the Northern Hemisphere, friction causes wind to cross isobars towards lower pressure while the Coriolis force deflects it to the right. Around a low, this produces an anticlockwise, inward spiral. Local terrain and system structure can modify the flow."
+      "explanation": "Near the surface in the Northern Hemisphere, friction causes wind to cross isobars towards lower pressure while the Coriolis force deflects it to the right. Around a low, this produces an anticlockwise, inward spiral. Local terrain and system structure can modify the flow.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 8,
@@ -269,7 +276,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "As temperature increases, air density decreases for a given pressure. Density altitude therefore increases, reducing engine, propeller and aerodynamic performance. The effect is especially important during take-off and climb at high-elevation aerodromes."
+      "explanation": "As temperature increases, air density decreases for a given pressure. Density altitude therefore increases, reducing engine, propeller and aerodynamic performance. The effect is especially important during take-off and climb at high-elevation aerodromes.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 9,
@@ -294,7 +302,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "A SIGMET warns of specified significant en-route weather phenomena, including severe turbulence. The pilot and operator should assess the affected area, levels, validity and movement, then plan avoidance or other appropriate operational measures. A SIGMET does not mean the phenomenon is continuous at every point in the stated area."
+      "explanation": "A SIGMET warns of specified significant en-route weather phenomena, including severe turbulence. The pilot and operator should assess the affected area, levels, validity and movement, then plan avoidance or other appropriate operational measures. A SIGMET does not mean the phenomenon is continuous at every point in the stated area.",
+      "topic": "Atmosphere, ISA & Altimetry"
     },
     {
       "id": 10,
@@ -631,7 +640,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "The Coriolis effect deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. It acts perpendicular to the motion, increases with latitude and is zero at the equator in the idealised rotating-Earth model."
+      "explanation": "The Coriolis effect deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. It acts perpendicular to the motion, increases with latitude and is zero at the equator in the idealised rotating-Earth model.",
+      "topic": "Wind & General Circulation"
     },
     {
       "id": 23,
@@ -656,7 +666,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "Geostrophic balance occurs when the pressure-gradient force is balanced by the Coriolis force. In the idealised case of straight isobars and negligible friction, the resulting wind flows parallel to the isobars. Curvature and friction introduce departures from this model."
+      "explanation": "Geostrophic balance occurs when the pressure-gradient force is balanced by the Coriolis force. In the idealised case of straight isobars and negligible friction, the resulting wind flows parallel to the isobars. Curvature and friction introduce departures from this model.",
+      "topic": "Wind & General Circulation"
     },
     {
       "id": 24,
@@ -681,7 +692,8 @@
         }
       ],
       "answer": "B",
-      "explanation": "Surface friction reduces wind speed. Because the Coriolis force weakens with the reduced speed while the pressure-gradient force remains, the wind crosses the isobars at an angle towards lower pressure. The angle depends on surface roughness and atmospheric stability."
+      "explanation": "Surface friction reduces wind speed. Because the Coriolis force weakens with the reduced speed while the pressure-gradient force remains, the wind crosses the isobars at an angle towards lower pressure. The angle depends on surface roughness and atmospheric stability.",
+      "topic": "Wind & General Circulation"
     },
     {
       "id": 25,
@@ -706,7 +718,8 @@
         }
       ],
       "answer": "B",
-      "explanation": "Jet streams are narrow bands of strong upper-level wind. Clear-air turbulence is often associated with strong wind shear near the jet stream, particularly around its edges and in regions of changing speed or direction. It is not confined to the exact jet core."
+      "explanation": "Jet streams are narrow bands of strong upper-level wind. Clear-air turbulence is often associated with strong wind shear near the jet stream, particularly around its edges and in regions of changing speed or direction. It is not confined to the exact jet core.",
+      "topic": "Wind & General Circulation"
     },
     {
       "id": 26,
@@ -861,7 +874,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "A marked change in wind speed or direction across a stable inversion can produce wind shear. Aircraft operating near the surface may experience rapid airspeed and flight-path changes, especially during take-off and landing."
+      "explanation": "A marked change in wind speed or direction across a stable inversion can produce wind shear. Aircraft operating near the surface may experience rapid airspeed and flight-path changes, especially during take-off and landing.",
+      "topic": "Wind & General Circulation"
     },
     {
       "id": 32,
@@ -1198,7 +1212,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "Relative humidity is the ratio of actual water-vapour pressure to saturation vapour pressure at the same temperature. As temperature falls, saturation vapour pressure decreases. If actual vapour content remains constant, relative humidity therefore rises and may reach saturation."
+      "explanation": "Relative humidity is the ratio of actual water-vapour pressure to saturation vapour pressure at the same temperature. As temperature falls, saturation vapour pressure decreases. If actual vapour content remains constant, relative humidity therefore rises and may reach saturation.",
+      "topic": "Thermodynamics & Stability"
     },
     {
       "id": 45,
@@ -1223,7 +1238,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "Condensation releases latent heat to the surrounding air. This offsets some of the cooling that would otherwise occur during ascent and affects the buoyancy and development of saturated rising air. Evaporation, in contrast, absorbs latent heat."
+      "explanation": "Condensation releases latent heat to the surrounding air. This offsets some of the cooling that would otherwise occur during ascent and affects the buoyancy and development of saturated rising air. Evaporation, in contrast, absorbs latent heat.",
+      "topic": "Thermodynamics & Stability"
     },
     {
       "id": 46,
@@ -1248,7 +1264,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "As an unsaturated parcel rises, ambient pressure decreases and the parcel expands. Expansion causes adiabatic cooling at approximately the dry adiabatic lapse rate. If it reaches saturation, condensation begins and the subsequent temperature change follows a lower, variable saturated adiabatic rate."
+      "explanation": "As an unsaturated parcel rises, ambient pressure decreases and the parcel expands. Expansion causes adiabatic cooling at approximately the dry adiabatic lapse rate. If it reaches saturation, condensation begins and the subsequent temperature change follows a lower, variable saturated adiabatic rate.",
+      "topic": "Thermodynamics & Stability"
     },
     {
       "id": 47,
@@ -1377,7 +1394,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "When water vapour condenses into liquid droplets, latent heat is released to the surrounding air. Deposition of vapour directly to ice also releases latent heat. This energy affects buoyancy and the development of clouds and storms."
+      "explanation": "When water vapour condenses into liquid droplets, latent heat is released to the surrounding air. Deposition of vapour directly to ice also releases latent heat. This energy affects buoyancy and the development of clouds and storms.",
+      "topic": "Thermodynamics & Stability"
     },
     {
       "id": 52,
@@ -1662,7 +1680,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "A typical warm-front cloud sequence begins with high clouds such as cirrus and cirrostratus, which thicken and lower through altostratus, often followed by nimbostratus and widespread precipitation. The sequence is a general model; actual cloud types and visibility depend on the air mass and frontal structure."
+      "explanation": "A typical warm-front cloud sequence begins with high clouds such as cirrus and cirrostratus, which thicken and lower through altostratus, often followed by nimbostratus and widespread precipitation. The sequence is a general model; actual cloud types and visibility depend on the air mass and frontal structure.",
+      "topic": "Clouds, Fog & Precipitation"
     },
     {
       "id": 63,
@@ -1921,7 +1940,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "Radiation fog commonly forms overnight when the ground loses heat by long-wave radiation, cooling the air near the surface to its dew point. Clear skies favour cooling, while light wind provides limited mixing. Strong wind usually prevents a shallow surface inversion from becoming established."
+      "explanation": "Radiation fog commonly forms overnight when the ground loses heat by long-wave radiation, cooling the air near the surface to its dew point. Clear skies favour cooling, while light wind provides limited mixing. Strong wind usually prevents a shallow surface inversion from becoming established.",
+      "topic": "Clouds, Fog & Precipitation"
     },
     {
       "id": 73,
@@ -1946,7 +1966,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "Advection fog forms when moist air moves over a sufficiently colder surface and is cooled to its dew point. Unlike radiation fog, it depends on horizontal transport of the air mass and can occur with moderate wind."
+      "explanation": "Advection fog forms when moist air moves over a sufficiently colder surface and is cooled to its dew point. Unlike radiation fog, it depends on horizontal transport of the air mass and can occur with moderate wind.",
+      "topic": "Clouds, Fog & Precipitation"
     },
     {
       "id": 74,
@@ -1971,7 +1992,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "Freezing rain consists of supercooled liquid drops that freeze on contact with a surface below 0°C. The large droplets can spread over surfaces before freezing, creating rapid and potentially severe clear or mixed ice accretion."
+      "explanation": "Freezing rain consists of supercooled liquid drops that freeze on contact with a surface below 0°C. The large droplets can spread over surfaces before freezing, creating rapid and potentially severe clear or mixed ice accretion.",
+      "topic": "Clouds, Fog & Precipitation"
     },
     {
       "id": 75,
@@ -2334,7 +2356,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "A typical cold front is steeper than a warm front and often produces a narrower band of more concentrated ascent. Depending on stability and moisture, weather may include showers, cumulonimbus, squalls and a marked wind shift. Not every cold front produces thunderstorms."
+      "explanation": "A typical cold front is steeper than a warm front and often produces a narrower band of more concentrated ascent. Depending on stability and moisture, weather may include showers, cumulonimbus, squalls and a marked wind shift. Not every cold front produces thunderstorms.",
+      "topic": "Air Masses, Fronts & Pressure Systems"
     },
     {
       "id": 89,
@@ -2359,7 +2382,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "An occlusion develops when a faster-moving cold front catches up with a warm front, forcing the warm-sector air aloft. The resulting structure and weather depend on the relative temperatures of the air masses and whether the occlusion is cold-type or warm-type."
+      "explanation": "An occlusion develops when a faster-moving cold front catches up with a warm front, forcing the warm-sector air aloft. The resulting structure and weather depend on the relative temperatures of the air masses and whether the occlusion is cold-type or warm-type.",
+      "topic": "Air Masses, Fronts & Pressure Systems"
     },
     {
       "id": 90,
@@ -2488,7 +2512,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "The advancing sea-breeze front creates low-level convergence between marine and inland flows. In a sufficiently moist and unstable atmosphere, this lifting can initiate cumulus development or thunderstorms, sometimes well inland."
+      "explanation": "The advancing sea-breeze front creates low-level convergence between marine and inland flows. In a sufficiently moist and unstable atmosphere, this lifting can initiate cumulus development or thunderstorms, sometimes well inland.",
+      "topic": "Air Masses, Fronts & Pressure Systems"
     },
     {
       "id": 95,
@@ -2513,7 +2538,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "A typical cold-front passage is associated with a wind shift, a fall in temperature and often a marked change in pressure tendency. The exact sequence varies with frontal structure, movement and local conditions; showers or thunderstorms may occur along or ahead of the front."
+      "explanation": "A typical cold-front passage is associated with a wind shift, a fall in temperature and often a marked change in pressure tendency. The exact sequence varies with frontal structure, movement and local conditions; showers or thunderstorms may occur along or ahead of the front.",
+      "topic": "Air Masses, Fronts & Pressure Systems"
     },
     {
       "id": 96,
@@ -2798,7 +2824,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "Tropical revolving storms generally require a warm ocean source, deep moist convection, sufficient Coriolis force away from the equator, and relatively weak vertical wind shear. Strong shear disrupts the vertical organisation of the system. No single sea-surface temperature threshold guarantees development."
+      "explanation": "Tropical revolving storms generally require a warm ocean source, deep moist convection, sufficient Coriolis force away from the equator, and relatively weak vertical wind shear. Strong shear disrupts the vertical organisation of the system. No single sea-surface temperature threshold guarantees development.",
+      "topic": "Tropical & Indian Climatology"
     },
     {
       "id": 107,
@@ -2875,7 +2902,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "A mature tropical cyclone is generally a warm-core, non-frontal system. Deep convection and strong winds surround a comparatively calm eye, with the strongest winds often found in the eyewall. Its structure and intensity depend on oceanic and atmospheric conditions."
+      "explanation": "A mature tropical cyclone is generally a warm-core, non-frontal system. Deep convection and strong winds surround a comparatively calm eye, with the strongest winds often found in the eyewall. Its structure and intensity depend on oceanic and atmospheric conditions.",
+      "topic": "Tropical & Indian Climatology"
     },
     {
       "id": 110,
@@ -2900,7 +2928,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "The ITCZ is a region where the trade winds converge, promoting rising motion, cloudiness and frequent showers or thunderstorms. Its mean position migrates seasonally with the zone of maximum solar heating and is not fixed on the geographic equator."
+      "explanation": "The ITCZ is a region where the trade winds converge, promoting rising motion, cloudiness and frequent showers or thunderstorms. Its mean position migrates seasonally with the zone of maximum solar heating and is not fixed on the geographic equator.",
+      "topic": "Tropical & Indian Climatology"
     },
     {
       "id": 111,
@@ -3315,7 +3344,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "The mature thunderstorm stage contains both strong updrafts and downdrafts. Precipitation develops and may include heavy rain or hail; lightning, turbulence, gust fronts and severe local wind hazards may occur. The precise duration and intensity vary with the storm environment."
+      "explanation": "The mature thunderstorm stage contains both strong updrafts and downdrafts. Precipitation develops and may include heavy rain or hail; lightning, turbulence, gust fronts and severe local wind hazards may occur. The precise duration and intensity vary with the storm environment.",
+      "topic": "Flight Hazards"
     },
     {
       "id": 127,
@@ -3444,7 +3474,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "A microburst is a concentrated downdraft that descends from a convective cloud and spreads radially after reaching the surface. The resulting rapid changes in headwind, tailwind and vertical airflow can be extremely hazardous during take-off and landing."
+      "explanation": "A microburst is a concentrated downdraft that descends from a convective cloud and spreads radially after reaching the surface. The resulting rapid changes in headwind, tailwind and vertical airflow can be extremely hazardous during take-off and landing.",
+      "topic": "Flight Hazards"
     },
     {
       "id": 132,
@@ -3755,7 +3786,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "Mountain waves are favoured by stable air and a sufficiently strong cross-ridge wind. The resulting oscillations can extend well downstream and produce severe turbulence, rotor activity and strong vertical currents."
+      "explanation": "Mountain waves are favoured by stable air and a sufficiently strong cross-ridge wind. The resulting oscillations can extend well downstream and produce severe turbulence, rotor activity and strong vertical currents.",
+      "topic": "Mountain Meteorology"
     },
     {
       "id": 144,
@@ -4534,7 +4566,8 @@
         }
       ],
       "answer": "D",
-      "explanation": "Closely spaced isobars indicate a stronger horizontal pressure gradient. Above the friction layer, a stronger pressure-gradient force is generally associated with stronger geostrophic wind when latitude and air density are comparable. Surface friction and curvature modify the actual wind."
+      "explanation": "Closely spaced isobars indicate a stronger horizontal pressure gradient. Above the friction layer, a stronger pressure-gradient force is generally associated with stronger geostrophic wind when latitude and air density are comparable. Surface friction and curvature modify the actual wind.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 174,
@@ -4559,7 +4592,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "METAR is a coded routine aerodrome meteorological report describing observed conditions at the aerodrome. TAF is a coded aerodrome forecast covering a specified validity period. Amendments and special reports use their own applicable identifiers and procedures."
+      "explanation": "METAR is a coded routine aerodrome meteorological report describing observed conditions at the aerodrome. TAF is a coded aerodrome forecast covering a specified validity period. Amendments and special reports use their own applicable identifiers and procedures.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 175,
@@ -4584,7 +4618,8 @@
         }
       ],
       "answer": "B",
-      "explanation": "A SIGMET advises flight crews and operators of specified significant meteorological phenomena that may be hazardous to the safety of aircraft operations en route. The phenomena covered, validity, area and message format are defined by the applicable ICAO and national procedures."
+      "explanation": "A SIGMET advises flight crews and operators of specified significant meteorological phenomena that may be hazardous to the safety of aircraft operations en route. The phenomena covered, validity, area and message format are defined by the applicable ICAO and national procedures.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 176,
@@ -4869,7 +4904,8 @@
         }
       ],
       "answer": "B",
-      "explanation": "CAT is turbulence in cloud-free air and is often associated with strong vertical or horizontal wind shear, particularly near jet streams and tropopause-level fronts. It may not be detected by conventional airborne weather radar because there may be no precipitation to reflect the radar energy."
+      "explanation": "CAT is turbulence in cloud-free air and is often associated with strong vertical or horizontal wind shear, particularly near jet streams and tropopause-level fronts. It may not be detected by conventional airborne weather radar because there may be no precipitation to reflect the radar energy.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 187,
@@ -4894,7 +4930,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "The warmer tropical atmosphere has a greater vertical extent, so the tropopause is typically higher and colder than at high latitudes. The tropopause is not a fixed altitude; its height varies with latitude, season and synoptic conditions."
+      "explanation": "The warmer tropical atmosphere has a greater vertical extent, so the tropopause is typically higher and colder than at high latitudes. The tropopause is not a fixed altitude; its height varies with latitude, season and synoptic conditions.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 188,
@@ -4919,7 +4956,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "After sunset, surface cooling stabilises the boundary layer and reduces frictional coupling near the ground. Wind above the shallow stable layer can accelerate, producing a low-level jet and significant vertical wind shear."
+      "explanation": "After sunset, surface cooling stabilises the boundary layer and reduces frictional coupling near the ground. Wind above the shallow stable layer can accelerate, producing a low-level jet and significant vertical wind shear.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 189,
@@ -4944,7 +4982,8 @@
         }
       ],
       "answer": "A",
-      "explanation": "PROB30 indicates a 30 percent probability of the conditions that follow occurring during the specified period. It is a probability group, not a wind speed, cloud amount or duration by itself. Interpret it with the applicable TAF coding rules."
+      "explanation": "PROB30 indicates a 30 percent probability of the conditions that follow occurring during the specified period. It is a probability group, not a wind speed, cloud amount or duration by itself. Interpret it with the applicable TAF coding rules.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 190,
@@ -4969,7 +5008,8 @@
         }
       ],
       "answer": "C",
-      "explanation": "Contrails form when water vapour from engine exhaust mixes with cold ambient air and condenses or deposits into ice crystals. Persistence and spreading are favoured when the surrounding air is sufficiently moist with respect to ice; in dry air, contrails dissipate quickly."
+      "explanation": "Contrails form when water vapour from engine exhaust mixes with cold ambient air and condenses or deposits into ice crystals. Persistence and spreading are favoured when the surrounding air is sufficiently moist with respect to ice; in dry air, contrails dissipate quickly.",
+      "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 191,
@@ -5231,5 +5271,8 @@
       "answer": "B",
       "explanation": "It is guidance with uncertainty and must be interpreted with observations and updates. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     }
+  ],
+  "notes": [
+    "QA repair: section and topic metadata backfilled from the declared section ranges for every question. Content remains in_review pending full subject-matter validation."
   ]
 }
