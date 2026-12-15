@@ -1,0 +1,570 @@
+{
+  "title": "DGCA ATPL Technical Performance",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "in_progress",
+  "plannedQuestions": 200,
+  "questionsCompleted": 20,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.7: Technical Performance",
+    "General performance principles; aircraft-specific chart values and limitations intentionally excluded"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Take-off Performance",
+      "start": 1,
+      "end": 7
+    },
+    {
+      "id": 2,
+      "title": "Climb Performance",
+      "start": 8,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Landing Performance",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "id": 4,
+      "title": "Obstacle & Engine-Out Performance",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "id": 5,
+      "title": "Performance Factors & Planning",
+      "start": 16,
+      "end": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the principal effect of increasing take-off mass, with all other conditions unchanged?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Take-off distance generally increases and climb performance generally decreases"
+        },
+        {
+          "value": "B",
+          "label": "Take-off distance always decreases"
+        },
+        {
+          "value": "C",
+          "label": "V1 automatically increases by a fixed amount"
+        },
+        {
+          "value": "D",
+          "label": "Runway slope becomes irrelevant"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "How does a higher pressure altitude generally affect take-off performance when temperature and other factors are otherwise comparable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It reduces engine and aerodynamic performance, generally increasing take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "It increases air density"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on a turbine aircraft"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees a shorter ground roll"
+        }
+      ],
+      "answer": "B",
+      "explanation": "B"
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the general effect of a headwind on take-off ground roll?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases the ground roll"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on take-off performance"
+        },
+        {
+          "value": "C",
+          "label": "It usually reduces the ground roll by increasing the airflow over the wing for a given groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "It reduces lift at every speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "Why is a tailwind generally detrimental to take-off distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It requires a higher groundspeed to achieve the required airspeed"
+        },
+        {
+          "value": "B",
+          "label": "It increases wing lift at a given groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "It reduces runway distance available"
+        },
+        {
+          "value": "D",
+          "label": "It increases the headwind component"
+        }
+      ],
+      "answer": "D",
+      "explanation": "B"
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What does accelerate-stop distance represent in a take-off performance context?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The distance required to climb to 35 ft after lift-off"
+        },
+        {
+          "value": "B",
+          "label": "The distance required to accelerate to the defined decision speed and stop using the prescribed procedure"
+        },
+        {
+          "value": "C",
+          "label": "The distance from brake release to the end of the runway regardless of stopping"
+        },
+        {
+          "value": "D",
+          "label": "The distance required to accelerate to cruise speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the purpose of V1 in the take-off performance framework?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is a decision speed associated with the latest point at which the defined rejected take-off action can be initiated and the aircraft stopped within the applicable distance"
+        },
+        {
+          "value": "B",
+          "label": "It is the minimum control speed in flight"
+        },
+        {
+          "value": "C",
+          "label": "It is the normal rotation speed for every aircraft"
+        },
+        {
+          "value": "D",
+          "label": "It is the maximum speed for extending flaps"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the main purpose of a balanced field concept?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure take-off mass equals landing mass"
+        },
+        {
+          "value": "B",
+          "label": "To make runway slope equal zero"
+        },
+        {
+          "value": "C",
+          "label": "To guarantee that every engine failure is harmless"
+        },
+        {
+          "value": "D",
+          "label": "To select conditions where accelerate-stop and accelerate-go distances are equal"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Climb Performance",
+      "question": "What is the general effect of increasing aircraft mass on climb gradient, all else being equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally increases climb gradient"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on climb gradient"
+        },
+        {
+          "value": "C",
+          "label": "It generally reduces climb gradient"
+        },
+        {
+          "value": "D",
+          "label": "It changes only the descent gradient"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Climb Performance",
+      "question": "What does climb gradient describe?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical distance gained per unit of horizontal distance travelled"
+        },
+        {
+          "value": "B",
+          "label": "Time taken to reach a selected altitude"
+        },
+        {
+          "value": "C",
+          "label": "Change in indicated airspeed per minute"
+        },
+        {
+          "value": "D",
+          "label": "Engine thrust divided by aircraft mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Climb Performance",
+      "question": "Why can a higher temperature reduce turbine-engine take-off and climb performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hotter air always increases thrust"
+        },
+        {
+          "value": "B",
+          "label": "Hotter air is less dense and can reduce engine thrust and aerodynamic performance"
+        },
+        {
+          "value": "C",
+          "label": "Hotter air increases runway friction"
+        },
+        {
+          "value": "D",
+          "label": "Hotter air eliminates the effect of pressure altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "Landing Performance",
+      "question": "What is the general effect of increasing landing mass on landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces landing distance"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect if the runway is dry"
+        },
+        {
+          "value": "C",
+          "label": "It generally increases landing distance"
+        },
+        {
+          "value": "D",
+          "label": "It changes only the approach angle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "Landing Performance",
+      "question": "Why does a wet or contaminated runway generally increase landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases aerodynamic drag enough to shorten the landing roll"
+        },
+        {
+          "value": "B",
+          "label": "It increases the runway's declared distance"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for reverse thrust"
+        },
+        {
+          "value": "D",
+          "label": "Braking and tyre-runway friction may be reduced, and deceleration may be less effective"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Landing Performance",
+      "question": "What is the purpose of a landing distance assessment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To establish whether the available landing distance is sufficient for the aircraft and expected conditions"
+        },
+        {
+          "value": "B",
+          "label": "To calculate the aircraft's maximum range"
+        },
+        {
+          "value": "C",
+          "label": "To determine the navigation database cycle"
+        },
+        {
+          "value": "D",
+          "label": "To replace the approach briefing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "topic": "Obstacle & Engine-Out Performance",
+      "question": "What is the purpose of an engine-out net flight path in multi-engine performance planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To show the normal all-engines operating cruise profile"
+        },
+        {
+          "value": "B",
+          "label": "To provide a conservative path for assessing obstacle clearance after the defined engine failure case"
+        },
+        {
+          "value": "C",
+          "label": "To determine the aircraft's cabin altitude"
+        },
+        {
+          "value": "D",
+          "label": "To calculate the runway's declared landing distance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "topic": "Obstacle & Engine-Out Performance",
+      "question": "What is the general purpose of drift-down performance analysis for a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To calculate the normal climb to cruise level"
+        },
+        {
+          "value": "B",
+          "label": "To determine the minimum speed for flap extension"
+        },
+        {
+          "value": "C",
+          "label": "To calculate the landing flare height"
+        },
+        {
+          "value": "D",
+          "label": "To determine the descent and subsequent flight capability following an engine failure at altitude"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 16,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the general effect of a runway slope that rises in the take-off direction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It usually reduces take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on acceleration"
+        },
+        {
+          "value": "C",
+          "label": "It usually increases take-off distance"
+        },
+        {
+          "value": "D",
+          "label": "It affects landing distance only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 17,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the general relationship between aircraft weight and specific air range, all else being equal and within the same cruise regime?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A heavier aircraft always achieves higher specific air range"
+        },
+        {
+          "value": "B",
+          "label": "A heavier aircraft generally achieves lower specific air range"
+        },
+        {
+          "value": "C",
+          "label": "Weight has no effect on specific air range"
+        },
+        {
+          "value": "D",
+          "label": "Specific air range is determined only by wind direction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 18,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the purpose of a brake energy limit in rejected take-off performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the brakes can absorb the energy generated during the stop without exceeding approved limits"
+        },
+        {
+          "value": "B",
+          "label": "To ensure the tyres reach their maximum speed"
+        },
+        {
+          "value": "C",
+          "label": "To calculate the aircraft's cruise fuel flow"
+        },
+        {
+          "value": "D",
+          "label": "To determine the minimum climb gradient"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 19,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the general purpose of a cost index in airline flight management?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure runway friction"
+        },
+        {
+          "value": "B",
+          "label": "To calculate the aircraft's maximum structural mass"
+        },
+        {
+          "value": "C",
+          "label": "To represent the trade-off between time-related operating cost and fuel cost in speed optimisation"
+        },
+        {
+          "value": "D",
+          "label": "To determine the transponder code"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "Why must aircraft performance calculations use the actual runway condition and current environmental data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because the aircraft's type certificate changes every day"
+        },
+        {
+          "value": "B",
+          "label": "Because runway length is not published"
+        },
+        {
+          "value": "C",
+          "label": "Because performance tables are independent of configuration"
+        },
+        {
+          "value": "D",
+          "label": "Because performance depends on variables such as mass, pressure, temperature, wind, slope and surface condition"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    }
+  ],
+  "notes": [
+    "Original practice questions, not official DGCA examination questions.",
+    "This bank covers general performance principles only. Numerical performance questions must use verified charts and data for the exact aircraft variant and approved operating assumptions."
+  ]
+}
