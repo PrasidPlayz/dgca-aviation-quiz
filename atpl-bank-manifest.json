@@ -20,8 +20,8 @@
       "label": "Aviation Meteorology",
       "file": "atpl-meteorology.json",
       "target": 200,
-      "completed": 0,
-      "status": "not_started",
+      "completed": 20,
+      "status": "in_progress",
       "syllabus": "Appendix B"
     },
     {
@@ -101,6 +101,7 @@
     "These are original practice questions, not copied DGCA examination papers or a claimed official question bank.",
     "Do not publish or expose incomplete banks as complete 200-question sets.",
     "Technical Specific and Technical Performance must not use invented aircraft limitations; use approved manuals, FCOM/AFM/QRH and variant-specific references.",
-    "Radio Telephony MCQs do not replace the practical Signals examination."
+    "Radio Telephony MCQs do not replace the practical Signals examination.",
+    "Air Regulations content must be date-aware: Bharatiya Vayuyan Adhiniyam, 2024 is in force from 1 January 2025; the Bharatiya Vayuyan Niyam, 2026 is notified to commence 1 January 2027. Until then, legacy Aircraft Rules provisions continue to the extent applicable; check official commencement and transitional provisions before writing rule-specific questions."
   ]
 }
