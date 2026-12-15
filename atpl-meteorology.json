@@ -1,0 +1,545 @@
+{
+  "title": "DGCA ATPL Aviation Meteorology",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "in_progress",
+  "plannedQuestions": 200,
+  "questionsCompleted": 20,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix B: Aviation Meteorology"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Atmosphere, ISA & Altimetry",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Wind, Circulation & Jet Streams",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Thermodynamics, Clouds & Precipitation",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "id": 4,
+      "title": "Flight Hazards & Frontal Weather",
+      "start": 14,
+      "end": 18
+    },
+    {
+      "id": 5,
+      "title": "Meteorological Information",
+      "start": 19,
+      "end": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "Within the ISA troposphere, what is the standard temperature lapse rate used up to the tropopause?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approximately 6.5°C per 1,000 m"
+        },
+        {
+          "value": "B",
+          "label": "Approximately 1°C per 1,000 m"
+        },
+        {
+          "value": "C",
+          "label": "Approximately 9.8°C per 1,000 m in all conditions"
+        },
+        {
+          "value": "D",
+          "label": "Temperature increases by 6.5°C per 1,000 m"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The ISA standard temperature lapse rate in the troposphere is 6.5°C per kilometre, equivalent to 1.98°C per 1,000 ft. This is a standard reference profile, not a guarantee of the actual environmental lapse rate on a particular day."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "Which set of values represents ISA conditions at mean sea level?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1000 hPa, 0°C, 1.000 kg/m³"
+        },
+        {
+          "value": "B",
+          "label": "1013.25 hPa, 15°C, 1.225 kg/m³"
+        },
+        {
+          "value": "C",
+          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
+        },
+        {
+          "value": "D",
+          "label": "1025 hPa, 15°C, 1.000 kg/m³"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ISA mean sea-level reference values are pressure 1013.25 hPa, temperature +15°C and density approximately 1.225 kg/m³. These values form the baseline for standard pressure-altitude and performance comparisons."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "An aircraft is parked at an aerodrome with the correct QNH set. What should the pressure altimeter indicate, approximately?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Zero feet"
+        },
+        {
+          "value": "B",
+          "label": "The aerodrome elevation above mean sea level"
+        },
+        {
+          "value": "C",
+          "label": "The pressure altitude"
+        },
+        {
+          "value": "D",
+          "label": "The height above the runway threshold"
+        }
+      ],
+      "answer": "B",
+      "explanation": "With QNH set, the altimeter is referenced to mean sea level and should indicate the aerodrome elevation when the aircraft is on the aerodrome reference surface, subject to instrument and local pressure-setting accuracy. QFE, by contrast, is intended to indicate height above the selected datum."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "At the same pressure, which air mass has the greater density?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warmer air"
+        },
+        {
+          "value": "B",
+          "label": "Air with higher relative humidity in every case"
+        },
+        {
+          "value": "C",
+          "label": "Air with a higher temperature-dew-point spread"
+        },
+        {
+          "value": "D",
+          "label": "Colder air"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For a given pressure, colder air is denser than warmer air. Moist air is also less dense than dry air at the same temperature and pressure because water-vapour molecules have a lower molecular mass than the average molecular mass of dry air. The question's comparison is therefore specifically between colder and warmer air."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "question": "A temperature inversion in the lower atmosphere is generally associated with which condition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A stable layer that suppresses vertical mixing"
+        },
+        {
+          "value": "B",
+          "label": "Strong convective overturning through the inversion"
+        },
+        {
+          "value": "C",
+          "label": "A rapid decrease of temperature with height"
+        },
+        {
+          "value": "D",
+          "label": "Guaranteed severe turbulence throughout the layer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In an inversion, temperature increases with height over the layer. This strongly resists vertical displacement and tends to suppress convection and vertical mixing. It can trap haze, smoke and other pollutants below the inversion, although local wind shear may still occur near its boundaries."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "question": "On a synoptic chart, what does a close spacing of isobars generally indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A weak pressure gradient and light wind"
+        },
+        {
+          "value": "B",
+          "label": "A strong pressure gradient and stronger geostrophic wind, all else being equal"
+        },
+        {
+          "value": "C",
+          "label": "A surface temperature inversion"
+        },
+        {
+          "value": "D",
+          "label": "A region with no Coriolis force"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Closely spaced isobars indicate a stronger horizontal pressure gradient. Above the friction layer, a stronger pressure-gradient force is generally associated with stronger geostrophic wind when latitude and air density are comparable. Surface friction and curvature modify the actual wind."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "question": "In which direction does the Coriolis effect deflect moving air in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To the left of its direction of motion"
+        },
+        {
+          "value": "B",
+          "label": "Directly towards the equator"
+        },
+        {
+          "value": "C",
+          "label": "To the right of its direction of motion"
+        },
+        {
+          "value": "D",
+          "label": "Always towards the nearest low-pressure centre"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Coriolis effect deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. It acts perpendicular to the motion, increases with latitude and is zero at the equator in the idealised rotating-Earth model."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "question": "In an idealised geostrophic flow above the friction layer, the wind blows:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Directly from high pressure to low pressure"
+        },
+        {
+          "value": "B",
+          "label": "Across the isobars at 45 degrees"
+        },
+        {
+          "value": "C",
+          "label": "In the direction of the pressure-gradient force"
+        },
+        {
+          "value": "D",
+          "label": "Approximately parallel to straight isobars, with pressure-gradient and Coriolis forces balanced"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Geostrophic balance occurs when the pressure-gradient force is balanced by the Coriolis force. In the idealised case of straight isobars and negligible friction, the resulting wind flows parallel to the isobars. Curvature and friction introduce departures from this model."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "question": "What is the usual effect of surface friction on wind in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It slows the wind and causes it to cross the isobars towards lower pressure"
+        },
+        {
+          "value": "B",
+          "label": "It increases wind speed and turns it towards higher pressure"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect below the tropopause"
+        },
+        {
+          "value": "D",
+          "label": "It makes the wind exactly parallel to surface isobars"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Surface friction reduces wind speed. Because the Coriolis force weakens with the reduced speed while the pressure-gradient force remains, the wind crosses the isobars at an angle towards lower pressure. The angle depends on surface roughness and atmospheric stability."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "question": "Clear-air turbulence associated with a jet stream is most likely to be encountered:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only directly beneath the jet core and nowhere else"
+        },
+        {
+          "value": "B",
+          "label": "Only in cumulonimbus clouds"
+        },
+        {
+          "value": "C",
+          "label": "Near regions of strong vertical or horizontal wind shear around the jet stream"
+        },
+        {
+          "value": "D",
+          "label": "Only at the surface beneath the jet"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Jet streams are narrow bands of strong upper-level wind. Clear-air turbulence is often associated with strong wind shear near the jet stream, particularly around its edges and in regions of changing speed or direction. It is not confined to the exact jet core."
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "question": "If the actual water-vapour content of an air parcel remains constant while its temperature falls, what normally happens to its relative humidity?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It decreases towards zero"
+        },
+        {
+          "value": "B",
+          "label": "It increases as the saturation vapour pressure falls"
+        },
+        {
+          "value": "C",
+          "label": "It remains unchanged because water content is constant"
+        },
+        {
+          "value": "D",
+          "label": "It becomes equal to the mixing ratio"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Relative humidity is the ratio of actual water-vapour pressure to saturation vapour pressure at the same temperature. As temperature falls, saturation vapour pressure decreases. If actual vapour content remains constant, relative humidity therefore rises and may reach saturation."
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "question": "What happens to latent heat when water vapour condenses into liquid cloud droplets?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is absorbed from the air parcel"
+        },
+        {
+          "value": "B",
+          "label": "It disappears from the atmosphere"
+        },
+        {
+          "value": "C",
+          "label": "It is converted directly into kinetic energy"
+        },
+        {
+          "value": "D",
+          "label": "It is released to the surrounding air"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Condensation releases latent heat to the surrounding air. This offsets some of the cooling that would otherwise occur during ascent and affects the buoyancy and development of saturated rising air. Evaporation, in contrast, absorbs latent heat."
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "question": "An unsaturated air parcel is forced to rise over a mountain barrier. Before condensation begins, its temperature normally changes because of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Adiabatic expansion and cooling as pressure decreases"
+        },
+        {
+          "value": "B",
+          "label": "Latent heat release during freezing"
+        },
+        {
+          "value": "C",
+          "label": "Compression as ambient pressure decreases"
+        },
+        {
+          "value": "D",
+          "label": "Radiative heating from the mountain surface"
+        }
+      ],
+      "answer": "A",
+      "explanation": "As an unsaturated parcel rises, ambient pressure decreases and the parcel expands. Expansion causes adiabatic cooling at approximately the dry adiabatic lapse rate. If it reaches saturation, condensation begins and the subsequent temperature change follows a lower, variable saturated adiabatic rate."
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "question": "Which combination best describes the mature stage of a typical single-cell thunderstorm?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only weak updrafts and no precipitation"
+        },
+        {
+          "value": "B",
+          "label": "Only a uniform downdraft with no electrical activity"
+        },
+        {
+          "value": "C",
+          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
+        },
+        {
+          "value": "D",
+          "label": "A cloud with no vertical development"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The mature thunderstorm stage contains both strong updrafts and downdrafts. Precipitation develops and may include heavy rain or hail; lightning, turbulence, gust fronts and severe local wind hazards may occur. The precise duration and intensity vary with the storm environment."
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "question": "Which cloud sequence is commonly associated with the approach of a typical warm front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cumulonimbus only, followed by clear skies"
+        },
+        {
+          "value": "B",
+          "label": "High cloud thickening and lowering through cirrostratus and altostratus towards nimbostratus"
+        },
+        {
+          "value": "C",
+          "label": "Stratus immediately changing to towering cumulus in every case"
+        },
+        {
+          "value": "D",
+          "label": "No cloud development until the front has passed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A typical warm-front cloud sequence begins with high clouds such as cirrus and cirrostratus, which thicken and lower through altostratus, often followed by nimbostratus and widespread precipitation. The sequence is a general model; actual cloud types and visibility depend on the air mass and frontal structure."
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "question": "Compared with a typical warm front, a typical cold front usually has:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A shallower slope and a wider band of gentle ascent"
+        },
+        {
+          "value": "B",
+          "label": "No associated wind shift or pressure change"
+        },
+        {
+          "value": "C",
+          "label": "Only high layered cloud and no convective cloud"
+        },
+        {
+          "value": "D",
+          "label": "A steeper frontal surface and a narrower zone of more concentrated ascent"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A typical cold front is steeper than a warm front and often produces a narrower band of more concentrated ascent. Depending on stability and moisture, weather may include showers, cumulonimbus, squalls and a marked wind shift. Not every cold front produces thunderstorms."
+    },
+    {
+      "id": 17,
+      "section": 4,
+      "question": "An occluded front forms when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A cold front overtakes a warm front and lifts the warm air from the surface"
+        },
+        {
+          "value": "B",
+          "label": "A warm front overtakes a stationary high-pressure centre"
+        },
+        {
+          "value": "C",
+          "label": "Two air masses of identical properties merge"
+        },
+        {
+          "value": "D",
+          "label": "A sea breeze meets a land breeze"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An occlusion develops when a faster-moving cold front catches up with a warm front, forcing the warm-sector air aloft. The resulting structure and weather depend on the relative temperatures of the air masses and whether the occlusion is cold-type or warm-type."
+    },
+    {
+      "id": 18,
+      "section": 4,
+      "question": "Which environmental condition is most favourable for the development and maintenance of a tropical revolving storm?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold, dry air over a narrow sea area"
+        },
+        {
+          "value": "B",
+          "label": "Strong vertical wind shear through the depth of the troposphere"
+        },
+        {
+          "value": "C",
+          "label": "A sufficiently warm ocean, abundant moisture and relatively weak vertical wind shear"
+        },
+        {
+          "value": "D",
+          "label": "A strong surface inversion with no deep convection"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tropical revolving storms generally require a warm ocean source, deep moist convection, sufficient Coriolis force away from the equator, and relatively weak vertical wind shear. Strong shear disrupts the vertical organisation of the system. No single sea-surface temperature threshold guarantees development."
+    },
+    {
+      "id": 19,
+      "section": 5,
+      "question": "Which statement correctly distinguishes METAR from TAF?",
+      "options": [
+        {
+          "value": "A",
+          "label": "METAR is an aerodrome forecast; TAF is an upper-air observation"
+        },
+        {
+          "value": "B",
+          "label": "METAR is a routine aerodrome weather report; TAF is an aerodrome forecast"
+        },
+        {
+          "value": "C",
+          "label": "Both are satellite-derived upper-air charts"
+        },
+        {
+          "value": "D",
+          "label": "TAF is a report of actual runway friction only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "METAR is a coded routine aerodrome meteorological report describing observed conditions at the aerodrome. TAF is a coded aerodrome forecast covering a specified validity period. Amendments and special reports use their own applicable identifiers and procedures."
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "question": "What is the primary purpose of a SIGMET message?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a routine hourly aerodrome observation"
+        },
+        {
+          "value": "B",
+          "label": "To publish an aircraft's filed route and fuel plan"
+        },
+        {
+          "value": "C",
+          "label": "To report only light precipitation at an aerodrome"
+        },
+        {
+          "value": "D",
+          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A SIGMET advises flight crews and operators of specified significant meteorological phenomena that may be hazardous to the safety of aircraft operations en route. The phenomena covered, validity, area and message format are defined by the applicable ICAO and national procedures."
+    }
+  ]
+}
