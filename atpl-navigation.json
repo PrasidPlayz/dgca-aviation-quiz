@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 20,
+  "questionsCompleted": 40,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix A: Air Navigation"
   ],
@@ -38,6 +38,36 @@
       "title": "In-flight Navigation & Flight Planning",
       "start": 16,
       "end": 20
+    },
+    {
+      "id": 6,
+      "title": "Spherical Trigonometry",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "id": 7,
+      "title": "Charts & Projections",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "id": 8,
+      "title": "Dead Reckoning & Wind",
+      "start": 25,
+      "end": 30
+    },
+    {
+      "id": 9,
+      "title": "Flight Planning & Fuel",
+      "start": 31,
+      "end": 34
+    },
+    {
+      "id": 10,
+      "title": "Altimetry, Instruments & Navigation Systems",
+      "start": 35,
+      "end": 40
     }
   ],
   "questions": [
@@ -540,6 +570,526 @@
       ],
       "answer": "C",
       "explanation": "An FMS combines navigation sensors, route data, performance information and aircraft-system inputs to provide functions such as lateral/vertical guidance and flight-plan management. It does not guarantee terrain clearance or traffic separation, and its outputs require appropriate pilot monitoring and cross-checking."
+    },
+    {
+      "id": 21,
+      "section": 6,
+      "topic": "Spherical Trigonometry",
+      "question": "In a spherical triangle used for navigation, what does the sum of the three interior angles generally do compared with 180 degrees?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always exactly 180 degrees"
+        },
+        {
+          "value": "B",
+          "label": "It is greater than 180 degrees"
+        },
+        {
+          "value": "C",
+          "label": "It is always less than 90 degrees"
+        },
+        {
+          "value": "D",
+          "label": "It is independent of the triangle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Unlike a plane triangle, a spherical triangle on a curved surface has an angle sum greater than 180 degrees. The excess depends on the spherical area of the triangle and is relevant to spherical trigonometry used in long-distance navigation."
+    },
+    {
+      "id": 22,
+      "section": 6,
+      "topic": "Spherical Trigonometry",
+      "question": "Which relationship is commonly used to calculate the great-circle distance from the spherical law of cosines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "d = Δλ × cos φ"
+        },
+        {
+          "value": "B",
+          "label": "cos d = sin φ1 sin φ2 + cos φ1 cos φ2 cos Δλ"
+        },
+        {
+          "value": "C",
+          "label": "tan d = sin φ1 / sin φ2"
+        },
+        {
+          "value": "D",
+          "label": "d = 60 × Δλ regardless of latitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The spherical law of cosines relates the central angle between two positions to their latitudes and difference in longitude. Great-circle distance is then the central angle expressed in angular units and converted using the chosen Earth-radius or nautical-mile convention."
+    },
+    {
+      "id": 23,
+      "section": 6,
+      "topic": "Charts & Projections",
+      "question": "What is a key property of a Mercator chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rhumb lines appear as straight lines"
+        },
+        {
+          "value": "B",
+          "label": "All areas are represented in their true relative size"
+        },
+        {
+          "value": "C",
+          "label": "Great circles are always straight lines"
+        },
+        {
+          "value": "D",
+          "label": "Meridians are curved and converge on the chart"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A Mercator projection is conformal and represents rhumb lines as straight lines, making constant-course plotting convenient. Scale increases with latitude, so area and distance distortion become substantial toward the poles. Great circles generally appear curved except for the equator and meridians."
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "topic": "Charts & Projections",
+      "question": "Why is a Lambert conformal conic chart often useful for mid-latitude aeronautical navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It preserves all areas exactly"
+        },
+        {
+          "value": "B",
+          "label": "It makes every great circle a straight line"
+        },
+        {
+          "value": "C",
+          "label": "It has no scale variation at any latitude"
+        },
+        {
+          "value": "D",
+          "label": "It preserves local angles and can represent routes in mid-latitudes with relatively low distortion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Lambert conformal conic projection preserves local angles and is useful for aeronautical charts covering mid-latitude regions. Great circles may appear nearly straight over limited areas, but scale and shape distortion still vary with position and chart design."
+    },
+    {
+      "id": 25,
+      "section": 7,
+      "topic": "Dead Reckoning & Wind",
+      "question": "An aircraft's true airspeed is 240 kt and it flies in still air. What is its groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "240 kt"
+        },
+        {
+          "value": "B",
+          "label": "120 kt"
+        },
+        {
+          "value": "C",
+          "label": "480 kt"
+        },
+        {
+          "value": "D",
+          "label": "It cannot be determined without magnetic variation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In still air, there is no wind vector to add to or subtract from the aircraft's air-relative velocity. Therefore, groundspeed equals true airspeed, assuming the same direction and no other effects."
+    },
+    {
+      "id": 26,
+      "section": 7,
+      "topic": "Dead Reckoning & Wind",
+      "question": "An aircraft tracks 090°T while the wind blows from the north. Which way does the wind push the aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Southward"
+        },
+        {
+          "value": "B",
+          "label": "Northward"
+        },
+        {
+          "value": "C",
+          "label": "Eastward"
+        },
+        {
+          "value": "D",
+          "label": "Westward"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Wind direction is reported as the direction from which it blows. A wind from the north therefore moves the aircraft southward. To maintain an easterly track, the pilot must apply a correction into the wind, steering north of the desired track."
+    },
+    {
+      "id": 27,
+      "section": 7,
+      "topic": "Dead Reckoning & Wind",
+      "question": "What is the purpose of a wind correction angle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To correct compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "To convert pressure altitude to density altitude"
+        },
+        {
+          "value": "C",
+          "label": "To compensate for magnetic variation"
+        },
+        {
+          "value": "D",
+          "label": "To compensate for the crosswind component so the aircraft maintains the desired track"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The wind correction angle is the angular difference between the aircraft's heading and desired track needed to counter the crosswind component. It is determined from the wind triangle and depends on wind velocity, true airspeed and the desired track."
+    },
+    {
+      "id": 28,
+      "section": 7,
+      "topic": "Dead Reckoning & Wind",
+      "question": "If groundspeed is 180 kt, how far does an aircraft travel over the ground in 20 minutes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "45 NM"
+        },
+        {
+          "value": "B",
+          "label": "60 NM"
+        },
+        {
+          "value": "C",
+          "label": "30 NM"
+        },
+        {
+          "value": "D",
+          "label": "90 NM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Distance equals groundspeed multiplied by time. Twenty minutes is one-third of an hour, so 180 kt × 1/3 hour equals 60 NM. Ensure time is converted to hours when using knots, which are nautical miles per hour."
+    },
+    {
+      "id": 29,
+      "section": 7,
+      "topic": "Dead Reckoning & Wind",
+      "question": "What is the effect of a tailwind on groundspeed when true airspeed and track are maintained?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It reduces groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "It increases groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "It changes only indicated airspeed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A tailwind component acts in the direction of travel and increases groundspeed for a given true airspeed and track. A headwind reduces groundspeed. Crosswind components affect the wind correction angle and may also alter the resulting groundspeed."
+    },
+    {
+      "id": 30,
+      "section": 7,
+      "topic": "Dead Reckoning & Wind",
+      "question": "What does the 1-in-60 rule approximate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fuel flow is 60 times the groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "The track error in degrees is approximately 60 times the lateral displacement divided by distance flown"
+        },
+        {
+          "value": "C",
+          "label": "The drift angle equals one degree per 60 minutes"
+        },
+        {
+          "value": "D",
+          "label": "The time error is always one minute per degree of longitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 1-in-60 rule approximates small-angle geometry: a one-degree track error produces about one nautical mile of lateral displacement after 60 NM. It can be rearranged to estimate track error or the correction required to regain track."
+    },
+    {
+      "id": 31,
+      "section": 8,
+      "topic": "Flight Planning & Fuel",
+      "question": "What is the purpose of a flight plan filed with air traffic services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To guarantee that the aircraft is airworthy"
+        },
+        {
+          "value": "B",
+          "label": "To replace the operational flight plan"
+        },
+        {
+          "value": "C",
+          "label": "To provide relevant flight details for ATS alerting, coordination and service provision"
+        },
+        {
+          "value": "D",
+          "label": "To certify the aircraft's fuel quantity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A flight plan supplies ATS with information such as aircraft identification, route, level, speed, departure and destination details, and other relevant data. It supports alerting, coordination and air traffic services, but does not replace the operator's operational flight planning or aircraft documentation."
+    },
+    {
+      "id": 32,
+      "section": 8,
+      "topic": "Flight Planning & Fuel",
+      "question": "What is the basic purpose of a fuel reserve requirement?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the aircraft lands with empty tanks"
+        },
+        {
+          "value": "B",
+          "label": "To compensate only for compass error"
+        },
+        {
+          "value": "C",
+          "label": "To replace alternate aerodrome planning"
+        },
+        {
+          "value": "D",
+          "label": "To provide fuel beyond the planned trip fuel for specified contingencies and operational needs"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel reserves provide additional fuel beyond the planned trip requirement for contingencies, alternate requirements, final reserve and other applicable operational needs. Exact quantities and definitions depend on the applicable regulations, operation type and operator procedures."
+    },
+    {
+      "id": 33,
+      "section": 8,
+      "topic": "Flight Planning & Fuel",
+      "question": "What is the effect of an increase in groundspeed on time en route for a fixed distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Time en route increases"
+        },
+        {
+          "value": "B",
+          "label": "Time en route decreases"
+        },
+        {
+          "value": "C",
+          "label": "Time en route remains unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Time en route becomes equal to fuel endurance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a fixed distance, time equals distance divided by groundspeed. An increase in groundspeed therefore reduces time en route, assuming the route distance remains unchanged."
+    },
+    {
+      "id": 34,
+      "section": 8,
+      "topic": "Flight Planning & Fuel",
+      "question": "Which factor most directly increases specific range in a given aircraft when other conditions are held appropriately constant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A higher fuel flow with no increase in distance"
+        },
+        {
+          "value": "B",
+          "label": "A more efficient cruise condition that yields more distance per unit of fuel"
+        },
+        {
+          "value": "C",
+          "label": "A larger headwind component"
+        },
+        {
+          "value": "D",
+          "label": "An increase in avoidable drag"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Specific range is distance travelled per unit of fuel. It improves when the aircraft operates at a more fuel-efficient combination of speed, altitude, mass and engine setting. Higher fuel flow without a proportionate increase in distance, headwind or additional drag reduces specific range."
+    },
+    {
+      "id": 35,
+      "section": 9,
+      "topic": "Altimetry & Instruments",
+      "question": "What is pressure altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The height above the runway threshold"
+        },
+        {
+          "value": "B",
+          "label": "The altitude corrected for non-standard temperature only"
+        },
+        {
+          "value": "C",
+          "label": "The geometric height above the ellipsoid"
+        },
+        {
+          "value": "D",
+          "label": "The altitude indicated when 1013.25 hPa is set on the pressure altimeter"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pressure altitude is the altitude indicated by a pressure altimeter set to the standard pressure datum of 1013.25 hPa. It is a reference used in performance calculations and flight levels. It is not the same as true altitude or height above terrain."
+    },
+    {
+      "id": 36,
+      "section": 9,
+      "topic": "Altimetry & Instruments",
+      "question": "What is density altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altitude above mean sea level corrected for wind"
+        },
+        {
+          "value": "B",
+          "label": "Height above the nearest terrain"
+        },
+        {
+          "value": "C",
+          "label": "Pressure altitude corrected for non-standard temperature"
+        },
+        {
+          "value": "D",
+          "label": "Pressure altitude corrected for magnetic variation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Density altitude is pressure altitude corrected for non-standard temperature and represents the altitude in the standard atmosphere at which the observed air density would occur. High density altitude reduces engine, propeller and aerodynamic performance."
+    },
+    {
+      "id": 37,
+      "section": 9,
+      "topic": "Altimetry & Instruments",
+      "question": "When flying from high pressure to low pressure without resetting the altimeter, what is the general risk?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The altimeter under-reads actual altitude"
+        },
+        {
+          "value": "B",
+          "label": "The altimeter over-reads actual altitude"
+        },
+        {
+          "value": "C",
+          "label": "The altimeter indication is unaffected"
+        },
+        {
+          "value": "D",
+          "label": "The altimeter displays groundspeed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "When moving from higher pressure to lower pressure without resetting the altimeter, the aircraft is lower than the altimeter indicates. The mnemonic 'high to low, look out below' captures this risk. Correct pressure settings are essential for terrain and traffic clearance."
+    },
+    {
+      "id": 38,
+      "section": 9,
+      "topic": "Altimetry & Instruments",
+      "question": "What is the purpose of an altimeter's barometric subscale?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To set the reference pressure used by the pressure-sensing mechanism"
+        },
+        {
+          "value": "B",
+          "label": "To set the aircraft's magnetic heading"
+        },
+        {
+          "value": "C",
+          "label": "To adjust the radio altimeter range"
+        },
+        {
+          "value": "D",
+          "label": "To compensate for wind drift"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The barometric subscale allows the pilot to set the reference pressure, such as QNH or standard pressure. This changes the indicated altitude reference. Correct settings are essential because an incorrect pressure datum can create a significant altitude error."
+    },
+    {
+      "id": 39,
+      "section": 10,
+      "topic": "Navigation Systems",
+      "question": "What is the main advantage of combining GNSS with inertial navigation in an integrated system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It eliminates the need for database updates"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees immunity to jamming"
+        },
+        {
+          "value": "C",
+          "label": "GNSS can update inertial position while inertial data can provide continuity during brief GNSS interruptions"
+        },
+        {
+          "value": "D",
+          "label": "It makes all navigation sensors unnecessary"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An integrated GNSS/INS system combines the long-term position accuracy of satellite navigation with the continuity and high-rate motion information of inertial sensors. GNSS can correct accumulated inertial drift, while the INS can bridge short periods of degraded or unavailable satellite updates."
+    },
+    {
+      "id": 40,
+      "section": 10,
+      "topic": "Navigation Systems",
+      "question": "What is the principal reason for checking the validity and cycle of an aeronautical navigation database?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine thrust"
+        },
+        {
+          "value": "B",
+          "label": "To correct the aircraft's compass deviation"
+        },
+        {
+          "value": "C",
+          "label": "To replace NOTAM review"
+        },
+        {
+          "value": "D",
+          "label": "To ensure procedure, waypoint and navigation data are current for the intended operation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Navigation databases are periodically updated to reflect changes to procedures, waypoints, airways and other aeronautical data. Crews must verify the database cycle and suitability for the intended operation. A current database does not remove the need to review NOTAMs and operational publications."
     }
   ]
 }
