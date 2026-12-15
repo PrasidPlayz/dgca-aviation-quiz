@@ -2087,7 +2087,8 @@
           "label": "Inertia and Gravity"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A spinning gyroscope exhibits rigidity in space, tending to maintain the direction of its spin axis, and precession, the response of the axis to an applied torque. These two properties underpin the operation of many aircraft gyroscopic instruments."
     },
     {
       "id": 82,
@@ -2111,7 +2112,8 @@
           "label": "Both (A) and (B)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Gyroscopic rigidity is angular momentum: R = Iω. For a rotor treated as a mass concentrated at radius r, its moment of inertia is I = mr², giving R = mr²ω. Greater rotor mass, larger radius and higher spin speed increase rigidity."
     },
     {
       "id": 83,
@@ -2135,7 +2137,8 @@
           "label": "Inversely proportional (P = T / R)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "For a given applied torque, precession rate is inversely proportional to gyroscopic rigidity: P = T/R. A more rigid, faster-spinning or higher-inertia gyro precesses more slowly under the same torque."
     },
     {
       "id": 84,
@@ -2159,7 +2162,8 @@
           "label": "180° opposite"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "For a spinning gyro, an applied torque produces precession approximately 90° ahead in the direction of rotor rotation, rather than movement directly at the point where the force is applied. The direction depends on the spin direction and applied torque vector."
     },
     {
       "id": 85,
@@ -2183,7 +2187,8 @@
           "label": "At the centre axle"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Placing more rotor mass near the outer rim increases the moment of inertia because each mass element contributes in proportion to the square of its distance from the axis. This increases angular momentum and rigidity for a given spin speed."
     },
     {
       "id": 86,
@@ -2207,7 +2212,8 @@
           "label": "Topple; Drift"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Gyro drift is a change in the spin axis direction within the horizontal plane; topple is a change in the vertical plane. These terms describe different components of apparent or real gyro movement."
     },
     {
       "id": 87,
@@ -2231,7 +2237,8 @@
           "label": "Earth's rotation"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Real wander is caused by imperfections in the instrument, such as bearing friction, gimbal imbalance and mechanical defects. It is distinct from apparent wander caused by the Earth's rotation."
     },
     {
       "id": 88,
@@ -2255,7 +2262,8 @@
           "label": "15° × tan(Lat) / hr"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The apparent horizontal drift rate due to Earth rotation is 15° × sin(latitude) per hour. It is zero at the Equator and reaches 15° per hour at the poles."
     },
     {
       "id": 89,
@@ -2279,7 +2287,8 @@
           "label": "Decrease at 15° × sin(Lat) / hr"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "In the Northern Hemisphere, an uncorrected free directional gyro appears to drift west relative to the Earth, so its indicated heading decreases at 15° × sin(latitude) per hour. This is apparent drift, not a physical turning of the gyro rotor."
     },
     {
       "id": 90,
@@ -2303,7 +2312,8 @@
           "label": "0°/hr"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "At 30°N, apparent drift = 15° × sin 30° = 15° × 0.5 = 7.5° per hour. The sine of latitude determines the horizontal component of Earth's rotation."
     },
     {
       "id": 91,
@@ -2327,7 +2337,8 @@
           "label": "Zero at the Equator"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Apparent topple of a vertical-axis gyro varies as 15° × cos(latitude) per hour. It is greatest at the Equator, where cos 0° = 1, and reduces toward zero at the poles."
     },
     {
       "id": 92,
@@ -2351,7 +2362,8 @@
           "label": "At the Equator"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "At the Equator, apparent drift is zero because sin 0° = 0, while apparent topple is maximum because cos 0° = 1. The maximum value is 15° per hour in the simplified model."
     },
     {
       "id": 93,
@@ -2375,7 +2387,8 @@
           "label": "No gimbals"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A free space gyro has two gimbals, giving the rotor three degrees of freedom and allowing its spin axis to remain fixed in inertial space, subject to real and apparent wander."
     },
     {
       "id": 94,
@@ -2399,7 +2412,8 @@
           "label": "Earth Gyro"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "This question bank follows the supplied syllabus convention that the DGI/heading indicator uses a tied gyro. Terminology varies between training references and instrument designs, with many texts describing a heading indicator as a free or controlled gyro. Follow the terminology prescribed by your DGCA instructor for this item."
     },
     {
       "id": 95,
@@ -2423,7 +2437,8 @@
           "label": "Earth Gyro (controlled by Earth's gravity)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "An artificial horizon uses an earth gyro, with a control system that references the local vertical under gravity. The gyro provides a stable attitude reference so pitch and bank can be displayed relative to the horizon."
     },
     {
       "id": 96,
@@ -2447,7 +2462,8 @@
           "label": "Earth Gyro"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A turn-and-slip indicator uses a rate gyro with one degree of freedom. It responds to the aircraft's rate of turn, while the slip indicator shows whether the aircraft is slipping or skidding."
     },
     {
       "id": 97,
@@ -2471,7 +2487,8 @@
           "label": "Free Gyro"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "An INS stable platform uses gyros to maintain a reference orientation and accelerometers to sense aircraft acceleration. Rate-integrating gyros are used in the conventional platform arrangement described by this syllabus item."
     },
     {
       "id": 98,
@@ -2495,7 +2512,8 @@
           "label": "100 RPM"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The question bank's stated approximate rotor speed for a conventional turn-and-slip indicator is 4,500 rpm. Actual rotor speeds vary by instrument model and manufacturer, so treat this as the typical syllabus value rather than a universal specification."
     },
     {
       "id": 99,
@@ -2519,7 +2537,8 @@
           "label": "Pendulum"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A gimbal is a pivoted supporting ring that allows a gyroscope to rotate about an axis while maintaining its mounting arrangement. Multiple gimbals provide the degrees of freedom required for a free gyro."
     },
     {
       "id": 100,
@@ -2543,7 +2562,8 @@
           "label": "Precession"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Rigidity in space is the property that makes a directional gyro resist changes to the direction of its spin axis. As the aircraft turns around the instrument, the gyro provides a stable reference against which the aircraft's heading change can be indicated."
     },
     {
       "id": 101,
