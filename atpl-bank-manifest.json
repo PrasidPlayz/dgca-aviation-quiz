@@ -56,7 +56,7 @@
       "label": "Technical Performance",
       "file": "atpl-performance.json",
       "target": 200,
-      "completed": 20,
+      "completed": 40,
       "status": "in_progress",
       "syllabus": "Clause 2.1.7; aircraft-specific performance data must be variant/manual dependent"
     },
