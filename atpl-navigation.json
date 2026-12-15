@@ -1,0 +1,545 @@
+{
+  "title": "DGCA ATPL Air Navigation",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "in_progress",
+  "plannedQuestions": 200,
+  "questionsCompleted": 20,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix A: Air Navigation"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Earth, Time & Navigation Geometry",
+      "start": 1,
+      "end": 4
+    },
+    {
+      "id": 2,
+      "title": "Magnetism & Compasses",
+      "start": 5,
+      "end": 8
+    },
+    {
+      "id": 3,
+      "title": "Charts & Projections",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "id": 4,
+      "title": "Dead Reckoning & Velocity Triangle",
+      "start": 11,
+      "end": 15
+    },
+    {
+      "id": 5,
+      "title": "In-flight Navigation & Flight Planning",
+      "start": 16,
+      "end": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "Which geometric condition defines a great circle on the Earth?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A plane that passes through the Earth's centre and intersects the spherical surface"
+        },
+        {
+          "value": "B",
+          "label": "A plane tangent to the Earth's surface at one point"
+        },
+        {
+          "value": "C",
+          "label": "Any circle whose centre lies on the equator"
+        },
+        {
+          "value": "D",
+          "label": "A line that crosses every meridian at 90 degrees"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A great circle is the largest possible circle on a sphere because its plane passes through the sphere's centre. Its arc gives the shortest surface route between two points, subject to the route being flown over the sphere. The equator and all meridians are great circles; most other parallels of latitude are small circles."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "An aircraft follows a rhumb line between two points. Which property is maintained throughout the route?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft follows the shortest possible path on the globe"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft remains at a constant latitude"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft maintains a constant true track angle relative to each meridian"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft follows a great circle except at the equator"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A rhumb line, or loxodrome, cuts all meridians at the same angle. It therefore maintains a constant true course, although it is generally longer than the great-circle route. On a Mercator chart it appears as a straight line."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "Two meridians are separated by 10° of longitude at a mean latitude of 60° N. Approximately how much do they converge over that longitude interval?",
+      "options": [
+        {
+          "value": "A",
+          "label": "8.66°"
+        },
+        {
+          "value": "B",
+          "label": "10.00°"
+        },
+        {
+          "value": "C",
+          "label": "5.00°"
+        },
+        {
+          "value": "D",
+          "label": "17.32°"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Meridians converge towards the poles. The approximate convergence angle is Δlongitude × sin(mean latitude). Here, 10° × sin 60° = 10 × 0.866 = 8.66°. This approximation is useful for navigation calculations over a defined latitude band."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "At a location 30° west of Greenwich, what is the local mean time when UTC is 1200?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1400"
+        },
+        {
+          "value": "B",
+          "label": "1200"
+        },
+        {
+          "value": "C",
+          "label": "0800"
+        },
+        {
+          "value": "D",
+          "label": "1000"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Local mean time changes by four minutes per degree of longitude; locations west of Greenwich are behind UTC. Thirty degrees west corresponds to 120 minutes behind Greenwich. Therefore, LMT is 1000 when UTC is 1200."
+    },
+    {
+      "id": 5,
+      "section": 2,
+      "question": "As an aircraft moves from mid-latitudes towards the magnetic North Pole, what generally happens to the Earth's magnetic-field components?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic dip decreases and horizontal force increases"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic dip increases and horizontal force decreases"
+        },
+        {
+          "value": "C",
+          "label": "Both magnetic dip and horizontal force increase"
+        },
+        {
+          "value": "D",
+          "label": "Both magnetic dip and horizontal force remain constant"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Earth's magnetic field becomes increasingly vertical towards a magnetic pole. Magnetic dip therefore increases, while the horizontal component that provides directive force to a magnetic compass decreases. Near a magnetic pole, a direct-reading compass becomes unreliable because its horizontal directive force is very small."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "question": "Which statement best distinguishes magnetic variation from compass deviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Variation is caused by aircraft electrical equipment; deviation is the Earth's charted magnetic angle"
+        },
+        {
+          "value": "B",
+          "label": "Variation is the angular difference between true north and magnetic north; deviation is compass error caused by magnetic influences in or near the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Variation changes with aircraft heading; deviation is constant worldwide"
+        },
+        {
+          "value": "D",
+          "label": "Variation is the difference between compass and gyro heading only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Variation is the angular difference between true north and magnetic north at a location, arising from the Earth's magnetic field. Deviation is the compass error caused by the aircraft's own magnetic fields and nearby magnetic influences. Deviation can vary with heading and aircraft configuration."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "question": "In the Northern Hemisphere, a magnetic compass is turned through north. What characteristic turning error is normally observed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The compass leads the turn through north"
+        },
+        {
+          "value": "B",
+          "label": "The compass remains aligned with the aircraft's actual heading"
+        },
+        {
+          "value": "C",
+          "label": "The compass indicates a turn in the opposite direction"
+        },
+        {
+          "value": "D",
+          "label": "The compass tends to lag when turning through north and lead when turning through south"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the Northern Hemisphere, magnetic dip produces turning errors: the compass tends to lag during turns through north and lead during turns through south. The mnemonic UNOS is commonly used: undershoot north, overshoot south. The exact correction depends on the compass and operating conditions."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "question": "What is the principal purpose of a compass swing and adjustment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To align the aircraft's magnetic compass with the gyro heading at every latitude"
+        },
+        {
+          "value": "B",
+          "label": "To remove the Earth's magnetic variation from the compass"
+        },
+        {
+          "value": "C",
+          "label": "To determine and minimise residual deviation on the aircraft's magnetic compass"
+        },
+        {
+          "value": "D",
+          "label": "To calibrate the pitot-static system"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A compass swing measures compass deviation on a series of headings. Adjustment of the compensating magnets reduces the residual deviation, which is then recorded on a deviation card. It does not remove local magnetic variation, which is a property of the Earth's field."
+    },
+    {
+      "id": 9,
+      "section": 3,
+      "question": "Which projection is particularly useful for plotting a constant true-track route as a straight line?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mercator"
+        },
+        {
+          "value": "B",
+          "label": "Lambert Conformal Conic"
+        },
+        {
+          "value": "C",
+          "label": "Polar Stereographic"
+        },
+        {
+          "value": "D",
+          "label": "Transverse Mercator"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A Mercator projection represents rhumb lines as straight lines, which makes constant-track plotting convenient. Its scale increases with latitude and the poles cannot be represented. Great circles generally appear curved except for the equator and meridians."
+    },
+    {
+      "id": 10,
+      "section": 3,
+      "question": "Why is a Lambert Conformal Conic chart commonly useful for mid-latitude aeronautical navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It preserves area exactly at every latitude"
+        },
+        {
+          "value": "B",
+          "label": "It makes every rhumb line a straight line"
+        },
+        {
+          "value": "C",
+          "label": "It has no scale distortion anywhere on the chart"
+        },
+        {
+          "value": "D",
+          "label": "It is conformal and represents great circles approximately as straight lines over suitable mid-latitude regions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Lambert Conformal Conic projection is conformal, preserving local angles and shapes. Over a suitable mid-latitude region, great-circle tracks are represented approximately as straight lines, which is useful for route planning. Scale distortion still exists and increases away from the standard parallels."
+    },
+    {
+      "id": 11,
+      "section": 4,
+      "question": "An aircraft has a true airspeed of 240 kt and encounters a 30 kt direct headwind. What is its groundspeed along the intended track, assuming no crosswind?",
+      "options": [
+        {
+          "value": "A",
+          "label": "270 kt"
+        },
+        {
+          "value": "B",
+          "label": "240 kt"
+        },
+        {
+          "value": "C",
+          "label": "210 kt"
+        },
+        {
+          "value": "D",
+          "label": "180 kt"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Groundspeed is the aircraft's velocity relative to the ground. With a direct headwind and no crosswind, GS = TAS − headwind = 240 − 30 = 210 kt. A tailwind would be added; a crosswind changes the required heading and may also affect the along-track component."
+    },
+    {
+      "id": 12,
+      "section": 4,
+      "question": "An aircraft must maintain a track of 090°T in a wind from the south. Which heading correction is required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Steer south of 090°T"
+        },
+        {
+          "value": "B",
+          "label": "Steer north of 090°T"
+        },
+        {
+          "value": "C",
+          "label": "Maintain exactly 090°T"
+        },
+        {
+          "value": "D",
+          "label": "Steer west of 090°T"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wind direction is reported as the direction from which the wind blows. A southerly wind blows towards the north and pushes an eastbound aircraft to the left of its intended track. The pilot must crab into the wind by steering north of the desired 090°T track."
+    },
+    {
+      "id": 13,
+      "section": 4,
+      "question": "An aircraft flies 120 NM in 1 hour 30 minutes. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "60 kt"
+        },
+        {
+          "value": "B",
+          "label": "70 kt"
+        },
+        {
+          "value": "C",
+          "label": "90 kt"
+        },
+        {
+          "value": "D",
+          "label": "80 kt"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Convert 1 hour 30 minutes to 1.5 hours. Average groundspeed = 120 NM ÷ 1.5 h = 80 kt. Keep time in hours when using nautical miles and knots."
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "question": "An aircraft is 6 NM off track after flying 120 NM along track. Using the 1-in-60 rule, what approximate track error has accumulated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1°"
+        },
+        {
+          "value": "B",
+          "label": "3°"
+        },
+        {
+          "value": "C",
+          "label": "2°"
+        },
+        {
+          "value": "D",
+          "label": "6°"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 1-in-60 rule gives track error ≈ (6 ÷ 120) × 60 = 3°. This is the angular error between the intended track and the track actually flown. It is distinct from the additional correction needed to regain the original track."
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "question": "A pilot obtains a reliable position fix. What is the primary purpose of updating the dead-reckoning position from this fix?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace the planned route with a direct route to destination automatically"
+        },
+        {
+          "value": "B",
+          "label": "To eliminate the need for wind information"
+        },
+        {
+          "value": "C",
+          "label": "A reliable fix resets the navigation reference and allows subsequent DR calculations to start from a known position"
+        },
+        {
+          "value": "D",
+          "label": "To calculate the aircraft's indicated airspeed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A fix is a position established by reliable navigation information. Updating the DR position from a fix removes accumulated position uncertainty up to that point. The pilot can then continue estimating position from the known fix using heading, speed, time and wind."
+    },
+    {
+      "id": 16,
+      "section": 5,
+      "question": "During a climb, an aircraft covers 18 NM in 6 minutes. What is its average groundspeed during that interval?",
+      "options": [
+        {
+          "value": "A",
+          "label": "108 kt"
+        },
+        {
+          "value": "B",
+          "label": "180 kt"
+        },
+        {
+          "value": "C",
+          "label": "150 kt"
+        },
+        {
+          "value": "D",
+          "label": "120 kt"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Six minutes is 0.1 hour. Average groundspeed = 18 ÷ 0.1 = 180 kt. For climb and descent navigation, use the average groundspeed over the segment rather than assuming cruise groundspeed."
+    },
+    {
+      "id": 17,
+      "section": 5,
+      "question": "An aircraft is flying a route with a planned destination and a suitable return alternate. Which factor most directly changes the point of equal time (PET) from the outbound leg?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The outbound and return groundspeeds"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's true airspeed alone, irrespective of wind"
+        },
+        {
+          "value": "C",
+          "label": "The magnetic variation at the destination only"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's indicated altitude only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The point of equal time is where the time to continue to the destination equals the time to return to the departure point. Its position depends on the distance and the groundspeeds in both directions. A headwind/tailwind difference can move the PET substantially."
+    },
+    {
+      "id": 18,
+      "section": 5,
+      "question": "An aircraft is 600 NM from departure. Its outbound groundspeed is 200 kt and its return groundspeed is 300 kt. How far from departure is the point of equal time?",
+      "options": [
+        {
+          "value": "A",
+          "label": "300 NM"
+        },
+        {
+          "value": "B",
+          "label": "360 NM"
+        },
+        {
+          "value": "C",
+          "label": "400 NM"
+        },
+        {
+          "value": "D",
+          "label": "240 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At PET, outbound time x/200 equals return time (600 − x)/300. Cross-multiplying gives 300x = 120000 − 200x, so 500x = 120000 and x = 240 NM from departure. The faster return groundspeed moves the equal-time point closer to the destination."
+    },
+    {
+      "id": 19,
+      "section": 5,
+      "question": "A flight plan is revised after an en-route position fix shows the aircraft is behind schedule. Which calculation should be updated first to obtain a realistic revised ETA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The original planned magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "The actual groundspeed and distance remaining"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's maximum structural cruising speed"
+        },
+        {
+          "value": "D",
+          "label": "The departure aerodrome's elevation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A reliable fix and updated groundspeed allow the pilot to estimate the time required for the remaining route. Revised ETA should be based on current progress and expected conditions, not simply the original planned timing. Any subsequent wind or route changes should also be incorporated."
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "question": "Which statement about a flight management system (FMS) is most accurate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An FMS independently guarantees terrain clearance and separation from other aircraft"
+        },
+        {
+          "value": "B",
+          "label": "An FMS removes the need for pilots to verify navigation data"
+        },
+        {
+          "value": "C",
+          "label": "An FMS integrates navigation, performance and aircraft data to support route management and guidance, subject to correct inputs and monitoring"
+        },
+        {
+          "value": "D",
+          "label": "An FMS always uses GPS as its only navigation source"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An FMS combines navigation sensors, route data, performance information and aircraft-system inputs to provide functions such as lateral/vertical guidance and flight-plan management. It does not guarantee terrain clearance or traffic separation, and its outputs require appropriate pilot monitoring and cross-checking."
+    }
+  ]
+}
