@@ -1056,6 +1056,19 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 .source-credit{border-color:#42627d;background:linear-gradient(155deg,rgba(24,48,68,.94),rgba(11,25,39,.94))}
 @media(max-width:850px){.attribution-grid{grid-template-columns:1fr 1fr}.source-credit{grid-column:1/-1}}
 @media(max-width:600px){.attribution-panel{padding:19px 15px;margin:15px 0 21px;border-radius:17px}.attribution-heading{margin-bottom:15px}.attribution-heading p{font-size:12px}.attribution-mark{flex-basis:35px;width:35px;height:35px}.attribution-grid{grid-template-columns:1fr;gap:9px}.source-credit{grid-column:auto}.attribution-card{padding:15px}.attribution-card h3{font-size:14px}}
+
+/* CPL six-subject library: published banks remain interactive; planned banks are display-only. */
+.subject-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.subject-coming-soon{position:relative;opacity:.88;cursor:default;filter:saturate(.72)}
+.subject-coming-soon:hover{transform:none!important;border-color:rgba(105,171,212,.23)!important;box-shadow:0 18px 45px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.045)!important}
+.subject-coming-soon .coming-art{display:flex;align-items:center;justify-content:center;position:relative;background:radial-gradient(circle at 50% 42%,rgba(85,153,194,.16),transparent 42%),linear-gradient(135deg,#102538,#091522)}
+.subject-coming-soon .coming-symbol{font-size:76px;font-weight:300;line-height:1;color:rgba(151,205,232,.64);text-shadow:0 0 34px rgba(77,169,214,.18)}
+.subject-coming-soon .art-label{color:#91b5ca}
+.subject-coming-soon .card-meta{align-items:center;gap:8px}
+.subject-coming-soon .coming-status{padding:6px 9px;border:1px solid rgba(122,184,215,.22);border-radius:999px;color:#a8c9db;font-size:9px;font-weight:800;letter-spacing:.12em;white-space:nowrap;background:rgba(99,157,190,.08)}
+@media(max-width:900px){.subject-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.subject-cards{grid-template-columns:1fr}}
+
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1123,7 +1136,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  <div class="sl-transition-aircraft" aria-hidden="true"><svg viewBox="0 0 180 100"><path d="M8 48 67 40 91 5Q96 -1 101 5L94 40 168 46Q178 48 168 51L94 56 101 91Q96 97 91 91L67 56 8 51Q0 50 8 48Z" fill="currentColor"/><path d="m67 43-35-17m35 31L32 74" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"/></svg></div>
  <div class="sl-transition-copy"><span class="sl-transition-overline">SKYLEAD GLOBAL · TRAINING ENVIRONMENT</span><strong class="sl-transition-title">ROUTE ESTABLISHED<span>.</span></strong><span class="sl-transition-subtitle">Synchronising your flight deck</span></div>
  <div class="sl-transition-bottom"><span class="sl-transition-status"><i></i> SYSTEMS NOMINAL</span><span class="sl-transition-destination">INDIA · DGCA TRAINING</span><div class="sl-transition-progress"><i></i></div></div>
-</div><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2 subjects · 400 MCQs</span></div></div><div class="top-actions"><div class="level-switch" role="group" aria-label="Training level"><button type="button" class="level-option is-active" data-level-choice="cpl" aria-pressed="true">CPL</button><button type="button" class="level-option" data-level-choice="atpl" aria-pressed="false">ATPL</button></div><a class="about-btn" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a></div></header>
+</div><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2/6 banks live · 400 MCQs</span></div></div><div class="top-actions"><div class="level-switch" role="group" aria-label="Training level"><button type="button" class="level-option is-active" data-level-choice="cpl" aria-pressed="true">CPL</button><button type="button" class="level-option" data-level-choice="atpl" aria-pressed="false">ATPL</button></div><a class="about-btn" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a></div></header>
 <div id="atplConfirmModal" class="atpl-confirm-overlay" aria-hidden="true">
  <section class="atpl-confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="atplConfirmTitle" aria-describedby="atplConfirmText">
   <p class="atpl-confirm-kicker">Training level change</p>
@@ -1164,13 +1177,13 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  </section>
  <div class="dashboard-stats" aria-label="Quiz overview">
   <div class="dash-stat"><span class="dash-icon">✦</span><div><strong>400</strong><small>Practice questions</small></div></div>
-  <div class="dash-stat"><span class="dash-icon">◈</span><div><strong>2</strong><small>Subject libraries</small></div></div>
+  <div class="dash-stat"><span class="dash-icon">◈</span><div><strong>6</strong><small>Core CPL subjects</small></div></div>
   <div class="dash-stat"><span class="dash-icon">◷</span><div><strong>3 hrs</strong><small>Mock exam duration</small></div></div>
   <div class="dash-stat"><span class="dash-icon">✓</span><div><strong>70%</strong><small>Practice pass target</small></div></div>
  </div>
  <section class="daily-section" aria-labelledby="dailySectionTitle"><div class="section-heading"><div><div class="eyebrow">DAILY FLIGHT BRIEFING</div><h2 id="dailySectionTitle">Questions of the Day</h2><p>A fresh question for each subject, updated daily at midnight IST.</p></div></div><div class="daily-grid"><article class="daily-brief navigation-daily"><div class="daily-copy"><div class="eyebrow">GENERAL NAVIGATION</div><h3>Today's navigation check</h3><p id="dailyQuestionNav">Loading today's question…</p><span class="daily-meta" id="dailyMetaNav">DGCA PRACTICE · ONE QUESTION</span><span class="daily-countdown" id="dailyCountdownNav">Next question in: --:--:--</span></div><button type="button" class="primary" id="dailyStartNav">Attempt question →</button></article><article class="daily-brief meteorology-daily"><div class="daily-copy"><div class="eyebrow">AVIATION METEOROLOGY</div><h3>Today's meteorology check</h3><p id="dailyQuestionMet">Loading today's question…</p><span class="daily-meta" id="dailyMetaMet">DGCA PRACTICE · ONE QUESTION</span><span class="daily-countdown" id="dailyCountdownMet">Next question in: --:--:--</span></div><button type="button" class="primary" id="dailyStartMet">Attempt question →</button></article></div></section>
  <section id="subjectLibrary" class="subject-library">
-  <div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR TRAINING</div><h2>Explore subjects</h2><p>Select a subject to view its question bank and start practising.</p></div><span class="library-count">02 SUBJECTS</span></div>
+  <div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR TRAINING</div><h2>Explore subjects</h2><p>Six core CPL subjects. Two banks are live; four are being prepared.</p></div><span class="library-count">2 LIVE · 6 CORE</span></div>
   <div class="subject-cards">
    <article class="subject-card navigation-card" data-card="navigation">
     <div class="subject-art nav-art" aria-hidden="true">
@@ -1215,7 +1228,23 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
      <button type="button" class="subject-select" data-subject="meteorology">Select subject <span>→</span></button>
     </div>
    </article>
-  </div>
+   <article class="subject-card subject-coming-soon" aria-label="Air Regulations, question bank coming soon">
+   <div class="subject-art coming-art"><div class="coming-symbol">§</div><span class="art-label">AVIATION LAW &amp; PROCEDURES</span></div>
+   <div class="subject-card-body"><div class="card-kicker">03 · CORE AVIATION</div><h3>Air Regulations</h3><p>Rules of the air, licensing, operational requirements and aviation legislation.</p><div class="card-meta"><span>Core CPL subject</span><span class="coming-status">IN PREPARATION</span></div></div>
+  </article>
+  <article class="subject-card subject-coming-soon" aria-label="Technical General, question bank coming soon">
+   <div class="subject-art coming-art"><div class="coming-symbol">⚙</div><span class="art-label">AIRCRAFT SYSTEMS &amp; PRINCIPLES</span></div>
+   <div class="subject-card-body"><div class="card-kicker">04 · AIRCRAFT KNOWLEDGE</div><h3>Technical General</h3><p>Aircraft systems, engines, instruments and the technical principles behind flight.</p><div class="card-meta"><span>Core CPL subject</span><span class="coming-status">IN PREPARATION</span></div></div>
+  </article>
+  <article class="subject-card subject-coming-soon" aria-label="Technical Specific, question bank coming soon">
+   <div class="subject-art coming-art"><div class="coming-symbol">✈</div><span class="art-label">AIRCRAFT TYPE KNOWLEDGE</span></div>
+   <div class="subject-card-body"><div class="card-kicker">05 · AIRCRAFT KNOWLEDGE</div><h3>Technical Specific</h3><p>Aircraft-specific systems, limitations, procedures and operational knowledge.</p><div class="card-meta"><span>Core CPL subject</span><span class="coming-status">IN PREPARATION</span></div></div>
+  </article>
+  <article class="subject-card subject-coming-soon" aria-label="RTR (A), question bank coming soon">
+   <div class="subject-art coming-art"><div class="coming-symbol">⌁</div><span class="art-label">RADIOTELEPHONY</span></div>
+   <div class="subject-card-body"><div class="card-kicker">06 · COMMUNICATIONS</div><h3>RTR (A)</h3><p>Radiotelephony procedures, phraseology and aviation communication fundamentals.</p><div class="card-meta"><span>Core CPL subject</span><span class="coming-status">IN PREPARATION</span></div></div>
+  </article>
+ </div>
  </section>
  <section class="launch-panel" id="launchPanel" aria-labelledby="launchTitle">
   <div class="launch-heading"><div><div class="eyebrow">SET UP YOUR SESSION</div><h2 id="launchTitle">Ready for takeoff?</h2><p>Choose your mode and question range, then launch your session.</p></div><div class="launch-mark" aria-hidden="true">✈</div></div>
@@ -1294,7 +1323,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
    <ul class="footer-cpl">
     <li><strong>CPL</strong> · General Navigation</li>
     <li><strong>CPL</strong> · Aviation Meteorology</li>
-    <li>400 practice questions across 2 subjects.</li>
+    <li>400 practice questions across 2 of 6 core CPL subjects.</li>
    </ul>
    <ul class="footer-atpl">
     <li><strong>ATPL</strong> · 10 subject and aircraft-specific banks.</li>
@@ -1318,7 +1347,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function syncTrainingDashboard(level){const atpl=level==='atpl';document.getElementById('cplDashboard')?.classList.toggle('atpl-hidden',atpl);document.getElementById('atplDashboard')?.classList.toggle('atpl-hidden',!atpl);}
-async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'2 subjects · 400 MCQs';syncTrainingDashboard(selected);if(save)localStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
+async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'2/6 banks live · 400 MCQs';syncTrainingDashboard(selected);if(save)localStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
 const atplModal=document.getElementById('atplConfirmModal');
 let atplPreviousFocus=null;
 function closeAtplConfirm(){if(!atplModal)return;atplModal.classList.remove('is-open');atplModal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(atplPreviousFocus&&typeof atplPreviousFocus.focus==='function')atplPreviousFocus.focus();}
