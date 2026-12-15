@@ -1386,27 +1386,27 @@
     {
       "id": 53,
       "section": 3,
-      "question": "Which factor can cause a GNSS-derived position to differ from a position plotted on a paper chart?",
+      "question": "What should a pilot check on a chart compass rose before converting a true direction to magnetic?",
       "options": [
         {
-          "value": "D",
-          "label": "Different geodetic datums or coordinate reference assumptions"
+          "value": "A",
+          "label": "Only the aircraft's compass deviation card"
         },
         {
           "value": "B",
-          "label": "The aircraft's cabin temperature only"
-        },
-        {
-          "value": "A",
-          "label": "The number of passengers"
+          "label": "The chart's contour interval"
         },
         {
           "value": "C",
-          "label": "The selected radio volume"
+          "label": "The aerodrome's transition altitude"
+        },
+        {
+          "value": "D",
+          "label": "The variation value and epoch printed for that compass rose, applying the correct east/west sign"
         }
       ],
       "answer": "D",
-      "explanation": "A chart and navigation system may use different geodetic datums or coordinate reference settings. Datum differences can create positional offsets. Crews should verify datum compatibility and use approved procedures rather than applying an arbitrary correction."
+      "explanation": "A chart compass rose gives the magnetic variation applicable to its location and stated epoch. The pilot should use that value and apply the correct east/west conversion, while accounting separately for aircraft compass deviation if converting to compass direction."
     },
     {
       "id": 54,
@@ -1461,27 +1461,27 @@
     {
       "id": 56,
       "section": 3,
-      "question": "On a Mercator chart, why does the scale become increasingly distorted towards high latitudes?",
+      "question": "On a Lambert conformal conic chart, how are meridians and parallels typically represented?",
       "options": [
         {
-          "value": "B",
-          "label": "The projection stretches east-west and north-south distances increasingly with latitude"
+          "value": "A",
+          "label": "Meridians are parallel straight lines and parallels are straight lines"
         },
         {
-          "value": "D",
-          "label": "The Earth becomes flatter near the poles"
+          "value": "B",
+          "label": "Meridians are straight lines converging towards a common point, while parallels are arcs of concentric circles"
         },
         {
           "value": "C",
-          "label": "Meridians become parallel on the globe"
+          "label": "Meridians are concentric circles and parallels radiate from the pole"
         },
         {
-          "value": "A",
-          "label": "The chart changes to an equal-area projection"
+          "value": "D",
+          "label": "Both meridians and parallels are always straight and parallel"
         }
       ],
       "answer": "B",
-      "explanation": "Mercator is conformal but its scale factor increases with latitude, tending to infinity at the poles. It is not an equal-area projection."
+      "explanation": "In the Lambert conformal conic projection, meridians are straight lines converging towards the cone's apex and parallels are arcs of concentric circles. The projection preserves local angles and is useful for suitable mid-latitude regions."
     },
     {
       "id": 57,
