@@ -12,7 +12,7 @@
       "file": "atpl-navigation.json",
       "target": 200,
       "completed": 200,
-      "status": "completed",
+      "status": "in_review",
       "syllabus": "Appendix A"
     },
     {
@@ -103,6 +103,7 @@
     "Technical Specific and Technical Performance must not use invented aircraft limitations; use approved manuals, FCOM/AFM/QRH and variant-specific references.",
     "Radio Telephony MCQs do not replace the practical Signals examination.",
     "Air Regulations content must be date-aware: Bharatiya Vayuyan Adhiniyam, 2024 is in force from 1 January 2025; the Bharatiya Vayuyan Niyam, 2026 is notified to commence 1 January 2027. Until then, legacy Aircraft Rules provisions continue to the extent applicable; check official commencement and transitional provisions before writing rule-specific questions.",
-    "Current verified progress: 483 of 2000 planned questions across all banks. Air Navigation is complete at 200/200; other banks remain in progress or not started."
+    "Air Navigation contains 200 questions and is in_review, not released. Structural QA passed; factual/source review remains before it can be marked complete.",
+    "Air Navigation now includes separate Appendix A coverage for mass and balance, aircraft performance, flight planning and monitoring, and EFIS/FMS/GPWS/TCAS. Questions are original practice material, not official DGCA examination questions."
   ]
 }
