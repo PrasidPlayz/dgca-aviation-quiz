@@ -119,7 +119,7 @@
     {
       "id": 4,
       "section": 1,
-      "question": "At the same pressure, which air mass has the greater density?",
+      "question": "For two parcels of dry air at the same pressure, which parcel has the greater density?",
       "options": [
         {
           "value": "A",
@@ -139,7 +139,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "For a given pressure, colder air is denser than warmer air. Moist air is also less dense than dry air at the same temperature and pressure because water-vapour molecules have a lower molecular mass than the average molecular mass of dry air. The question's comparison is therefore specifically between colder and warmer air."
+      "explanation": "For dry air at the same pressure, the colder parcel has the greater density. From the ideal-gas relationship, density is proportional to pressure divided by absolute temperature. Holding pressure and gas composition constant, reducing temperature increases density."
     },
     {
       "id": 5,
