@@ -581,7 +581,34 @@ html[data-level="atpl"] .bad{color:#ff7880}
 @media(max-width:650px){
  html[data-level="atpl"] .top-actions{width:100%;justify-content:space-between}
  html[data-level="atpl"] .level-option{padding:8px 10px}
-}</style></head><body><main class="wrap"><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2 subjects · 400 MCQs</span></div></div><div class="top-actions"><div class="level-switch" role="group" aria-label="Training level"><button type="button" class="level-option is-active" data-level-choice="cpl" aria-pressed="true">CPL</button><button type="button" class="level-option" data-level-choice="atpl" aria-pressed="false">ATPL</button></div><a class="about-btn" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a></div></header>
+}
+/* ATPL switch confirmation */
+.atpl-confirm-overlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:22px;background:rgba(5,5,8,.62);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+.atpl-confirm-overlay.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.atpl-confirm-dialog{width:min(100%,420px);padding:26px;border:1px solid #713541;border-radius:20px;background:linear-gradient(145deg,#321a20,#180d12);box-shadow:0 28px 90px rgba(0,0,0,.65),0 0 45px rgba(190,45,57,.13);color:#fff1e9;transform:translateY(10px) scale(.98);transition:transform .2s ease}
+.atpl-confirm-overlay.is-open .atpl-confirm-dialog{transform:translateY(0) scale(1)}
+.atpl-confirm-kicker{margin:0 0 9px;color:#ff9a76;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.atpl-confirm-dialog h2{margin:0 0 10px;color:#fff1e9;font-size:clamp(20px,4vw,25px);line-height:1.2}
+.atpl-confirm-dialog p{margin:0;color:#dfc3c4;font-size:14px;line-height:1.6}
+.atpl-confirm-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:24px}
+.atpl-confirm-actions button{min-width:94px;padding:10px 18px;border:1px solid #70404a;border-radius:10px;background:#29151b;color:#fff1e9;font-weight:800;cursor:pointer}
+.atpl-confirm-actions .atpl-confirm-yes{border-color:#f06a53;background:linear-gradient(135deg,#8f2435,#e44735);color:#fff}
+.atpl-confirm-actions button:focus-visible{outline:3px solid #ffb45c;outline-offset:3px}
+@media(max-width:420px){.atpl-confirm-dialog{padding:22px}.atpl-confirm-actions button{flex:1}}
+@media(prefers-reduced-motion:reduce){.atpl-confirm-overlay,.atpl-confirm-dialog{transition:none}}
+</style></head><body><main class="wrap"><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2 subjects · 400 MCQs</span></div></div><div class="top-actions"><div class="level-switch" role="group" aria-label="Training level"><button type="button" class="level-option is-active" data-level-choice="cpl" aria-pressed="true">CPL</button><button type="button" class="level-option" data-level-choice="atpl" aria-pressed="false">ATPL</button></div><a class="about-btn" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a></div></header>
+<div id="atplConfirmModal" class="atpl-confirm-overlay" aria-hidden="true">
+ <section class="atpl-confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="atplConfirmTitle" aria-describedby="atplConfirmText">
+  <p class="atpl-confirm-kicker">Training level change</p>
+  <h2 id="atplConfirmTitle">Switch to ATPL?</h2>
+  <p id="atplConfirmText">Are you sure you want to switch to ATPL?</p>
+  <div class="atpl-confirm-actions">
+   <button type="button" id="atplConfirmNo">NO</button>
+   <button type="button" id="atplConfirmYes" class="atpl-confirm-yes">YES</button>
+  </div>
+ </section>
+</div>
+
 <section id="home" class="home-dashboard">
  <section class="panel hero home-hero">
   <div class="hero-copy">
@@ -696,7 +723,15 @@ html[data-level="atpl"] .bad{color:#ff7880}
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');if(save)localStorage.setItem('dgcaTrainingLevel',selected);}
-document.querySelectorAll('[data-level-choice]').forEach(button=>button.addEventListener('click',()=>setTrainingLevel(button.dataset.levelChoice)));
+const atplModal=$('atplConfirmModal');
+let atplPreviousFocus=null;
+function closeAtplConfirm(){if(!atplModal)return;atplModal.classList.remove('is-open');atplModal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(atplPreviousFocus&&typeof atplPreviousFocus.focus==='function')atplPreviousFocus.focus();}
+function openAtplConfirm(trigger){atplPreviousFocus=trigger;atplModal.classList.add('is-open');atplModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('atplConfirmNo').focus();}
+document.querySelectorAll('[data-level-choice]').forEach(button=>button.addEventListener('click',()=>{const requested=button.dataset.levelChoice;if(requested==='atpl'&&document.documentElement.dataset.level!=='atpl'){openAtplConfirm(button);return;}if(requested==='cpl'){closeAtplConfirm();setTrainingLevel('cpl');}}));
+$('atplConfirmYes').addEventListener('click',()=>{setTrainingLevel('atpl');closeAtplConfirm();});
+$('atplConfirmNo').addEventListener('click',closeAtplConfirm);
+atplModal.addEventListener('click',event=>{if(event.target===atplModal)closeAtplConfirm();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&atplModal.classList.contains('is-open'))closeAtplConfirm();});
 setTrainingLevel(localStorage.getItem('dgcaTrainingLevel')||'cpl',false);
 const $=x=>document.getElementById(x),storeKey=()=> 'dgcaQuizAttemptV2_'+subject;
 async function loadBank(){subject=$('subject').value;bank=await fetch((subject==='meteorology'?'meteorology.json':'questions.json')+'?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('load');return r.json()});$('sectionTotal').textContent=bank.sections.length;$('scope').innerHTML='<option value="all">All '+bank.questions.length+' questions</option>';bank.sections.forEach(s=>{let o=document.createElement('option');o.value=s.id;o.textContent='Section '+s.id+': '+s.title+' ('+(s.end-s.start+1)+')';$('scope').append(o)});renderQuestionSets();syncModeCards();renderDailyQuestion();$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()))}
