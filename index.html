@@ -1007,6 +1007,38 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 @media(max-width:620px){.welcome-gate{padding:17px 19px 14px}.welcome-main{display:block;position:relative;overflow:auto;padding:36px 0 22px}.welcome-copy{padding:0}.welcome-copy h1{font-size:clamp(43px,12vw,65px);margin:18px 0 13px}.welcome-lead{max-width:470px;font-size:13px;line-height:1.65}.welcome-tracks{margin:22px 0 17px;gap:8px}.welcome-track{min-height:105px;padding:11px}.welcome-track strong{font-size:11px}.welcome-track small{font-size:9px}.welcome-visual{position:absolute;right:-115px;top:3px;width:270px;min-height:270px;opacity:.24;pointer-events:none}.welcome-radar{width:270px}.welcome-aircraft{width:270px}.coord-top,.coord-bottom,.welcome-visual-tag{display:none}.welcome-bottom{font-size:7px;letter-spacing:.08em}.welcome-bottom span:nth-child(2){display:none}}
 @media(max-height:700px) and (min-width:621px){.welcome-main{gap:20px}.welcome-copy{padding:12px 0}.welcome-copy h1{font-size:clamp(39px,5.3vw,64px);margin:15px 0 11px}.welcome-tracks{margin:17px 0 14px}.welcome-visual{min-height:360px}.welcome-radar{width:min(34vw,390px)}}
 @media(prefers-reduced-motion:reduce){.welcome-status i,.radar-sweep,.welcome-aircraft{animation:none!important}.welcome-gate.is-leaving{animation:none!important;opacity:0;visibility:hidden}}
+
+/* Entry summary and mandatory terms acceptance */
+.welcome-programmes{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:27px 0 18px;padding:15px 17px;border:1px solid #29445e;border-radius:12px;background:linear-gradient(110deg,#102238d9,#0a1523e8)}
+.welcome-programmes>span{color:#7da7c2;font-size:9px;font-weight:850;letter-spacing:.16em}
+.welcome-programmes strong{font-size:19px;letter-spacing:.04em;color:#f2f8ff}
+.welcome-programmes strong i{font-style:normal;color:#68caff;padding:0 5px}
+.welcome-programmes small{margin-left:auto;color:#8fa7bd;font-size:10px}
+.welcome-consent{display:flex;align-items:flex-start;gap:10px;margin:0 0 14px;color:#a9bacb;font-size:11px;line-height:1.6;cursor:pointer}
+.welcome-consent input{position:absolute;width:1px;height:1px;opacity:0}
+.welcome-checkmark{position:relative;flex:0 0 18px;width:18px;height:18px;margin-top:1px;border:1px solid #54718a;border-radius:5px;background:#0b1725;transition:background .18s,border-color .18s,box-shadow .18s}
+.welcome-consent input:checked+.welcome-checkmark{background:#167cb2;border-color:#68caff;box-shadow:0 0 13px #279cdb35}
+.welcome-consent input:checked+.welcome-checkmark:after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:white;font-size:13px;font-weight:900}
+.welcome-consent input:focus-visible+.welcome-checkmark{outline:3px solid #68caff;outline-offset:3px}
+.welcome-terms-link{min-height:0;padding:0;border:0;border-radius:0;background:none;color:#78cfff;font-size:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;box-shadow:none!important;transform:none!important}
+.welcome-terms-link:hover{color:#c5edff}
+.welcome-enter:disabled{opacity:.42;filter:saturate(.45);cursor:not-allowed;transform:none;box-shadow:none}
+.welcome-terms-backdrop{position:fixed;inset:0;z-index:100010;display:grid;place-items:center;padding:20px;background:rgba(1,5,10,.78);backdrop-filter:blur(14px)}
+.welcome-terms-backdrop[hidden]{display:none!important}
+.welcome-terms-panel{display:flex;flex-direction:column;width:min(720px,100%);max-height:min(82vh,850px);border:1px solid #35536d;border-radius:18px;background:linear-gradient(150deg,#101f30,#09121e);box-shadow:0 30px 100px #000b;overflow:hidden;color:#eaf3fc}
+.welcome-terms-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 23px;border-bottom:1px solid #29445e}
+.welcome-terms-head span{color:#72caff;font-size:9px;font-weight:850;letter-spacing:.18em}
+.welcome-terms-head h2{margin:5px 0 0;font-size:25px;letter-spacing:-.035em}
+.welcome-terms-head button{width:38px;min-height:38px;padding:0;font-size:16px}
+.welcome-terms-body{padding:20px 24px;overflow:auto;color:#afc0d1;font-size:13px;line-height:1.75}
+.welcome-terms-body p{margin:0 0 14px}
+.welcome-terms-body h3{margin:20px 0 5px;color:#e9f5ff;font-size:13px}
+.welcome-terms-body .welcome-terms-updated{color:#76bde5;font-size:10px;font-weight:800;letter-spacing:.08em}
+.welcome-terms-body a{color:#7bd0ff}
+.welcome-terms-last{padding-top:10px;border-top:1px solid #263e54}
+.welcome-terms-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 20px;border-top:1px solid #29445e;color:#839bb0;font-size:10px}
+.welcome-terms-actions button{background:linear-gradient(135deg,#167cb2,#15527f);border-color:#65c9f4;font-size:10px;letter-spacing:.12em}
+@media(max-width:620px){.welcome-programmes{gap:9px;margin:20px 0 15px;padding:12px}.welcome-programmes strong{font-size:17px}.welcome-programmes small{flex-basis:100%;margin-left:0}.welcome-terms-backdrop{padding:10px}.welcome-terms-panel{max-height:88vh;border-radius:14px}.welcome-terms-head{padding:16px}.welcome-terms-body{padding:16px;font-size:12px}.welcome-terms-actions{padding:12px 14px}}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1018,11 +1050,11 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
    <div class="welcome-status"><i></i> FLIGHT TRAINING ENVIRONMENT <span>·</span> INDIA</div>
    <h1 id="welcomeTitle">Your aviation<br>journey <em>takes off here.</em></h1>
    <p class="welcome-lead">A focused space to sharpen your knowledge, master the theory and prepare for the next stage of your flying career.</p>
-   <div class="welcome-tracks">
-    <div class="welcome-track welcome-track-cpl"><span class="track-code">01 / CPL</span><strong>Commercial Pilot Licence</strong><small>Build your foundations. Master the essentials.</small><i>↗</i></div>
-    <div class="welcome-track welcome-track-atpl"><span class="track-code">02 / ATPL</span><strong>Airline Transport Pilot</strong><small>Advance your knowledge. Think beyond.</small><i>↗</i></div>
+   <div class="welcome-programmes" aria-label="Available practice programmes">
+    <span>AVAILABLE PRACTICE</span><strong>CPL <i>+</i> ATPL</strong><small>Two pathways. One place to prepare.</small>
    </div>
-   <button class="welcome-enter" id="welcomeEnter" type="button"><span>ENTER SKY​​LEAD</span><b>→</b></button>
+   <label class="welcome-consent"><input id="welcomeTermsAccepted" type="checkbox"><span class="welcome-checkmark" aria-hidden="true"></span><span>I have read and agree to the <button class="welcome-terms-link" id="openWelcomeTerms" type="button">Terms of Service</button>.</span></label>
+   <button class="welcome-enter" id="welcomeEnter" type="button" disabled><span>AGREE &amp; ENTER SKY​​LEAD</span><b>→</b></button>
    <div class="welcome-footnote"><span>✦</span> Free practice · No subscriptions · Learn at your pace</div>
   </div>
   <div class="welcome-visual" aria-hidden="true">
@@ -1035,6 +1067,31 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  </div>
  <footer class="welcome-bottom"><span>INDEPENDENT DGCA EXAM PRACTICE</span><span>PREPARE WITH PURPOSE. FLY WITH CONFIDENCE.</span><span>© SKYLEAD GLOBAL</span></footer>
 </section>
+<div class="welcome-terms-backdrop" id="welcomeTermsDialog" hidden>
+ <section class="welcome-terms-panel" role="dialog" aria-modal="true" aria-labelledby="welcomeTermsTitle" tabindex="-1">
+  <div class="welcome-terms-head"><div><span>SKYLEAD GLOBAL · LEGAL</span><h2 id="welcomeTermsTitle">Terms of Service</h2></div><button type="button" id="closeWelcomeTerms" aria-label="Close terms">✕</button></div>
+  <div class="welcome-terms-body">
+   <p class="welcome-terms-updated">Effective date: 16 December 2026</p>
+   <p>By accessing or using SkyLead Global, you agree to these Terms of Service. If you do not agree, do not enter or use the practice hub.</p>
+   <h3>1. Independent learning resource</h3>
+   <p>SkyLead Global is an independent educational practice platform. It is not affiliated with, authorised by, or endorsed by the Directorate General of Civil Aviation (DGCA), the Government of India, or any aviation regulator. CPL and ATPL references describe the intended study pathways only.</p>
+   <h3>2. Educational use only</h3>
+   <p>Questions, answers, explanations and other material are provided for study and revision. They are not official examination material, operational flight guidance, legal advice, or a substitute for approved training, current regulations, official publications, instructor guidance, or your own professional judgement.</p>
+   <h3>3. Accuracy and availability</h3>
+   <p>We aim to keep the content useful and accurate, but we do not guarantee that it is complete, current, error-free, or suitable for a particular examination. Syllabi, rules and procedures may change. The platform is provided on an “as available” basis and may be modified, interrupted or withdrawn.</p>
+   <h3>4. Acceptable use</h3>
+   <p>You agree not to misuse the platform, interfere with its operation or security, attempt unauthorised access, or copy, redistribute, sell or commercially exploit its content without permission from the relevant rights holder.</p>
+   <h3>5. Intellectual property</h3>
+   <p>SkyLead branding, interface and original platform materials remain the property of their respective owners. Third-party names, marks and referenced material belong to their respective owners. Nothing in these Terms transfers ownership to you.</p>
+   <h3>6. Limitation of responsibility</h3>
+   <p>To the extent permitted by applicable law, SkyLead Global and its contributors are not liable for loss or damage arising from reliance on practice content, interruptions, or use of the platform. You remain responsible for verifying information against authoritative and current sources.</p>
+   <h3>7. Changes and governing law</h3>
+   <p>These Terms may be updated as the platform evolves. Continued use after an updated version is presented constitutes acceptance of the revised Terms. These Terms are governed by the laws of India, subject to applicable consumer protection laws and the jurisdiction of competent courts.</p>
+   <p class="welcome-terms-last">Questions about SkyLead Global? Visit <a href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">skyleadglobal.com</a>.</p>
+  </div>
+  <div class="welcome-terms-actions"><span>Review the terms, then return to the welcome screen to accept.</span><button type="button" id="termsDone">GOT IT</button></div>
+ </section>
+</div>
 <main class="wrap" inert><div id="slCinematicTransition" class="sl-cinematic-transition" aria-hidden="true" data-tone="cpl">
  <div class="sl-transition-grid"></div><div class="sl-transition-vignette"></div>
  <div class="sl-transition-top"><span>SKYLEAD <i>FLIGHT SYSTEMS</i></span><span class="sl-transition-phase">FLIGHT DECK INITIALISING</span></div>
@@ -1407,14 +1464,28 @@ async function skyleadTransition(title,tone,phase){
 })();
 
 
-/* Welcome gate: unlock the existing app without touching quiz state. */
+/* Welcome gate: require explicit Terms of Service acceptance before unlocking the app. */
 (function(){
  const gate=document.getElementById('welcomeGate');
  const app=document.querySelector('main.wrap');
  const enter=document.getElementById('welcomeEnter');
- if(!gate||!app||!enter)return;
+ const accepted=document.getElementById('welcomeTermsAccepted');
+ const dialog=document.getElementById('welcomeTermsDialog');
+ const panel=dialog&&dialog.querySelector('.welcome-terms-panel');
+ const openTerms=document.getElementById('openWelcomeTerms');
+ const closeTerms=document.getElementById('closeWelcomeTerms');
+ const termsDone=document.getElementById('termsDone');
+ if(!gate||!app||!enter||!accepted)return;
+ accepted.addEventListener('change',()=>{enter.disabled=!accepted.checked});
+ function showTerms(){if(!dialog)return;dialog.hidden=false;document.body.style.overflow='hidden';if(panel)panel.focus()}
+ function hideTerms(){if(!dialog)return;dialog.hidden=true;document.body.style.overflow='hidden';if(openTerms)openTerms.focus()}
+ if(openTerms)openTerms.addEventListener('click',showTerms);
+ if(closeTerms)closeTerms.addEventListener('click',hideTerms);
+ if(termsDone)termsDone.addEventListener('click',hideTerms);
+ if(dialog)dialog.addEventListener('click',e=>{if(e.target===dialog)hideTerms()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog&&!dialog.hidden)hideTerms()});
  enter.addEventListener('click',()=>{
-  if(enter.disabled)return;
+  if(enter.disabled||!accepted.checked)return;
   enter.disabled=true;
   app.removeAttribute('inert');
   gate.setAttribute('aria-hidden','true');
