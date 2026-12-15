@@ -4581,7 +4581,8 @@
           "label": "Warm and moist air"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Maritime Tropical air masses form over warm tropical oceans. They are generally warm and moist, often producing humid conditions, extensive cloud and precipitation when lifted or moving over cooler surfaces."
     },
     {
       "id": 182,
@@ -4605,7 +4606,8 @@
           "label": "Cold and moist"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Continental Polar air masses originate over cold continental regions such as Siberia in winter. They are typically cold and dry because they form over land in a cold source region with limited moisture supply."
     },
     {
       "id": 183,
@@ -4629,7 +4631,8 @@
           "label": "Occlusion; Cyclogenesis"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Frontogenesis is the formation or intensification of a frontal zone, usually through strengthening horizontal temperature gradients and deformation of air masses. Frontolysis is the weakening or dissipation of a front."
     },
     {
       "id": 184,
@@ -4653,7 +4656,8 @@
           "label": "1 : 100 (to 1 : 150)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A warm front has a gentle slope, commonly around 1:100 to 1:150. Warm, less-dense air gradually overruns retreating cold air, producing widespread layered cloud and often prolonged precipitation ahead of the surface boundary."
     },
     {
       "id": 185,
@@ -4677,7 +4681,8 @@
           "label": "Ac Lenticularis → Cb"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The typical warm-front cloud sequence as it approaches is Cirrus, Cirrostratus, Altostratus, then Nimbostratus and lower Stratus near the front. This progression reflects the gradual lifting and thickening of warm air over the colder air mass."
     },
     {
       "id": 186,
@@ -4701,7 +4706,8 @@
           "label": "500 NM"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Continuous precipitation ahead of a warm front can begin roughly 200 NM before the surface front reaches a location, because the warm air overruns the cold air along a long, shallow slope. The distance varies with frontal structure and speed."
     },
     {
       "id": 187,
@@ -4725,7 +4731,8 @@
           "label": "Veers; rises; backs; falls"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Ahead of a warm front in the Northern Hemisphere, pressure generally falls and wind often backs as the front approaches. During passage, wind commonly veers and temperature rises as the warmer air arrives. Local pressure and wind patterns can vary."
     },
     {
       "id": 188,
@@ -4749,7 +4756,8 @@
           "label": "Instability; Stability"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Warm fronts are often associated with stable, layered (stratiform) cloud and widespread steady precipitation, while cold fronts more often produce unstable, cumuliform cloud and showers or thunderstorms. These are typical patterns, not absolute rules; Q188 was deliberately worded to reflect that qualification."
     },
     {
       "id": 189,
@@ -4773,7 +4781,8 @@
           "label": "Zero width"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A cold front has a steeper slope, often around 1:50, and can move faster than a warm front. Its active weather band may extend roughly 50–150 NM around the boundary, with showers, thunderstorms, turbulence and wind shifts."
     },
     {
       "id": 190,
@@ -4797,7 +4806,8 @@
           "label": "Temperature drops sharply, pressure (QNH/QFE) rises, and wind veers sharply"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "After a cold front passes in the Northern Hemisphere, colder air arrives, pressure commonly rises and the wind veers sharply. Showers may occur near or behind the front, followed by improving visibility as the air mass changes."
     },
     {
       "id": 191,
@@ -4821,7 +4831,8 @@
           "label": "A high pressure ridge splits"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "An occluded front forms when a faster-moving cold front catches up with a warm front. The warm-sector air is forced aloft, leaving the surface boundary between two cooler air masses."
     },
     {
       "id": 192,
@@ -4845,7 +4856,8 @@
           "label": "Dashed lines; Dotted lines; Solid lines"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "On standard synoptic charts, warm fronts are shown by red semicircles, cold fronts by blue triangles, and occluded fronts by purple alternating semicircles and triangles on the same side of the line. Stationary fronts use alternating symbols on opposite sides."
     },
     {
       "id": 193,
@@ -4869,7 +4881,8 @@
           "label": "Cold sector ahead"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A frontal depression generally moves approximately along the isobars in its warm sector, between the warm front ahead and cold front behind. This is a useful synoptic rule of thumb rather than an exact trajectory in every system."
     },
     {
       "id": 194,
@@ -4893,7 +4906,8 @@
           "label": "Drier and warmer"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "In a cold occlusion, the air behind the cold front is colder and denser than the air ahead of the warm front. It undercuts both the warm-sector air and the cooler air ahead, lifting the warm air aloft."
     },
     {
       "id": 195,
@@ -4917,7 +4931,8 @@
           "label": "Cold air pool"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A cold air pool is a dense, relatively stagnant body of cold air trapped in a valley or basin. It can persist under an inversion and lead to fog, frost, poor visibility and poor air quality."
     },
     {
       "id": 196,
@@ -4941,7 +4956,8 @@
           "label": "Backing & turbulent; Veering / calmer"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Crossing a front in the Northern Hemisphere often involves a wind shift and turbulence, with backing/veering depending on the front and the side of passage. Flying parallel to a front may produce a more consistent wind direction, often with veering along the route in the simplified pattern used here."
     },
     {
       "id": 197,
@@ -4965,7 +4981,8 @@
           "label": "ITCZ"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Warm fronts can produce severe icing ahead of the surface boundary because precipitation formed in a warm layer aloft may fall through a shallow sub-zero layer as freezing rain. This creates supercooled large droplets and potentially rapid clear-ice accretion."
     },
     {
       "id": 198,
@@ -4989,7 +5006,8 @@
           "label": "South China Sea"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Western Disturbances affecting Northwest India generally originate as extra-tropical/frontal systems moving eastward from the Mediterranean region and adjoining Atlantic-European sector. They bring winter rain to the plains and snowfall to the Himalayas."
     },
     {
       "id": 199,
@@ -5013,7 +5031,8 @@
           "label": "Semi-circles on the same side"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A stationary front is shown by alternating red semicircles and blue triangles on opposite sides of the frontal line. The symbols indicate the opposing warm and cold air masses and the fact that neither is advancing decisively."
     },
     {
       "id": 200,
@@ -5037,7 +5056,8 @@
           "label": "Be equal to the indicated altitude"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "In colder-than-standard air, pressure levels are closer together vertically than the standard atmosphere assumes. If the altimeter setting and indicated altitude remain unchanged, the aircraft's true altitude is lower than indicated. This is the cold-temperature altimeter error: 'cold to warm, you're higher than you think; warm to cold, you're lower than you think.'"
     }
   ]
 }
