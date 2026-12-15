@@ -821,7 +821,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "To the left of the direction of motion. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "In the Southern Hemisphere, the Coriolis effect deflects moving air to the left of its direction of travel. The deflection is zero at the equator in the idealised model and increases in magnitude towards the poles."
     },
     {
       "id": 30,
@@ -847,7 +847,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Wind resulting from balance between pressure-gradient and Coriolis forces. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "Geostrophic wind is the idealised flow in which the horizontal pressure-gradient force is balanced by the Coriolis force. With straight isobars and negligible friction, the wind flows parallel to the isobars."
     },
     {
       "id": 31,
@@ -873,7 +873,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Closer isobars indicate a larger horizontal pressure gradient. With other factors comparable, this generally supports stronger winds, although friction, stability, curvature and terrain also affect actual speed."
+      "explanation": "Closely spaced isobars represent a larger pressure change over a given horizontal distance. This indicates a stronger pressure-gradient force and, other factors being equal, stronger geostrophic wind."
     },
     {
       "id": 32,
@@ -899,7 +899,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Friction weakens the Coriolis balance and allows an inward component. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "Surface friction slows the wind and therefore reduces the Coriolis force. The pressure-gradient force is then less completely balanced, allowing the surface wind to cross the isobars towards lower pressure."
     },
     {
       "id": 33,
@@ -925,7 +925,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "Gradient wind is the wind flowing approximately parallel to curved isobars when the pressure-gradient, Coriolis and centrifugal effects are in balance. It differs from geostrophic wind, which assumes straight isobars."
     },
     {
       "id": 34,
@@ -951,7 +951,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Counter-clockwise and inward. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "At the surface in the Northern Hemisphere, friction causes air to cross isobars towards lower pressure. Around a low this produces an anticlockwise inward spiral."
     },
     {
       "id": 35,
@@ -977,7 +977,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Counter-clockwise and outward. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "In the Southern Hemisphere, air circulates anticlockwise around a high. Near the surface, friction causes the wind to cross isobars outward from the high-pressure centre."
     },
     {
       "id": 36,
@@ -1003,7 +1003,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Low-level flow towards the equatorial low, deflected by Earth's rotation. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "Trade winds are the persistent low-level winds flowing from the subtropical high-pressure belts towards the equatorial low-pressure belt. Earth's rotation deflects them westward: north-easterly in the Northern Hemisphere and south-easterly in the Southern Hemisphere."
     },
     {
       "id": 37,
@@ -1029,7 +1029,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A local wind-speed maximum in the lower troposphere. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "A low-level jet is a localised maximum in wind speed in the lower troposphere. It can produce significant vertical wind shear, particularly near its top and during transitions between stable and mixed boundary layers."
     },
     {
       "id": 38,
@@ -2303,7 +2303,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A boundary where advancing warm air replaces colder air. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A warm front is the boundary at which advancing warmer air replaces colder air at the surface. Because warm air usually ascends gradually over the colder air, widespread layered cloud and precipitation often occur ahead of the front."
     },
     {
       "id": 87,
@@ -2329,7 +2329,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A boundary where advancing cold air undercuts warmer air. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A cold front is the boundary where advancing colder, denser air undercuts warmer air. The forced ascent of warm air can produce a relatively narrow band of showers or thunderstorms, depending on moisture and stability."
     },
     {
       "id": 88,
@@ -2355,7 +2355,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "The relatively warm air between the warm and cold fronts of a depression. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "The warm sector is the relatively warm air mass between the warm and cold fronts of a mid-latitude depression. Its weather depends on moisture, stability and the position of the fronts."
     },
     {
       "id": 89,
@@ -2381,7 +2381,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "The cold front catches the warm front and lifts the warm sector from the surface. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "An occlusion forms when the faster-moving cold front catches the warm front and lifts the warm-sector air away from the surface. The resulting weather depends on the temperature structure of the air masses involved."
     },
     {
       "id": 90,
@@ -2407,7 +2407,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A boundary between air masses with little net movement. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A stationary front is a boundary between air masses with little net movement. Cloud and precipitation may persist near the boundary, but the exact weather depends on moisture, stability and frontal structure."
     },
     {
       "id": 91,
@@ -2433,7 +2433,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "An elongated area of relatively high pressure. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A ridge is an elongated area of relatively high pressure or higher geopotential heights extending from an anticyclone. It is commonly associated with subsidence, although local weather depends on moisture and stability."
     },
     {
       "id": 92,
@@ -2459,7 +2459,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "An elongated area of relatively low pressure. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A trough is an elongated area of relatively low pressure or lower geopotential heights. It may be associated with convergence, ascent and unsettled weather, depending on the wider synoptic pattern."
     },
     {
       "id": 93,
@@ -2485,7 +2485,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A surface low associated with strong heating of the underlying land. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A thermal low is a surface low-pressure area produced mainly by intense heating of the underlying land. It is common over strongly heated continental regions during hot seasons."
     },
     {
       "id": 94,
@@ -2511,7 +2511,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A smaller low-pressure centre developing in association with a larger depression. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A secondary depression is a smaller low-pressure centre that develops in association with a larger depression or frontal system. It may intensify and develop its own frontal structure."
     },
     {
       "id": 95,
@@ -2537,7 +2537,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Subsidence and warming aloft, often producing a stable layer. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
+      "explanation": "A warm anticyclone is commonly associated with subsidence. Sinking air is compressed and warms, often creating a stable layer or inversion that suppresses cloud development and vertical mixing."
     },
     {
       "id": 96,
@@ -4409,7 +4409,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Cloud-base height above the observing site. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "A ceilometer uses an optical or laser technique to estimate the height of the cloud base above the observing site. It does not normally measure cloud-top height."
     },
     {
       "id": 168,
@@ -4435,7 +4435,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "The transmission of light through the atmosphere along a fixed path. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "A transmissometer measures the transmission of light along a known path through the atmosphere. The result is used to assess visibility or runway visual range, depending on the installation and calculation method."
     },
     {
       "id": 169,
@@ -4461,7 +4461,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Estimating cloud-top temperature and identifying broad cloud-system patterns. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "Infrared satellite imagery measures emitted thermal radiation. Cloud-top temperatures can help identify broad cloud systems and infer relative cloud-top height, while interpretation depends on the satellite channel and atmospheric conditions."
     },
     {
       "id": 170,
@@ -4487,7 +4487,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "It generally cannot use reflected sunlight in the same way as daytime imagery. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "Visible satellite imagery relies on reflected sunlight, so it is generally unavailable or greatly limited at night. Infrared imagery can continue to provide information after sunset."
     },
     {
       "id": 171,
@@ -4513,7 +4513,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "An upper-air sounding provides a vertical profile of pressure, temperature and humidity. Wind can be derived by tracking the radiosonde's movement, allowing meteorologists to assess stability, moisture and wind shear."
     },
     {
       "id": 172,
@@ -4539,7 +4539,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "The strength of returned radar energy from precipitation particles. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "Radar reflectivity is related to the strength of returned radar energy from precipitation particles. It depends on particle size, concentration, phase and radar characteristics, so it is not a direct measurement of rainfall rate in every situation."
     },
     {
       "id": 173,
@@ -4565,7 +4565,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Reflectivity depends on particle size and concentration and does not identify every hail hazard. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "Radar reflectivity alone cannot identify every hail hazard or determine hail size with certainty. Interpretation should consider storm structure, environmental conditions, dual-polarisation products where available and other observations."
     },
     {
       "id": 174,
@@ -4591,7 +4591,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "To report meteorological conditions observed by an aircraft, such as turbulence or icing. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "A PIREP or AIREP communicates weather actually encountered by an aircraft, such as turbulence, icing, cloud, wind or other significant conditions. These reports supplement forecasts and remote-sensing observations."
     },
     {
       "id": 175,
@@ -4617,7 +4617,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Each source provides different information, improving the overall weather analysis. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "Radar, satellite and surface observations provide complementary information: radar samples precipitation, satellite depicts cloud and broader systems, and surface stations report local conditions. Combining them improves situational awareness."
     },
     {
       "id": 176,
@@ -4643,7 +4643,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "It samples conditions near one location and may not represent weather aloft or along the route. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
+      "explanation": "A surface weather station samples conditions at or near one location and level. It may not represent conditions aloft, at another aerodrome or along an entire flight route, so it should be combined with other observations and forecasts."
     },
     {
       "id": 177,
@@ -4700,27 +4700,27 @@
     {
       "id": 179,
       "section": 10,
-      "question": "On a synoptic chart, what does a close spacing of isobars generally indicate?",
+      "question": "What is the usual effect of upper-level divergence above a surface low-pressure system?",
       "options": [
         {
           "value": "A",
-          "label": "A weak pressure gradient and light wind"
+          "label": "It forces air to descend and the surface pressure to rise"
         },
         {
           "value": "B",
-          "label": "A region with no Coriolis force"
+          "label": "It eliminates the horizontal pressure gradient"
         },
         {
           "value": "C",
-          "label": "A surface temperature inversion"
+          "label": "It always produces a surface temperature inversion"
         },
         {
           "value": "D",
-          "label": "A strong pressure gradient and stronger geostrophic wind, all else being equal"
+          "label": "It can support rising motion and pressure falls at the surface"
         }
       ],
       "answer": "D",
-      "explanation": "Closely spaced isobars indicate a stronger horizontal pressure gradient. Above the friction layer, a stronger pressure-gradient force is generally associated with stronger geostrophic wind when latitude and air density are comparable. Surface friction and curvature modify the actual wind.",
+      "explanation": "Upper-level divergence removes air mass from the column. When it is favourably positioned above a surface low, it can support ascent and falling surface pressure, helping the low-pressure system develop. The full response depends on the surrounding temperature and wind fields.",
       "topic": "Weather Reports & Flight Planning"
     },
     {
@@ -4882,53 +4882,53 @@
     {
       "id": 186,
       "section": 10,
-      "question": "Which statement best describes clear-air turbulence (CAT)?",
+      "question": "What is the main aviation significance of the tropopause?",
       "options": [
         {
           "value": "A",
-          "label": "It is confined to the planetary boundary layer"
+          "label": "It is the altitude at which all clouds and weather cease"
         },
         {
           "value": "B",
-          "label": "It can occur without visible cloud, often near jet streams or strong wind-shear zones"
+          "label": "It marks a transition in the vertical temperature structure and is often near strong upper-level wind gradients"
         },
         {
           "value": "C",
-          "label": "It occurs only inside cumulonimbus clouds"
+          "label": "It is a fixed height of exactly 10 km worldwide"
         },
         {
           "value": "D",
-          "label": "It is always indicated by precipitation on weather radar"
+          "label": "It always separates calm air below from turbulence above"
         }
       ],
       "answer": "B",
-      "explanation": "CAT is turbulence in cloud-free air and is often associated with strong vertical or horizontal wind shear, particularly near jet streams and tropopause-level fronts. It may not be detected by conventional airborne weather radar because there may be no precipitation to reflect the radar energy.",
+      "explanation": "The tropopause marks the transition between the troposphere and stratosphere. Its height and temperature vary with latitude and weather systems, and strong wind gradients or jet streams may occur near it. It is not a fixed altitude or a guaranteed boundary above all weather.",
       "topic": "Weather Reports & Flight Planning"
     },
     {
       "id": 187,
       "section": 10,
-      "question": "What is the main reason the tropopause is generally higher over the tropics than over polar regions?",
+      "question": "What is the principal atmospheric role of the ozone layer in the stratosphere?",
       "options": [
         {
           "value": "A",
-          "label": "The tropical troposphere is generally warmer and deeper"
+          "label": "It absorbs much of the Sun's harmful ultraviolet radiation"
         },
         {
           "value": "B",
-          "label": "Polar regions receive more solar heating"
+          "label": "It produces most of the water vapour in the atmosphere"
         },
         {
           "value": "C",
-          "label": "The stratosphere is absent over the tropics"
+          "label": "It is the main source of oxygen for aircraft engines"
         },
         {
           "value": "D",
-          "label": "The tropics have a stronger Coriolis force"
+          "label": "It prevents all solar radiation from reaching the troposphere"
         }
       ],
       "answer": "A",
-      "explanation": "The warmer tropical atmosphere has a greater vertical extent, so the tropopause is typically higher and colder than at high latitudes. The tropopause is not a fixed altitude; its height varies with latitude, season and synoptic conditions.",
+      "explanation": "Stratospheric ozone absorbs much of the Sun's harmful ultraviolet radiation, especially UV-B and UV-C. Ozone absorption also contributes to the stratospheric temperature structure. It does not eliminate all solar radiation or supply oxygen for aircraft engines.",
       "topic": "Weather Reports & Flight Planning"
     },
     {
@@ -5013,27 +5013,27 @@
       "id": 191,
       "section": 10,
       "topic": "Weather Reports & Flight Planning",
-      "question": "What does a SIGMET provide?",
+      "question": "What is the purpose of a runway condition report (RCR) in meteorological and operational information?",
       "options": [
         {
           "value": "A",
-          "label": "A routine aerodrome observation"
+          "label": "To forecast cloud and visibility at an aerodrome"
         },
         {
           "value": "B",
-          "label": "A forecast of cloud and visibility at a single airport only"
+          "label": "To report the vertical extent of a thunderstorm"
         },
         {
           "value": "C",
-          "label": "A report of runway surface condition"
+          "label": "To communicate assessed runway surface conditions, including relevant contaminants and runway condition codes"
         },
         {
           "value": "D",
-          "label": "Information about specified en-route weather phenomena that may affect aircraft safety"
+          "label": "To provide a routine upper-air temperature sounding"
         }
       ],
-      "answer": "D",
-      "explanation": "A SIGMET advises of specified significant en-route meteorological phenomena that may affect aircraft safety. Crews should check its phenomenon, area, vertical limits, validity and movement before deciding on route or altitude changes."
+      "answer": "C",
+      "explanation": "A runway condition report communicates assessed runway surface conditions, including the runway condition code and relevant contaminant information under the applicable reporting system. It supports take-off and landing performance assessment and should be used with current aerodrome information."
     },
     {
       "id": 192,
