@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 20,
+  "questionsCompleted": 40,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix D: Air Regulation",
     "Convention on International Civil Aviation (Chicago, 1944)",
@@ -40,6 +40,30 @@
       "title": "PIC Authority, Liability & Safety",
       "start": 19,
       "end": 20
+    },
+    {
+      "id": 6,
+      "title": "ICAO Annexes",
+      "start": 21,
+      "end": 32
+    },
+    {
+      "id": 7,
+      "title": "Air Traffic Services",
+      "start": 33,
+      "end": 36
+    },
+    {
+      "id": 8,
+      "title": "Rules of the Air",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "id": 9,
+      "title": "International Operations",
+      "start": 39,
+      "end": 40
     }
   ],
   "questions": [
@@ -562,6 +586,526 @@
       ],
       "answer": "D",
       "explanation": "In an emergency, the PIC may exercise the authority necessary to respond to the situation and protect the aircraft and persons on board. This authority is not a general exemption for convenience. The PIC should communicate with ATS when practicable and comply with applicable reporting, documentation and notification requirements."
+    },
+    {
+      "id": 21,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex contains Standards and Recommended Practices for personnel licensing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 1"
+        },
+        {
+          "value": "B",
+          "label": "Annex 2"
+        },
+        {
+          "value": "C",
+          "label": "Annex 6"
+        },
+        {
+          "value": "D",
+          "label": "Annex 8"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ICAO Annex 1 addresses Personnel Licensing. It establishes international knowledge, experience, skill and medical standards for personnel licences and ratings. Contracting States implement the applicable standards through their national licensing systems and notify differences where required."
+    },
+    {
+      "id": 22,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex is primarily concerned with Rules of the Air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 2"
+        },
+        {
+          "value": "B",
+          "label": "Annex 6"
+        },
+        {
+          "value": "C",
+          "label": "Annex 11"
+        },
+        {
+          "value": "D",
+          "label": "Annex 15"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ICAO Annex 2 contains the international Rules of the Air, including general rules, visual flight rules and instrument flight rules. States implement these rules through national regulations and publish applicable differences and procedures."
+    },
+    {
+      "id": 23,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex addresses the operation of aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 7"
+        },
+        {
+          "value": "B",
+          "label": "Annex 9"
+        },
+        {
+          "value": "C",
+          "label": "Annex 6"
+        },
+        {
+          "value": "D",
+          "label": "Annex 13"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ICAO Annex 6 addresses the operation of aircraft. It contains operational standards and recommended practices for different categories of operations, including international commercial air transport, general aviation and helicopters."
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex concerns the airworthiness of aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 7"
+        },
+        {
+          "value": "B",
+          "label": "Annex 8"
+        },
+        {
+          "value": "C",
+          "label": "Annex 14"
+        },
+        {
+          "value": "D",
+          "label": "Annex 1"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ICAO Annex 8 addresses airworthiness of aircraft. It establishes international standards related to the airworthiness of aircraft and supports mutual recognition and safety oversight between States, subject to the Convention and national implementation."
+    },
+    {
+      "id": 25,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex deals with aircraft nationality and registration marks?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 10"
+        },
+        {
+          "value": "B",
+          "label": "Annex 7"
+        },
+        {
+          "value": "C",
+          "label": "Annex 11"
+        },
+        {
+          "value": "D",
+          "label": "Annex 17"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ICAO Annex 7 covers aircraft nationality and registration marks. It provides international standards for the marks used to identify aircraft and the associated registration requirements."
+    },
+    {
+      "id": 26,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex is concerned with air traffic services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 12"
+        },
+        {
+          "value": "B",
+          "label": "Annex 11"
+        },
+        {
+          "value": "C",
+          "label": "Annex 14"
+        },
+        {
+          "value": "D",
+          "label": "Annex 18"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ICAO Annex 11 addresses Air Traffic Services, including the objectives and provision of ATS, airspace organisation, ATS units and related requirements. It provides the international framework for flight information, alerting and air traffic control services."
+    },
+    {
+      "id": 27,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex covers search and rescue?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 12"
+        },
+        {
+          "value": "B",
+          "label": "Annex 13"
+        },
+        {
+          "value": "C",
+          "label": "Annex 15"
+        },
+        {
+          "value": "D",
+          "label": "Annex 9"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ICAO Annex 12 addresses Search and Rescue. It establishes the international framework for organising and providing SAR services and coordinating assistance to aircraft in distress and persons involved in aircraft accidents."
+    },
+    {
+      "id": 28,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "What is the primary safety objective of aircraft accident investigation under ICAO Annex 13?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Automatic criminal conviction of the pilot-in-command"
+        },
+        {
+          "value": "B",
+          "label": "Determining airline commercial compensation only"
+        },
+        {
+          "value": "C",
+          "label": "Prevention of future accidents and incidents, not apportioning blame or liability"
+        },
+        {
+          "value": "D",
+          "label": "Replacing national judicial processes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ICAO Annex 13 establishes the international framework for aircraft accident and incident investigation. Its objective is prevention of future accidents and incidents, not to apportion blame or liability. States may conduct separate judicial or administrative processes under their laws."
+    },
+    {
+      "id": 29,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex is primarily concerned with aerodromes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 14"
+        },
+        {
+          "value": "B",
+          "label": "Annex 15"
+        },
+        {
+          "value": "C",
+          "label": "Annex 16"
+        },
+        {
+          "value": "D",
+          "label": "Annex 18"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ICAO Annex 14 addresses Aerodromes. It includes standards and recommended practices concerning aerodrome design and operation, including physical characteristics, visual aids and related facilities."
+    },
+    {
+      "id": 30,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex addresses aeronautical information services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 11"
+        },
+        {
+          "value": "B",
+          "label": "Annex 10"
+        },
+        {
+          "value": "C",
+          "label": "Annex 15"
+        },
+        {
+          "value": "D",
+          "label": "Annex 17"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ICAO Annex 15 addresses Aeronautical Information Services. It provides the framework for collecting, managing and distributing aeronautical information and data needed for safe and efficient air navigation, including through the Aeronautical Information Publication and related products."
+    },
+    {
+      "id": 31,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex concerns aviation security against acts of unlawful interference?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 17"
+        },
+        {
+          "value": "B",
+          "label": "Annex 18"
+        },
+        {
+          "value": "C",
+          "label": "Annex 13"
+        },
+        {
+          "value": "D",
+          "label": "Annex 19"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ICAO Annex 17 addresses Security and safeguards civil aviation against acts of unlawful interference. It establishes international standards and recommended practices for security measures, responsibilities and cooperation between States."
+    },
+    {
+      "id": 32,
+      "section": 6,
+      "topic": "ICAO Annexes",
+      "question": "Which ICAO Annex concerns the safe transport of dangerous goods by air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Annex 8"
+        },
+        {
+          "value": "B",
+          "label": "Annex 12"
+        },
+        {
+          "value": "C",
+          "label": "Annex 16"
+        },
+        {
+          "value": "D",
+          "label": "Annex 18"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ICAO Annex 18 addresses the Safe Transport of Dangerous Goods by Air. It establishes the broad international framework, supported by the Technical Instructions, for classifying, packing, marking, handling and transporting dangerous goods safely."
+    },
+    {
+      "id": 33,
+      "section": 7,
+      "topic": "Air Traffic Services",
+      "question": "What is the primary purpose of a Flight Information Region (FIR)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To define airspace within which flight information service and alerting service are provided"
+        },
+        {
+          "value": "B",
+          "label": "To define an airline's commercial route network"
+        },
+        {
+          "value": "C",
+          "label": "To identify the aircraft's registration State"
+        },
+        {
+          "value": "D",
+          "label": "To establish a mandatory holding pattern around every airport"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A Flight Information Region is an airspace of defined dimensions within which flight information service and alerting service are provided. Its boundaries and associated responsibilities are published by the State and coordinated internationally."
+    },
+    {
+      "id": 34,
+      "section": 7,
+      "topic": "Air Traffic Services",
+      "question": "What is the primary purpose of a control zone (CTR)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide oceanic separation only"
+        },
+        {
+          "value": "B",
+          "label": "To protect aerodrome traffic by providing controlled airspace around an aerodrome from the surface to a specified upper limit"
+        },
+        {
+          "value": "C",
+          "label": "To define a prohibited area for all aircraft"
+        },
+        {
+          "value": "D",
+          "label": "To identify the airport's terminal building boundary"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A control zone is controlled airspace extending upwards from the surface to a specified upper limit, established to protect aerodrome traffic. Its lateral and vertical limits and operating requirements are published in the relevant aeronautical information."
+    },
+    {
+      "id": 35,
+      "section": 7,
+      "topic": "Air Traffic Services",
+      "question": "What is the main purpose of Flight Information Service (FIS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide separation between all aircraft in every airspace"
+        },
+        {
+          "value": "B",
+          "label": "To issue aircraft certificates of airworthiness"
+        },
+        {
+          "value": "C",
+          "label": "To approve airline schedules"
+        },
+        {
+          "value": "D",
+          "label": "To provide advice and information useful for the safe and efficient conduct of flights"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Flight Information Service provides advice and information useful for the safe and efficient conduct of flights. It is distinct from air traffic control service, which includes the provision of clearances and separation in designated controlled airspace."
+    },
+    {
+      "id": 36,
+      "section": 7,
+      "topic": "Air Traffic Services",
+      "question": "What is the purpose of the alerting service?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide routine weather forecasts only"
+        },
+        {
+          "value": "B",
+          "label": "To assign cruising levels to all aircraft"
+        },
+        {
+          "value": "C",
+          "label": "To notify appropriate organisations when an aircraft is believed to need search and rescue assistance and to assist coordination"
+        },
+        {
+          "value": "D",
+          "label": "To authorise aircraft maintenance"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Alerting service notifies appropriate organisations when an aircraft may require search and rescue assistance and supports coordination. It is associated with uncertainty, alert and distress phases, according to the circumstances and applicable procedures."
+    },
+    {
+      "id": 37,
+      "section": 8,
+      "topic": "Air Traffic Services",
+      "question": "Which sequence correctly represents the ICAO alerting phases from least to most urgent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "INCERFA, ALERFA, DETRESFA"
+        },
+        {
+          "value": "B",
+          "label": "DETRESFA, ALERFA, INCERFA"
+        },
+        {
+          "value": "C",
+          "label": "ALERFA, DETRESFA, INCERFA"
+        },
+        {
+          "value": "D",
+          "label": "INCERFA, DETRESFA, ALERFA"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The alerting phases progress from uncertainty phase (INCERFA), to alert phase (ALERFA), to distress phase (DETRESFA) as concern increases. The applicable criteria and notification procedures are set out in the relevant ATS and search-and-rescue provisions."
+    },
+    {
+      "id": 38,
+      "section": 8,
+      "topic": "Rules of the Air",
+      "question": "What is the fundamental distinction between IFR and VFR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "IFR flight is conducted under instrument flight rules; VFR flight is conducted under visual flight rules and applicable visual meteorological conditions"
+        },
+        {
+          "value": "B",
+          "label": "IFR means flight without instruments"
+        },
+        {
+          "value": "C",
+          "label": "VFR is permitted only at night"
+        },
+        {
+          "value": "D",
+          "label": "IFR is used only by military aircraft"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Instrument Flight Rules and Visual Flight Rules are distinct sets of operating rules. IFR flight is conducted in accordance with instrument flight rules and clearances where required. VFR flight is conducted under the applicable visual flight rules and weather minima."
+    },
+    {
+      "id": 39,
+      "section": 8,
+      "topic": "Rules of the Air",
+      "question": "Why must a pilot comply with published cruising-level rules when operating under IFR or VFR as applicable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They determine the aircraft's maximum structural mass"
+        },
+        {
+          "value": "B",
+          "label": "They replace the need for an altimeter setting"
+        },
+        {
+          "value": "C",
+          "label": "They support predictable vertical separation and orderly traffic flow"
+        },
+        {
+          "value": "D",
+          "label": "They guarantee immunity from turbulence"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cruising-level rules support predictable traffic flows and vertical separation between aircraft. The applicable direction-of-flight, airspace and flight-rule provisions must be checked in the relevant national rules and AIP because regional procedures and exceptions may apply."
+    },
+    {
+      "id": 40,
+      "section": 9,
+      "topic": "International Operations",
+      "question": "What is the role of the State of Registry in the international aviation framework?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It controls every airport where the aircraft lands"
+        },
+        {
+          "value": "B",
+          "label": "It issues ATC clearances in all foreign airspace"
+        },
+        {
+          "value": "C",
+          "label": "It automatically assumes the operator's commercial liabilities"
+        },
+        {
+          "value": "D",
+          "label": "It has responsibilities for the registration and continuing airworthiness oversight of aircraft on its register, subject to applicable international and national arrangements"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The State of Registry is the State on whose register the aircraft is entered. Under the Chicago Convention framework, it has responsibilities relating to registration, certificates and oversight, including airworthiness functions. Some responsibilities may be delegated or transferred through arrangements permitted by the Convention."
     }
   ],
   "notes": [
