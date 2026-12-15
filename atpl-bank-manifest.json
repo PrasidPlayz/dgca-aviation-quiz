@@ -38,8 +38,8 @@
       "label": "Radio Aids & Instruments",
       "file": "atpl-radio-aids.json",
       "target": 200,
-      "completed": 0,
-      "status": "not_started",
+      "completed": 23,
+      "status": "in_progress",
       "syllabus": "Appendix C"
     },
     {
