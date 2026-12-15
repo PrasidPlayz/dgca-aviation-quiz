@@ -3581,7 +3581,8 @@
           "label": "By conduction"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Hill or upslope fog forms when moist air is forced to rise along sloping terrain. As it rises, pressure decreases and the air expands and cools adiabatically. If it cools to its dew point, condensation forms fog or low cloud."
     },
     {
       "id": 142,
@@ -3605,7 +3606,8 @@
           "label": "Dry dust"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Freezing fog contains supercooled liquid water droplets at temperatures below 0°C. When these droplets contact an aircraft or surface, they freeze and can form rime or clear ice depending on droplet size and conditions."
     },
     {
       "id": 143,
@@ -3629,7 +3631,8 @@
           "label": "Cloud base 2400 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The code indicates prevailing visibility of 2,400 m, with a minimum visibility of 1,400 m in the southwest direction. Directional minimum visibility is reported when it differs significantly from the prevailing visibility and the direction is operationally relevant."
     },
     {
       "id": 144,
@@ -3653,7 +3656,8 @@
           "label": "The pilot looks diagonally through a longer path of fog than a horizontal sensor"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Horizontal visibility is measured along a horizontal path, but a pilot on final approach looks through the fog at a slant. This longer optical path through the shallow fog layer can produce much poorer slant visibility than the reported horizontal value."
     },
     {
       "id": 145,
@@ -3677,7 +3681,8 @@
           "label": "Strong gale winds"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Gentle solar heating just after sunrise can initially increase evaporation from wet surfaces and create slight mixing, temporarily thickening or lifting the fog before continued heating causes it to dissipate. This is a transient effect and depends on local moisture and stability."
     },
     {
       "id": 146,
@@ -3701,7 +3706,8 @@
           "label": "0° and 10°N"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The ITCZ migrates seasonally with the zone of maximum solar heating, generally shifting between about 23.5°N and 23.5°S. Its exact position varies with season, land-sea distribution and monsoon circulation; it does not move as a perfectly fixed narrow line."
     },
     {
       "id": 147,
@@ -3725,7 +3731,8 @@
           "label": "Right; Left"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The Coriolis effect deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. It acts perpendicular to the motion and is zero at the Equator, increasing toward the poles."
     },
     {
       "id": 148,
@@ -3749,7 +3756,8 @@
           "label": "2 × ρ × Ω × V × cos(Lat)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The Coriolis force per unit volume is commonly written 2ρΩV sin(latitude), where ρ is air density, Ω is Earth's angular rotation rate and V is wind speed. The sine term explains why the effect is zero at the Equator and greatest at the poles."
     },
     {
       "id": 149,
@@ -3773,7 +3781,8 @@
           "label": "Zero at Equator (0°); Max at Poles (90°)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Coriolis force is proportional to sin(latitude). It is therefore zero at 0° latitude (Equator) and reaches its maximum magnitude at 90° latitude (the poles), for the same density and wind speed."
     },
     {
       "id": 150,
@@ -3797,7 +3806,8 @@
           "label": "Gravity and Lift"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Geostrophic wind is the idealised flow that results when the horizontal pressure-gradient force is balanced by the Coriolis force. In this balance, wind flows parallel to straight, evenly spaced isobars above the friction layer."
     },
     {
       "id": 151,
@@ -3821,7 +3831,8 @@
           "label": "In tight circles around tornadoes"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "With pressure-gradient and Coriolis forces balanced, geostrophic wind flows parallel to straight, parallel isobars. This idealisation applies above the friction layer and assumes negligible curvature and friction."
     },
     {
       "id": 152,
@@ -3845,7 +3856,8 @@
           "label": "PGF and Friction"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Gradient wind flows parallel to curved isobars and includes the effects of pressure-gradient force, Coriolis force and centripetal acceleration. The exact force balance differs around cyclones and anticyclones."
     },
     {
       "id": 153,
@@ -3869,7 +3881,8 @@
           "label": "Large mid-latitude highs"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Cyclostrophic balance occurs in small, intense vortices where the pressure-gradient force is balanced mainly by centripetal acceleration and Coriolis is negligible. Tornadoes and dust devils are common examples, particularly at low latitudes or small scales."
     },
     {
       "id": 154,
@@ -3893,7 +3906,8 @@
           "label": "Blow parallel to isobars"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Surface friction slows the wind, reducing Coriolis force while the pressure-gradient force remains. The wind therefore crosses isobars toward lower pressure. In the Northern Hemisphere it backs with height toward the surface and crosses isobars at an angle, commonly around 30° over land and less over sea."
     },
     {
       "id": 155,
@@ -3917,7 +3931,8 @@
           "label": "Backs and decreases"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "As an aircraft climbs out of the friction layer in the Northern Hemisphere, friction decreases. Wind speed generally increases and the direction veers, becoming more nearly parallel to the isobars. Local effects can modify this pattern."
     },
     {
       "id": 156,
@@ -3941,7 +3956,8 @@
           "label": "Veering (clockwise); Backing (anti-clockwise)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A clockwise change in wind direction is veering; an anticlockwise change is backing. 220° to 260° is a clockwise increase and therefore veering, while 260° to 220° is backing."
     },
     {
       "id": 157,
@@ -3965,7 +3981,8 @@
           "label": "Day; Cool Sea (High P) to Warm Land (Low P)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "During the day, land heats more quickly than the sea, creating relatively lower pressure over land. Cooler, higher-pressure air flows from sea to land, producing a sea breeze."
     },
     {
       "id": 158,
@@ -3989,7 +4006,8 @@
           "label": "60 kts, 200 NM, 30,000 ft"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A typical sea breeze can reach around 15–35 kt, penetrate roughly 25 NM inland and extend to around 3,000 ft, although all these values vary with coastline, background wind and atmospheric stability."
     },
     {
       "id": 159,
@@ -4013,7 +4031,8 @@
           "label": "~40 kts; Coriolis is stronger at night"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "At night, land cools faster than the sea, so the temperature and pressure contrast is usually smaller than during the day. The resulting land breeze is generally weaker, often around 7 kt in the simplified training value, and blows from land to sea."
     },
     {
       "id": 160,
@@ -4037,7 +4056,8 @@
           "label": "Anabatic; Katabatic"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Anabatic winds are daytime upslope flows caused by solar heating of mountain slopes. Katabatic winds are nighttime or cold-condition downslope flows as cooled, dense air drains down the slope under gravity."
     },
     {
       "id": 161,
