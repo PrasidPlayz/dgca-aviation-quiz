@@ -1587,7 +1587,8 @@
           "label": "Dynamic pressure"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A VSI measures the rate of change of static pressure, which is related to the aircraft's vertical speed. It does not measure vertical motion directly; it senses the pressure difference created by the restricted flow of static pressure into the instrument case."
     },
     {
       "id": 62,
@@ -1611,7 +1612,8 @@
           "label": "Vacuum pump"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Static pressure is applied directly to the VSI diaphragm/capsule and also reaches the instrument case through a calibrated restriction or metering unit. The restriction delays pressure equalisation in the case, creating a temporary pressure difference that moves the pointer."
     },
     {
       "id": 63,
@@ -1635,7 +1637,8 @@
           "label": "Contracts (because capsule pressure drops faster than case pressure)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "When the aircraft enters a climb, outside static pressure begins to decrease. Pressure inside the capsule responds more quickly than pressure in the case, so capsule pressure becomes lower and the capsule contracts. The resulting differential moves the VSI toward a climb indication."
     },
     {
       "id": 64,
@@ -1659,7 +1662,8 @@
           "label": "Freezes"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "During a descent, outside static pressure increases. The capsule pressure rises before the restricted case pressure catches up, so the capsule expands relative to the case. This produces a descent indication on the VSI."
     },
     {
       "id": 65,
@@ -1683,7 +1687,8 @@
           "label": "Lags behind the actual vertical speed"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A conventional VSI has a calibrated restriction, so its indication takes time to build after a change in vertical speed. At the start of a climb, the pointer lags behind the actual climb rate rather than instantly showing the exact value."
     },
     {
       "id": 66,
@@ -1707,7 +1712,8 @@
           "label": "Maximum climb"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "If the static source is blocked, no changing static pressure reaches the VSI capsule or case. The pressure difference that drives the instrument disappears after the trapped pressures stabilise, so the VSI settles at zero."
     },
     {
       "id": 67,
@@ -1731,7 +1737,8 @@
           "label": "Temperature error"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A conventional VSI is affected by lag and static-system errors, but it does not use an ISA-calibrated speed scale or rely on air density in the way an ASI does. Therefore it is not subject to the same temperature error as a pressure altimeter's altitude indication."
     },
     {
       "id": 68,
@@ -1755,7 +1762,8 @@
           "label": "A Pitot connection"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "An Instantaneous VSI uses spring-loaded dash-pot accelerometer pistons to sense vertical acceleration and provide an immediate initial indication. This supplements the conventional pressure mechanism and reduces the delay associated with the metering unit."
     },
     {
       "id": 69,
@@ -1779,7 +1787,8 @@
           "label": "It reads permanent zero"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "During a steep turn, increased normal acceleration can act on the IVSI's accelerometer mechanism. The dash-pot piston may respond to the G load as though there were a vertical acceleration, creating a false climb indication even when the aircraft is not climbing."
     },
     {
       "id": 70,
@@ -1803,7 +1812,8 @@
           "label": "Read zero"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "An IVSI responds to vertical acceleration as well as pressure change, so turbulence can cause rapid small fluctuations in the indication. Pilots should interpret these transient movements cautiously and use the overall trend and aircraft attitude/flight path rather than chasing every pointer movement."
     },
     {
       "id": 71,
@@ -1827,7 +1837,8 @@
           "label": "±200 fpm"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The question bank gives ±200 ft/min as the permissible zero indication tolerance for the stated ground-check temperature range. This is a syllabus/instrument-check figure; the applicable aircraft maintenance manual and instrument standard take precedence for an actual serviceability check."
     },
     {
       "id": 72,
@@ -1851,7 +1862,8 @@
           "label": "±200 fpm"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "For temperatures outside the stated −20°C to +50°C band, the bank specifies a wider tolerance of ±300 ft/min. As with the preceding question, use the applicable approved maintenance data for real instrument acceptance limits."
     },
     {
       "id": 73,
@@ -1875,7 +1887,8 @@
           "label": "Compressibility error"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Abrupt pitch or flap changes can alter local airflow around a static port and cause short-term changes in sensed static pressure. This produces a manoeuvre-induced or position-related VSI error, rather than a density or compressibility error."
     },
     {
       "id": 74,
@@ -1899,7 +1912,8 @@
           "label": "Flight Management System only"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Modern aircraft commonly use an Air Data Computer to process pitot-static and temperature inputs and provide digital air-data outputs to flight displays and other systems. This replaces many separate mechanical indications with centrally computed data."
     },
     {
       "id": 75,
@@ -1923,7 +1937,8 @@
           "label": "Pitot pressure, Static pressure, and Total Air Temperature (TAT)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "An ADC receives pitot (total) pressure, static pressure and temperature information, often from a Total Air Temperature probe. From these inputs it can calculate airspeed, altitude, vertical speed, Mach and related air-data parameters."
     },
     {
       "id": 76,
@@ -1947,7 +1962,8 @@
           "label": "Runway Visual Range"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Using pitot pressure, static pressure and temperature, an air data system can calculate total air temperature, static air temperature and true airspeed in addition to altitude, vertical speed, indicated airspeed and Mach. Cloud base, magnetic variation and RVR require other data sources."
     },
     {
       "id": 77,
@@ -1971,7 +1987,8 @@
           "label": "It eliminates the need for pitot tubes"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "An ADC can apply calibrated corrections for probe position error and recovery factor, along with other sensor and installation corrections stored in its configuration. This improves computed air-data accuracy; it does not eliminate the need for pitot-static sensors."
     },
     {
       "id": 78,
@@ -1995,7 +2012,8 @@
           "label": "Pitot icing"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "After levelling off, the capsule and case pressures do not equalise instantly because air must pass through the calibrated metering unit. The VSI therefore takes a few seconds to return to zero even though the aircraft has stopped climbing."
     },
     {
       "id": 79,
@@ -2019,7 +2037,8 @@
           "label": "Rate of Turn Indicator"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The VSI is also called the Rate of Climb and Descent Indicator (RCDI), because it indicates the aircraft's vertical rate rather than its altitude or acceleration alone."
     },
     {
       "id": 80,
@@ -2043,7 +2062,8 @@
           "label": "Read zero permanently"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "If the capillary becomes completely blocked, pressure in the instrument case cannot equalise normally with the capsule. The trapped pressure difference can persist as static pressure changes, making the instrument behave like a very sensitive altimeter and potentially drive the pointer toward full scale."
     },
     {
       "id": 81,
