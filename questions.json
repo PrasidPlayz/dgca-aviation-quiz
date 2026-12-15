@@ -4087,7 +4087,8 @@
           "label": "1 / 60"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Earth is slightly flattened at the poles and bulges at the Equator, so it is an oblate spheroid rather than a perfect sphere. The flattening (compression) is approximately 1/297, commonly rounded to about 1/300."
     },
     {
       "id": 162,
@@ -4111,7 +4112,8 @@
           "label": "North to South"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Viewed from above the North Pole, Earth rotates anticlockwise, from west to east. This eastward rotation is why the Sun appears to move from east to west across the sky."
     },
     {
       "id": 163,
@@ -4135,7 +4137,8 @@
           "label": "23½°"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Earth's rotational axis is tilted about 23.5° from the perpendicular to the plane of its orbit (the ecliptic). Equivalently, the axis is about 66.5° to the plane of the ecliptic itself."
     },
     {
       "id": 164,
@@ -4159,7 +4162,8 @@
           "label": "Arctic Circle"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The Equator is a great circle because its plane passes through Earth's centre, dividing the Earth into two equal hemispheres. It is also a rhumb line because it crosses every meridian at a constant angle of 90°."
     },
     {
       "id": 165,
@@ -4183,7 +4187,8 @@
           "label": "Small Circle"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A rhumb line, or loxodrome, cuts all meridians at the same constant angle. It is therefore a constant-bearing track, appearing as a straight line on a Mercator chart, though it is generally longer than the corresponding great-circle route."
     },
     {
       "id": 166,
@@ -4207,7 +4212,8 @@
           "label": "90° (Poles)"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Geographic (geodetic) latitude is measured relative to the normal to the reference ellipsoid, while geocentric latitude is measured from the Earth's centre. Their difference is greatest at about 45° latitude and zero at the Equator and poles."
     },
     {
       "id": 167,
@@ -4231,7 +4237,8 @@
           "label": "5,280 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The nautical mile is defined as exactly 1,852 metres. It is approximately 6,076 feet; the common rounded aviation value 6,080 ft is not the exact SI conversion."
     },
     {
       "id": 168,
@@ -4255,7 +4262,8 @@
           "label": "Ch Lat × sin(Long)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Meridian convergence is the angular difference between meridians as they approach the poles. For a small change in longitude, convergence is approximately change in longitude multiplied by sin(mean latitude)."
     },
     {
       "id": 169,
@@ -4279,7 +4287,8 @@
           "label": "½ × Convergency"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Conversion angle is half the meridian convergence. It is used when converting between a great-circle direction and the corresponding rhumb-line direction over a limited route segment."
     },
     {
       "id": 170,
@@ -4303,7 +4312,8 @@
           "label": "Curves toward the Equator"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "On a Mercator chart, a great-circle route generally appears as a curved line, except for the Equator and meridians. In the Northern Hemisphere, the great-circle track bows toward the pole relative to the straight rhumb-line representation, giving the curvature described in the option."
     },
     {
       "id": 171,
@@ -4327,7 +4337,8 @@
           "label": "Isogonals; Agonic lines"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Agonic lines join locations with zero magnetic variation. Isogonals join locations having equal magnetic variation. Both are shown on magnetic variation charts."
     },
     {
       "id": 172,
@@ -4351,7 +4362,8 @@
           "label": "090°"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Using 'Variation East, Magnetic Least', subtract easterly variation from true heading to obtain magnetic heading. 100° true − 5°E = 095° magnetic."
     },
     {
       "id": 173,
@@ -4375,7 +4387,8 @@
           "label": "sec(Lat)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Mercator chart scale increases with latitude by the factor sec(latitude). Scale is true at the Equator and expands progressively toward the poles, which is why high-latitude areas are greatly enlarged."
     },
     {
       "id": 174,
@@ -4399,7 +4412,8 @@
           "label": "Standard Mercator"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A Transverse Mercator projection is a cylindrical projection rotated so that its cylinder is tangent to the reduced Earth along a selected central or datum meridian. Scale is most accurate near that meridian."
     },
     {
       "id": 175,
@@ -4423,7 +4437,8 @@
           "label": "Polar Stereographic"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The Oblique Mercator projection uses a cylinder tangent along a selected great-circle line, making it useful for routes that run obliquely across the geographic grid. Distortion is smallest near the line of tangency."
     },
     {
       "id": 176,
@@ -4447,7 +4462,8 @@
           "label": "Two Standard Parallels (contracts between them, expands outside)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Lambert Conformal Conic charts are commonly constructed with two standard parallels. Scale is true along those parallels; it contracts between them and expands outside them in the standard secant construction."
     },
     {
       "id": 177,
@@ -4471,7 +4487,8 @@
           "label": "Ch Long"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "On a Lambert Conformal Conic chart, chart convergence is proportional to the change in longitude multiplied by the sine of the parallel of origin (the cone constant for the simplified syllabus formula). This makes meridians converge toward the cone apex."
     },
     {
       "id": 178,
@@ -4495,7 +4512,8 @@
           "label": "The opposite Pole"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "In the polar stereographic projection, the projection point is at the opposite pole from the pole being mapped. The plane is tangent at the mapped pole and rays from the opposite pole project the surface onto the plane."
     },
     {
       "id": 179,
@@ -4519,7 +4537,8 @@
           "label": "Zero"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "On a polar stereographic chart, chart convergence equals the change in longitude. Meridians are straight radial lines meeting at the pole, so a longitude difference is represented directly as the angle between them."
     },
     {
       "id": 180,
@@ -4543,7 +4562,8 @@
           "label": "sec(Lat)"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The polar stereographic scale factor increases away from the pole according to sec²(co-latitude/2) in the formula used by this bank. The co-latitude is 90° minus latitude; the expression accounts for increasing distortion farther from the point of tangency."
     },
     {
       "id": 181,
