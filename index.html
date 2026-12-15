@@ -288,6 +288,45 @@ article.panel{padding:clamp(18px,3vw,30px)}
  .subject-card,.subject-select span,.hero-link{transition:none!important}
 }
 
+
+/* Interactive session setup cards */
+.launch-grid{display:block;margin:16px 0 18px}
+.launch-grid .subject-summary{max-width:100%;padding:13px 16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.subject-summary label{margin:0;color:#82bce2;font-size:10px;font-weight:850;letter-spacing:.13em}
+.selected-subject-name{margin:0;font-size:14px}
+.subject-summary .small{margin-left:auto}
+.choice-group{margin:20px 0 22px}
+.choice-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:11px}
+.choice-heading label{display:block;color:#8bcfff;font-size:11px;font-weight:850;letter-spacing:.14em}
+.choice-heading p{margin:4px 0 0;color:#91a8be;font-size:12px}
+.choice-hint{font:800 9px ui-monospace,monospace;letter-spacing:.12em;color:#7e9ab3;border:1px solid #2b435d;border-radius:8px;padding:7px 9px;white-space:nowrap}
+.mode-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mode-card{display:flex;align-items:center;gap:13px;min-height:88px;padding:15px;text-align:left;border:1px solid #2b435d;border-radius:15px;background:linear-gradient(145deg,#101f31,#0b1726)}
+.mode-card.is-selected{border-color:#4abaff;background:linear-gradient(115deg,rgba(23,103,151,.34),rgba(13,30,48,.96));box-shadow:inset 3px 0 #54c2ff,0 0 0 1px rgba(74,186,255,.12)}
+.mode-symbol{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid #315777;border-radius:12px;background:#15314a;color:#85d6ff;font-size:22px}
+.mode-copy{display:grid;gap:4px;min-width:0}
+.mode-copy strong{font-size:15px;color:#f0f7ff}
+.mode-copy small{font-size:11px;line-height:1.45;color:#9fb4ca;font-weight:450}
+.choice-check{margin-left:auto;width:22px;height:22px;flex:0 0 22px;display:grid;place-items:center;border:1px solid #456078;border-radius:50%;font-size:12px;color:transparent}
+.mode-card.is-selected .choice-check{background:#238dc1;border-color:#62caff;color:white}
+.question-set-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.question-set-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:82px;padding:13px;text-align:left;border:1px solid #2a425b;border-radius:13px;background:linear-gradient(145deg,#102035,#0b1725)}
+.question-set-card:hover{border-color:#4b91bd}
+.question-set-card.is-selected{border-color:#4abaff;background:linear-gradient(135deg,rgba(22,91,135,.38),rgba(12,27,44,.96));box-shadow:inset 0 0 0 1px rgba(74,186,255,.16)}
+.question-set-card strong{font-size:12px;line-height:1.35;color:#e9f5ff}
+.question-set-card small{font-size:10px;color:#8fa9c1}
+.question-set-card .set-check{position:absolute;right:10px;top:9px;color:#66ceff;font-size:12px;opacity:0}
+.question-set-card.is-selected .set-check{opacity:1}
+@media(max-width:650px){
+ .launch-grid .subject-summary{gap:7px 12px}
+ .subject-summary .small{margin-left:0;width:100%}
+ .choice-group{margin:17px 0}
+ .mode-cards{grid-template-columns:1fr;gap:8px}
+ .mode-card{min-height:76px;padding:12px}
+ .question-set-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .question-set-card{min-height:76px;padding:11px}
+}
+@media(max-width:370px){.question-set-grid{grid-template-columns:1fr 1fr}}
 </style></head><body><main class="wrap"><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2 subjects · 400 MCQs</span></div></div><div class="top-actions"><a class="about-btn" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a></div></header>
 <section id="home" class="home-dashboard">
  <section class="panel hero home-hero">
@@ -371,9 +410,20 @@ article.panel{padding:clamp(18px,3vw,30px)}
   <div class="launch-heading"><div><div class="eyebrow">SET UP YOUR SESSION</div><h2 id="launchTitle">Ready for takeoff?</h2><p>Choose your mode and question range, then launch your session.</p></div><div class="launch-mark" aria-hidden="true">✈</div></div>
   <div class="launch-grid">
    <div class="field subject-summary"><label>SELECTED SUBJECT</label><div class="selected-subject-name" id="selectedSubjectName">General Navigation &amp; Aviation Instruments</div><span class="small" id="selectedSubjectMeta">10 sections · 200 questions</span></div>
-   <div class="field"><label for="mode">QUIZ MODE</label><select id="mode"><option value="exam">Exam mode · answers at end</option><option value="practice">Practice mode · instant feedback</option></select></div>
-   <div class="field"><label for="scope">QUESTION SET</label><select id="scope"><option value="all">All 200 questions</option></select></div>
   </div>
+  <div class="choice-group">
+   <div class="choice-heading"><div><label>01 · QUIZ MODE</label><p>Choose how you want to train.</p></div><span class="choice-hint">SELECT ONE</span></div>
+   <div class="mode-cards" id="modeCards">
+    <button type="button" class="mode-card is-selected" data-mode="exam" aria-pressed="true"><span class="mode-symbol">◷</span><span class="mode-copy"><strong>Exam mode</strong><small>3-hour timed mock exam · Answers at the end</small></span><span class="choice-check">✓</span></button>
+    <button type="button" class="mode-card" data-mode="practice" aria-pressed="false"><span class="mode-symbol">✎</span><span class="mode-copy"><strong>Practice mode</strong><small>No timer · Instant answer feedback</small></span><span class="choice-check">✓</span></button>
+   </div>
+  </div>
+  <div class="choice-group question-choice-group">
+   <div class="choice-heading"><div><label>02 · QUESTION SET</label><p>Pick the full bank or focus on one section.</p></div><span class="choice-hint" id="questionSetCount">200 QUESTIONS</span></div>
+   <div class="question-set-grid" id="questionSetCards" aria-label="Question sets"></div>
+  </div>
+  <select id="mode" class="hidden" aria-hidden="true" tabindex="-1"><option value="exam">Exam mode</option><option value="practice">Practice mode</option></select>
+  <select id="scope" class="hidden" aria-hidden="true" tabindex="-1"><option value="all">All questions</option></select>
   <div class="launch-actions"><div class="launch-note">1 mark per question · No negative marking · Progress saves on this device.</div><div class="actions"><button class="primary" id="start">Start quiz <span aria-hidden="true">→</span></button><button id="resume" class="hidden">Resume saved attempt</button><button id="clear">Reset saved progress</button></div></div>
  </section>
  <details class="attribution-details"><summary>Question-bank sources &amp; acknowledgements</summary>
@@ -389,7 +439,7 @@ article.panel{padding:clamp(18px,3vw,30px)}
 <script>
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer;
 const $=x=>document.getElementById(x),storeKey=()=> 'dgcaQuizAttemptV2_'+subject;
-async function loadBank(){subject=$('subject').value;bank=await fetch(subject==='meteorology'?'meteorology.json':'questions.json').then(r=>{if(!r.ok)throw Error('load');return r.json()});$('sectionTotal').textContent=bank.sections.length;$('scope').innerHTML='<option value="all">All '+bank.questions.length+' questions</option>';bank.sections.forEach(s=>{let o=document.createElement('option');o.value=s.id;o.textContent='Section '+s.id+': '+s.title+' ('+(s.end-s.start+1)+')';$('scope').append(o)});$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()))}
+async function loadBank(){subject=$('subject').value;bank=await fetch(subject==='meteorology'?'meteorology.json':'questions.json').then(r=>{if(!r.ok)throw Error('load');return r.json()});$('sectionTotal').textContent=bank.sections.length;$('scope').innerHTML='<option value="all">All '+bank.questions.length+' questions</option>';bank.sections.forEach(s=>{let o=document.createElement('option');o.value=s.id;o.textContent='Section '+s.id+': '+s.title+' ('+(s.end-s.start+1)+')';$('scope').append(o)});renderQuestionSets();syncModeCards();$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()))}
 async function init(){try{await loadBank()}catch(e){$('home').innerHTML='Question bank could not be loaded. Please refresh and try again.'}}
 function save(){localStorage.setItem(storeKey(),JSON.stringify({ids:items.map(q=>q.id),a,f,i,mode,left,subject}))}
 function begin(resume=false){clearInterval(timer);clearTimeout(flightTimer);lastSection=null;$('flightTransition').classList.remove('active');ended=false;if(resume){let s=JSON.parse(localStorage.getItem(storeKey()));items=s.ids.map(id=>bank.questions.find(q=>q.id===id));({a={},f={},i=0,mode='exam',left=10800}=s)}else{mode=$('mode').value;let sc=$('scope').value;items=bank.questions.filter(q=>sc==='all'||q.section==sc);if(mode==='practice')items.sort(()=>Math.random()-.5);a={};f={};i=0;left=10800;save()}$('home').classList.add('hidden');$('results').classList.add('hidden');$('quiz').classList.remove('hidden');$('modeTag').textContent=mode.toUpperCase();$('timer').classList.toggle('hidden',mode==='practice');draw();if(mode==='exam'){clock();timer=setInterval(clock,1000)}}
@@ -398,7 +448,11 @@ function draw(){let q=items[i],s=bank.sections.find(x=>x.id===q.section);if(last
 function showSectionFlight(title){const el=$('flightTransition');$('flightLabel').textContent='Now entering · '+title;el.classList.remove('active');void el.offsetWidth;el.classList.add('active');clearTimeout(flightTimer);flightTimer=setTimeout(()=>el.classList.remove('active'),1600)}
 function finish(){if(ended)return;ended=true;clearInterval(timer);let c=items.filter(q=>a[q.id]===q.answer).length,w=items.filter(q=>a[q.id]&&a[q.id]!==q.answer).length,sk=items.length-c-w,p=(c/items.length*100).toFixed(1);$('quiz').classList.add('hidden');$('results').classList.remove('hidden');$('score').textContent=p+'%';$('pass').textContent=c+'/'+items.length+' marks · '+(c>=Math.ceil(items.length*0.7)?'Pass mark achieved':'Below the 70% pass mark');$('correct').textContent=c;$('wrong').textContent=w;$('skip').textContent=sk;$('sections').innerHTML='';bank.sections.filter(s=>items.some(q=>q.section===s.id)).forEach(s=>{let sub=items.filter(q=>q.section===s.id),n=sub.filter(q=>a[q.id]===q.answer).length,d=document.createElement('div');d.className='stat';d.innerHTML='<b>Section '+s.id+'</b><br><span>'+s.title+'</span><br><strong>'+n+'/'+sub.length+'</strong>';$('sections').append(d)});$('review').classList.add('hidden');localStorage.removeItem(storeKey());window.scrollTo(0,0)}
 function review(){let r=$('review');r.classList.remove('hidden');r.innerHTML='';items.forEach(q=>{let d=document.createElement('div');d.className='reviewrow';let status=a[q.id]===q.answer?'Correct':a[q.id]?'Incorrect':'Skipped';let h=document.createElement('b');h.textContent='Q'+q.id+'. '+q.question;d.append(h);let p=document.createElement('p');p.className='small '+(status==='Correct'?'good':status==='Incorrect'?'bad':'');p.textContent=status+' · Your answer: '+(a[q.id]||'Not answered')+' · Correct: '+q.answer;d.append(p);q.options.forEach(o=>{let x=document.createElement('div');x.className='small '+(o.value===q.answer?'good':'');x.textContent=o.value+'. '+o.label;d.append(x)});r.append(d)});r.scrollIntoView({behavior:'smooth'})}
+function renderQuestionSets(){const grid=$('questionSetCards');grid.innerHTML='';const total=bank.questions.length;const sets=[{id:'all',title:'Full question bank',count:total,detail:'All sections'}].concat(bank.sections.map(s=>({id:String(s.id),title:'Section '+s.id+' · '+s.title,count:s.end-s.start+1,detail:'Focused practice'})));$('questionSetCount').textContent=total+' QUESTIONS';sets.forEach(set=>{const b=document.createElement('button');b.type='button';b.className='question-set-card'+($('scope').value===set.id?' is-selected':'');b.dataset.scope=set.id;b.setAttribute('aria-pressed',$('scope').value===set.id?'true':'false');const t=document.createElement('strong');t.textContent=set.title;const d=document.createElement('small');d.textContent=set.count+' questions · '+set.detail;const k=document.createElement('span');k.className='set-check';k.textContent='✓';b.append(t,d,k);b.onclick=()=>{$('scope').value=set.id;syncQuestionSets()};grid.append(b)})}
+function syncQuestionSets(){document.querySelectorAll('[data-scope]').forEach(b=>{const active=b.dataset.scope===$('scope').value;b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',active?'true':'false')})}
+function syncModeCards(){document.querySelectorAll('[data-mode]').forEach(b=>{const active=b.dataset.mode===$('mode').value;b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',active?'true':'false')})}
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{$('mode').value=b.dataset.mode;syncModeCards()}));
 function syncSubjectCards(){const v=$('subject').value;document.querySelectorAll('[data-card]').forEach(card=>{const active=card.dataset.card===v;card.classList.toggle('is-selected',active);card.setAttribute('aria-current',active?'true':'false')});$('selectedSubjectName').textContent=v==='meteorology'?'Aviation Meteorology':'General Navigation & Aviation Instruments';$('selectedSubjectMeta').textContent=v==='meteorology'?'9 sections · 200 questions':'10 sections · 200 questions'}
 document.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',()=>{$('subject').value=btn.dataset.subject;syncSubjectCards();clearInterval(timer);$('resume').classList.add('hidden');loadBank();$('launchTitle').textContent='Ready for takeoff?';$('launchPanel')?.scrollIntoView({behavior:'smooth',block:'center'})}));
-$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>begin(true);$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=()=>{localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{$("supportQr").classList.toggle("show");$("showSupportQr").textContent=$("supportQr").classList.contains("show")?"Hide QR code":"Show UPI QR code"};syncSubjectCards();init();
+$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>begin(true);$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=()=>{localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{$("supportQr").classList.toggle("show");$("showSupportQr").textContent=$("supportQr").classList.contains("show")?"Hide QR code":"Show UPI QR code"};syncSubjectCards();syncModeCards();init();
 </script></body></html>
