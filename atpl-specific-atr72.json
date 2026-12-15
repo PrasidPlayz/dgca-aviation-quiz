@@ -114,14 +114,14 @@
         },
         {
           "value": "C",
-          "label": "Pratt & Whitney Canada PW127M"
+          "label": "GE90"
         },
         {
           "value": "D",
-          "label": "GE90"
+          "label": "Pratt & Whitney Canada PW127M"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The study baseline is the ATR 72-600 with PW127M engines; PW127XT-M is not assumed.",
       "id": 2,
       "section": 1,
@@ -132,22 +132,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Hamilton Standard 568F six-blade propeller"
-        },
-        {
-          "value": "B",
           "label": "Four-blade fixed-pitch piston propeller"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Ducted fan with variable stators"
+        },
+        {
+          "value": "C",
+          "label": "Hamilton Standard 568F six-blade propeller"
         },
         {
           "value": "D",
           "label": "Two-blade wooden propeller"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The stated baseline uses the Hamilton Standard 568F six-blade propeller. Confirm effectivity for a particular aircraft.",
       "id": 3,
       "section": 1,
@@ -166,14 +166,14 @@
         },
         {
           "value": "C",
-          "label": "High-mounted wing"
+          "label": "Low-mounted swept wing"
         },
         {
           "value": "D",
-          "label": "Low-mounted swept wing"
+          "label": "High-mounted wing"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The ATR 72 has a high-wing configuration, characteristic of this regional turboprop.",
       "id": 4,
       "section": 1,
@@ -184,22 +184,22 @@
       "options": [
         {
           "value": "A",
-          "label": "It has a modernised integrated flight deck compared with earlier ATR generations"
-        },
-        {
-          "value": "B",
           "label": "It has no electronic flight displays"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "It shares the 737NG cockpit"
+        },
+        {
+          "value": "C",
+          "label": "It has a modernised integrated flight deck compared with earlier ATR generations"
         },
         {
           "value": "D",
           "label": "It replaces all instruments with cables"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The -600 series introduced a modernised glass flight deck; earlier ATR variants should not be assumed identical.",
       "id": 5,
       "section": 1,
@@ -214,18 +214,18 @@
         },
         {
           "value": "B",
-          "label": "Control yaw about the vertical axis"
+          "label": "Control roll about the longitudinal axis"
         },
         {
           "value": "C",
-          "label": "Control roll about the longitudinal axis"
+          "label": "Control yaw about the vertical axis"
         },
         {
           "value": "D",
           "label": "Control propeller blade angle"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Ailerons provide roll control by changing lift on opposite wings.",
       "id": 6,
       "section": 2,
@@ -270,14 +270,14 @@
         },
         {
           "value": "C",
-          "label": "Provide yaw and directional control"
+          "label": "Extend landing gear"
         },
         {
           "value": "D",
-          "label": "Extend landing gear"
+          "label": "Provide yaw and directional control"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The rudder controls yaw and supports directional control, including asymmetric-thrust conditions.",
       "id": 8,
       "section": 2,
@@ -288,11 +288,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Increase lift capability at lower speeds for take-off and landing"
+          "label": "Control engine oil pressure"
         },
         {
           "value": "B",
-          "label": "Control engine oil pressure"
+          "label": "Increase lift capability at lower speeds for take-off and landing"
         },
         {
           "value": "C",
@@ -303,7 +303,7 @@
           "label": "Replace ailerons in normal flight"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Flaps and other high-lift devices alter wing lift and drag for lower-speed phases.",
       "id": 9,
       "section": 2,
@@ -314,22 +314,22 @@
       "options": [
         {
           "value": "A",
-          "label": "They permanently change engine rated power"
+          "label": "They reduce sustained control forces needed to maintain a flight condition"
         },
         {
           "value": "B",
-          "label": "They control landing gear doors"
+          "label": "They permanently change engine rated power"
         },
         {
           "value": "C",
-          "label": "They reduce sustained control forces needed to maintain a flight condition"
+          "label": "They control landing gear doors"
         },
         {
           "value": "D",
           "label": "They replace primary controls"
         }
       ],
-      "answer": "C",
+      "answer": "A",
       "explanation": "Trim adjusts the aircraft to reduce sustained pilot control force; it does not replace primary controls.",
       "id": 10,
       "section": 2,
@@ -340,22 +340,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Transmit power to selected aircraft services and actuators"
-        },
-        {
-          "value": "B",
           "label": "Provide cabin oxygen"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Store engine fuel"
+        },
+        {
+          "value": "C",
+          "label": "Transmit power to selected aircraft services and actuators"
         },
         {
           "value": "D",
           "label": "Generate radio signals"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Hydraulic power operates selected aircraft services and actuators. Exact consumers are aircraft-specific.",
       "id": 11,
       "section": 3,
@@ -370,18 +370,18 @@
         },
         {
           "value": "B",
-          "label": "Display fuel temperature"
+          "label": "Inform the crew of sensed gear position and system status"
         },
         {
           "value": "C",
-          "label": "Inform the crew of sensed gear position and system status"
+          "label": "Display fuel temperature"
         },
         {
           "value": "D",
           "label": "Control flight director bars"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Gear indications provide crew awareness of sensed position and system status.",
       "id": 12,
       "section": 3,
@@ -392,22 +392,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Moves gear between extended and retracted positions using designed actuation and sequencing"
-        },
-        {
-          "value": "B",
           "label": "Controls cabin pressurisation"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Changes wing sweep"
+        },
+        {
+          "value": "C",
+          "label": "Moves gear between extended and retracted positions using designed actuation and sequencing"
         },
         {
           "value": "D",
           "label": "Operates propeller beta range"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The system actuates and sequences gear movement. Normal and alternate operation are manual-specific.",
       "id": 13,
       "section": 3,
@@ -444,11 +444,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Identify elevated brake energy and possible cooling or inspection needs"
+          "label": "Determine cabin altitude"
         },
         {
           "value": "B",
-          "label": "Determine cabin altitude"
+          "label": "Identify elevated brake energy and possible cooling or inspection needs"
         },
         {
           "value": "C",
@@ -459,7 +459,7 @@
           "label": "Measure hydraulic reservoir quantity"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Brake energy becomes heat. Elevated temperatures can have operational and maintenance implications.",
       "id": 15,
       "section": 3,
@@ -470,22 +470,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Provide pneumatic pressure"
+          "label": "Supply electrical power to aircraft buses and loads during engine operation"
         },
         {
           "value": "B",
-          "label": "Drive propellers mechanically"
+          "label": "Provide pneumatic pressure"
         },
         {
           "value": "C",
-          "label": "Supply electrical power to aircraft buses and loads during engine operation"
+          "label": "Drive propellers mechanically"
         },
         {
           "value": "D",
           "label": "Supply hydraulic fluid"
         }
       ],
-      "answer": "C",
+      "answer": "A",
       "explanation": "Engine-driven generators supply aircraft electrical power; exact distribution is configuration-dependent.",
       "id": 16,
       "section": 4,
@@ -496,22 +496,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Supply selected electrical services when normal sources are unavailable or during transitions"
-        },
-        {
-          "value": "B",
           "label": "Power every aircraft load for an entire flight"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Drive the propellers"
+        },
+        {
+          "value": "C",
+          "label": "Supply selected electrical services when normal sources are unavailable or during transitions"
         },
         {
           "value": "D",
           "label": "Pressurise the cabin"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The battery supports selected electrical loads and standby functions, not every system indefinitely.",
       "id": 17,
       "section": 4,
@@ -526,18 +526,18 @@
         },
         {
           "value": "B",
-          "label": "Regulate cabin airflow"
+          "label": "Distribute power to groups of loads and support protection and isolation"
         },
         {
           "value": "C",
-          "label": "Distribute power to groups of loads and support protection and isolation"
+          "label": "Regulate cabin airflow"
         },
         {
           "value": "D",
           "label": "Control hinges mechanically"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Electrical buses organise distribution and help isolate faults or manage available sources.",
       "id": 18,
       "section": 4,
@@ -548,11 +548,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Protect wiring and equipment from excessive current"
+          "label": "Increase engine torque"
         },
         {
           "value": "B",
-          "label": "Increase engine torque"
+          "label": "Protect wiring and equipment from excessive current"
         },
         {
           "value": "C",
@@ -563,7 +563,7 @@
           "label": "Regulate propeller blade angle"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Circuit protection limits overcurrent damage and helps isolate faults.",
       "id": 19,
       "section": 4,
@@ -574,22 +574,22 @@
       "options": [
         {
           "value": "A",
-          "label": "It powers every galley load without limit"
+          "label": "It can maintain selected essential indications or services after loss of normal generation"
         },
         {
           "value": "B",
-          "label": "It replaces both engines"
+          "label": "It powers every galley load without limit"
         },
         {
           "value": "C",
-          "label": "It can maintain selected essential indications or services after loss of normal generation"
+          "label": "It replaces both engines"
         },
         {
           "value": "D",
           "label": "It controls fuel transfer"
         }
       ],
-      "answer": "C",
+      "answer": "A",
       "explanation": "Standby capability supports selected essential services during certain electrical failures.",
       "id": 20,
       "section": 4,
@@ -600,22 +600,22 @@
       "options": [
         {
           "value": "A",
-          "label": "A gas turbine drives a propeller through a reduction gearbox"
-        },
-        {
-          "value": "B",
           "label": "A piston engine drives a jet nozzle"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A ramjet drives a propeller"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "An electric motor drives a fixed-pitch propeller"
+        },
+        {
+          "value": "D",
+          "label": "A gas turbine drives a propeller through a reduction gearbox"
         }
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "A turboprop uses a gas turbine to produce shaft power, transmitted to the propeller through a reduction gearbox.",
       "id": 21,
       "section": 5,
@@ -634,14 +634,14 @@
         },
         {
           "value": "C",
-          "label": "It reduces turbine shaft speed to a suitable propeller speed"
+          "label": "It controls cabin pressure"
         },
         {
           "value": "D",
-          "label": "It controls cabin pressure"
+          "label": "It reduces turbine shaft speed to a suitable propeller speed"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The gearbox matches the turbine output speed to the propeller's efficient operating range.",
       "id": 22,
       "section": 5,
@@ -682,18 +682,18 @@
         },
         {
           "value": "B",
-          "label": "Controls cabin differential pressure"
+          "label": "Varies blade angle to maintain a selected or commanded RPM within system capability"
         },
         {
           "value": "C",
-          "label": "Varies blade angle to maintain a selected or commanded RPM within system capability"
+          "label": "Controls cabin differential pressure"
         },
         {
           "value": "D",
           "label": "Regulates hydraulic temperature"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "A constant-speed system varies blade angle to manage RPM as power and flight conditions change.",
       "id": 24,
       "section": 5,
@@ -704,11 +704,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Lubricate and cool gearbox components"
+          "label": "Supply fuel to combustion chamber"
         },
         {
           "value": "B",
-          "label": "Supply fuel to combustion chamber"
+          "label": "Lubricate and cool gearbox components"
         },
         {
           "value": "C",
@@ -719,7 +719,7 @@
           "label": "Control rudder trim"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The gearbox oil system lubricates and removes heat from gearbox components.",
       "id": 25,
       "section": 5,
@@ -733,22 +733,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Provide compressed air for installed services such as environmental control and engine starting"
-        },
-        {
-          "value": "B",
           "label": "Generate all aircraft electrical power"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Drive the propellers directly"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Supply fuel to the combustion chambers"
+        },
+        {
+          "value": "D",
+          "label": "Provide compressed air for installed services such as environmental control and engine starting"
         }
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Pneumatic services use compressed air where fitted. Exact source and consumer arrangements must be confirmed in aircraft documentation."
     },
     {
@@ -767,14 +767,14 @@
         },
         {
           "value": "C",
-          "label": "Regulate the condition and distribution of air delivered to the cabin and flight deck"
+          "label": "Operate the landing gear"
         },
         {
           "value": "D",
-          "label": "Operate the landing gear"
+          "label": "Regulate the condition and distribution of air delivered to the cabin and flight deck"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Environmental control manages cabin and flight-deck conditions using installed air-conditioning and distribution equipment."
     },
     {
@@ -789,18 +789,18 @@
         },
         {
           "value": "B",
-          "label": "Regulates cabin air discharge to help maintain the required cabin pressure"
+          "label": "Changes propeller blade pitch"
         },
         {
           "value": "C",
-          "label": "Changes propeller blade pitch"
+          "label": "Regulates cabin air discharge to help maintain the required cabin pressure"
         },
         {
           "value": "D",
           "label": "Sets brake pressure"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "Regulating cabin outflow is a principal means of controlling cabin pressure."
     },
     {
@@ -841,18 +841,18 @@
         },
         {
           "value": "B",
-          "label": "It represents the pressure load across the fuselage pressure vessel"
+          "label": "It indicates fuel imbalance"
         },
         {
           "value": "C",
-          "label": "It indicates fuel imbalance"
+          "label": "It represents the pressure load across the fuselage pressure vessel"
         },
         {
           "value": "D",
           "label": "It measures cabin humidity only"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "Differential pressure is the difference between cabin and ambient pressure and relates to pressure-vessel structural loading."
     },
     {
@@ -863,22 +863,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Detect fire or overheat in protected engine areas and alert the crew"
-        },
-        {
-          "value": "B",
           "label": "Measure propeller RPM"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Detect low cabin humidity"
+        },
+        {
+          "value": "C",
+          "label": "Detect fire or overheat in protected engine areas and alert the crew"
         },
         {
           "value": "D",
           "label": "Control fuel tank venting"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Fire detection monitors protected zones and alerts the crew to possible fire or overheat."
     },
     {
@@ -893,18 +893,18 @@
         },
         {
           "value": "B",
-          "label": "To control cabin temperature"
+          "label": "To alert the crew to smoke in those spaces"
         },
         {
           "value": "C",
-          "label": "To detect tyre pressure"
+          "label": "To control cabin temperature"
         },
         {
           "value": "D",
-          "label": "To alert the crew to smoke in those spaces"
+          "label": "To detect tyre pressure"
         }
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Smoke detection provides warning of a possible fire condition in protected compartments."
     },
     {
@@ -915,22 +915,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Increase blade strength"
+          "label": "Reduce ice accumulation on propeller blades"
         },
         {
           "value": "B",
-          "label": "Reduce fuel density"
+          "label": "Increase blade strength"
         },
         {
           "value": "C",
-          "label": "Reduce ice accumulation on propeller blades"
+          "label": "Reduce fuel density"
         },
         {
           "value": "D",
           "label": "Replace engine intake protection"
         }
       ],
-      "answer": "C",
+      "answer": "A",
       "explanation": "Propeller ice can reduce efficiency and create imbalance and vibration. The installed system's operation is aircraft-specific."
     },
     {
@@ -993,11 +993,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Support navigation, flight planning and guidance-related computations"
+          "label": "Operate landing gear hydraulics"
         },
         {
           "value": "B",
-          "label": "Operate landing gear hydraulics"
+          "label": "Support navigation, flight planning and guidance-related computations"
         },
         {
           "value": "C",
@@ -1008,7 +1008,7 @@
           "label": "Control propeller de-icing current"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The FMS supports route management and navigation computations, interfacing with other avionics."
     },
     {
@@ -1075,18 +1075,18 @@
         },
         {
           "value": "B",
-          "label": "Precipitation-related returns ahead of the aircraft"
+          "label": "Every form of turbulence"
         },
         {
           "value": "C",
-          "label": "Every form of turbulence"
+          "label": "Precipitation-related returns ahead of the aircraft"
         },
         {
           "value": "D",
           "label": "A replacement for meteorological reports"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "Weather radar supports precipitation assessment but does not detect every form of turbulence."
     },
     {
@@ -1101,18 +1101,18 @@
         },
         {
           "value": "B",
-          "label": "It measures brake temperature"
+          "label": "It provides alerts related to potentially hazardous proximity to terrain"
         },
         {
           "value": "C",
-          "label": "It provides alerts related to potentially hazardous proximity to terrain"
+          "label": "It measures brake temperature"
         },
         {
           "value": "D",
           "label": "It replaces navigation instruments"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Terrain awareness systems provide alerts to support terrain clearance awareness; installed capabilities vary."
     },
     {
@@ -1123,22 +1123,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Aircraft pitch and bank attitude relative to a reference"
-        },
-        {
-          "value": "B",
           "label": "Fuel temperature only"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Gearbox oil pressure only"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft pitch and bank attitude relative to a reference"
         },
         {
           "value": "D",
           "label": "Cabin altitude"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The attitude display provides pitch and bank information fundamental to aircraft control."
     },
     {
@@ -1175,22 +1175,22 @@
       "options": [
         {
           "value": "A",
-          "label": "Height above terrain by radar"
+          "label": "Altitude derived from static pressure and selected pressure setting"
         },
         {
           "value": "B",
-          "label": "Engine torque"
+          "label": "Height above terrain by radar"
         },
         {
           "value": "C",
-          "label": "Cabin temperature"
+          "label": "Engine torque"
         },
         {
           "value": "D",
-          "label": "Altitude derived from static pressure and selected pressure setting"
+          "label": "Cabin temperature"
         }
       ],
-      "answer": "D",
+      "answer": "A",
       "explanation": "A barometric altimeter derives altitude from static pressure and a selected reference."
     },
     {
@@ -1209,14 +1209,14 @@
         },
         {
           "value": "C",
-          "label": "Alert the crew to system conditions that may require awareness or action"
+          "label": "Used only during maintenance"
         },
         {
           "value": "D",
-          "label": "Used only during maintenance"
+          "label": "Alert the crew to system conditions that may require awareness or action"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Cautions and warnings support awareness but must be interpreted with other indications and approved procedures."
     },
     {
@@ -1261,14 +1261,14 @@
         },
         {
           "value": "C",
-          "label": "They are coordinated to provide efficient thrust within approved limits"
+          "label": "Blade angle determines cabin altitude"
         },
         {
           "value": "D",
-          "label": "Blade angle determines cabin altitude"
+          "label": "They are coordinated to provide efficient thrust within approved limits"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The propeller system adjusts blade angle to manage RPM and thrust; exact logic and limits are aircraft-specific."
     },
     {
@@ -1305,11 +1305,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The propeller is decorative"
+          "label": "The propeller converts engine shaft power into thrust and has governing and protection functions"
         },
         {
           "value": "B",
-          "label": "The propeller converts engine shaft power into thrust and has governing and protection functions"
+          "label": "The propeller is decorative"
         },
         {
           "value": "C",
@@ -1320,7 +1320,7 @@
           "label": "It controls pressurisation directly"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "Propeller operation is central to turboprop propulsion, including blade-angle governing, lubrication and ice protection."
     },
     {
@@ -1331,22 +1331,22 @@
       "options": [
         {
           "value": "A",
-          "label": "All PW127 engines have identical limits"
+          "label": "PW127M and PW127XT-M must not be assumed to share every rating or system detail"
         },
         {
           "value": "B",
-          "label": "Engine variant affects only paint"
+          "label": "All PW127 engines have identical limits"
         },
         {
           "value": "C",
-          "label": "Engine variant is irrelevant to maintenance"
+          "label": "Engine variant affects only paint"
         },
         {
           "value": "D",
-          "label": "PW127M and PW127XT-M must not be assumed to share every rating or system detail"
+          "label": "Engine variant is irrelevant to maintenance"
         }
       ],
-      "answer": "D",
+      "answer": "A",
       "explanation": "This bank uses PW127M. Model, rating, modification and aircraft effectivity must be checked before applying details."
     },
     {
@@ -1357,11 +1357,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A question bank contains every operator procedure"
+          "label": "It contains validated procedures and limitations for the exact aircraft configuration"
         },
         {
           "value": "B",
-          "label": "It contains validated procedures and limitations for the exact aircraft configuration"
+          "label": "A question bank contains every operator procedure"
         },
         {
           "value": "C",
@@ -1372,7 +1372,7 @@
           "label": "Experience replaces aircraft-specific procedures"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "Approved documentation and operator procedures govern operational actions; this bank teaches principles only."
     }
   ],
