@@ -106,6 +106,6 @@
     "Air Navigation contains 200 questions and is in_review, not released. Structural QA passed; factual/source review remains before it can be marked complete.",
     "Air Navigation now includes separate Appendix A coverage for mass and balance, aircraft performance, flight planning and monitoring, and EFIS/FMS/GPWS/TCAS. Questions are original practice material, not official DGCA examination questions.",
     "Current structural count: 483 of 2000 planned questions across banks. Air Navigation is in_review at 200/200; factual/source QA remains before release.",
-    "Air Navigation content review: 200 original questions. Replaced near-duplicate basics with coverage of hard/soft iron, remote compasses, polar/transverse/oblique Mercator, grid convergence/isogrives, navigation computer, radius of action, civil twilight, cold-temperature altimetry, QFE, EFIS controls, VMCG/VMCA, LCN, fuel density conversion, radio planning and GPWS modes. Structural QA passed; independent subject-matter validation remains."
+    "Air Navigation content review: 200 original questions. Expanded coverage includes hard/soft iron, remote compasses, polar/transverse/oblique Mercator, grid convergence/isogrives, solar declination and civil twilight, navigation computer, radius of action, Mach number, cold-temperature altimetry, QFE, EFIS controls, VMCG/VMCA, LCN, fuel density conversion, radio planning and GPWS modes. Structural QA passed; independent subject-matter validation remains."
   ]
 }
