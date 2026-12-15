@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 180,
+  "questionsCompleted": 200,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
     "General aircraft systems and principles; type-specific limitations excluded"
@@ -45,6 +45,12 @@
       "title": "Gas Turbine Engine Operation, Indications & Fire Protection",
       "start": 161,
       "end": 180
+    },
+    {
+      "id": 7,
+      "title": "Electrical, Flight Controls, Hydraulic, Ice & Cabin Systems",
+      "start": 181,
+      "end": 200
     }
   ],
   "questions": [
@@ -4727,6 +4733,526 @@
       ],
       "answer": "D",
       "explanation": "Bottle pressure and condition monitoring helps confirm readiness and identify leakage or faults. Servicing and limits follow approved maintenance data."
+    },
+    {
+      "id": 181,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "What is the principal function of an aircraft generator or alternator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert mechanical energy into electrical energy for the aircraft electrical system"
+        },
+        {
+          "value": "B",
+          "label": "To convert electrical energy into hydraulic pressure"
+        },
+        {
+          "value": "C",
+          "label": "To store fuel for engine starting"
+        },
+        {
+          "value": "D",
+          "label": "To regulate cabin temperature directly"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Generators and alternators convert mechanical input into electrical power for aircraft buses and loads. Their control and protection arrangements vary by installation."
+    },
+    {
+      "id": 182,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "What is the purpose of a bus tie contactor in an aircraft electrical system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To connect the fuel tanks"
+        },
+        {
+          "value": "B",
+          "label": "To connect or isolate electrical bus sections as required by the system design"
+        },
+        {
+          "value": "C",
+          "label": "To regulate engine oil temperature"
+        },
+        {
+          "value": "D",
+          "label": "To control the cabin outflow valve"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A bus tie contactor can connect or isolate bus sections to support normal or reconfigured electrical supply. Its logic is aircraft-specific."
+    },
+    {
+      "id": 183,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "What is the purpose of a transformer-rectifier unit (TRU) in an aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert hydraulic pressure into AC power"
+        },
+        {
+          "value": "B",
+          "label": "To increase battery capacity"
+        },
+        {
+          "value": "C",
+          "label": "To convert AC electrical power into DC electrical power"
+        },
+        {
+          "value": "D",
+          "label": "To regulate engine fuel flow"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A TRU uses a transformer and rectifier to provide DC power from an AC source. Actual ratings and distribution are specific to the aircraft."
+    },
+    {
+      "id": 184,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "Why is a battery provided in an aircraft electrical system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace all generators during normal flight"
+        },
+        {
+          "value": "B",
+          "label": "To regulate hydraulic pressure"
+        },
+        {
+          "value": "C",
+          "label": "To measure engine thrust"
+        },
+        {
+          "value": "D",
+          "label": "To provide stored electrical energy for starting, backup or emergency loads as designed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Aircraft batteries provide stored electrical energy for defined functions such as engine starting and selected standby or emergency loads."
+    },
+    {
+      "id": 185,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "What is the purpose of an electrical current limiter or circuit protection device?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To protect wiring and equipment against excessive current"
+        },
+        {
+          "value": "B",
+          "label": "To increase the current indefinitely"
+        },
+        {
+          "value": "C",
+          "label": "To maintain fuel pressure"
+        },
+        {
+          "value": "D",
+          "label": "To control aerodynamic trim"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Overcurrent protection disconnects or limits current to reduce wiring and equipment damage. Device selection and reset procedures follow approved data."
+    },
+    {
+      "id": 186,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the primary function of an aileron?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control pitch about the lateral axis"
+        },
+        {
+          "value": "B",
+          "label": "To control roll about the aircraft's longitudinal axis"
+        },
+        {
+          "value": "C",
+          "label": "To control yaw about the normal axis"
+        },
+        {
+          "value": "D",
+          "label": "To control cabin pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ailerons produce differential lift and drag to control roll about the longitudinal axis. Aircraft designs may use additional roll-control devices."
+    },
+    {
+      "id": 187,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the primary function of the elevator on a conventional aeroplane?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control roll about the longitudinal axis"
+        },
+        {
+          "value": "B",
+          "label": "To control yaw about the normal axis"
+        },
+        {
+          "value": "C",
+          "label": "To control pitch about the lateral axis"
+        },
+        {
+          "value": "D",
+          "label": "To control engine RPM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The elevator changes the pitching moment and controls rotation about the lateral axis, subject to the aircraft's control-system design."
+    },
+    {
+      "id": 188,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the primary function of the rudder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control roll about the longitudinal axis"
+        },
+        {
+          "value": "B",
+          "label": "To control pitch about the lateral axis"
+        },
+        {
+          "value": "C",
+          "label": "To control flap extension"
+        },
+        {
+          "value": "D",
+          "label": "To control yaw about the aircraft's normal axis"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The rudder produces yawing moments about the normal axis. It is also used to coordinate turns and counter certain asymmetric thrust effects."
+    },
+    {
+      "id": 189,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the purpose of a trim system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce sustained control forces by balancing the aircraft in a selected condition"
+        },
+        {
+          "value": "B",
+          "label": "To increase control forces continuously"
+        },
+        {
+          "value": "C",
+          "label": "To replace all primary controls"
+        },
+        {
+          "value": "D",
+          "label": "To change engine compression ratio"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Trim systems relieve sustained pilot force by adjusting aerodynamic balance or control-system reference. The mechanism varies by aircraft."
+    },
+    {
+      "id": 190,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the function of a high-lift leading-edge slat?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce wing area during landing"
+        },
+        {
+          "value": "B",
+          "label": "To help maintain attached airflow at higher angles of attack and increase maximum lift"
+        },
+        {
+          "value": "C",
+          "label": "To control yaw"
+        },
+        {
+          "value": "D",
+          "label": "To replace the horizontal stabiliser"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Slats modify airflow over the wing leading edge, helping delay separation and increase maximum lift at lower speeds."
+    },
+    {
+      "id": 191,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the principal purpose of a spoiler on an aeroplane wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase lift at all angles of attack"
+        },
+        {
+          "value": "B",
+          "label": "To control fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "To disrupt lift and increase drag when deployed"
+        },
+        {
+          "value": "D",
+          "label": "To increase propeller blade pitch"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Spoilers reduce lift and increase drag. Depending on design, they can assist roll control, descent control and ground lift dumping."
+    },
+    {
+      "id": 192,
+      "section": 7,
+      "topic": "Flight Controls",
+      "question": "What is the purpose of a gust lock or control lock?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase control travel in flight"
+        },
+        {
+          "value": "B",
+          "label": "To activate the autopilot"
+        },
+        {
+          "value": "C",
+          "label": "To release landing gear uplocks"
+        },
+        {
+          "value": "D",
+          "label": "To restrain flight controls against movement while the aircraft is parked"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A control lock prevents wind-induced movement and potential damage while parked. It must be removed before flight in accordance with procedures."
+    },
+    {
+      "id": 193,
+      "section": 7,
+      "topic": "Hydraulic Systems",
+      "question": "Why are hydraulic systems useful for operating high-force aircraft components?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They transmit force through pressurised fluid and can provide high power density"
+        },
+        {
+          "value": "B",
+          "label": "They use compressible air as the only working medium"
+        },
+        {
+          "value": "C",
+          "label": "They eliminate the need for actuators"
+        },
+        {
+          "value": "D",
+          "label": "They operate without pumps or reservoirs"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Hydraulic systems transmit force through pressurised fluid and can operate high-load actuators with relatively compact components."
+    },
+    {
+      "id": 194,
+      "section": 7,
+      "topic": "Hydraulic Systems",
+      "question": "What is the function of a hydraulic reservoir?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase electrical bus voltage"
+        },
+        {
+          "value": "B",
+          "label": "To store hydraulic fluid and accommodate volume changes in the system"
+        },
+        {
+          "value": "C",
+          "label": "To filter cabin air"
+        },
+        {
+          "value": "D",
+          "label": "To store compressed oxygen"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A reservoir stores system fluid, accommodates changes in volume and helps maintain a suitable fluid supply to pumps."
+    },
+    {
+      "id": 195,
+      "section": 7,
+      "topic": "Hydraulic Systems",
+      "question": "What is the purpose of a hydraulic accumulator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure landing-gear position"
+        },
+        {
+          "value": "B",
+          "label": "To cool engine exhaust"
+        },
+        {
+          "value": "C",
+          "label": "To store energy in pressurised fluid and help absorb pressure fluctuations"
+        },
+        {
+          "value": "D",
+          "label": "To increase fuel octane"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An accumulator stores hydraulic energy using a compressible medium and can damp pressure pulsations or provide a limited reserve."
+    },
+    {
+      "id": 196,
+      "section": 7,
+      "topic": "Ice & Rain Protection",
+      "question": "What is the main difference between anti-icing and de-icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Anti-icing removes all ice instantly; de-icing prevents formation"
+        },
+        {
+          "value": "B",
+          "label": "Both terms always describe identical systems"
+        },
+        {
+          "value": "C",
+          "label": "De-icing is used only for rain"
+        },
+        {
+          "value": "D",
+          "label": "Anti-icing prevents or delays ice formation; de-icing removes ice after it forms"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Anti-icing is intended to prevent or delay accumulation, while de-icing removes ice already formed. Some systems combine both functions."
+    },
+    {
+      "id": 197,
+      "section": 7,
+      "topic": "Oxygen Systems",
+      "question": "Why must oxygen system components be kept free of oil and grease?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Oxygen can greatly increase the ignition and combustion hazard of contaminants"
+        },
+        {
+          "value": "B",
+          "label": "Oil improves oxygen regulator performance"
+        },
+        {
+          "value": "C",
+          "label": "Grease prevents oxygen leakage safely"
+        },
+        {
+          "value": "D",
+          "label": "Contamination reduces oxygen concentration only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Oxygen-enriched environments can make materials ignite more readily and burn intensely. Oil and grease contamination is particularly hazardous."
+    },
+    {
+      "id": 198,
+      "section": 7,
+      "topic": "Cabin Pressurisation",
+      "question": "What is the principal role of the cabin outflow valve in a pressurised aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To supply fuel to the engines"
+        },
+        {
+          "value": "B",
+          "label": "To regulate the discharge of cabin air and thereby control cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To control wing anti-ice temperature"
+        },
+        {
+          "value": "D",
+          "label": "To measure oxygen bottle pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The outflow valve meters air leaving the pressurised fuselage. Together with incoming conditioned air, it controls cabin pressure."
+    },
+    {
+      "id": 199,
+      "section": 7,
+      "topic": "Fire Protection",
+      "question": "What is the purpose of a fire-resistant firewall in an engine installation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine thrust"
+        },
+        {
+          "value": "B",
+          "label": "To provide a fuel tank vent"
+        },
+        {
+          "value": "C",
+          "label": "To resist fire penetration and separate the engine compartment from other areas"
+        },
+        {
+          "value": "D",
+          "label": "To cool the turbine blades"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A firewall resists flame and hot-gas penetration for a specified period. Penetrations and fittings must retain the required protection."
+    },
+    {
+      "id": 200,
+      "section": 7,
+      "topic": "Aircraft Structures",
+      "question": "Why are composite aircraft structures inspected using methods appropriate to the material?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Composites cannot be damaged by impact"
+        },
+        {
+          "value": "B",
+          "label": "All composite damage is visible as corrosion"
+        },
+        {
+          "value": "C",
+          "label": "Composite materials do not carry structural loads"
+        },
+        {
+          "value": "D",
+          "label": "Internal damage or delamination may not be obvious from a surface inspection"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Composite materials can suffer internal delamination or impact damage with limited visible evidence. Inspection methods and acceptance criteria must follow approved data."
     }
   ],
   "notes": [
