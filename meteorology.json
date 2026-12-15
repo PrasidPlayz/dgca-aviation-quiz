@@ -4081,7 +4081,8 @@
           "label": "Zero; Infinite"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "For curved isobars around a low in the Northern Hemisphere, the pressure-gradient force and Coriolis force are balanced with the required centripetal acceleration. The resulting gradient wind is slower than geostrophic wind for the same isobar spacing. Around a high, the gradient wind is faster (super-geostrophic) in the simplified model."
     },
     {
       "id": 162,
@@ -4105,7 +4106,8 @@
           "label": "Halve"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Geostrophic wind speed is directly proportional to the pressure-gradient force when latitude, air density and other factors are constant. If the pressure-gradient force doubles, the balanced geostrophic wind speed doubles."
     },
     {
       "id": 163,
@@ -4129,7 +4131,8 @@
           "label": "Zero at 60°N"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "For a fixed pressure-gradient force, geostrophic wind speed is inversely proportional to the Coriolis parameter, which varies with sin(latitude). Since sin 60° is greater than sin 30°, the same gradient is balanced at a lower wind speed at 60°N."
     },
     {
       "id": 164,
@@ -4153,7 +4156,8 @@
           "label": "90°"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Over the sea, surface friction is weaker than over land, so the surface wind crosses isobars toward lower pressure by a smaller angle, commonly about 10–15°. The exact angle varies with sea state, stability and wind speed."
     },
     {
       "id": 165,
@@ -4177,7 +4181,8 @@
           "label": "Straight North"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "In the Southern Hemisphere, friction causes surface wind to cross isobars toward lower pressure. Around a low, the circulation is clockwise and inward; this is the mirror image of the Northern Hemisphere pattern."
     },
     {
       "id": 166,
@@ -4201,7 +4206,8 @@
           "label": "0°C; wind"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Supercooled water droplets can remain liquid below 0°C when suitable ice nuclei are absent. In clouds, droplets may persist down to about −40°C, below which homogeneous freezing becomes increasingly likely. The exact freezing behaviour depends on droplet size and nuclei."
     },
     {
       "id": 167,
@@ -4225,7 +4231,8 @@
           "label": "Hoar Frost"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Hoar frost is a white, feathery crystalline deposit formed when water vapour changes directly to ice on a surface below freezing. This is deposition (also called desublimation), not freezing of liquid droplets."
     },
     {
       "id": 168,
@@ -4249,7 +4256,8 @@
           "label": "Descends rapidly into warm, humid air"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A cold-soaked aircraft descending from sub-zero conditions into warmer, humid air can collect hoar frost as water vapour deposits directly onto the cold aircraft skin. This can occur even when the surrounding air temperature is above 0°C if the aircraft surface remains below freezing."
     },
     {
       "id": 169,
@@ -4273,7 +4281,8 @@
           "label": "Large; glossy; very difficult"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Rime ice forms when small supercooled droplets strike a surface and freeze rapidly, trapping air and producing an opaque, rough, brittle deposit. It is generally less dense and easier to remove than clear ice, though it remains hazardous."
     },
     {
       "id": 170,
@@ -4297,7 +4306,8 @@
           "label": "Small; sharp"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Clear or glaze ice forms when larger supercooled droplets spread over the surface before freezing. The resulting ice is dense, transparent or glossy and can form heavy, blunt horn-like shapes that seriously distort the wing profile."
     },
     {
       "id": 171,
@@ -4321,7 +4331,8 @@
           "label": "−12°C to −20°C"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Clear ice is most commonly associated with large supercooled droplets in relatively warm sub-zero conditions, often between 0°C and about −7°C (sometimes extending colder). Temperature alone does not determine icing type; droplet size and liquid water content are important."
     },
     {
       "id": 172,
@@ -4345,7 +4356,8 @@
           "label": "Ice forms only on unprotected surfaces and is not hazardous"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Severe icing exists when ice accumulation exceeds the capability of the aircraft's ice-protection systems or is so rapid that those systems cannot maintain safe operation. The correct response is to leave the icing conditions promptly using the approved aircraft procedure."
     },
     {
       "id": 173,
@@ -4369,7 +4381,8 @@
           "label": "Vacuum"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Freezing rain forms when precipitation melts in a warm layer aloft, then falls through a shallow sub-zero layer near the surface. The drops become supercooled and freeze on contact with aircraft or the ground, often producing dangerous clear ice."
     },
     {
       "id": 174,
@@ -4393,7 +4406,8 @@
           "label": "Hail is impossible"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Freezing rain indicates a warm layer aloft above a sub-zero layer near the surface, commonly associated with a temperature inversion. It is a strong warning of a potentially severe icing environment, but the exact vertical temperature profile must be assessed."
     },
     {
       "id": 175,
@@ -4417,7 +4431,8 @@
           "label": "Lift ↑, Drag ↑, Weight ↓, Thrust ↓"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Ice contamination disrupts airflow and changes the wing shape, reducing lift and increasing drag. The added mass increases weight, and the extra drag can reduce climb/performance margin; stall speed also increases because the maximum lift coefficient is reduced."
     },
     {
       "id": 176,
@@ -4441,7 +4456,8 @@
           "label": "It combines the rapid accretion of rime with the heavy, tenacious, shape-distorting glaze of clear ice"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Mixed ice combines characteristics of rime and clear ice. It can accrete quickly while also forming dense, irregular shapes that distort the aerofoil and are difficult to shed, making it particularly hazardous."
     },
     {
       "id": 177,
@@ -4465,7 +4481,8 @@
           "label": "Kinetic heating melts them"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "At temperatures colder than about −40°C, most cloud water is present as ice crystals rather than supercooled liquid droplets. Ice crystals generally have less tendency to adhere and freeze to the airframe than liquid droplets, so conventional airframe icing becomes much less likely, though high ice-crystal ingestion hazards can still occur in engines."
     },
     {
       "id": 178,
@@ -4489,7 +4506,8 @@
           "label": "Blocks the pitot tube"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Even a thin frost layer roughens the wing surface and disrupts smooth airflow over the aerofoil. This increases drag and can reduce maximum lift, causing the wing to stall at a higher speed and compromising take-off performance. Critical surfaces must be clean before flight."
     },
     {
       "id": 179,
@@ -4513,7 +4531,8 @@
           "label": "Fair-weather Cumulus"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Large supercooled droplets are common in deep, thick clouds with substantial liquid water content, including Nimbostratus and Cumulonimbus in suitable temperature zones. They can produce severe clear or mixed icing, especially near the freezing level."
     },
     {
       "id": 180,
@@ -4537,7 +4556,8 @@
           "label": "Raises skin temperature above SAT, sometimes preventing icing when SAT is slightly below 0°C"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "At high speed, aerodynamic compression and friction warm the aircraft skin above the static air temperature. This kinetic heating can raise the surface above 0°C even when SAT is slightly below freezing, reducing or preventing ice accretion on some surfaces."
     },
     {
       "id": 181,
