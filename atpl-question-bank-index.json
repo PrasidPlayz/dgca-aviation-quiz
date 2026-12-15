@@ -21,7 +21,7 @@
       "file": "atpl-aviation-meteorology-question-bank.json",
       "target": 200,
       "completed": 200,
-      "status": "in_review",
+      "status": "available",
       "syllabus": "Appendix B"
     },
     {
@@ -30,7 +30,7 @@
       "file": "atpl-air-regulations-question-bank.json",
       "target": 200,
       "completed": 200,
-      "status": "in_review",
+      "status": "available",
       "syllabus": "Appendix D"
     },
     {
@@ -39,7 +39,7 @@
       "file": "atpl-radio-aids-and-instruments-question-bank.json",
       "target": 200,
       "completed": 200,
-      "status": "in_review",
+      "status": "available",
       "syllabus": "Appendix C"
     },
     {
@@ -106,11 +106,12 @@
     "Air Navigation now includes separate Appendix A coverage for mass and balance, aircraft performance, flight planning and monitoring, and EFIS/FMS/GPWS/TCAS. Questions are original practice material, not official DGCA examination questions.",
     "Air Navigation content review: 200 original questions. Expanded coverage includes isogonals/isogrives and grid convergence; hard/soft iron, remote compass and pre-flight serviceability; Mercator, Lambert, polar stereographic, transverse and oblique Mercator; solar declination and civil twilight; navigation computer, radius of action, IAS/CAS/TAS/Mach and cold-temperature altimetry; QFE; EFIS controls; VMCG/VMCA, LCN and performance calculations; fuel density conversion, ETOPS and radio planning; GPWS and TCAS. Structural QA passed; independent subject-matter validation remains.",
     "Air Navigation: 200 original questions are connected to the ATPL dashboard and available in the website. Structural QA passed: four distinct options, valid answer keys, explanations, unique question stems, exact 50/50/50/50 answer distribution and section coverage. This is an independent student-made practice bank; independent instructor/SME factual sign-off remains recommended.",
-    "ATPL Aviation Meteorology: 200 original questions completed and grouped into 10 syllabus-oriented sections. Structural QA passed: four distinct options, valid answer keys, written explanations, unique question stems, contiguous section ranges and exact 50/50/50/50 answer distribution with no three-identical-answer run. Bank remains in_review pending independent aviation subject-matter/source validation; it is not yet released in the public ATPL dashboard.",
+    "ATPL Aviation Meteorology: 200 original questions published and available in the ATPL dashboard. Structural QA passed; independent instructor/SME factual validation remains recommended.",
     "ATPL Air Navigation is available in the website through the ATPL dashboard. The shared quiz engine loads atpl-air-navigation-question-bank.json, supports the existing exam/practice/randomizer and review flows, and stores ATPL progress separately from CPL attempts.",
     "ATPL Aviation Meteorology content review pass: four answer-key mismatches found in the original 100-question set were corrected (isobar spacing, Northern Hemisphere Coriolis deflection, absolute instability and cumulonimbus). Structural QA was rerun after correction. This does not replace independent instructor/SME verification of all 200 items.",
-    "ATPL Air Regulations: 200 questions completed. Structural QA passed: 200 unique sequential IDs, four distinct options, valid keys, explanations, unique stems and balanced answer positions. Independent instructor/SME content and distractor validation remains pending; bank is not yet released.",
-    "ATPL Radio Aids & Instruments: 200 original questions completed. Structural QA passed for unique sequential IDs, four distinct options, valid keys, explanations, unique stems and balanced answer positions. Bank remains in_review pending independent instructor/SME technical validation, especially distractors and equipment-specific nuances.",
-    "Current structural count: 920 of 2,000 planned ATPL questions. Air Navigation 200/200 available; Aviation Meteorology 200/200 in review; Air Regulations 200/200 in review; Radio Aids & Instruments 200/200 in review."
+    "ATPL Air Regulations: 200 original questions published and available in the ATPL dashboard. Structural QA passed; independent instructor/SME content and distractor validation remains recommended.",
+    "ATPL Radio Aids & Instruments: 200 original questions published and available in the ATPL dashboard. Structural QA passed; independent instructor/SME technical validation remains recommended, especially distractors and equipment-specific nuances.",
+    "Current structural count: 920 of 2,000 planned ATPL questions. Air Navigation 200/200 available; Aviation Meteorology 200/200 available; Air Regulations 200/200 available; Radio Aids & Instruments 200/200 available.",
+    "Publication update 16 December 2026: Aviation Meteorology, Air Regulations, and Radio Aids & Instruments were made available in the public ATPL dashboard. These are original student-made practice banks; structural QA is complete, but independent instructor/SME factual sign-off has not been completed. Users should cross-check answers against current official materials."
   ]
 }
