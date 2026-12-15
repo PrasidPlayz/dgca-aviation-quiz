@@ -47,7 +47,7 @@
       "label": "Aircraft & Engines (Technical General)",
       "file": "atpl-aircraft-and-engines-question-bank.json",
       "target": 200,
-      "completed": 40,
+      "completed": 120,
       "status": "in_progress",
       "syllabus": "Appendix E"
     },
@@ -111,7 +111,8 @@
     "ATPL Aviation Meteorology content review pass: four answer-key mismatches found in the original 100-question set were corrected (isobar spacing, Northern Hemisphere Coriolis deflection, absolute instability and cumulonimbus). Structural QA was rerun after correction. This does not replace independent instructor/SME verification of all 200 items.",
     "ATPL Air Regulations: 200 original questions published and available in the ATPL dashboard. Structural QA passed; independent instructor/SME content and distractor validation remains recommended.",
     "ATPL Radio Aids & Instruments: 200 original questions published and available in the ATPL dashboard. Structural QA passed; independent instructor/SME technical validation remains recommended, especially distractors and equipment-specific nuances.",
-    "Current structural count: 920 of 2,000 planned ATPL questions. Air Navigation 200/200 available; Aviation Meteorology 200/200 available; Air Regulations 200/200 available; Radio Aids & Instruments 200/200 available.",
-    "Publication update 16 December 2026: Aviation Meteorology, Air Regulations, and Radio Aids & Instruments were made available in the public ATPL dashboard. These are original student-made practice banks; structural QA is complete, but independent instructor/SME factual sign-off has not been completed. Users should cross-check answers against current official materials."
+    "Publication update 16 December 2026: Aviation Meteorology, Air Regulations, and Radio Aids & Instruments were made available in the public ATPL dashboard. These are original student-made practice banks; structural QA is complete, but independent instructor/SME factual sign-off has not been completed. Users should cross-check answers against current official materials.",
+    "Current structural count: 1,000 of 2,000 planned ATPL questions. Four core subjects 200/200 available; Aircraft & Engines 120/200 in progress; Technical Performance 40/200 in progress; RTR(A) 40/200 in progress; three Technical Specific banks not started.",
+    "Aircraft & Engines expansion update: starter 40-question bank was found to contain answer-key mismatches and malformed distractors. Questions 1-40 were repaired, and the bank has been expanded to 120/200. It remains unpublished and in progress pending completion and technical review."
   ]
 }
