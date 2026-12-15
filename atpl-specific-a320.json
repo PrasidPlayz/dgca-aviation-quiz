@@ -1378,5 +1378,6 @@
     "No operational memory items, exact limitations, switch positions, abnormal checklists, dispatch rules or performance figures are included without applicable approved source data.",
     "Supplementary study material only, not an official DGCA paper or DGCA-endorsed resource. Independent A320 type-rated instructor/SME validation is required before treating the bank as technically approved.",
     "Structural QA after initial batch: 41 sequential IDs; 7 contiguous section ranges; four distinct option labels per question; valid answer keys; explanations on every item; no duplicate stems; answer positions A=11, B=10, C=10, D=10. Content accuracy still requires type-rated instructor/SME validation."
-  ]
+  ],
+  "contentReviewStatus": "type_rated_instructor_validation_required; 50 original practice items"
 }
