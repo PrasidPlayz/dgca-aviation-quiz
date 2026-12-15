@@ -1,0 +1,598 @@
+{
+  "title": "DGCA ATPL Air Regulations",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "in_progress",
+  "plannedQuestions": 200,
+  "questionsCompleted": 20,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix D: Air Regulation",
+    "Convention on International Civil Aviation (Chicago, 1944)",
+    "DGCA official legislation and commencement information checked 15 December 2026"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "International Framework & ICAO",
+      "start": 1,
+      "end": 6
+    },
+    {
+      "id": 2,
+      "title": "Indian Aviation Law & DGCA",
+      "start": 7,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Rules of the Air & ATC",
+      "start": 11,
+      "end": 14
+    },
+    {
+      "id": 4,
+      "title": "Flight Preparation & Documents",
+      "start": 15,
+      "end": 18
+    },
+    {
+      "id": 5,
+      "title": "PIC Authority, Liability & Safety",
+      "start": 19,
+      "end": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "International Framework",
+      "question": "What is the primary purpose of the Convention on International Civil Aviation, signed at Chicago in 1944?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To establish a framework for international civil aviation and cooperation between contracting States"
+        },
+        {
+          "value": "B",
+          "label": "To create a single global airline operating company"
+        },
+        {
+          "value": "C",
+          "label": "To transfer sovereignty over national airspace to ICAO"
+        },
+        {
+          "value": "D",
+          "label": "To establish identical domestic aviation laws in every State"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Chicago Convention provides the foundational framework for international civil aviation. It recognises State sovereignty over airspace, establishes ICAO, and provides for Standards and Recommended Practices. It does not create a world aviation authority that replaces national regulators."
+    },
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "International Framework",
+      "question": "Which statement best describes the legal status of an ICAO Standard in an Annex?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It automatically becomes domestic legislation without State action"
+        },
+        {
+          "value": "B",
+          "label": "A contracting State is expected to conform or notify ICAO of a difference where it cannot"
+        },
+        {
+          "value": "C",
+          "label": "It is optional guidance with no reporting expectation"
+        },
+        {
+          "value": "D",
+          "label": "It applies only to international airlines based in the State"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Under the Chicago Convention, contracting States undertake to collaborate in securing the highest practicable degree of uniformity. Where a State finds it impracticable to comply with an international Standard, or to bring its regulations fully into accord, it is required to notify ICAO of the difference. Domestic implementation remains a matter for the State."
+    },
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "International Framework",
+      "question": "What is the principal function of ICAO?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To license every pilot directly"
+        },
+        {
+          "value": "B",
+          "label": "To operate international air traffic control centres"
+        },
+        {
+          "value": "C",
+          "label": "To develop principles and techniques of international air navigation and foster planning and development of international air transport"
+        },
+        {
+          "value": "D",
+          "label": "To investigate every aircraft accident worldwide"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ICAO is a specialised United Nations agency established by the Chicago Convention. Its objectives include developing principles and techniques for international air navigation and promoting the planning and development of international air transport. National authorities retain responsibility for licensing, oversight and investigation within their jurisdiction."
+    },
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "International Framework",
+      "question": "Which body is the permanent governing body of ICAO between sessions of the Assembly?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Air Navigation Commission"
+        },
+        {
+          "value": "B",
+          "label": "The Council"
+        },
+        {
+          "value": "C",
+          "label": "The Secretariat"
+        },
+        {
+          "value": "D",
+          "label": "The Legal Committee"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ICAO Council is the permanent governing body elected by the Assembly. It gives continuing direction to the work of the Organisation and adopts International Standards and Recommended Practices in accordance with the Convention. The Air Navigation Commission advises the Council on technical matters."
+    },
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "International Framework",
+      "question": "Which freedom of the air describes the right to fly across another State's territory without landing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "First freedom"
+        },
+        {
+          "value": "B",
+          "label": "Second freedom"
+        },
+        {
+          "value": "C",
+          "label": "Third freedom"
+        },
+        {
+          "value": "D",
+          "label": "Fifth freedom"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The first freedom is the privilege to fly across the territory of another State without landing. It is commonly called the right of overflight. It is distinct from the second freedom, which permits a non-traffic stop for purposes such as refuelling or maintenance."
+    },
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "International Framework",
+      "question": "Which freedom of the air permits an airline of State A to carry traffic from State B to State C on a service that originates or terminates in State A?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Second freedom"
+        },
+        {
+          "value": "B",
+          "label": "Third freedom"
+        },
+        {
+          "value": "C",
+          "label": "Fifth freedom"
+        },
+        {
+          "value": "D",
+          "label": "Seventh freedom"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The fifth freedom permits an airline of one State to carry traffic between two other States on a service that originates or terminates in its home State. It is a traffic right and is normally granted through bilateral or multilateral air services arrangements."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "National Aviation Law",
+      "question": "Which statement correctly describes the Bharatiya Vayuyan Adhiniyam, 2024 in India?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It replaced the Aircraft Act, 1934 and came into force on 1 January 2025"
+        },
+        {
+          "value": "B",
+          "label": "It is an ICAO Annex that applies identically in all States"
+        },
+        {
+          "value": "C",
+          "label": "It regulates only unmanned aircraft"
+        },
+        {
+          "value": "D",
+          "label": "It is a DGCA circular that has no statutory force"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Bharatiya Vayuyan Adhiniyam, 2024 is India's principal replacement legislation for the Aircraft Act, 1934 and commenced on 1 January 2025. It provides the statutory framework for civil aviation regulation in India. Questions about current subordinate rules must also account for their individual commencement and transitional provisions."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "National Aviation Law",
+      "question": "As at 15 December 2026, which statement is the safest description of the transition to the Bharatiya Vayuyan Niyam, 2026?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They have already applied since the date they were drafted"
+        },
+        {
+          "value": "B",
+          "label": "They are notified to commence on 1 January 2027, so commencement and transitional clauses must be checked before applying them"
+        },
+        {
+          "value": "C",
+          "label": "They apply retrospectively to all flights since 1937"
+        },
+        {
+          "value": "D",
+          "label": "They repeal the Chicago Convention in India"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Bharatiya Vayuyan Niyam, 2026 have been notified with a stated commencement of 1 January 2027. Until commencement, the existing rules continue to apply subject to the governing Act and transitional provisions. Regulatory questions should be date-stamped and should not treat a notified future rule as already operative."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "National Aviation Law",
+      "question": "Which organisation is India's national civil aviation regulatory authority?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airports Authority of India"
+        },
+        {
+          "value": "B",
+          "label": "India Meteorological Department"
+        },
+        {
+          "value": "C",
+          "label": "Directorate General of Civil Aviation"
+        },
+        {
+          "value": "D",
+          "label": "Bureau of Civil Aviation Security"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Directorate General of Civil Aviation is India's civil aviation regulator. It exercises regulatory functions including safety oversight, licensing, airworthiness and operational approvals under the applicable legislation and delegated powers. AAI manages designated airport and air navigation services functions, while BCAS is responsible for civil aviation security oversight."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "National Aviation Law",
+      "question": "What is the principal purpose of a Civil Aviation Requirement issued by DGCA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide regulatory requirements or directions within the authority's legal framework"
+        },
+        {
+          "value": "B",
+          "label": "To replace every provision of the Chicago Convention"
+        },
+        {
+          "value": "C",
+          "label": "To serve only as a voluntary airline handbook"
+        },
+        {
+          "value": "D",
+          "label": "To grant an individual pilot an automatic licence"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A Civil Aviation Requirement sets out requirements, procedures or directions issued by DGCA under its legal authority. Its applicability depends on its subject, scope, issue and effective dates, and any later amendments or exemptions. A CAR should be read with the governing Act, Rules and related official directions."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Rules of the Air",
+      "question": "What is the fundamental responsibility of a pilot-in-command regarding the operation of an aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Responsibility begins only after take-off"
+        },
+        {
+          "value": "B",
+          "label": "The PIC is responsible for the operation and safety of the aircraft and persons on board during the period of command"
+        },
+        {
+          "value": "C",
+          "label": "Responsibility rests entirely with ATC whenever the aircraft is in controlled airspace"
+        },
+        {
+          "value": "D",
+          "label": "The operator may always override the PIC's immediate safety decision"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The pilot-in-command has overall responsibility for the safe operation of the aircraft and the safety of persons on board during the period of command. ATC clearances and operator procedures do not remove the PIC's responsibility to exercise sound judgement and comply with applicable law."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Rules of the Air",
+      "question": "An ATC clearance appears unsafe because of an immediate operational hazard. What should the PIC do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Comply without question because ATC has command authority"
+        },
+        {
+          "value": "B",
+          "label": "Ignore all subsequent ATC instructions for the remainder of the flight"
+        },
+        {
+          "value": "C",
+          "label": "Advise ATC and take the action necessary to maintain safety, reporting any required deviation as soon as practicable"
+        },
+        {
+          "value": "D",
+          "label": "Transfer command to the first officer automatically"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An ATC clearance does not relieve the PIC of responsibility for the safe conduct of the flight. If compliance would compromise safety, the PIC should advise ATC and take the action required to maintain safety. The circumstances and any deviation should be reported in accordance with applicable procedures."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Rules of the Air",
+      "question": "When two aircraft are converging at approximately the same level, which general right-of-way principle applies under the international Rules of the Air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft that has the other on its right gives way"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft on the left always gives way"
+        },
+        {
+          "value": "C",
+          "label": "The faster aircraft always has priority"
+        },
+        {
+          "value": "D",
+          "label": "The heavier aircraft always has priority"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Under the general converging rule for aircraft at approximately the same level, the aircraft that has the other on its right shall give way, subject to the specific rules for aircraft categories and other situations. The giving-way aircraft should avoid passing over, under or ahead unless well clear."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Rules of the Air",
+      "question": "What is the purpose of an air traffic control clearance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transfer the legal responsibility for the flight from the PIC to ATC"
+        },
+        {
+          "value": "B",
+          "label": "To authorise specified flight operations subject to stated conditions and applicable rules"
+        },
+        {
+          "value": "C",
+          "label": "To guarantee separation from every aircraft in all circumstances"
+        },
+        {
+          "value": "D",
+          "label": "To replace the aircraft flight manual limitations"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An ATC clearance is an authorisation for an aircraft to proceed under specified conditions within the air traffic control system. It is not a guarantee against every hazard and does not transfer the PIC's responsibility for safe operation or compliance with aircraft limitations and applicable regulations."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Flight Preparation & Documents",
+      "question": "What is the primary purpose of an operational flight plan?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a structured basis for planning and conducting the flight, including route, fuel and operational data"
+        },
+        {
+          "value": "B",
+          "label": "To replace the aircraft's certificate of airworthiness"
+        },
+        {
+          "value": "C",
+          "label": "To record only the passenger names"
+        },
+        {
+          "value": "D",
+          "label": "To act as an ATC clearance for the entire route"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An operational flight plan contains the information needed to plan and conduct a flight, such as route, fuel requirements, performance considerations, alternates and relevant operational data. It supports operational control and decision-making but does not replace required aircraft documents or ATC clearances."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Flight Preparation & Documents",
+      "question": "Which statement about documents carried on an aircraft is most accurate for an ATPL candidate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One universal list applies unchanged to every aircraft and operation worldwide"
+        },
+        {
+          "value": "B",
+          "label": "Required documents depend on the applicable State rules, aircraft category and type of operation"
+        },
+        {
+          "value": "C",
+          "label": "Only the pilot licence must be carried"
+        },
+        {
+          "value": "D",
+          "label": "Electronic records are always accepted without conditions"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The required documents depend on the applicable national regulations, aircraft and operation. International standards address documents such as registration, airworthiness, licences, journey log, radio station licence where applicable, and passenger or cargo information. Operators must verify current Indian requirements and permitted electronic alternatives."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Flight Preparation & Documents",
+      "question": "What does a certificate of registration primarily establish?",
+      "options": [
+        {
+          "value": "A",
+          "label": "That the aircraft has passed its latest maintenance check"
+        },
+        {
+          "value": "B",
+          "label": "That the aircraft is registered in a particular State and bears the associated nationality and registration marks"
+        },
+        {
+          "value": "C",
+          "label": "That the aircraft is insured for every route"
+        },
+        {
+          "value": "D",
+          "label": "That the aircraft is approved for every type of commercial operation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A certificate of registration records the aircraft's registration in a State and is associated with its nationality and registration marks. Registration is distinct from airworthiness, maintenance release, insurance and operational approval. An aircraft must meet all applicable requirements before a particular flight or operation."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Flight Preparation & Documents",
+      "question": "What does a certificate of airworthiness principally attest?",
+      "options": [
+        {
+          "value": "A",
+          "label": "That the aircraft conforms to an approved type design and is in a condition for safe operation, subject to its terms and continuing requirements"
+        },
+        {
+          "value": "B",
+          "label": "That the aircraft is commercially profitable"
+        },
+        {
+          "value": "C",
+          "label": "That the aircraft may operate in any weather"
+        },
+        {
+          "value": "D",
+          "label": "That the aircraft has unlimited service life"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A certificate of airworthiness is issued when the aircraft meets the applicable airworthiness requirements, including conformity with an approved design and the required condition for safe operation. Its validity depends on continued compliance, maintenance and any conditions or limitations imposed by the State of Registry."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "PIC Authority, Liability & Safety",
+      "question": "Under the Tokyo Convention framework, who has defined authority on board an aircraft in flight to maintain good order and discipline?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The senior passenger"
+        },
+        {
+          "value": "B",
+          "label": "The pilot-in-command"
+        },
+        {
+          "value": "C",
+          "label": "The destination airport manager"
+        },
+        {
+          "value": "D",
+          "label": "The air traffic controller"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Tokyo Convention recognises the authority of the aircraft commander to take reasonable measures, including restraint in defined circumstances, to protect the safety of the aircraft and persons or property on board and to maintain good order and discipline. The Convention's jurisdictional rules are separate from the commander's onboard powers."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "PIC Authority, Liability & Safety",
+      "question": "Which statement best describes the relationship between the PIC's emergency authority and normal operating procedures?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Emergency authority permits any action for convenience"
+        },
+        {
+          "value": "B",
+          "label": "The PIC may take action considered necessary in an emergency, while complying with applicable reporting and notification requirements"
+        },
+        {
+          "value": "C",
+          "label": "Emergency authority removes the need to consider safety"
+        },
+        {
+          "value": "D",
+          "label": "Only ATC may declare an aircraft emergency"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In an emergency, the PIC may exercise the authority necessary to respond to the situation and protect the aircraft and persons on board. This authority is not a general exemption for convenience. The PIC should communicate with ATS when practicable and comply with applicable reporting, documentation and notification requirements."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "PIC Authority, Liability & Safety",
+      "question": "What is the principal purpose of the Convention on International Civil Aviation's provisions concerning aircraft accident investigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To assign criminal blame to the flight crew in every accident"
+        },
+        {
+          "value": "B",
+          "label": "To support investigation aimed at preventing future accidents, rather than apportioning blame or liability"
+        },
+        {
+          "value": "C",
+          "label": "To replace national judicial systems"
+        },
+        {
+          "value": "D",
+          "label": "To ensure that every accident investigation is conducted by the aircraft manufacturer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The international accident investigation framework is primarily directed at prevention. Investigation seeks to identify safety lessons and contributing factors, not to apportion blame or liability. States conduct investigations under their applicable laws and the relevant international standards, while judicial and liability processes remain distinct."
+    }
+  ],
+  "notes": [
+    "Original practice questions, not official DGCA examination questions.",
+    "Regulatory questions are date-sensitive. This bank records the legal position checked on 15 December 2026; the Bharatiya Vayuyan Niyam, 2026 are notified to commence 1 January 2027.",
+    "Before completing the bank, verify detailed rule-specific items against the current official consolidated legislation, AIP India, applicable CARs and DGCA notices."
+  ]
+}
