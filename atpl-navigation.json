@@ -350,27 +350,27 @@
       "id": 12,
       "section": 1,
       "topic": "Time & Celestial Navigation",
-      "question": "What is the principal reason local mean time differs with longitude?",
+      "question": "What primarily causes the Sun's apparent annual change in declination?",
       "options": [
         {
-          "value": "C",
-          "label": "The Earth rotates, causing local solar time to vary with longitude"
+          "value": "A",
+          "label": "The Earth's daily rotation alone"
         },
         {
           "value": "B",
-          "label": "Magnetic variation changes with longitude"
+          "label": "Changes in the Earth's magnetic field"
         },
         {
-          "value": "A",
-          "label": "The atmosphere changes the speed of sound"
+          "value": "C",
+          "label": "The Earth's axial tilt combined with its revolution around the Sun"
         },
         {
           "value": "D",
-          "label": "The Earth's orbit changes the length of a nautical mile"
+          "label": "The Moon's orbit around the Earth"
         }
       ],
       "answer": "C",
-      "explanation": "Local mean time is based on the mean Sun's hour angle at a longitude. Because the Earth rotates 360 degrees in approximately 24 hours, local mean time changes by four minutes per degree of longitude. Locations east are ahead of Greenwich and locations west are behind."
+      "explanation": "The Earth's axis is tilted relative to its orbital plane. As the Earth revolves around the Sun, the Sun's apparent declination changes through the year, producing the seasonal cycle. Daily rotation causes the apparent daily movement of the Sun across the sky."
     },
     {
       "id": 13,
@@ -2247,27 +2247,27 @@
     {
       "id": 87,
       "section": 5,
-      "question": "When does morning civil twilight begin?",
+      "question": "What does Mach number express in flight navigation and performance calculations?",
       "options": [
         {
           "value": "A",
-          "label": "When the centre of the Sun is on the horizon"
-        },
-        {
-          "value": "D",
-          "label": "When the upper limb of the Sun is 6° above the horizon"
-        },
-        {
-          "value": "C",
-          "label": "When the centre of the Sun is 12° below the horizon"
+          "label": "The ratio of indicated airspeed to groundspeed"
         },
         {
           "value": "B",
-          "label": "When the centre of the Sun is 6° below the horizon"
+          "label": "The ratio of the aircraft's true airspeed to the local speed of sound"
+        },
+        {
+          "value": "C",
+          "label": "The difference between true airspeed and calibrated airspeed"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's groundspeed expressed as a percentage of wind speed"
         }
       ],
       "answer": "B",
-      "explanation": "Morning civil twilight begins when the Sun's centre is 6° below the horizon and ends at sunrise. Evening civil twilight begins at sunset and ends when the Sun's centre reaches 6° below the horizon."
+      "explanation": "Mach number is TAS divided by the local speed of sound. Because the speed of sound varies mainly with air temperature, the same TAS can correspond to different Mach numbers at different temperatures."
     },
     {
       "id": 88,
