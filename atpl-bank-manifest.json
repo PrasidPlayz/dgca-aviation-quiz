@@ -47,7 +47,7 @@
       "label": "Aircraft & Engines (Technical General)",
       "file": "atpl-technical-general.json",
       "target": 200,
-      "completed": 20,
+      "completed": 40,
       "status": "in_progress",
       "syllabus": "Appendix E"
     },
