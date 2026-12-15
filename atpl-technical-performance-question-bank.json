@@ -48,7 +48,7 @@
     },
     {
       "id": 7,
-      "title": "Climb Performance",
+      "title": "Climb Performance (En-route & Engine-out)",
       "start": 26,
       "end": 29
     },
@@ -725,7 +725,7 @@
     {
       "id": 26,
       "section": 7,
-      "topic": "Climb Performance",
+      "topic": "Climb Performance (En-route & Engine-out)",
       "question": "What is the difference between rate of climb and climb gradient?",
       "options": [
         {
@@ -751,7 +751,7 @@
     {
       "id": 27,
       "section": 7,
-      "topic": "Climb Performance",
+      "topic": "Climb Performance (En-route & Engine-out)",
       "question": "If an aircraft maintains the same rate of climb but its groundspeed increases, what happens to climb gradient?",
       "options": [
         {
@@ -777,7 +777,7 @@
     {
       "id": 28,
       "section": 7,
-      "topic": "Climb Performance",
+      "topic": "Climb Performance (En-route & Engine-out)",
       "question": "Why is the second-segment climb requirement important in multi-engine transport aircraft performance?",
       "options": [
         {
@@ -803,7 +803,7 @@
     {
       "id": 29,
       "section": 7,
-      "topic": "Climb Performance",
+      "topic": "Climb Performance (En-route & Engine-out)",
       "question": "What is the general purpose of a take-off flight path obstacle analysis?",
       "options": [
         {
@@ -1011,7 +1011,7 @@
     {
       "id": 37,
       "section": 10,
-      "topic": "Mass & Balance",
+      "topic": "Mass, Balance & Performance Planning",
       "question": "How does a forward centre of gravity generally affect the tailplane force required in conventional aircraft?",
       "options": [
         {
@@ -1037,7 +1037,7 @@
     {
       "id": 38,
       "section": 10,
-      "topic": "Mass & Balance",
+      "topic": "Mass, Balance & Performance Planning",
       "question": "Why is landing mass often lower than take-off mass in performance planning?",
       "options": [
         {
@@ -1063,7 +1063,7 @@
     {
       "id": 39,
       "section": 10,
-      "topic": "Performance Planning",
+      "topic": "Mass, Balance & Performance Planning",
       "question": "Why should performance calculations be repeated when actual conditions differ materially from the original plan?",
       "options": [
         {
@@ -1089,7 +1089,7 @@
     {
       "id": 40,
       "section": 10,
-      "topic": "Performance Planning",
+      "topic": "Mass, Balance & Performance Planning",
       "question": "What is the safest source for aircraft-specific take-off and landing performance figures?",
       "options": [
         {
@@ -1115,6 +1115,7 @@
   ],
   "notes": [
     "Original practice questions, not official DGCA examination questions.",
-    "This bank covers general performance principles only. Numerical performance questions must use verified charts and data for the exact aircraft variant and approved operating assumptions."
+    "This bank covers general performance principles only. Numerical performance questions must use verified charts and data for the exact aircraft variant and approved operating assumptions.",
+    "QA note: repeated section title disambiguated. This bank covers generic performance principles only; no aircraft-specific speeds, limits or chart values are invented. Bank remains in_progress pending expansion and technical review."
   ]
 }
