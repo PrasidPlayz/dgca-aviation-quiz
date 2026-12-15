@@ -2761,15 +2761,15 @@
           "label": "Movement over cooler water with dry-air entrainment"
         },
         {
-          "value": "C",
+          "value": "D",
           "label": "Continued deep convection over warm ocean water with low vertical wind shear and efficient upper-level outflow"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Loss of the organised low-level circulation"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "A tropical cyclone can intensify when it remains over sufficiently warm water, maintains a moist convective core, experiences relatively weak vertical wind shear and has effective upper-level outflow. Cooler water, dry-air intrusion and strong shear tend to weaken it.",
       "topic": "Tropical & Indian Climatology"
     },
