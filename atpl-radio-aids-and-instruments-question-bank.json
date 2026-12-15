@@ -529,11 +529,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The station is directly to the right"
+          "label": "Flight along a desired path using suitable navigation sensors"
         },
         {
           "value": "B",
-          "label": "Magnetic bearing to the station"
+          "label": "Ground radio aids, GNSS and inertial sensors"
         },
         {
           "value": "C",
@@ -541,11 +541,11 @@
         },
         {
           "value": "D",
-          "label": "Reciprocal bearing from the station"
+          "label": "Navigation, performance and guidance functions"
         }
       ],
       "answer": "C",
-      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+      "explanation": "A GNSS receiver calculates position from satellite signal travel-time measurements. It solves for the receiver's three-dimensional position and clock offset; satellite geometry, blockage and interference affect accuracy and integrity."
     },
     {
       "id": 17,
@@ -3613,7 +3613,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+      "explanation": "RNAV allows an aircraft to navigate along a desired path within the capability of its navigation system, using suitable sensor inputs. It is not restricted to tracking directly between ground-based radio stations."
     },
     {
       "id": 135,
@@ -5303,7 +5303,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+      "explanation": "A TCAS traffic advisory alerts the crew to nearby transponder-equipped traffic and helps identify a potential collision threat. A traffic advisory is not a manoeuvre command; a resolution advisory provides vertical avoidance guidance."
     },
     {
       "id": 200,
@@ -5329,7 +5329,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+      "explanation": "A TCAS resolution advisory provides vertical manoeuvre guidance intended to increase separation from conflicting traffic. The crew should respond promptly in accordance with the aircraft procedure and advise ATC when workload permits."
     }
   ],
   "notes": [
