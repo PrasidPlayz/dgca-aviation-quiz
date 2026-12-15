@@ -579,27 +579,27 @@
       "id": 21,
       "section": 2,
       "topic": "Magnetism & Compasses",
-      "question": "In the Northern Hemisphere, what is the general turning error of a direct-reading magnetic compass when turning through north?",
+      "question": "What is a principal advantage of a remote-indicating magnetic compass system?",
       "options": [
         {
           "value": "A",
-          "label": "The compass always leads the turn"
+          "label": "It eliminates the Earth's magnetic variation"
         },
         {
           "value": "B",
-          "label": "The compass is unaffected by turns"
-        },
-        {
-          "value": "D",
-          "label": "The compass indicates the aircraft's groundspeed"
+          "label": "It requires no electrical or mechanical components"
         },
         {
           "value": "C",
-          "label": "The compass initially lags the turn and indicates a turn in the opposite sense or less than the actual turn"
+          "label": "The sensing element can be located away from much cockpit magnetic interference and can supply remote displays"
+        },
+        {
+          "value": "D",
+          "label": "It provides true heading without any alignment or correction"
         }
       ],
       "answer": "C",
-      "explanation": "In the Northern Hemisphere, a direct-reading magnetic compass has turning errors associated with magnetic dip. When turning through north, the compass initially lags the turn, producing an indication that is behind the aircraft's actual heading change. The exact behaviour depends on latitude and compass design."
+      "explanation": "A remote-indicating system can place its magnetic sensor in a more suitable location and transmit heading information to one or more displays. It can reduce local cockpit interference, but it remains dependent on system integrity and may require electrical power."
     },
     {
       "id": 22,
@@ -730,27 +730,27 @@
     {
       "id": 27,
       "section": 2,
-      "question": "Which statement about magnetic variation is correct?",
+      "question": "Which statement correctly distinguishes hard-iron and soft-iron aircraft magnetism?",
       "options": [
         {
           "value": "A",
-          "label": "It is the same as compass deviation"
+          "label": "Hard iron is induced only by latitude; soft iron is permanent magnetism"
         },
         {
           "value": "B",
-          "label": "It is caused only by electrical equipment in the aircraft"
+          "label": "Both are forms of magnetic variation caused by the Earth's poles"
         },
         {
           "value": "C",
-          "label": "It is the angle between true north and magnetic north at a location"
+          "label": "Hard iron is permanent magnetism; soft iron is induced magnetism that depends on the Earth's magnetic field and aircraft orientation"
         },
         {
           "value": "D",
-          "label": "It is the angle between heading and track"
+          "label": "Soft iron exists only in the compass card and hard iron only in the compass bowl"
         }
       ],
       "answer": "C",
-      "explanation": "Magnetic variation is the angular difference between true north and magnetic north at a given location. It changes with geographical position and over time. Aircraft-induced compass error is called deviation."
+      "explanation": "Hard-iron effects arise from permanent magnetism in aircraft structure or components. Soft-iron effects are induced in ferromagnetic material by the Earth's field and vary with orientation. Both contribute to compass deviation."
     },
     {
       "id": 28,
@@ -1108,53 +1108,53 @@
     {
       "id": 42,
       "section": 3,
-      "question": "Why is a Lambert Conformal Conic chart commonly useful for mid-latitude aeronautical navigation?",
+      "question": "Which description best fits a polar stereographic chart used for high-latitude navigation?",
       "options": [
         {
           "value": "A",
-          "label": "It preserves area exactly at every latitude"
+          "label": "It is an equal-area projection with all meridians parallel"
         },
         {
           "value": "B",
-          "label": "It makes every rhumb line a straight line"
+          "label": "It represents every great circle as a straight line"
         },
         {
           "value": "C",
-          "label": "It has no scale distortion anywhere on the chart"
+          "label": "It is designed only for equatorial regions and has no polar distortion"
         },
         {
           "value": "D",
-          "label": "It is conformal and represents great circles approximately as straight lines over suitable mid-latitude regions"
+          "label": "It is conformal, with meridians represented as radial lines and parallels as concentric circles"
         }
       ],
       "answer": "D",
-      "explanation": "The Lambert Conformal Conic projection is conformal, preserving local angles and shapes. Over a suitable mid-latitude region, great-circle tracks are represented approximately as straight lines, which is useful for route planning. Scale distortion still exists and increases away from the standard parallels."
+      "explanation": "Polar stereographic projection is useful for polar and high-latitude charts. Meridians radiate from the pole and parallels form concentric circles. It is conformal, but scale distortion increases away from its point or standard circle of true scale."
     },
     {
       "id": 43,
       "section": 3,
       "topic": "Charts & Projections",
-      "question": "What is a key property of a Mercator chart?",
+      "question": "What is a typical application of the Transverse Mercator projection?",
       "options": [
         {
-          "value": "B",
-          "label": "Rhumb lines appear as straight lines"
+          "value": "A",
+          "label": "Mapping the entire world with no scale distortion"
         },
         {
-          "value": "A",
-          "label": "All areas are represented in their true relative size"
+          "value": "B",
+          "label": "Mapping a relatively narrow region extending mainly north-south around a central meridian"
         },
         {
           "value": "C",
-          "label": "Great circles are always straight lines"
+          "label": "Displaying every rhumb line as a curved line"
         },
         {
           "value": "D",
-          "label": "Meridians are curved and converge on the chart"
+          "label": "Mapping only the polar regions with the pole at the centre"
         }
       ],
       "answer": "B",
-      "explanation": "A Mercator projection is conformal and represents rhumb lines as straight lines, supporting constant-course plotting. Great circles generally appear curved except for the equator and meridians. Scale distortion increases towards the poles."
+      "explanation": "Transverse Mercator is a conformal transverse cylindrical projection. It is most useful where the mapped area is relatively narrow in longitude and aligned along a central meridian; scale distortion increases away from that meridian."
     },
     {
       "id": 44,
@@ -1235,27 +1235,27 @@
     {
       "id": 47,
       "section": 3,
-      "question": "A pilot measures 7.2 cm between two points on a chart with a scale of 1:250,000. What is the corresponding ground distance?",
+      "question": "When is an Oblique Mercator projection particularly suitable?",
       "options": [
         {
           "value": "A",
-          "label": "1.8 NM"
-        },
-        {
-          "value": "D",
-          "label": "7.2 NM"
-        },
-        {
-          "value": "C",
-          "label": "18 NM"
+          "label": "When all routes follow the equator"
         },
         {
           "value": "B",
-          "label": "18 km"
+          "label": "When the mapped region or route corridor is aligned obliquely to the equator and ordinary meridians"
+        },
+        {
+          "value": "C",
+          "label": "When a chart must preserve area rather than local angles"
+        },
+        {
+          "value": "D",
+          "label": "Only when mapping a small circle of latitude"
         }
       ],
       "answer": "B",
-      "explanation": "At 1:250,000, one centimetre represents 2.5 km. Thus 7.2 cm represents 18 km. Converting to nautical miles gives approximately 9.7 NM, so check the options carefully: the correct metric distance is 18 km."
+      "explanation": "Oblique Mercator aligns its projection with an oblique great-circle direction. It is useful for elongated regions or route corridors that do not align well with the equator or a conventional north-south central meridian."
     },
     {
       "id": 48,
@@ -1410,52 +1410,52 @@
     {
       "id": 54,
       "section": 3,
-      "question": "Which property is preserved by a conformal map projection at a point?",
+      "question": "What is grid convergence at a position?",
       "options": [
         {
           "value": "A",
-          "label": "Area everywhere"
+          "label": "The angle between magnetic north and compass north"
         },
         {
           "value": "B",
-          "label": "All great-circle distances"
+          "label": "The angle between magnetic north and grid north"
         },
         {
           "value": "C",
-          "label": "The true size of every feature"
+          "label": "The angle between the aircraft's heading and track"
         },
         {
           "value": "D",
-          "label": "Local angles"
+          "label": "The angle between true north and grid north at that position"
         }
       ],
       "answer": "D",
-      "explanation": "A conformal projection preserves local angles and infinitesimal shape, not area or all distances."
+      "explanation": "Grid convergence is the angular difference between true north and grid north. It is used when converting between true and grid directions. It is distinct from variation and from grivation."
     },
     {
       "id": 55,
       "section": 3,
-      "question": "A route is plotted as a straight line on a Mercator chart. What type of route does it represent?",
+      "question": "What does an isogriv line join on a chart?",
       "options": [
         {
           "value": "A",
-          "label": "A great circle in every case"
-        },
-        {
-          "value": "C",
-          "label": "A geodesic on the ellipsoid in every case"
+          "label": "Positions having equal magnetic variation"
         },
         {
           "value": "B",
-          "label": "A rhumb line"
+          "label": "Positions having equal angular difference between grid north and magnetic north"
+        },
+        {
+          "value": "C",
+          "label": "Positions having equal magnetic dip"
         },
         {
           "value": "D",
-          "label": "A parallel of latitude only"
+          "label": "Positions having equal true track"
         }
       ],
       "answer": "B",
-      "explanation": "A rhumb line crosses meridians at a constant angle and is represented as a straight line on a Mercator chart."
+      "explanation": "An isogriv joins points of equal grivation, the angular difference between grid north and magnetic north. It is distinct from an isogonal, which joins points of equal magnetic variation."
     },
     {
       "id": 56,
@@ -1943,27 +1943,27 @@
       "id": 75,
       "section": 4,
       "topic": "Flight Planning",
-      "question": "If outbound groundspeed is 240 kt and return groundspeed is 160 kt, what is the approximate PET fraction of total distance from departure?",
+      "question": "For a planned out-and-back flight, what does radius of action represent?",
       "options": [
         {
           "value": "A",
-          "label": "0.50"
-        },
-        {
-          "value": "C",
-          "label": "0.60"
+          "label": "The radius of a standard-rate turn"
         },
         {
           "value": "B",
-          "label": "0.40"
+          "label": "The distance travelled during one minute of latitude"
+        },
+        {
+          "value": "C",
+          "label": "The maximum distance from departure at which the aircraft can turn back and return under the specified fuel and reserve assumptions"
         },
         {
           "value": "D",
-          "label": "0.75"
+          "label": "The distance between the PET and PSR in every flight"
         }
       ],
       "answer": "C",
-      "explanation": "At PET, x/GSout = (D−x)/GSreturn, so x/D = GSout/(GSout+GSreturn) = 240/(240+160) = 0.60. PET is 60% of the route distance from departure."
+      "explanation": "Radius of action is a fuel- and time-limited planning concept for an out-and-back flight. It depends on usable fuel, consumption, outbound and return groundspeeds, and the reserve assumptions; it is not the same as PET."
     },
     {
       "id": 76,
@@ -1993,27 +1993,27 @@
     {
       "id": 77,
       "section": 4,
-      "question": "A flight covers 240 NM at an average groundspeed of 160 kt. What is the EET?",
+      "question": "What is the principal function of a pilot's navigation computer when solving a wind triangle?",
       "options": [
         {
           "value": "A",
-          "label": "1 hour 20 minutes"
+          "label": "To measure magnetic variation directly"
         },
         {
           "value": "B",
-          "label": "1 hour 40 minutes"
+          "label": "To provide terrain clearance without chart information"
         },
         {
           "value": "C",
-          "label": "2 hours"
+          "label": "To replace the aircraft's approved performance manual"
         },
         {
           "value": "D",
-          "label": "1 hour 30 minutes"
+          "label": "To solve relationships between track, heading, airspeed, wind and groundspeed"
         }
       ],
       "answer": "D",
-      "explanation": "Time equals distance divided by groundspeed: 240/160 = 1.5 hours, or 1 hour 30 minutes."
+      "explanation": "A navigation computer or flight computer can solve wind-triangle relationships and speed, time, distance and fuel conversions. The pilot must enter correct data and check the result against the flight plan and operating conditions."
     },
     {
       "id": 78,
@@ -2144,80 +2144,80 @@
     },
     {
       "id": 83,
-      "section": 5,
+      "section": 6,
       "topic": "In-flight Navigation",
-      "question": "What is the purpose of revising ETA after obtaining a reliable en-route fix?",
+      "question": "How can visual observations support in-flight navigation?",
       "options": [
         {
           "value": "A",
-          "label": "To reset the aircraft's clock to local time"
-        },
-        {
-          "value": "C",
-          "label": "To change the filed callsign"
+          "label": "By replacing all instrument cross-checks in instrument conditions"
         },
         {
           "value": "B",
-          "label": "To use the observed progress and updated groundspeed to improve the time estimate"
+          "label": "By identifying charted landmarks and comparing their observed position and timing with the planned route"
+        },
+        {
+          "value": "C",
+          "label": "By determining magnetic variation without a chart"
         },
         {
           "value": "D",
-          "label": "To determine the aircraft's maximum operating speed"
+          "label": "By calculating aircraft mass and centre of gravity"
         }
       ],
       "answer": "B",
-      "explanation": "A reliable en-route fix provides an opportunity to compare actual progress with the planned route. Updated groundspeed and remaining distance can be used to revise ETA, fuel predictions and any operational decisions that depend on arrival time."
+      "explanation": "Visual observations can provide independent position confirmation when suitable landmarks and conditions are available. Compare the observed feature, bearing and timing with the chart and navigation log; do not rely on visual identification alone when uncertain."
     },
     {
       "id": 84,
       "section": 5,
-      "question": "An aircraft flies 120 NM in 1 hour 30 minutes. What is its average groundspeed?",
+      "question": "When does morning civil twilight begin?",
       "options": [
         {
           "value": "A",
-          "label": "60 kt"
+          "label": "When the centre of the Sun is on the horizon"
         },
         {
           "value": "B",
-          "label": "70 kt"
+          "label": "When the upper limb of the Sun is 6° above the horizon"
         },
         {
           "value": "C",
-          "label": "90 kt"
+          "label": "When the centre of the Sun is 12° below the horizon"
         },
         {
           "value": "D",
-          "label": "80 kt"
+          "label": "When the centre of the Sun is 6° below the horizon"
         }
       ],
       "answer": "D",
-      "explanation": "Convert 1 hour 30 minutes to 1.5 hours. Average groundspeed = 120 NM ÷ 1.5 h = 80 kt. Keep time in hours when using nautical miles and knots."
+      "explanation": "Morning civil twilight begins when the Sun's centre is 6° below the horizon and ends at sunrise. Evening civil twilight begins at sunset and ends when the Sun's centre reaches 6° below the horizon."
     },
     {
       "id": 85,
       "section": 5,
       "topic": "Dead Reckoning & Wind",
-      "question": "If groundspeed is 180 kt, how far does an aircraft travel over the ground in 20 minutes?",
+      "question": "In air colder than ISA, with indicated altitude and pressure setting unchanged, how does true altitude generally compare with indicated altitude?",
       "options": [
         {
           "value": "A",
-          "label": "45 NM"
-        },
-        {
-          "value": "C",
-          "label": "60 NM"
+          "label": "True altitude is higher than indicated altitude"
         },
         {
           "value": "B",
-          "label": "30 NM"
+          "label": "True altitude is unaffected by temperature"
+        },
+        {
+          "value": "C",
+          "label": "True altitude is lower than indicated altitude, reducing actual terrain clearance"
         },
         {
           "value": "D",
-          "label": "90 NM"
+          "label": "True altitude equals pressure altitude in all conditions"
         }
       ],
       "answer": "C",
-      "explanation": "Distance = groundspeed × time. Twenty minutes is one-third of an hour, so 180 kt × 1/3 h = 60 NM."
+      "explanation": "In colder-than-standard air, pressure levels are closer together. The aircraft's true altitude is lower than the indicated altitude for the same altimeter setting, so terrain clearance is less than the indication suggests. Apply approved cold-temperature corrections where required."
     },
     {
       "id": 86,
@@ -2298,27 +2298,27 @@
     {
       "id": 89,
       "section": 5,
-      "question": "An aircraft's groundspeed is 180 kt. Approximately how far will it travel in 20 minutes?",
+      "question": "With QFE set, what should a correctly functioning altimeter indicate at the aerodrome reference point used to establish that QFE?",
       "options": [
         {
-          "value": "D",
-          "label": "45 NM"
+          "value": "A",
+          "label": "Approximately zero"
         },
         {
           "value": "B",
-          "label": "50 NM"
+          "label": "The aerodrome elevation above mean sea level"
         },
         {
           "value": "C",
-          "label": "55 NM"
+          "label": "The pressure altitude"
         },
         {
-          "value": "A",
-          "label": "60 NM"
+          "value": "D",
+          "label": "The transition altitude"
         }
       ],
       "answer": "A",
-      "explanation": "Twenty minutes is one-third of an hour. Distance equals speed multiplied by time: 180 × 1/3 = 60 NM. Ensure the time unit is converted to hours when using knots."
+      "explanation": "QFE is the atmospheric pressure at a specified aerodrome reference point. Setting it makes the altimeter indicate approximately zero at that reference point; the precise reference used must follow the published procedure."
     },
     {
       "id": 90,
@@ -2575,28 +2575,28 @@
     },
     {
       "id": 100,
-      "section": 6,
-      "question": "Which statement best describes the purpose of a navigation log?",
+      "section": 10,
+      "question": "What is the purpose of an EFIS control panel in a typical installation?",
       "options": [
         {
-          "value": "C",
-          "label": "To record planned and actual navigation data for monitoring the flight"
+          "value": "A",
+          "label": "To alter the aircraft's magnetic variation"
         },
         {
           "value": "B",
-          "label": "To replace the aircraft flight manual"
+          "label": "To calculate the aircraft's dry operating mass"
         },
         {
-          "value": "A",
-          "label": "To calculate magnetic variation automatically"
+          "value": "C",
+          "label": "To let the crew select display modes, ranges and navigation information presented on the electronic displays"
         },
         {
           "value": "D",
-          "label": "To provide a record of maintenance defects only"
+          "label": "To change the pressure datum of the standby altimeter"
         }
       ],
       "answer": "C",
-      "explanation": "A navigation log records items such as waypoints, tracks, headings, distances, groundspeeds, times, fuel information and actual progress. Comparing planned and actual values helps the crew detect deviations and update the plan."
+      "explanation": "An EFIS control panel allows the crew to select display format, range, mode and available information layers. The display units present data from aircraft sensors and navigation systems; exact controls vary by aircraft installation."
     },
     {
       "id": 101,
@@ -3837,27 +3837,27 @@
     {
       "id": 150,
       "section": 8,
-      "question": "What is the usual effect of a direct headwind on take-off ground distance?",
+      "question": "Which statement correctly distinguishes VMCG from VMCA?",
       "options": [
         {
           "value": "A",
-          "label": "It generally reduces distance required, within approved credit limits"
+          "label": "VMCG is the minimum control speed on the ground; VMCA is the minimum control speed in the air, under specified conditions"
         },
         {
           "value": "B",
-          "label": "It always increases take-off distance"
+          "label": "VMCG is the minimum approach speed; VMCA is the maximum operating speed"
         },
         {
           "value": "C",
-          "label": "It has no effect on take-off distance"
+          "label": "VMCG applies only with all engines operating; VMCA applies only after landing"
         },
         {
           "value": "D",
-          "label": "It changes only landing distance"
+          "label": "They are identical speeds measured in different units"
         }
       ],
       "answer": "A",
-      "explanation": "A headwind contributes to airspeed while the aircraft covers less ground, generally reducing ground distance. Credit is limited by approved performance methods and wind-component rules."
+      "explanation": "VMCG concerns directional control on the ground following failure of the critical engine under specified certification conditions. VMCA concerns directional control in the air under specified conditions. Neither is a normal operating target speed; use the aircraft's approved data."
     },
     {
       "id": 151,
@@ -4287,27 +4287,27 @@
     {
       "id": 168,
       "section": 8,
-      "question": "What is interpolation when using a performance chart?",
+      "question": "In the LCN method of runway pavement assessment, what does the runway's LCN indicate?",
       "options": [
         {
-          "value": "B",
-          "label": "Extrapolating beyond every chart limit"
+          "value": "A",
+          "label": "A pavement bearing-strength rating used for comparison with the aircraft's loading classification"
         },
         {
-          "value": "A",
-          "label": "Estimating a value between chart data points where the chart method permits it"
+          "value": "B",
+          "label": "The runway's declared take-off distance"
         },
         {
           "value": "C",
-          "label": "Replacing aircraft-specific data with generic data"
+          "label": "The maximum crosswind component"
         },
         {
           "value": "D",
-          "label": "Removing the effect of mass"
+          "label": "The runway's magnetic direction"
         }
       ],
       "answer": "A",
-      "explanation": "Interpolation estimates between available points when permitted by chart instructions. Extrapolation beyond stated limits is not automatically valid."
+      "explanation": "The Load Classification Number expresses pavement bearing strength in the LCN system. The aircraft's corresponding loading classification and wheel-loading characteristics are compared with the pavement rating using the applicable method and published data."
     },
     {
       "id": 169,
@@ -4462,27 +4462,27 @@
     {
       "id": 175,
       "section": 9,
-      "question": "An aircraft consumed 1,050 kg in 35 minutes. Average fuel flow?",
+      "question": "A fuel sample has a stated density of 0.80 kg/L. What is the mass of 1,000 L at that density?",
       "options": [
         {
           "value": "A",
-          "label": "1,050 kg/h"
+          "label": "80 kg"
         },
         {
           "value": "B",
-          "label": "1,800 kg/h"
+          "label": "800 kg"
         },
         {
           "value": "C",
-          "label": "1,500 kg/h"
+          "label": "1,250 kg"
         },
         {
           "value": "D",
-          "label": "2,100 kg/h"
+          "label": "8,000 kg"
         }
       ],
       "answer": "B",
-      "explanation": "35 minutes = 35/60 hour. Flow = 1,050 ÷ (35/60) = 1,800 kg/h. Compare like flight phases and conditions when assessing deviations."
+      "explanation": "Mass = volume × density = 1,000 L × 0.80 kg/L = 800 kg. Fuel density varies with fuel type and temperature, so use the density specified for the actual calculation rather than a universal value."
     },
     {
       "id": 176,
@@ -4562,27 +4562,27 @@
     {
       "id": 179,
       "section": 9,
-      "question": "Which information normally belongs in a pre-flight navigation log?",
+      "question": "What should a route radio plan record for the relevant ATS/weather facilities and navigation aids?",
       "options": [
         {
           "value": "A",
-          "label": "Only passenger names and baggage masses"
+          "label": "Only the aircraft registration and transponder code"
         },
         {
           "value": "B",
-          "label": "Only engine serial numbers"
+          "label": "Only the destination runway length"
         },
         {
           "value": "C",
-          "label": "Waypoint sequence, tracks, distances, headings/groundspeeds and estimated times"
+          "label": "The required frequencies and call signs or identifiers, checked against current aeronautical information"
         },
         {
           "value": "D",
-          "label": "Only cabin temperature settings"
+          "label": "Only the crew's preferred radio channel"
         }
       ],
       "answer": "C",
-      "explanation": "A navigation log records route-leg data used to plan and monitor progress, including track, distance, wind, heading, groundspeed, times and checkpoints."
+      "explanation": "The DGCA Appendix A flight-planning syllabus includes communication frequencies and call signs for ATS and in-flight services, plus navigation-aid types, frequencies and identifiers. Verify current details against the AIP and NOTAM."
     },
     {
       "id": 180,
@@ -5062,27 +5062,27 @@
     {
       "id": 199,
       "section": 10,
-      "question": "Why should terrain-warning alerts not be inhibited casually?",
+      "question": "Which conventional GPWS mode is associated with excessive descent rate?",
       "options": [
         {
-          "value": "C",
-          "label": "The alert controls fuel pumps"
+          "value": "A",
+          "label": "Mode 1"
         },
         {
           "value": "B",
-          "label": "Terrain alerts are only weather information"
+          "label": "Mode 2"
         },
         {
-          "value": "A",
-          "label": "An alert may indicate an immediate terrain threat and inhibition can remove protection"
+          "value": "C",
+          "label": "Mode 3"
         },
         {
           "value": "D",
-          "label": "Inhibition increases warning accuracy"
+          "label": "Mode 5"
         }
       ],
       "answer": "A",
-      "explanation": "Terrain-warning systems provide safety-critical alerts. Inhibition is governed by aircraft-specific procedures; inappropriate use can remove an important safety layer."
+      "explanation": "In conventional GPWS mode terminology, Mode 1 warns of excessive descent rate. Other modes address conditions such as excessive terrain closure, altitude loss after take-off/go-around, unsafe terrain clearance/configuration and glideslope deviation. Mode availability and logic vary by installation."
     },
     {
       "id": 200,
