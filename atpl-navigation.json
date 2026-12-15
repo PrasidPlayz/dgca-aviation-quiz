@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 40,
+  "questionsCompleted": 60,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix A: Air Navigation"
   ],
@@ -68,6 +68,42 @@
       "title": "Altimetry, Instruments & Navigation Systems",
       "start": 35,
       "end": 40
+    },
+    {
+      "id": 11,
+      "title": "Time & Celestial Navigation",
+      "start": 41,
+      "end": 44
+    },
+    {
+      "id": 12,
+      "title": "Magnetism & Compasses",
+      "start": 45,
+      "end": 48
+    },
+    {
+      "id": 13,
+      "title": "Dead Reckoning",
+      "start": 49,
+      "end": 51
+    },
+    {
+      "id": 14,
+      "title": "Flight Planning & Fuel Monitoring",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "id": 15,
+      "title": "Flight Planning: PET & PSR",
+      "start": 54,
+      "end": 56
+    },
+    {
+      "id": 16,
+      "title": "Chart Use & In-flight Navigation",
+      "start": 57,
+      "end": 60
     }
   ],
   "questions": [
@@ -1090,6 +1126,526 @@
       ],
       "answer": "D",
       "explanation": "Navigation databases are periodically updated to reflect changes to procedures, waypoints, airways and other aeronautical data. Crews must verify the database cycle and suitability for the intended operation. A current database does not remove the need to review NOTAMs and operational publications."
+    },
+    {
+      "id": 41,
+      "section": 11,
+      "topic": "Time & Celestial Navigation",
+      "question": "What is the principal reason local mean time differs with longitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Earth rotates, causing local solar time to vary with longitude"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic variation changes with longitude"
+        },
+        {
+          "value": "C",
+          "label": "The atmosphere changes the speed of sound"
+        },
+        {
+          "value": "D",
+          "label": "The Earth's orbit changes the length of a nautical mile"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Local mean time is based on the mean Sun's hour angle at a longitude. Because the Earth rotates 360 degrees in approximately 24 hours, local mean time changes by four minutes per degree of longitude. Locations east are ahead of Greenwich and locations west are behind."
+    },
+    {
+      "id": 42,
+      "section": 11,
+      "topic": "Time & Celestial Navigation",
+      "question": "What is the approximate time difference corresponding to 15 degrees of longitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "30 minutes"
+        },
+        {
+          "value": "B",
+          "label": "15 minutes"
+        },
+        {
+          "value": "C",
+          "label": "1 hour"
+        },
+        {
+          "value": "D",
+          "label": "2 hours"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Earth rotates approximately 15 degrees of longitude per hour. Therefore, 15 degrees corresponds to about one hour of local mean time difference. This is a basic conversion used when relating UTC and local time."
+    },
+    {
+      "id": 43,
+      "section": 11,
+      "topic": "Time & Celestial Navigation",
+      "question": "What is the International Date Line primarily associated with?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A change in magnetic compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "A fixed change in pressure altitude"
+        },
+        {
+          "value": "C",
+          "label": "A change of calendar date when crossing the line, subject to local arrangements"
+        },
+        {
+          "value": "D",
+          "label": "A boundary where all aircraft must change heading"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The International Date Line is an agreed convention, roughly following 180 degrees longitude, where the calendar date changes. Its course deviates from the meridian to avoid dividing countries and island groups. Crossing it changes the date, not the physical time progression."
+    },
+    {
+      "id": 44,
+      "section": 11,
+      "topic": "Time & Celestial Navigation",
+      "question": "Why is UTC used as the standard time reference in international aviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always the same as local mean time"
+        },
+        {
+          "value": "B",
+          "label": "It changes with aircraft heading"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for flight plan time entries"
+        },
+        {
+          "value": "D",
+          "label": "It provides a common time reference independent of local time zones"
+        }
+      ],
+      "answer": "D",
+      "explanation": "UTC provides a common, internationally coordinated time reference for aviation operations, weather products, flight plans and ATS communications. Using one standard reduces confusion caused by local time zones and daylight-saving arrangements."
+    },
+    {
+      "id": 45,
+      "section": 12,
+      "topic": "Magnetism & Compasses",
+      "question": "What is compass deviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The angular difference between true north and magnetic north"
+        },
+        {
+          "value": "B",
+          "label": "The angular difference between magnetic north and the direction indicated by the aircraft compass due to local magnetic influences"
+        },
+        {
+          "value": "C",
+          "label": "The angle between track and heading due to wind"
+        },
+        {
+          "value": "D",
+          "label": "The error caused only by incorrect QNH"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Compass deviation is the error caused by magnetic fields within or near the aircraft, including electrical equipment and aircraft structure. It varies with aircraft heading and may be affected by changes in configuration or electrical loads. Variation is the difference between true and magnetic north."
+    },
+    {
+      "id": 46,
+      "section": 12,
+      "topic": "Magnetism & Compasses",
+      "question": "What is magnetic variation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The angular difference between true north and magnetic north at a location"
+        },
+        {
+          "value": "B",
+          "label": "The angular difference between compass north and magnetic north"
+        },
+        {
+          "value": "C",
+          "label": "The difference between heading and track"
+        },
+        {
+          "value": "D",
+          "label": "The difference between indicated and true airspeed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Magnetic variation, also called declination, is the angle between true north and magnetic north at a location. It is shown on aeronautical charts by isogonic lines and changes with geographical position and time."
+    },
+    {
+      "id": 47,
+      "section": 12,
+      "topic": "Magnetism & Compasses",
+      "question": "In the Northern Hemisphere, what is the general turning error of a direct-reading magnetic compass when turning through north?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The compass always leads the turn"
+        },
+        {
+          "value": "B",
+          "label": "The compass is unaffected by turns"
+        },
+        {
+          "value": "C",
+          "label": "The compass indicates the aircraft's groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "The compass initially lags the turn and indicates a turn in the opposite sense or less than the actual turn"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the Northern Hemisphere, a direct-reading magnetic compass has turning errors associated with magnetic dip. When turning through north, the compass initially lags the turn, producing an indication that is behind the aircraft's actual heading change. The exact behaviour depends on latitude and compass design."
+    },
+    {
+      "id": 48,
+      "section": 12,
+      "topic": "Magnetism & Compasses",
+      "question": "What is acceleration error on a magnetic compass in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Acceleration always causes an apparent turn toward south"
+        },
+        {
+          "value": "B",
+          "label": "It occurs only when turning through north"
+        },
+        {
+          "value": "C",
+          "label": "On an east or west heading, acceleration tends to cause an apparent turn toward north and deceleration toward south"
+        },
+        {
+          "value": "D",
+          "label": "It is caused by wind correction angle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In the Northern Hemisphere, the direct-reading magnetic compass exhibits acceleration error on east-west headings. Acceleration tends to produce an apparent indication toward north, while deceleration tends toward south. The mnemonic ANDS is commonly used: Accelerate North, Decelerate South."
+    },
+    {
+      "id": 49,
+      "section": 13,
+      "topic": "Dead Reckoning",
+      "question": "What is a dead-reckoning position based on?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A previously known position advanced using heading or track, speed, time and estimated wind"
+        },
+        {
+          "value": "B",
+          "label": "A position obtained only from a visual fix"
+        },
+        {
+          "value": "C",
+          "label": "A position transmitted by ATC"
+        },
+        {
+          "value": "D",
+          "label": "A position derived only from radio altitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dead reckoning advances a previously known position using the aircraft's direction, speed and elapsed time, with wind effects applied where known or estimated. Its accuracy degrades with uncertainty in heading, speed, time and wind, so it should be updated by reliable fixes."
+    },
+    {
+      "id": 50,
+      "section": 13,
+      "topic": "Dead Reckoning",
+      "question": "What is a fix in air navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An estimated position based only on the last heading"
+        },
+        {
+          "value": "B",
+          "label": "A position determined by observation or navigation information at a particular time"
+        },
+        {
+          "value": "C",
+          "label": "A planned position at the end of the route"
+        },
+        {
+          "value": "D",
+          "label": "A point where the aircraft must always change altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A fix is a position determined from observations or navigation information at a particular time, such as crossing bearings, GNSS or visual references. A fix can be used to update the dead-reckoning position and revise groundspeed, track error and ETA."
+    },
+    {
+      "id": 51,
+      "section": 13,
+      "topic": "Dead Reckoning",
+      "question": "Why should a pilot assess the accuracy of a dead-reckoning position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dead reckoning is always exact if the aircraft autopilot is engaged"
+        },
+        {
+          "value": "B",
+          "label": "The position is independent of wind"
+        },
+        {
+          "value": "C",
+          "label": "Errors in wind, heading, speed and elapsed time accumulate between reliable fixes"
+        },
+        {
+          "value": "D",
+          "label": "Only magnetic variation affects dead-reckoning accuracy"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dead-reckoning accuracy depends on the accuracy of the last known position and subsequent estimates of heading, airspeed, wind and time. Errors accumulate over distance and time. Pilots should cross-check with available navigation sources and update the position when reliable fixes are obtained."
+    },
+    {
+      "id": 52,
+      "section": 14,
+      "topic": "Flight Planning",
+      "question": "What is the purpose of a navigation flight log?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace the aircraft technical log"
+        },
+        {
+          "value": "B",
+          "label": "To record only passenger names"
+        },
+        {
+          "value": "C",
+          "label": "To provide a certificate of airworthiness"
+        },
+        {
+          "value": "D",
+          "label": "To record planned and actual navigation data such as headings, times, fuel and position checks"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A navigation flight log provides a structured record of planned and actual route data, including tracks, headings, groundspeeds, ETAs, fuel figures and position checks. It helps crews monitor progress, identify deviations and make timely revisions."
+    },
+    {
+      "id": 53,
+      "section": 14,
+      "topic": "Flight Planning",
+      "question": "What is the main purpose of an in-flight fuel check at navigation waypoints?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To compare actual fuel remaining and consumption with the plan and revise estimates if necessary"
+        },
+        {
+          "value": "B",
+          "label": "To determine the aircraft's magnetic heading"
+        },
+        {
+          "value": "C",
+          "label": "To check the radio altimeter calibration"
+        },
+        {
+          "value": "D",
+          "label": "To confirm the runway length at destination"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In-flight fuel checks compare actual fuel remaining and consumption with planned values at defined points. They help identify unexpected burn, delays or route changes early enough for the crew to revise fuel predictions, destination choices and reserves."
+    },
+    {
+      "id": 54,
+      "section": 15,
+      "topic": "Flight Planning",
+      "question": "What is point of safe return (PSR) used to determine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The point where outbound and return times are equal"
+        },
+        {
+          "value": "B",
+          "label": "The latest point along a route from which the aircraft can return to the departure point with the required fuel assumptions"
+        },
+        {
+          "value": "C",
+          "label": "The point where the aircraft must begin descent"
+        },
+        {
+          "value": "D",
+          "label": "The point where local time equals UTC"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Point of safe return is the latest point from which an aircraft can return to its departure aerodrome with the defined fuel available and required reserves, using the assumed speeds, winds and fuel consumption. It is different from the point of equal time."
+    },
+    {
+      "id": 55,
+      "section": 15,
+      "topic": "Flight Planning",
+      "question": "What is point of equal time (PET) in route planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The point where fuel remaining equals zero"
+        },
+        {
+          "value": "B",
+          "label": "The point where the aircraft reaches its service ceiling"
+        },
+        {
+          "value": "C",
+          "label": "The point where the wind component changes sign"
+        },
+        {
+          "value": "D",
+          "label": "The point where the time to continue to destination equals the time to return to the departure point"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The point of equal time is the location along a route where the time to continue to the destination equals the time to return to the departure point, based on the assumed groundspeeds. It is a time comparison and differs from an equi-fuel point."
+    },
+    {
+      "id": 56,
+      "section": 15,
+      "topic": "Flight Planning",
+      "question": "If outbound groundspeed is 240 kt and return groundspeed is 160 kt, what is the approximate PET fraction of total distance from departure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "0.50"
+        },
+        {
+          "value": "B",
+          "label": "0.60"
+        },
+        {
+          "value": "C",
+          "label": "0.40"
+        },
+        {
+          "value": "D",
+          "label": "0.75"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For a route with constant groundspeeds, the PET distance from departure is total distance multiplied by outbound groundspeed divided by the sum of outbound and return groundspeeds. Here 240 divided by 240 plus 160 equals 0.60, so PET is 60 percent of the route distance from departure."
+    },
+    {
+      "id": 57,
+      "section": 16,
+      "topic": "Chart Use",
+      "question": "What does a chart scale of 1:1,000,000 mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One nautical mile is represented by one million centimetres"
+        },
+        {
+          "value": "B",
+          "label": "One unit measured on the chart represents one million of the same units on the ground"
+        },
+        {
+          "value": "C",
+          "label": "The chart covers exactly one million square kilometres"
+        },
+        {
+          "value": "D",
+          "label": "All distances are shown in nautical miles regardless of units"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A representative fraction scale of 1:1,000,000 means one unit on the chart corresponds to one million of the same units on the ground. For example, one centimetre on the chart represents one million centimetres, or ten kilometres, on the ground."
+    },
+    {
+      "id": 58,
+      "section": 16,
+      "topic": "Chart Use",
+      "question": "Why must chart users consider projection and scale when measuring long distances?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Projection distortion and scale variation can affect measured directions and distances"
+        },
+        {
+          "value": "B",
+          "label": "All chart projections preserve every distance and direction"
+        },
+        {
+          "value": "C",
+          "label": "Scale is constant on every aeronautical chart"
+        },
+        {
+          "value": "D",
+          "label": "The chart projection affects only colour and symbols"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Map projections transform the curved Earth onto a flat surface, introducing distortions in shape, area, direction or distance. Scale may vary across the chart, so pilots must use the chart's scale and appropriate plotting methods for the projection and region."
+    },
+    {
+      "id": 59,
+      "section": 16,
+      "topic": "In-flight Navigation",
+      "question": "What is the purpose of revising ETA after obtaining a reliable en-route fix?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reset the aircraft's clock to local time"
+        },
+        {
+          "value": "B",
+          "label": "To change the filed callsign"
+        },
+        {
+          "value": "C",
+          "label": "To use the observed progress and updated groundspeed to improve the time estimate"
+        },
+        {
+          "value": "D",
+          "label": "To determine the aircraft's maximum operating speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A reliable en-route fix provides an opportunity to compare actual progress with the planned route. Updated groundspeed and remaining distance can be used to revise ETA, fuel predictions and any operational decisions that depend on arrival time."
+    },
+    {
+      "id": 60,
+      "section": 16,
+      "topic": "In-flight Navigation",
+      "question": "What should a pilot generally do when navigation uncertainty becomes significant and position cannot be confirmed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Make repeated random turns until a landmark appears"
+        },
+        {
+          "value": "B",
+          "label": "Descend below minimum safe altitude to improve visual reference"
+        },
+        {
+          "value": "C",
+          "label": "Continue as if the estimated position were exact"
+        },
+        {
+          "value": "D",
+          "label": "Maintain safe aircraft control, use the applicable lost-position procedure and seek assistance as appropriate"
+        }
+      ],
+      "answer": "D",
+      "explanation": "When position uncertainty becomes significant, the pilot should prioritise terrain and traffic safety, follow the applicable lost-position procedure, use available navigation aids and request assistance from ATS when appropriate. Random manoeuvres or unsafe descent can increase the hazard."
     }
   ]
 }
