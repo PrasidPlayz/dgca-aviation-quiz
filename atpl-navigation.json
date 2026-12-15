@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 100,
+  "questionsCompleted": 150,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix A: Air Navigation"
   ],
@@ -164,6 +164,48 @@
       "title": "Position Integrity & Flight Monitoring",
       "start": 97,
       "end": 100
+    },
+    {
+      "id": 27,
+      "title": "Chart Projections, Scale & Geodesy",
+      "start": 101,
+      "end": 110
+    },
+    {
+      "id": 28,
+      "title": "Time, Distance & Fuel Calculations",
+      "start": 111,
+      "end": 120
+    },
+    {
+      "id": 29,
+      "title": "Altimetry & Flight Instruments",
+      "start": 121,
+      "end": 130
+    },
+    {
+      "id": 30,
+      "title": "Gyroscopic & Inertial Navigation",
+      "start": 131,
+      "end": 140
+    },
+    {
+      "id": 31,
+      "title": "GNSS & Satellite Navigation",
+      "start": 141,
+      "end": 150
+    },
+    {
+      "id": 32,
+      "title": "Radio Navigation Aids",
+      "start": 151,
+      "end": 160
+    },
+    {
+      "id": 33,
+      "title": "RNAV, RNP & FMS",
+      "start": 161,
+      "end": 170
     }
   ],
   "questions": [
@@ -2706,6 +2748,1281 @@
       ],
       "answer": "D",
       "explanation": "An unexpected fix should trigger a disciplined cross-check. Verify the observation and its timing, instrument or sensor status, datum and chart information, then compare independent sources. Do not make an unverified correction based on one doubtful indication."
+    },
+    {
+      "id": 101,
+      "section": 4,
+      "question": "A chart has a scale of 1:2,000,000. What ground distance is represented by 3 cm?",
+      "options": [
+        {
+          "value": "A",
+          "label": "6 km"
+        },
+        {
+          "value": "B",
+          "label": "60 km"
+        },
+        {
+          "value": "C",
+          "label": "30 km"
+        },
+        {
+          "value": "D",
+          "label": "600 km"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At 1:2,000,000, 1 cm represents 2,000,000 cm, or 20 km. Three centimetres therefore represent 60 km."
+    },
+    {
+      "id": 102,
+      "section": 4,
+      "question": "A distance of 150 NM is measured on a chart at 1:1,000,000. What is its equivalent chart distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "27.78 cm"
+        },
+        {
+          "value": "B",
+          "label": "15 cm"
+        },
+        {
+          "value": "C",
+          "label": "2.78 cm"
+        },
+        {
+          "value": "D",
+          "label": "150 cm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "150 NM is 277.8 km. At 1:1,000,000, 1 cm represents 10 km, so the chart distance is approximately 27.78 cm."
+    },
+    {
+      "id": 103,
+      "section": 4,
+      "question": "At latitude 45°N, approximately how many nautical miles correspond to one minute of longitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.000 NM"
+        },
+        {
+          "value": "B",
+          "label": "0.500 NM"
+        },
+        {
+          "value": "C",
+          "label": "1.414 NM"
+        },
+        {
+          "value": "D",
+          "label": "0.707 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The east-west distance represented by one minute of longitude is approximately cos(latitude) NM. At 45°, cos 45° is about 0.707."
+    },
+    {
+      "id": 104,
+      "section": 4,
+      "question": "Which reference surface is the basis for geodetic latitude and longitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The local terrain surface"
+        },
+        {
+          "value": "B",
+          "label": "The geoid alone"
+        },
+        {
+          "value": "C",
+          "label": "A reference ellipsoid"
+        },
+        {
+          "value": "D",
+          "label": "The magnetic field"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Geodetic coordinates are defined relative to a reference ellipsoid. The geoid is an equipotential gravity surface used in height definitions, while terrain is irregular."
+    },
+    {
+      "id": 105,
+      "section": 4,
+      "question": "What does a chart's graticule represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The magnetic deviation card"
+        },
+        {
+          "value": "B",
+          "label": "The network of meridians and parallels"
+        },
+        {
+          "value": "C",
+          "label": "The terrain contour interval"
+        },
+        {
+          "value": "D",
+          "label": "The airspace classification boundaries only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A graticule is the network of meridians and parallels used to identify geographic coordinates."
+    },
+    {
+      "id": 106,
+      "section": 4,
+      "question": "On a Mercator chart, why does the scale become increasingly distorted towards high latitudes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The projection stretches east-west and north-south distances increasingly with latitude"
+        },
+        {
+          "value": "B",
+          "label": "The Earth becomes flatter near the poles"
+        },
+        {
+          "value": "C",
+          "label": "Meridians become parallel on the globe"
+        },
+        {
+          "value": "D",
+          "label": "The chart changes to an equal-area projection"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mercator is conformal but its scale factor increases with latitude, tending to infinity at the poles. It is not an equal-area projection."
+    },
+    {
+      "id": 107,
+      "section": 4,
+      "question": "Which property is preserved by a conformal map projection at a point?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Area everywhere"
+        },
+        {
+          "value": "B",
+          "label": "All great-circle distances"
+        },
+        {
+          "value": "C",
+          "label": "The true size of every feature"
+        },
+        {
+          "value": "D",
+          "label": "Local angles"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A conformal projection preserves local angles and infinitesimal shape, not area or all distances."
+    },
+    {
+      "id": 108,
+      "section": 4,
+      "question": "A route is plotted as a straight line on a Mercator chart. What type of route does it represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A great circle in every case"
+        },
+        {
+          "value": "B",
+          "label": "A geodesic on the ellipsoid in every case"
+        },
+        {
+          "value": "C",
+          "label": "A rhumb line"
+        },
+        {
+          "value": "D",
+          "label": "A parallel of latitude only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A rhumb line crosses meridians at a constant angle and is represented as a straight line on a Mercator chart."
+    },
+    {
+      "id": 109,
+      "section": 4,
+      "question": "Which statement about a great-circle route in the Northern Hemisphere is generally correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always a straight line on a Mercator chart"
+        },
+        {
+          "value": "B",
+          "label": "It tends to bend towards the pole on a conventional Mercator chart"
+        },
+        {
+          "value": "C",
+          "label": "It always follows a parallel of latitude"
+        },
+        {
+          "value": "D",
+          "label": "It maintains constant true direction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Except for the equator and meridians, a great circle generally appears curved on a Mercator chart and reaches higher latitudes than the corresponding rhumb line."
+    },
+    {
+      "id": 110,
+      "section": 4,
+      "question": "What is the approximate distance represented by one degree of latitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "60 NM"
+        },
+        {
+          "value": "B",
+          "label": "30 NM"
+        },
+        {
+          "value": "C",
+          "label": "90 NM"
+        },
+        {
+          "value": "D",
+          "label": "100 NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "One minute of latitude is approximately one nautical mile, so one degree is approximately 60 NM."
+    },
+    {
+      "id": 111,
+      "section": 4,
+      "question": "A flight covers 240 NM at an average groundspeed of 160 kt. What is the EET?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour 20 minutes"
+        },
+        {
+          "value": "B",
+          "label": "1 hour 40 minutes"
+        },
+        {
+          "value": "C",
+          "label": "2 hours"
+        },
+        {
+          "value": "D",
+          "label": "1 hour 30 minutes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Time equals distance divided by groundspeed: 240/160 = 1.5 hours, or 1 hour 30 minutes."
+    },
+    {
+      "id": 112,
+      "section": 4,
+      "question": "A groundspeed of 210 kt is maintained for 12 minutes. What distance is covered?",
+      "options": [
+        {
+          "value": "A",
+          "label": "21 NM"
+        },
+        {
+          "value": "B",
+          "label": "35 NM"
+        },
+        {
+          "value": "C",
+          "label": "42 NM"
+        },
+        {
+          "value": "D",
+          "label": "52.5 NM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Twelve minutes is 0.2 hour. Distance = 210 × 0.2 = 42 NM."
+    },
+    {
+      "id": 113,
+      "section": 4,
+      "question": "An aircraft flies 360 NM in 2 hours 24 minutes. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "140 kt"
+        },
+        {
+          "value": "B",
+          "label": "150 kt"
+        },
+        {
+          "value": "C",
+          "label": "160 kt"
+        },
+        {
+          "value": "D",
+          "label": "180 kt"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Two hours 24 minutes is 2.4 hours. 360/2.4 = 150 kt."
+    },
+    {
+      "id": 114,
+      "section": 4,
+      "question": "A flight has 480 NM remaining and groundspeed is 160 kt. What is the estimated time remaining?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3 hours"
+        },
+        {
+          "value": "B",
+          "label": "2 hours 30 minutes"
+        },
+        {
+          "value": "C",
+          "label": "3 hours 20 minutes"
+        },
+        {
+          "value": "D",
+          "label": "4 hours"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Time remaining = 480/160 = 3 hours, assuming groundspeed remains constant."
+    },
+    {
+      "id": 115,
+      "section": 4,
+      "question": "A fuel flow of 2,400 kg/h continues for 45 minutes. How much fuel is consumed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,200 kg"
+        },
+        {
+          "value": "B",
+          "label": "2,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "2,400 kg"
+        },
+        {
+          "value": "D",
+          "label": "1,800 kg"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Forty-five minutes is 0.75 hour. Fuel used = 2,400 × 0.75 = 1,800 kg."
+    },
+    {
+      "id": 116,
+      "section": 4,
+      "question": "An aircraft has 5,400 kg of usable fuel and a steady fuel flow of 1,800 kg/h. What is the endurance, ignoring reserves?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 hours"
+        },
+        {
+          "value": "B",
+          "label": "2 hours 30 minutes"
+        },
+        {
+          "value": "C",
+          "label": "3 hours"
+        },
+        {
+          "value": "D",
+          "label": "3 hours 30 minutes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Endurance = fuel quantity divided by fuel flow: 5,400/1,800 = 3 hours. Operational reserves must be considered separately."
+    },
+    {
+      "id": 117,
+      "section": 4,
+      "question": "For a planned leg, actual groundspeed is lower than planned while fuel flow is unchanged. What is the likely effect on fuel used for the leg?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel used will decrease"
+        },
+        {
+          "value": "B",
+          "label": "Fuel used will increase because time en route increases"
+        },
+        {
+          "value": "C",
+          "label": "Fuel used will be unchanged in all cases"
+        },
+        {
+          "value": "D",
+          "label": "Fuel flow will automatically decrease"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At unchanged fuel flow, a longer flight time increases total fuel consumption. Recalculate ETA and fuel remaining using actual progress."
+    },
+    {
+      "id": 118,
+      "section": 4,
+      "question": "What is the principal purpose of a minimum safe altitude on an en-route chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide terrain and obstacle clearance within its defined area and conditions"
+        },
+        {
+          "value": "B",
+          "label": "To guarantee radio reception"
+        },
+        {
+          "value": "C",
+          "label": "To indicate the aircraft's optimum cruise altitude"
+        },
+        {
+          "value": "D",
+          "label": "To replace instrument approach minima"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Minimum safe altitudes provide specified terrain and obstacle clearance within their defined area and assumptions. Their use must follow chart notes and applicable procedures."
+    },
+    {
+      "id": 119,
+      "section": 4,
+      "question": "Which altitude reference is normally used when setting the altimeter to QNH?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aerodrome surface"
+        },
+        {
+          "value": "B",
+          "label": "The standard pressure datum only"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's height above ground"
+        },
+        {
+          "value": "D",
+          "label": "Mean sea level"
+        }
+      ],
+      "answer": "D",
+      "explanation": "QNH is the pressure setting that makes the altimeter indicate elevation above mean sea level when on the aerodrome reference level, subject to instrument error."
+    },
+    {
+      "id": 120,
+      "section": 4,
+      "question": "What does a standard pressure setting of 1013.25 hPa establish?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Height above the runway threshold"
+        },
+        {
+          "value": "B",
+          "label": "True altitude under all atmospheric conditions"
+        },
+        {
+          "value": "C",
+          "label": "A common pressure datum for flight levels"
+        },
+        {
+          "value": "D",
+          "label": "The local QFE"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The standard setting establishes the pressure datum used to express vertical position as flight levels above the transition altitude/level system."
+    },
+    {
+      "id": 121,
+      "section": 4,
+      "question": "When flying from high pressure into lower pressure without resetting the altimeter, what is the principal danger?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The altimeter under-reads"
+        },
+        {
+          "value": "B",
+          "label": "The altimeter over-reads relative to the actual altitude"
+        },
+        {
+          "value": "C",
+          "label": "The indicated altitude remains exact"
+        },
+        {
+          "value": "D",
+          "label": "The altimeter measures height above terrain"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Without resetting, moving from high pressure to lower pressure causes the altimeter to indicate higher than the aircraft's true pressure altitude relationship. The mnemonic is 'high to low, look out below'."
+    },
+    {
+      "id": 122,
+      "section": 4,
+      "question": "What is the effect of colder-than-standard air on true altitude when maintaining a constant indicated altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "True altitude is lower than indicated altitude"
+        },
+        {
+          "value": "B",
+          "label": "True altitude is higher than indicated altitude"
+        },
+        {
+          "value": "C",
+          "label": "True altitude is unaffected"
+        },
+        {
+          "value": "D",
+          "label": "Pressure altitude becomes zero"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In colder-than-standard air, pressure levels are closer together. At a given indicated altitude, true altitude is lower than in standard conditions, reducing terrain clearance."
+    },
+    {
+      "id": 123,
+      "section": 4,
+      "question": "Which instrument principle is used by a pressure altimeter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Measurement of dynamic pressure only"
+        },
+        {
+          "value": "B",
+          "label": "Gyroscopic rigidity"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic induction"
+        },
+        {
+          "value": "D",
+          "label": "Expansion and contraction of aneroid capsules with static pressure changes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A pressure altimeter uses aneroid capsules that expand as static pressure decreases and contract as it increases. The mechanism converts pressure changes into an altitude indication."
+    },
+    {
+      "id": 124,
+      "section": 4,
+      "question": "What is the main function of a barometric altimeter's subscale?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To correct compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "To select the navigation source"
+        },
+        {
+          "value": "C",
+          "label": "To set the reference pressure datum"
+        },
+        {
+          "value": "D",
+          "label": "To display vertical speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The subscale sets QNH, QFE or standard pressure as required, defining the pressure datum against which altitude or flight level is indicated."
+    },
+    {
+      "id": 125,
+      "section": 4,
+      "question": "What is the purpose of a vertical speed indicator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "To indicate rate of climb or descent from changes in static pressure"
+        },
+        {
+          "value": "C",
+          "label": "To indicate true airspeed directly"
+        },
+        {
+          "value": "D",
+          "label": "To measure magnetic dip"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The VSI senses the rate of change of static pressure through a calibrated pressure lag, indicating climb or descent rate."
+    },
+    {
+      "id": 126,
+      "section": 4,
+      "question": "Which error can affect a conventional magnetic compass during acceleration on an east or west heading in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Acceleration error"
+        },
+        {
+          "value": "B",
+          "label": "Turning error only"
+        },
+        {
+          "value": "C",
+          "label": "Deviation caused only by latitude"
+        },
+        {
+          "value": "D",
+          "label": "No acceleration-related error"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the Northern Hemisphere, acceleration and deceleration can cause apparent compass turning on east/west headings due to magnetic dip. The mnemonic ANDS describes acceleration north, deceleration south."
+    },
+    {
+      "id": 127,
+      "section": 4,
+      "question": "On which headings is magnetic compass acceleration error most noticeable in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "North and south"
+        },
+        {
+          "value": "B",
+          "label": "Northeast and southwest only"
+        },
+        {
+          "value": "C",
+          "label": "All headings equally"
+        },
+        {
+          "value": "D",
+          "label": "East and west"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Acceleration error is most noticeable on east and west headings in the Northern Hemisphere, where the compass may indicate an apparent turn towards north during acceleration."
+    },
+    {
+      "id": 128,
+      "section": 4,
+      "question": "What is the main advantage of a remote indicating compass system over a direct-reading magnetic compass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is completely unaffected by magnetic fields"
+        },
+        {
+          "value": "B",
+          "label": "It directly measures ground track"
+        },
+        {
+          "value": "C",
+          "label": "The sensing element can be located away from some local magnetic interference and indications can be stabilised"
+        },
+        {
+          "value": "D",
+          "label": "It requires no electrical power"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A remote compass system can place the magnetic sensing unit in a more suitable location and provide stabilised indications. It still requires calibration and can be affected by magnetic disturbances."
+    },
+    {
+      "id": 129,
+      "section": 4,
+      "question": "What is the purpose of a directional gyro's periodic realignment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "To correct accumulated drift because the gyro does not inherently reference magnetic north"
+        },
+        {
+          "value": "C",
+          "label": "To measure wind direction"
+        },
+        {
+          "value": "D",
+          "label": "To reset the static pressure datum"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A free directional gyro drifts due to real-world imperfections and does not sense magnetic north by itself. It must be periodically aligned with a reliable heading reference."
+    },
+    {
+      "id": 130,
+      "section": 4,
+      "question": "Which characteristic makes a ring laser gyro useful in inertial reference systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It senses rotation using the Sagnac effect without a spinning mechanical rotor"
+        },
+        {
+          "value": "B",
+          "label": "It relies on a magnetic compass card"
+        },
+        {
+          "value": "C",
+          "label": "It measures static pressure"
+        },
+        {
+          "value": "D",
+          "label": "It uses a pendulous vane"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A ring laser gyro detects rotation from the frequency difference between counter-propagating laser beams caused by the Sagnac effect. It has no spinning mechanical rotor."
+    },
+    {
+      "id": 131,
+      "section": 4,
+      "question": "What is the basic function of an inertial navigation system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To derive position solely from VOR signals"
+        },
+        {
+          "value": "B",
+          "label": "To measure only indicated airspeed"
+        },
+        {
+          "value": "C",
+          "label": "To provide weather radar imagery"
+        },
+        {
+          "value": "D",
+          "label": "To determine position, velocity and attitude by integrating inertial sensor measurements from an initial alignment"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An INS uses accelerometers and gyroscopes, together with initial alignment and Earth-model computations, to estimate attitude, velocity and position. Sensor errors accumulate over time."
+    },
+    {
+      "id": 132,
+      "section": 4,
+      "question": "What is meant by inertial navigation system drift?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's crosswind correction angle"
+        },
+        {
+          "value": "B",
+          "label": "A magnetic compass turning error"
+        },
+        {
+          "value": "C",
+          "label": "The gradual growth of navigation solution error with time"
+        },
+        {
+          "value": "D",
+          "label": "The difference between QNH and QFE"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Small sensor biases and alignment errors are integrated by the inertial solution, causing position and velocity errors to grow over time."
+    },
+    {
+      "id": 133,
+      "section": 4,
+      "question": "What is the purpose of GNSS augmentation such as SBAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace all onboard navigation databases"
+        },
+        {
+          "value": "B",
+          "label": "To improve navigation accuracy and provide integrity information over a service region"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate the need for an altimeter"
+        },
+        {
+          "value": "D",
+          "label": "To provide voice communication"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Satellite-based augmentation systems use additional monitoring and correction information to improve GNSS accuracy, availability and integrity within their coverage."
+    },
+    {
+      "id": 134,
+      "section": 4,
+      "question": "What does RAIM provide in a GNSS receiver?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An onboard assessment of the integrity of the position solution"
+        },
+        {
+          "value": "B",
+          "label": "A direct measurement of wind speed"
+        },
+        {
+          "value": "C",
+          "label": "A correction for compass deviation"
+        },
+        {
+          "value": "D",
+          "label": "A replacement for aircraft performance monitoring"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Receiver Autonomous Integrity Monitoring checks consistency among satellite measurements to detect certain faults. Availability depends on satellite geometry and receiver capability."
+    },
+    {
+      "id": 135,
+      "section": 4,
+      "question": "Why can poor satellite geometry degrade GNSS position accuracy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The satellites transmit at a lower frequency"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's true airspeed decreases"
+        },
+        {
+          "value": "C",
+          "label": "The magnetic variation changes"
+        },
+        {
+          "value": "D",
+          "label": "Measurement errors are amplified in the computed position"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Poor geometry increases dilution of precision. The same range measurement errors can produce larger position errors when satellites are clustered in similar directions."
+    },
+    {
+      "id": 136,
+      "section": 4,
+      "question": "What is the meaning of geometric dilution of precision (GDOP)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between geoid and ellipsoid height"
+        },
+        {
+          "value": "B",
+          "label": "The rate of change of groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "A measure of how satellite geometry amplifies measurement errors in the navigation solution"
+        },
+        {
+          "value": "D",
+          "label": "The accuracy of a magnetic compass"
+        }
+      ],
+      "answer": "C",
+      "explanation": "GDOP describes the effect of satellite geometry on the combined position and time solution. Lower values generally indicate better geometry, all else being equal."
+    },
+    {
+      "id": 137,
+      "section": 4,
+      "question": "Which statement best describes DME distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always horizontal distance over the ground"
+        },
+        {
+          "value": "B",
+          "label": "It is slant-range distance between aircraft and the ground station"
+        },
+        {
+          "value": "C",
+          "label": "It is distance along the planned route"
+        },
+        {
+          "value": "D",
+          "label": "It is distance measured from magnetic north"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DME measures slant range. At low altitude and far from the station, it approximates horizontal distance, but directly overhead the station the indicated distance can remain significant due to height."
+    },
+    {
+      "id": 138,
+      "section": 4,
+      "question": "An aircraft is 6,000 ft above a DME station and nearly overhead it. Approximately what slant-range distance may the DME indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "About 1 NM"
+        },
+        {
+          "value": "B",
+          "label": "About 6 NM"
+        },
+        {
+          "value": "C",
+          "label": "About 10 NM"
+        },
+        {
+          "value": "D",
+          "label": "Zero NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "6,000 ft is approximately 0.99 NM. Near overhead, horizontal distance is small but slant range is approximately the aircraft's height above the station in nautical miles."
+    },
+    {
+      "id": 139,
+      "section": 4,
+      "question": "What does VOR radial information represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The magnetic bearing TO the station"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's true track"
+        },
+        {
+          "value": "C",
+          "label": "The slant range to the station"
+        },
+        {
+          "value": "D",
+          "label": "The magnetic bearing FROM the VOR station"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A VOR radial is defined as a magnetic bearing extending outward from the station. The selected course and TO/FROM indication determine the aircraft's relationship to that radial."
+    },
+    {
+      "id": 140,
+      "section": 4,
+      "question": "An aircraft is on the 090° radial of a VOR. In which general direction is the station from the aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "East"
+        },
+        {
+          "value": "B",
+          "label": "North"
+        },
+        {
+          "value": "C",
+          "label": "West"
+        },
+        {
+          "value": "D",
+          "label": "South"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 090° radial extends east from the VOR. An aircraft on that radial is east of the station, so the station is generally west of the aircraft."
+    },
+    {
+      "id": 141,
+      "section": 4,
+      "question": "What is the function of a localizer in an ILS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide vertical glidepath guidance"
+        },
+        {
+          "value": "B",
+          "label": "To provide lateral guidance to the runway centreline"
+        },
+        {
+          "value": "C",
+          "label": "To measure distance to touchdown"
+        },
+        {
+          "value": "D",
+          "label": "To provide compass heading"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The localizer provides lateral guidance relative to the runway centreline. The glideslope provides vertical guidance."
+    },
+    {
+      "id": 142,
+      "section": 4,
+      "question": "What does an ILS glideslope normally provide?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical path guidance"
+        },
+        {
+          "value": "B",
+          "label": "Lateral runway alignment"
+        },
+        {
+          "value": "C",
+          "label": "DME slant range"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic variation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The glideslope provides vertical guidance to the published descent path. It works with the localizer for lateral guidance."
+    },
+    {
+      "id": 143,
+      "section": 4,
+      "question": "Why is an NDB bearing less accurate at night in some conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The beacon automatically changes frequency"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's magnetic compass becomes unusable"
+        },
+        {
+          "value": "C",
+          "label": "The NDB transmits only during daylight"
+        },
+        {
+          "value": "D",
+          "label": "Skywave propagation can cause bearing fluctuations and errors"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At night, changes in ionospheric propagation can allow skywave signals to interfere with the groundwave, causing fading and bearing errors."
+    },
+    {
+      "id": 144,
+      "section": 4,
+      "question": "What is the principal limitation of using an ADF indication as a direct track reference?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ADF indicates true track directly"
+        },
+        {
+          "value": "B",
+          "label": "ADF is independent of aircraft heading"
+        },
+        {
+          "value": "C",
+          "label": "The relative bearing must be combined with aircraft heading and wind effects to establish track"
+        },
+        {
+          "value": "D",
+          "label": "ADF provides precise slant range"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ADF indicates relative bearing to the station. It does not directly show track over the ground; heading, drift and wind must be considered."
+    },
+    {
+      "id": 145,
+      "section": 4,
+      "question": "What is the purpose of an area navigation (RNAV) system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To restrict aircraft to VOR-to-VOR routes"
+        },
+        {
+          "value": "B",
+          "label": "To allow navigation on desired paths within the capability of onboard systems, not necessarily directly between ground stations"
+        },
+        {
+          "value": "C",
+          "label": "To measure only altitude"
+        },
+        {
+          "value": "D",
+          "label": "To replace ATC clearance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "RNAV permits operation on desired flight paths within the coverage of suitable navigation aids or onboard systems, subject to the approved navigation specification and operational requirements."
+    },
+    {
+      "id": 146,
+      "section": 4,
+      "question": "What does required navigation performance (RNP) add to RNAV?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Onboard performance monitoring and alerting"
+        },
+        {
+          "value": "B",
+          "label": "A mandatory use of one particular satellite constellation"
+        },
+        {
+          "value": "C",
+          "label": "A guarantee of zero navigation error"
+        },
+        {
+          "value": "D",
+          "label": "A requirement to fly only direct routes"
+        }
+      ],
+      "answer": "A",
+      "explanation": "RNP is an RNAV specification that includes onboard performance monitoring and alerting, helping the crew know whether the required navigation performance is being achieved."
+    },
+    {
+      "id": 147,
+      "section": 4,
+      "question": "What is cross-track error in area navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between indicated and true airspeed"
+        },
+        {
+          "value": "B",
+          "label": "The time error at a waypoint"
+        },
+        {
+          "value": "C",
+          "label": "The vertical distance from a flight level"
+        },
+        {
+          "value": "D",
+          "label": "The lateral distance between the aircraft's computed position and the desired track"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cross-track error is the lateral deviation from the desired path. It is commonly displayed by an FMS or navigation display as distance left or right of track."
+    },
+    {
+      "id": 148,
+      "section": 4,
+      "question": "What is the purpose of a waypoint in an FMS route?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To set the altimeter datum"
+        },
+        {
+          "value": "B",
+          "label": "To compensate for compass deviation"
+        },
+        {
+          "value": "C",
+          "label": "To define a geographic point used to construct and sequence the planned route"
+        },
+        {
+          "value": "D",
+          "label": "To identify a radio frequency only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Waypoints define geographic positions or coded fixes along the route. The FMS uses them to calculate legs, distances, tracks and predictions."
+    },
+    {
+      "id": 149,
+      "section": 4,
+      "question": "What is meant by a fly-by waypoint?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft must overfly the waypoint before turning"
+        },
+        {
+          "value": "B",
+          "label": "The system anticipates the turn and begins it before reaching the waypoint to join the next leg smoothly"
+        },
+        {
+          "value": "C",
+          "label": "The waypoint is used only for holding"
+        },
+        {
+          "value": "D",
+          "label": "The waypoint is always a VOR station"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A fly-by waypoint allows turn anticipation so the aircraft transitions smoothly to the next leg without necessarily passing directly over the waypoint."
+    },
+    {
+      "id": 150,
+      "section": 4,
+      "question": "What is meant by a fly-over waypoint?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft is required to pass over the waypoint before commencing the next leg"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft may turn early to smooth the route"
+        },
+        {
+          "value": "C",
+          "label": "The waypoint has no geographic coordinates"
+        },
+        {
+          "value": "D",
+          "label": "The waypoint is defined by a radio frequency only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A fly-over waypoint requires the aircraft to cross the waypoint before proceeding with the next leg, often where the precise overflight is operationally significant."
+    },
+    {
+      "id": 151,
+      "section": 4,
+      "question": "What is the principal purpose of checking an FMS route against the clearance and current chart data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase the aircraft's maximum range"
+        },
+        {
+          "value": "B",
+          "label": "To calibrate the inertial platform"
+        },
+        {
+          "value": "C",
+          "label": "To remove the need for navigation monitoring"
+        },
+        {
+          "value": "D",
+          "label": "To detect entry errors, discontinuities and discrepancies before relying on the programmed route"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The programmed route must be independently checked against the clearance and current approved data. This helps detect wrong waypoints, constraints, route discontinuities and database mismatches."
     }
   ]
 }
