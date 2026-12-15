@@ -581,7 +581,8 @@
           "label": "Troposphere"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Noctilucent clouds occur in the mesosphere, typically around 80–85 km. They are extremely high, thin clouds made of ice crystals and are most often seen during summer at high latitudes, when the upper mesosphere can be exceptionally cold."
     },
     {
       "id": 22,
@@ -605,7 +606,8 @@
           "label": "Mesopause (80 km)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The coldest atmospheric temperatures occur near the mesopause, around 80–90 km altitude. Temperatures can fall to roughly −90°C or lower. The mesopause marks the boundary between the mesosphere and thermosphere."
     },
     {
       "id": 23,
@@ -629,7 +631,8 @@
           "label": "Ozone layer"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The ionosphere contains electrically charged particles that can refract or reflect certain radio frequencies, especially HF, back toward Earth. This enables long-distance radio communication beyond the normal line-of-sight range. Actual propagation depends on frequency, ionisation and solar conditions."
     },
     {
       "id": 24,
@@ -653,7 +656,8 @@
           "label": "Negative lapse rate"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "If temperature does not change with height, the lapse rate is zero. Such a layer is called isothermal. A positive lapse rate conventionally means temperature decreases with height; a temperature inversion means temperature increases with height."
     },
     {
       "id": 25,
@@ -677,7 +681,8 @@
           "label": "Is always negative"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The Environmental Lapse Rate is the actual temperature change with height in the surrounding atmosphere at a particular time and place. Unlike the ISA lapse rate, it is not fixed and can vary widely, including becoming zero or negative in an inversion."
     },
     {
       "id": 26,
@@ -701,7 +706,8 @@
           "label": "Condensation, Freezing, Deposition"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Melting, evaporation and sublimation absorb latent heat from their surroundings. Energy is used to change the state of water rather than immediately raising the temperature. Evaporation cools a surface; melting and sublimation likewise require energy input."
     },
     {
       "id": 27,
@@ -725,7 +731,8 @@
           "label": "Sublimation only"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Condensation, freezing and deposition release latent heat to the surrounding environment. Water vapour condensing to liquid, liquid water freezing to ice, and vapour depositing directly as ice all release energy during the phase change."
     },
     {
       "id": 28,
@@ -749,7 +756,8 @@
           "label": "Advection"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Deposition is the direct change from water vapour to ice without first becoming liquid. Some texts also use 'reverse sublimation' for this process. Sublimation in the strict meteorological sense is the opposite change, ice directly to vapour."
     },
     {
       "id": 29,
@@ -773,7 +781,8 @@
           "label": "Convection"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Convection is vertical heat transfer by the movement of air. Warm, less-dense air rises and cooler air tends to sink, transporting heat and contributing to vertical mixing and cloud development."
     },
     {
       "id": 30,
@@ -797,7 +806,8 @@
           "label": "Advection"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Advection is the horizontal transport of heat or other atmospheric properties by wind. For example, warm air moving over a colder region produces warm advection; cold air moving into a warmer region produces cold advection."
     },
     {
       "id": 31,
@@ -821,7 +831,8 @@
           "label": "Long-wave infrared radiation"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Incoming solar energy reaches Earth mainly as short-wave radiation, including visible light and ultraviolet, along with near-infrared. It travels through space by radiation, not by conduction currents. The Earth then emits energy mainly as long-wave infrared."
     },
     {
       "id": 32,
@@ -845,7 +856,8 @@
           "label": "70%"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Earth's planetary albedo is approximately 30%, meaning roughly 30% of incoming solar radiation is reflected back to space by clouds, the atmosphere and the surface. The exact fraction varies with cloud cover, surface type and climate conditions."
     },
     {
       "id": 33,
@@ -869,7 +881,8 @@
           "label": "10% atmosphere; 80% Earth's surface"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A simplified global energy budget assigns roughly 20% of incoming solar radiation to absorption by the atmosphere and about 50% to absorption by Earth's surface. The remainder is largely reflected back to space. These are rounded climatological proportions, not fixed daily values."
     },
     {
       "id": 34,
@@ -893,7 +906,8 @@
           "label": "Black asphalt runway"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Fresh snow has a very high albedo, commonly around 80–90%, so it reflects most incoming sunlight. Dark ocean water, forests and asphalt absorb a much larger proportion of the sunlight and therefore have lower albedo."
     },
     {
       "id": 35,
@@ -917,7 +931,8 @@
           "label": "From below by outgoing long-wave terrestrial infrared radiation"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The troposphere is heated mainly from below. Earth's surface absorbs solar energy and emits long-wave terrestrial infrared radiation, which greenhouse gases and clouds absorb and re-emit. Conduction and convection then help distribute heat through the lower atmosphere."
     },
     {
       "id": 36,
@@ -941,7 +956,8 @@
           "label": "Argon"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Water vapour is the most important naturally occurring greenhouse gas and is a very effective absorber of outgoing terrestrial long-wave radiation. Carbon dioxide is another important absorber, but nitrogen and oxygen absorb relatively little in the main terrestrial infrared bands."
     },
     {
       "id": 37,
@@ -965,7 +981,8 @@
           "label": "17:00 local time"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The surface usually continues warming after local noon because incoming solar energy can exceed outgoing energy for a while. The daily maximum commonly occurs in mid-afternoon, around 14:00–15:00 local time, although clouds, wind and local conditions can shift it."
     },
     {
       "id": 38,
@@ -989,7 +1006,8 @@
           "label": "Approximately 30 minutes after sunrise"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The surface often reaches its minimum temperature shortly after sunrise. During the night, the ground loses energy by long-wave radiation; after sunrise, it takes time for incoming solar energy to overcome the continuing heat loss. The minimum therefore commonly occurs around sunrise or shortly afterwards."
     },
     {
       "id": 39,
@@ -1013,7 +1031,8 @@
           "label": "Oceans reflect 100% of sunlight"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Water has a much higher specific heat capacity than land, so it warms and cools more slowly. The ocean also mixes heat vertically and loses energy through evaporation. These effects moderate the daily temperature swing compared with dry inland areas."
     },
     {
       "id": 40,
@@ -1037,7 +1056,8 @@
           "label": "No effect"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Thick cloud cover reduces daytime heating by reflecting and absorbing incoming solar radiation. At night, clouds absorb and re-emit outgoing terrestrial infrared radiation, reducing radiative cooling. The result is generally cooler days and warmer nights, with a smaller diurnal range."
     },
     {
       "id": 41,
