@@ -723,13 +723,13 @@ html[data-level="atpl"] .bad{color:#ff7880}
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');if(save)localStorage.setItem('dgcaTrainingLevel',selected);}
-const atplModal=$('atplConfirmModal');
+const atplModal=document.getElementById('atplConfirmModal');
 let atplPreviousFocus=null;
 function closeAtplConfirm(){if(!atplModal)return;atplModal.classList.remove('is-open');atplModal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(atplPreviousFocus&&typeof atplPreviousFocus.focus==='function')atplPreviousFocus.focus();}
-function openAtplConfirm(trigger){atplPreviousFocus=trigger;atplModal.classList.add('is-open');atplModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('atplConfirmNo').focus();}
+function openAtplConfirm(trigger){atplPreviousFocus=trigger;atplModal.classList.add('is-open');atplModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('atplConfirmNo').focus();}
 document.querySelectorAll('[data-level-choice]').forEach(button=>button.addEventListener('click',()=>{const requested=button.dataset.levelChoice;if(requested==='atpl'&&document.documentElement.dataset.level!=='atpl'){openAtplConfirm(button);return;}if(requested==='cpl'){closeAtplConfirm();setTrainingLevel('cpl');}}));
-$('atplConfirmYes').addEventListener('click',()=>{setTrainingLevel('atpl');closeAtplConfirm();});
-$('atplConfirmNo').addEventListener('click',closeAtplConfirm);
+document.getElementById('atplConfirmYes').addEventListener('click',()=>{setTrainingLevel('atpl');closeAtplConfirm();});
+document.getElementById('atplConfirmNo').addEventListener('click',closeAtplConfirm);
 atplModal.addEventListener('click',event=>{if(event.target===atplModal)closeAtplConfirm();});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&atplModal.classList.contains('is-open'))closeAtplConfirm();});
 setTrainingLevel(localStorage.getItem('dgcaTrainingLevel')||'cpl',false);
