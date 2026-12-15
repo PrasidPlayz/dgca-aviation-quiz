@@ -587,7 +587,8 @@
           "label": "Filled with mercury"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A pressure altimeter uses sealed, evacuated aneroid capsules. Outside static pressure acts on the capsule from the instrument case; as pressure changes, the capsule expands or contracts against its internal spring and moves the indicating mechanism. It is not connected to pitot pressure."
     },
     {
       "id": 22,
@@ -611,7 +612,8 @@
           "label": "Contract"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "During a climb, outside static pressure decreases. The pressure inside the sealed aneroid capsule is lower than the pressure that would otherwise be acting on it, so the capsule expands. Linkages convert this expansion into an increasing altitude indication."
     },
     {
       "id": 23,
@@ -635,7 +637,8 @@
           "label": "A dash-pot piston"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A sensitive altimeter uses multiple aneroid capsules to obtain sufficient movement and sensitivity from small pressure changes. Temperature compensation and low-friction precision bearings help reduce errors and improve indication. Exact construction varies by instrument design."
     },
     {
       "id": 24,
@@ -659,7 +662,8 @@
           "label": "A thicker leaf spring"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A servo-assisted altimeter uses an electromagnetic pick-off to detect very small movements of the sensing element and drive the indication through a servo system. This reduces the mechanical loading and lag associated with directly driving the display through a conventional linkage."
     },
     {
       "id": 25,
@@ -683,7 +687,8 @@
           "label": "±10 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The answer in this question bank is ±30 ft at mean sea level. Treat this as the stated syllabus/instrument-tolerance figure for this question, not a universal tolerance for every altimeter: allowable errors depend on the applicable instrument standard, test point and aircraft installation."
     },
     {
       "id": 26,
@@ -707,7 +712,8 @@
           "label": "Under-read"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "During a rapid descent, outside static pressure is increasing. A conventional altimeter mechanism cannot respond instantly, so its indication lags behind the actual pressure change and temporarily remains higher than the correct value. It therefore over-reads during the descent."
     },
     {
       "id": 27,
@@ -731,7 +737,8 @@
           "label": "Increases with flight time"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Hysteresis is the tendency of an aneroid capsule to follow a slightly different pressure-versus-deflection path depending on whether pressure is increasing or decreasing. It is a mechanical material-history effect, not something corrected by selecting QNH. The option's wording that it 'increases with flight time' is a simplified syllabus statement; the underlying principle is path-dependent lag."
     },
     {
       "id": 28,
@@ -755,7 +762,8 @@
           "label": "Freeze"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "When flying from high pressure to low pressure without resetting the sub-scale, the altimeter retains the higher pressure setting. The lower atmospheric pressure makes the aircraft's true altitude lower than the indicated altitude. This is the classic warning: 'From high to low, look out below.'"
     },
     {
       "id": 29,
@@ -779,7 +787,8 @@
           "label": "Over-read by 1% per 10°C"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "In air colder than ISA, pressure levels are closer together vertically than the standard atmosphere assumes. With the same indicated pressure altitude, the aircraft is therefore lower in true altitude than the altimeter indicates. The approximate 4% per 10°C rule is a rule of thumb; the exact error depends on the height above the reference level and the temperature profile."
     },
     {
       "id": 30,
@@ -803,7 +812,8 @@
           "label": "10,800 ft"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The air is 20°C colder than ISA (−25°C actual versus −5°C ISA). Using the approximate 4% per 10°C rule, the altitude error is about 8% of 10,000 ft, or 800 ft. True altitude ≈ 10,000 − 800 = 9,200 ft. This is an approximation, not a precise cold-temperature correction."
     },
     {
       "id": 31,
@@ -827,7 +837,8 @@
           "label": "Vertical Speed Indicator (VSI)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The question refers to an emergency alternate static source obtained from cockpit pressure by opening the VSI case. The cockpit pressure may differ from outside static pressure, so the indications can change and require correction. In real operations, use only the alternate-static procedure approved in the aircraft flight manual or POH; do not break an instrument glass unless the aircraft procedure specifically directs it."
     },
     {
       "id": 32,
@@ -851,7 +862,8 @@
           "label": "Zero"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A static-line leak into a pressurised cabin can expose the altimeter to cabin pressure instead of outside ambient pressure. Cabin pressure is normally higher, so the altimeter interprets it as being at a lower altitude and under-reads, tending to indicate cabin altitude."
     },
     {
       "id": 33,
@@ -875,7 +887,8 @@
           "label": "10 ft and 64 ft"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The pressure change represented by 1 hPa corresponds to a greater vertical distance at higher altitude because the air is less dense. The approximate values used here are 27 ft per hPa near MSL and about 50 ft per hPa around 18,000 ft. These are approximations, not a constant conversion at all levels."
     },
     {
       "id": 34,
@@ -899,7 +912,8 @@
           "label": "Height"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Altitude is the vertical distance of a point or level above mean sea level. Height is measured above a specified datum, such as the ground or aerodrome, while flight level is a pressure-altitude surface referenced to the standard pressure setting."
     },
     {
       "id": 35,
@@ -923,7 +937,8 @@
           "label": "Zero on ground and Height above aerodrome in flight"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "With QFE set, the altimeter is referenced to the aerodrome pressure. It reads approximately zero at the QFE reference aerodrome and indicates height above that aerodrome in flight. This differs from QNH, which gives altitude above mean sea level."
     },
     {
       "id": 36,
@@ -947,7 +962,8 @@
           "label": "ISA conditions"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "QNH is the aerodrome atmospheric pressure reduced to mean sea level using the standard/ISA temperature assumption. It allows the altimeter to indicate aerodrome elevation when the aircraft is on the aerodrome reference level. It is not reduced using the actual prevailing temperature."
     },
     {
       "id": 37,
@@ -971,7 +987,8 @@
           "label": "7,200 ft"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Density altitude ≈ pressure altitude + 120 × (OAT − ISA temperature). The temperature is 20°C above ISA, so the correction is 120 × 20 = 2,400 ft. Density altitude ≈ 4,000 + 2,400 = 6,400 ft. Hotter-than-standard air is less dense and behaves like a higher altitude."
     },
     {
       "id": 38,
@@ -995,7 +1012,8 @@
           "label": "18,000 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The question bank uses 4,000 ft as the commonly taught Indian transition-altitude figure. However, transition altitude is published for the relevant aerodrome or area and must be checked in current AIP/NOTAM information; it is not a universal value for every location in India."
     },
     {
       "id": 39,
@@ -1019,7 +1037,8 @@
           "label": "QNH to STD (1013.25 hPa)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "When climbing through the transition altitude, the pilot changes the altimeter setting from local QNH to the standard pressure setting, 1013.25 hPa, and thereafter refers to flight levels. On descent, the reverse change is made at the transition level."
     },
     {
       "id": 40,
@@ -1043,7 +1062,8 @@
           "label": "Stratopause"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The transition layer is the vertical airspace between the transition altitude and the transition level. Aircraft climbing through it use standard pressure above the transition altitude; aircraft descending through it change to the local altimeter setting at the transition level."
     },
     {
       "id": 41,
