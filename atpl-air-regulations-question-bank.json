@@ -301,7 +301,7 @@
       "id": 8,
       "section": 1,
       "topic": "National Aviation Law",
-      "question": "As at 15 December 2026, which statement is the safest description of the transition to the Bharatiya Vayuyan Niyam, 2026?",
+      "question": "Which statement describes the scheduled commencement of the Bharatiya Vayuyan Niyam, 2026?",
       "options": [
         {
           "value": "A",
@@ -321,7 +321,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "The Bharatiya Vayuyan Niyam, 2026 have been notified with a stated commencement of 1 January 2027. Until commencement, the existing rules continue to apply subject to the governing Act and transitional provisions. Regulatory questions should be date-stamped and should not treat a notified future rule as already operative."
+      "explanation": "The notified commencement date is 1 January 2027. A rule that has been notified but has a future commencement date should not be treated as operative before that date. Always check the Gazette text and any transitional provisions before applying a regulatory requirement."
     },
     {
       "id": 9,
@@ -684,8 +684,8 @@
           "label": "Annex 6"
         }
       ],
-      "answer": "D",
-      "explanation": "ICAO Annex 2 contains the international Rules of the Air, including general rules, visual flight rules and instrument flight rules. States implement these rules through national regulations and publish applicable differences and procedures."
+      "answer": "A",
+      "explanation": "ICAO Annex 2 contains the Rules of the Air. It sets out general rules and the framework for VFR and IFR. Annex 11 concerns Air Traffic Services, while Annex 6 covers aircraft operations."
     },
     {
       "id": 23,
@@ -736,8 +736,8 @@
           "label": "Annex 1"
         }
       ],
-      "answer": "D",
-      "explanation": "ICAO Annex 8 addresses airworthiness of aircraft. It establishes international standards related to the airworthiness of aircraft and supports mutual recognition and safety oversight between States, subject to the Convention and national implementation."
+      "answer": "B",
+      "explanation": "ICAO Annex 8 addresses the Airworthiness of Aircraft. It establishes international airworthiness standards and recommended practices. Annex 1 concerns personnel licensing, and Annex 7 covers nationality and registration marks."
     },
     {
       "id": 25,
@@ -788,8 +788,8 @@
           "label": "Annex 12"
         }
       ],
-      "answer": "D",
-      "explanation": "ICAO Annex 11 addresses Air Traffic Services, including the objectives and provision of ATS, airspace organisation, ATS units and related requirements. It provides the international framework for flight information, alerting and air traffic control services."
+      "answer": "A",
+      "explanation": "ICAO Annex 11 addresses Air Traffic Services. It covers the establishment and provision of ATS, including air traffic control, flight information and alerting services. Annex 12 is Search and Rescue."
     },
     {
       "id": 27,
@@ -814,8 +814,8 @@
           "label": "Annex 9"
         }
       ],
-      "answer": "D",
-      "explanation": "ICAO Annex 12 addresses Search and Rescue. It establishes the international framework for organising and providing SAR services and coordinating assistance to aircraft in distress and persons involved in aircraft accidents."
+      "answer": "A",
+      "explanation": "ICAO Annex 12 addresses Search and Rescue. It provides the international framework for organising SAR services and coordinating assistance to aircraft in distress. Annex 13 concerns aircraft accident and incident investigation."
     },
     {
       "id": 28,
@@ -892,8 +892,8 @@
           "label": "Annex 10"
         }
       ],
-      "answer": "D",
-      "explanation": "ICAO Annex 15 addresses Aeronautical Information Services. It provides the framework for collecting, managing and distributing aeronautical information and data needed for safe and efficient air navigation, including through the Aeronautical Information Publication and related products."
+      "answer": "B",
+      "explanation": "ICAO Annex 15 addresses Aeronautical Information Services. It establishes the framework for the collection, management and distribution of aeronautical information needed for safe air navigation. Annex 10 covers Aeronautical Telecommunications."
     },
     {
       "id": 31,
@@ -918,8 +918,8 @@
           "label": "Annex 13"
         }
       ],
-      "answer": "D",
-      "explanation": "ICAO Annex 17 addresses Security and safeguards civil aviation against acts of unlawful interference. It establishes international standards and recommended practices for security measures, responsibilities and cooperation between States."
+      "answer": "A",
+      "explanation": "ICAO Annex 17 addresses Security. It sets international standards and recommended practices to safeguard civil aviation against acts of unlawful interference. Annex 18 concerns the Safe Transport of Dangerous Goods by Air."
     },
     {
       "id": 32,
@@ -1074,8 +1074,8 @@
           "label": "DETRESFA, ALERFA, INCERFA"
         }
       ],
-      "answer": "D",
-      "explanation": "The alerting phases progress from uncertainty phase (INCERFA), to alert phase (ALERFA), to distress phase (DETRESFA) as concern increases. The applicable criteria and notification procedures are set out in the relevant ATS and search-and-rescue provisions."
+      "answer": "A",
+      "explanation": "The phases progress from INCERFA (uncertainty) to ALERFA (alert) and then DETRESFA (distress) as concern increases. This is the correct order from least to most urgent."
     },
     {
       "id": 38,
@@ -5320,6 +5320,7 @@
     "Original practice questions, not official DGCA examination questions.",
     "Regulatory questions are date-sensitive. The Bharatiya Vayuyan Adhiniyam, 2024 commenced on 1 January 2025. The Bharatiya Vayuyan Niyam, 2026 are notified to commence on 1 January 2027; until then, the Aircraft Rules, 1937 continue to apply to the extent saved and applicable.",
     "Structural QA: 200 unique sequential question IDs, four distinct options per question, valid answer keys, written explanations, unique question stems and balanced A/B/C/D answer positions (50 each).",
-    "Content and distractor validation by an independent aviation instructor/SME remains required before public release. Verify current rule-specific questions against the Official Gazette, India Code, DGCA publications, AIP India and applicable CARs."
+    "Content and distractor validation by an independent aviation instructor/SME remains required before public release. Verify current rule-specific questions against the Official Gazette, India Code, DGCA publications, AIP India and applicable CARs.",
+    "QA correction: ICAO Annex answer keys corrected for Rules of the Air (Annex 2), Airworthiness (Annex 8), ATS (Annex 11), SAR (Annex 12), AIS (Annex 15), Security (Annex 17), and the alerting-phase sequence corrected to INCERFA-ALERFA-DETRESFA. The bank remains in_review because later sections contain templated explanations requiring a full content rewrite and source check."
   ]
 }
