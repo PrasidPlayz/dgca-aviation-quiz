@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 40,
+  "questionsCompleted": 80,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.8: Radio Telephony procedures, phraseology and communication failure",
     "ICAO radiotelephony phraseology principles"
@@ -69,6 +69,54 @@
       "title": "Operational Phraseology",
       "start": 38,
       "end": 40
+    },
+    {
+      "id": 11,
+      "title": "Radio Principles: Basic Quantities",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "id": 12,
+      "title": "Radio Propagation and Frequency Selection",
+      "start": 46,
+      "end": 50
+    },
+    {
+      "id": 13,
+      "title": "Radio Equipment and Operating Practice",
+      "start": 51,
+      "end": 55
+    },
+    {
+      "id": 14,
+      "title": "Aeronautical Codes and Abbreviations",
+      "start": 56,
+      "end": 60
+    },
+    {
+      "id": 15,
+      "title": "Meteorological Information and Pre-flight Services",
+      "start": 61,
+      "end": 65
+    },
+    {
+      "id": 16,
+      "title": "NOTAM, FIR and Aeronautical Information",
+      "start": 66,
+      "end": 70
+    },
+    {
+      "id": 17,
+      "title": "General and Aeronautical Communication Procedures",
+      "start": 71,
+      "end": 75
+    },
+    {
+      "id": 18,
+      "title": "Distress, Urgency and Maritime Procedures",
+      "start": 76,
+      "end": 80
     }
   ],
   "questions": [
@@ -1111,6 +1159,1046 @@
       ],
       "answer": "D",
       "explanation": "MONITOR instructs the pilot to listen out on a specified frequency. It does not necessarily require an immediate transmission unless the procedure or controller subsequently requests contact. Pilots should maintain a listening watch and respond when required."
+    },
+    {
+      "id": 41,
+      "section": 11,
+      "topic": "Radio Principles: Basic Quantities",
+      "question": "Which relationship correctly defines frequency and period?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Frequency is the time taken for one complete cycle"
+        },
+        {
+          "value": "B",
+          "label": "Frequency is the number of cycles per second; period is the time for one cycle"
+        },
+        {
+          "value": "C",
+          "label": "Frequency and period are both measured in ohms"
+        },
+        {
+          "value": "D",
+          "label": "Frequency is wavelength multiplied by propagation speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Frequency is measured in hertz and represents cycles per second. Period is the duration of one cycle, so frequency and period are reciprocals: f = 1/T."
+    },
+    {
+      "id": 42,
+      "section": 11,
+      "topic": "Radio Principles: Basic Quantities",
+      "question": "Which expression relates wavelength, frequency and propagation speed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Wavelength = frequency ÷ propagation speed"
+        },
+        {
+          "value": "B",
+          "label": "Wavelength = propagation speed × frequency"
+        },
+        {
+          "value": "C",
+          "label": "Wavelength = propagation speed ÷ frequency"
+        },
+        {
+          "value": "D",
+          "label": "Wavelength = frequency + propagation speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For an electromagnetic wave, propagation speed equals frequency multiplied by wavelength. Therefore wavelength is speed divided by frequency."
+    },
+    {
+      "id": 43,
+      "section": 11,
+      "topic": "Radio Principles: Basic Quantities",
+      "question": "What does electrical resistance measure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Opposition to the flow of electric current"
+        },
+        {
+          "value": "B",
+          "label": "The rate of transfer of electrical energy"
+        },
+        {
+          "value": "C",
+          "label": "The amount of electric charge stored"
+        },
+        {
+          "value": "D",
+          "label": "The number of cycles in an alternating current"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Resistance is the opposition a material or component presents to electric current and is measured in ohms. Power is measured in watts, while current is measured in amperes."
+    },
+    {
+      "id": 44,
+      "section": 11,
+      "topic": "Radio Principles: Basic Quantities",
+      "question": "Which unit is used to express electrical power?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Volt"
+        },
+        {
+          "value": "B",
+          "label": "Ohm"
+        },
+        {
+          "value": "C",
+          "label": "Ampere"
+        },
+        {
+          "value": "D",
+          "label": "Watt"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Electrical power is measured in watts. In a simple DC circuit, power can be calculated as voltage multiplied by current."
+    },
+    {
+      "id": 45,
+      "section": 11,
+      "topic": "Radio Principles: Basic Quantities",
+      "question": "A radio transmitter operates at a higher frequency while wave propagation speed remains effectively constant. What happens to wavelength?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases in the same proportion"
+        },
+        {
+          "value": "B",
+          "label": "It decreases"
+        },
+        {
+          "value": "C",
+          "label": "It remains unchanged"
+        },
+        {
+          "value": "D",
+          "label": "It becomes equal to the period"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wavelength is inversely proportional to frequency when propagation speed is constant. A higher frequency therefore has a shorter wavelength."
+    },
+    {
+      "id": 46,
+      "section": 12,
+      "topic": "Radio Propagation and Frequency Selection",
+      "question": "Why are VHF aeronautical communications generally described as line-of-sight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "VHF signals normally follow the Earth's curvature over any distance"
+        },
+        {
+          "value": "B",
+          "label": "VHF signals are reflected reliably by the ionosphere"
+        },
+        {
+          "value": "C",
+          "label": "Their useful range is largely limited by the radio horizon and intervening terrain"
+        },
+        {
+          "value": "D",
+          "label": "VHF signals require underwater propagation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VHF communication is predominantly space-wave propagation. Antenna height, aircraft altitude, terrain and obstructions influence the radio horizon and practical range."
+    },
+    {
+      "id": 47,
+      "section": 12,
+      "topic": "Radio Propagation and Frequency Selection",
+      "question": "Which band is commonly used for long-range aeronautical voice communication beyond normal VHF line-of-sight coverage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "HF"
+        },
+        {
+          "value": "B",
+          "label": "UHF only"
+        },
+        {
+          "value": "C",
+          "label": "LF broadcast band"
+        },
+        {
+          "value": "D",
+          "label": "Microwave landing system band"
+        }
+      ],
+      "answer": "A",
+      "explanation": "HF can support long-distance communication through ionospheric propagation. Its performance varies with frequency, time of day, ionospheric conditions and solar activity."
+    },
+    {
+      "id": 48,
+      "section": 12,
+      "topic": "Radio Propagation and Frequency Selection",
+      "question": "What is radio fading?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A permanent increase in transmitter output power"
+        },
+        {
+          "value": "B",
+          "label": "A change in aircraft magnetic heading"
+        },
+        {
+          "value": "C",
+          "label": "A deliberate reduction of receiver volume by ATC"
+        },
+        {
+          "value": "D",
+          "label": "Variation in received signal strength over time"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fading is variation in received signal strength. It can result from changing propagation conditions and multipath effects, and may make communication intermittent or difficult to understand."
+    },
+    {
+      "id": 49,
+      "section": 12,
+      "topic": "Radio Propagation and Frequency Selection",
+      "question": "What is meant by skip distance in HF propagation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The distance between two adjacent VHF channels"
+        },
+        {
+          "value": "B",
+          "label": "The nearest distance from a transmitter at which a sky wave returns to Earth"
+        },
+        {
+          "value": "C",
+          "label": "The distance travelled by a signal inside a coaxial cable"
+        },
+        {
+          "value": "D",
+          "label": "The separation between two aircraft on the same frequency"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Skip distance is the minimum ground distance from a transmitter at which a refracted or returned sky wave is received. The skip zone is the region between the end of reliable ground-wave coverage and the first sky-wave return."
+    },
+    {
+      "id": 50,
+      "section": 12,
+      "topic": "Radio Propagation and Frequency Selection",
+      "question": "Which factor is especially important when selecting an HF frequency for an air-ground circuit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's paint scheme"
+        },
+        {
+          "value": "B",
+          "label": "The runway designation"
+        },
+        {
+          "value": "C",
+          "label": "Time of day and current ionospheric conditions"
+        },
+        {
+          "value": "D",
+          "label": "The selected transponder code"
+        }
+      ],
+      "answer": "C",
+      "explanation": "HF propagation depends on ionospheric conditions, which vary with time of day, season, solar activity and path. Frequency selection should follow applicable operational guidance and assigned frequencies."
+    },
+    {
+      "id": 51,
+      "section": 13,
+      "topic": "Radio Equipment and Operating Practice",
+      "question": "What is the primary function of a squelch control in a radio receiver?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To suppress receiver audio when the received signal is below a selected threshold"
+        },
+        {
+          "value": "B",
+          "label": "To increase transmitter frequency automatically"
+        },
+        {
+          "value": "C",
+          "label": "To decode the aircraft's callsign"
+        },
+        {
+          "value": "D",
+          "label": "To change an AM transmission into a digital message"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Squelch mutes receiver audio when the received signal is below a set threshold, reducing background noise between transmissions. An incorrectly high setting can also suppress weak wanted signals."
+    },
+    {
+      "id": 52,
+      "section": 13,
+      "topic": "Radio Equipment and Operating Practice",
+      "question": "What is the purpose of an aircraft audio control panel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To calculate the aircraft's position from VOR radials"
+        },
+        {
+          "value": "B",
+          "label": "To control engine ignition"
+        },
+        {
+          "value": "C",
+          "label": "To tune the weather radar antenna"
+        },
+        {
+          "value": "D",
+          "label": "To select and manage audio sources, transmitters and receiver monitoring"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The audio control panel allows the crew to select communication and navigation audio sources and, depending on the installation, select transmitters and intercom functions."
+    },
+    {
+      "id": 53,
+      "section": 13,
+      "topic": "Radio Equipment and Operating Practice",
+      "question": "What is simplex radio operation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Both stations transmit continuously on separate channels"
+        },
+        {
+          "value": "B",
+          "label": "Communication in which stations take turns transmitting on the same frequency or channel"
+        },
+        {
+          "value": "C",
+          "label": "One station transmits while the other can never reply"
+        },
+        {
+          "value": "D",
+          "label": "A system that uses only satellite communication"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In simplex operation, stations share a channel and normally transmit one at a time. This is typical of conventional aeronautical VHF voice communication."
+    },
+    {
+      "id": 54,
+      "section": 13,
+      "topic": "Radio Equipment and Operating Practice",
+      "question": "What is the likely result of a microphone being selected incorrectly on the audio panel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's navigation database is erased"
+        },
+        {
+          "value": "B",
+          "label": "The transponder automatically selects code 7700"
+        },
+        {
+          "value": "C",
+          "label": "The crew may transmit on an unintended radio or be unable to transmit on the intended one"
+        },
+        {
+          "value": "D",
+          "label": "The altimeter setting changes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Incorrect audio-panel selection can route the microphone to the wrong transmitter or leave the intended transmitter unselected. Crews should verify the selected radio and audio path before transmitting."
+    },
+    {
+      "id": 55,
+      "section": 13,
+      "topic": "Radio Equipment and Operating Practice",
+      "question": "What is the purpose of automatic volume control or automatic gain control in a receiver?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To help maintain a usable audio output despite variations in received signal strength"
+        },
+        {
+          "value": "B",
+          "label": "To select the correct runway automatically"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all atmospheric interference"
+        },
+        {
+          "value": "D",
+          "label": "To increase the transmitter's antenna height"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Automatic gain or volume control adjusts receiver gain in response to signal level, helping keep output more consistent. It cannot remove all interference or compensate for an unusable signal."
+    },
+    {
+      "id": 56,
+      "section": 14,
+      "topic": "Aeronautical Codes and Abbreviations",
+      "question": "In aeronautical radiotelephony, what does QNH represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure altitude at the aerodrome"
+        },
+        {
+          "value": "B",
+          "label": "The altimeter setting that makes the altimeter indicate aerodrome elevation when on the aerodrome"
+        },
+        {
+          "value": "C",
+          "label": "The pressure at the standard pressure level"
+        },
+        {
+          "value": "D",
+          "label": "The magnetic bearing from a direction-finding station"
+        }
+      ],
+      "answer": "B",
+      "explanation": "QNH is the altimeter subscale setting that, under standard conditions, makes the altimeter indicate aerodrome elevation when the aircraft is on the aerodrome. It references altitude to mean sea level."
+    },
+    {
+      "id": 57,
+      "section": 14,
+      "topic": "Aeronautical Codes and Abbreviations",
+      "question": "What does QFE represent in its conventional altimeter-setting use?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure setting for standard flight levels"
+        },
+        {
+          "value": "B",
+          "label": "The true bearing to a radio station"
+        },
+        {
+          "value": "C",
+          "label": "The pressure setting that makes the altimeter indicate zero at the specified reference datum, commonly the aerodrome"
+        },
+        {
+          "value": "D",
+          "label": "The magnetic track to the next waypoint"
+        }
+      ],
+      "answer": "C",
+      "explanation": "QFE is the atmospheric pressure at a specified reference datum, commonly the aerodrome. Setting it on a suitable altimeter makes the indication approximately zero at that datum."
+    },
+    {
+      "id": 58,
+      "section": 14,
+      "topic": "Aeronautical Codes and Abbreviations",
+      "question": "What does QDM indicate in direction-finding terminology?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The magnetic bearing to the station"
+        },
+        {
+          "value": "B",
+          "label": "The true bearing from the station"
+        },
+        {
+          "value": "C",
+          "label": "The magnetic bearing from the station"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's pressure altitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "QDM is the magnetic bearing to the station, assuming no wind correction is specified. QDR is the magnetic bearing from the station."
+    },
+    {
+      "id": 59,
+      "section": 14,
+      "topic": "Aeronautical Codes and Abbreviations",
+      "question": "Which Q-code is commonly associated with radio interference?",
+      "options": [
+        {
+          "value": "A",
+          "label": "QTH"
+        },
+        {
+          "value": "B",
+          "label": "QSY"
+        },
+        {
+          "value": "C",
+          "label": "QSL"
+        },
+        {
+          "value": "D",
+          "label": "QRM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "QRM denotes interference from other transmissions. QRN is commonly used for atmospheric or static interference."
+    },
+    {
+      "id": 60,
+      "section": 14,
+      "topic": "Aeronautical Codes and Abbreviations",
+      "question": "What does QSY generally mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Stop transmitting"
+        },
+        {
+          "value": "B",
+          "label": "Change to another frequency"
+        },
+        {
+          "value": "C",
+          "label": "Confirm receipt of a message"
+        },
+        {
+          "value": "D",
+          "label": "State your position"
+        }
+      ],
+      "answer": "B",
+      "explanation": "QSY is used to indicate a change to another frequency. The frequency and timing should be confirmed as required by the applicable procedure."
+    },
+    {
+      "id": 61,
+      "section": 15,
+      "topic": "Meteorological Information and Pre-flight Services",
+      "question": "What is the main purpose of a METAR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide an aerodrome routine or special meteorological report in coded form"
+        },
+        {
+          "value": "B",
+          "label": "To provide an aircraft's maintenance release"
+        },
+        {
+          "value": "C",
+          "label": "To issue an ATC route clearance"
+        },
+        {
+          "value": "D",
+          "label": "To describe the structure of an airway"
+        }
+      ],
+      "answer": "A",
+      "explanation": "METAR is a coded aerodrome meteorological report. It conveys observed conditions such as wind, visibility, present weather, cloud, temperature, dew point and pressure, as applicable."
+    },
+    {
+      "id": 62,
+      "section": 15,
+      "topic": "Meteorological Information and Pre-flight Services",
+      "question": "What is the main purpose of a TAF?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To report the actual aircraft position"
+        },
+        {
+          "value": "B",
+          "label": "To provide a forecast of meteorological conditions for an aerodrome"
+        },
+        {
+          "value": "C",
+          "label": "To issue a runway crossing clearance"
+        },
+        {
+          "value": "D",
+          "label": "To report radio-navigation aid serviceability only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A TAF is an aerodrome forecast describing expected meteorological conditions for a stated period. It complements observations such as METAR."
+    },
+    {
+      "id": 63,
+      "section": 15,
+      "topic": "Meteorological Information and Pre-flight Services",
+      "question": "In a METAR, what does the group 10SM indicate in a report using statute-mile visibility units?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Temperature of 10 degrees Celsius"
+        },
+        {
+          "value": "B",
+          "label": "Wind speed of 10 knots"
+        },
+        {
+          "value": "C",
+          "label": "Visibility of 10 statute miles"
+        },
+        {
+          "value": "D",
+          "label": "Cloud base at 10,000 feet"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Where the report format uses statute-mile visibility, 10SM means visibility of ten statute miles. Units and format conventions differ between reporting systems."
+    },
+    {
+      "id": 64,
+      "section": 15,
+      "topic": "Meteorological Information and Pre-flight Services",
+      "question": "What does the temperature/dew-point group 18/12 in a METAR conventionally represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressure altitude 18,000 feet and QNH 1012"
+        },
+        {
+          "value": "B",
+          "label": "Wind direction 180 degrees and speed 12 knots"
+        },
+        {
+          "value": "C",
+          "label": "Visibility 18 kilometres and RVR 1,200 metres"
+        },
+        {
+          "value": "D",
+          "label": "Air temperature 18°C and dew point 12°C"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The paired temperature and dew-point group reports air temperature followed by dew-point temperature, normally in degrees Celsius."
+    },
+    {
+      "id": 65,
+      "section": 15,
+      "topic": "Meteorological Information and Pre-flight Services",
+      "question": "What is the purpose of a pre-flight briefing service?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide relevant flight information, including weather and operational information, to support flight preparation"
+        },
+        {
+          "value": "B",
+          "label": "To replace the pilot's responsibility for flight planning"
+        },
+        {
+          "value": "C",
+          "label": "To grant an automatic clearance to enter controlled airspace"
+        },
+        {
+          "value": "D",
+          "label": "To certify the aircraft as airworthy"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A pre-flight briefing brings together relevant information such as meteorological reports and forecasts, NOTAM and other operational data. The pilot remains responsible for assessing the information."
+    },
+    {
+      "id": 66,
+      "section": 16,
+      "topic": "NOTAM, FIR and Aeronautical Information",
+      "question": "What is the primary purpose of a NOTAM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a long-term aircraft maintenance schedule"
+        },
+        {
+          "value": "B",
+          "label": "To notify recipients of information concerning the establishment, condition or change of aeronautical facilities, services, procedures or hazards"
+        },
+        {
+          "value": "C",
+          "label": "To replace all AIP information permanently"
+        },
+        {
+          "value": "D",
+          "label": "To issue a pilot licence"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A NOTAM distributes time-critical or operationally significant information about changes or hazards relevant to flight operations."
+    },
+    {
+      "id": 67,
+      "section": 16,
+      "topic": "NOTAM, FIR and Aeronautical Information",
+      "question": "What does FIR stand for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flight Information Route"
+        },
+        {
+          "value": "B",
+          "label": "Flight Instrument Region"
+        },
+        {
+          "value": "C",
+          "label": "Flight Information Region"
+        },
+        {
+          "value": "D",
+          "label": "Flight Inspection Record"
+        }
+      ],
+      "answer": "C",
+      "explanation": "FIR means Flight Information Region, a defined airspace within which flight information service and alerting service are provided."
+    },
+    {
+      "id": 68,
+      "section": 16,
+      "topic": "NOTAM, FIR and Aeronautical Information",
+      "question": "Which source should a pilot consult for current official aeronautical information such as published procedures, aerodrome data and airspace details?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An old personal notebook"
+        },
+        {
+          "value": "B",
+          "label": "An unverified social-media post"
+        },
+        {
+          "value": "C",
+          "label": "A historical chart with no validity date"
+        },
+        {
+          "value": "D",
+          "label": "The current applicable Aeronautical Information Publication and its updates"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The AIP and its amendments, supplements and relevant NOTAM form key parts of the State's aeronautical information system. Pilots should use current, authoritative information."
+    },
+    {
+      "id": 69,
+      "section": 16,
+      "topic": "NOTAM, FIR and Aeronautical Information",
+      "question": "Why should a pilot check NOTAM validity dates and times carefully?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because a notice may apply only during a defined period or under specified conditions"
+        },
+        {
+          "value": "B",
+          "label": "Because every NOTAM is valid indefinitely"
+        },
+        {
+          "value": "C",
+          "label": "Because validity times determine the aircraft's callsign"
+        },
+        {
+          "value": "D",
+          "label": "Because NOTAM dates are used to calculate magnetic variation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "NOTAM may be time-limited, scheduled or conditional. Checking validity and applicability prevents reliance on expired information or missing a current restriction."
+    },
+    {
+      "id": 70,
+      "section": 16,
+      "topic": "NOTAM, FIR and Aeronautical Information",
+      "question": "Which statement about a Flight Information Region is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Every FIR is necessarily a single control area"
+        },
+        {
+          "value": "B",
+          "label": "An FIR is an airspace of defined dimensions within which flight information and alerting services are provided"
+        },
+        {
+          "value": "C",
+          "label": "An FIR exists only around international airports"
+        },
+        {
+          "value": "D",
+          "label": "An FIR is a radio frequency allocation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An FIR is a defined airspace volume for flight information and alerting services. Controlled airspace structures may exist within it, but the FIR itself is not synonymous with a control area."
+    },
+    {
+      "id": 71,
+      "section": 17,
+      "topic": "General and Aeronautical Communication Procedures",
+      "question": "When spelling an unfamiliar aircraft registration over the radio, what should the pilot normally use?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Informal words chosen to suit the speaker"
+        },
+        {
+          "value": "B",
+          "label": "Morse code for every letter"
+        },
+        {
+          "value": "C",
+          "label": "The standard ICAO phonetic alphabet"
+        },
+        {
+          "value": "D",
+          "label": "Only the first and last letters"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The ICAO phonetic alphabet assigns standard words to letters to reduce confusion caused by similar-sounding letters, accents, noise and poor signal quality."
+    },
+    {
+      "id": 72,
+      "section": 17,
+      "topic": "General and Aeronautical Communication Procedures",
+      "question": "What is the best practice when transmitting a long message?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Speak rapidly so the frequency is occupied for less time"
+        },
+        {
+          "value": "B",
+          "label": "Omit the aircraft callsign"
+        },
+        {
+          "value": "C",
+          "label": "Transmit without pauses regardless of readability"
+        },
+        {
+          "value": "D",
+          "label": "Organise the message, use standard phraseology, speak clearly and pause where appropriate"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A well-organised transmission is easier to understand and copy. Clear speech, standard phraseology, appropriate pace and sensible pauses improve intelligibility."
+    },
+    {
+      "id": 73,
+      "section": 17,
+      "topic": "General and Aeronautical Communication Procedures",
+      "question": "If a pilot is unsure whether a clearance was correctly understood, what is the appropriate action?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Request clarification or repetition before acting on an uncertain instruction"
+        },
+        {
+          "value": "B",
+          "label": "Guess the likely clearance from surrounding traffic"
+        },
+        {
+          "value": "C",
+          "label": "Continue the manoeuvre and ask later"
+        },
+        {
+          "value": "D",
+          "label": "Ask another aircraft to decide what ATC meant"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A pilot should not act on an uncertain clearance. Requesting clarification or a repeat helps ensure the instruction is correctly understood."
+    },
+    {
+      "id": 74,
+      "section": 17,
+      "topic": "General and Aeronautical Communication Procedures",
+      "question": "What is the purpose of a correction during a radiotelephony transmission?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cancel the aircraft flight plan automatically"
+        },
+        {
+          "value": "B",
+          "label": "To request a different transponder mode"
+        },
+        {
+          "value": "C",
+          "label": "To indicate that the radio has failed"
+        },
+        {
+          "value": "D",
+          "label": "To identify and replace an error in the message with the correct information"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A correction is used when the transmitting station has made an error and needs to amend the message. The corrected information should be stated clearly so the receiver can identify the intended content."
+    },
+    {
+      "id": 75,
+      "section": 17,
+      "topic": "General and Aeronautical Communication Procedures",
+      "question": "When should a pilot normally make an initial call to an ATS unit after changing frequency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only after landing"
+        },
+        {
+          "value": "B",
+          "label": "Only if another aircraft makes a call first"
+        },
+        {
+          "value": "C",
+          "label": "As required by the applicable procedure, using the correct unit, callsign and relevant information"
+        },
+        {
+          "value": "D",
+          "label": "Only when requesting an emergency descent"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The pilot should establish communication with the appropriate ATS unit in accordance with the published or instructed frequency-change procedure."
+    },
+    {
+      "id": 76,
+      "section": 18,
+      "topic": "Distress, Urgency and Maritime Procedures",
+      "question": "Which statement correctly distinguishes MAYDAY from PAN PAN?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PAN PAN indicates distress with grave and imminent danger; MAYDAY is routine"
+        },
+        {
+          "value": "B",
+          "label": "MAYDAY and PAN PAN have identical meaning"
+        },
+        {
+          "value": "C",
+          "label": "MAYDAY is used only for radio checks"
+        },
+        {
+          "value": "D",
+          "label": "MAYDAY indicates distress and grave or imminent danger; PAN PAN indicates urgency without the same level of immediate danger"
+        }
+      ],
+      "answer": "D",
+      "explanation": "MAYDAY is the distress signal used when an aircraft is threatened by grave and imminent danger and requires immediate assistance. PAN PAN indicates an urgency condition."
+    },
+    {
+      "id": 77,
+      "section": 18,
+      "topic": "Distress, Urgency and Maritime Procedures",
+      "question": "What is the purpose of the phraseology used to impose radio silence during distress traffic?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To protect the frequency so that distress communications can be conducted without interference"
+        },
+        {
+          "value": "B",
+          "label": "To require every aircraft to shut down its radios"
+        },
+        {
+          "value": "C",
+          "label": "To transfer control of all aircraft to the distressed aircraft"
+        },
+        {
+          "value": "D",
+          "label": "To cancel the distress condition"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The station controlling distress traffic may impose silence on stations interfering with or likely to interfere with distress communications."
+    },
+    {
+      "id": 78,
+      "section": 18,
+      "topic": "Distress, Urgency and Maritime Procedures",
+      "question": "What should a station generally do when it receives a distress message that it cannot handle directly?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore it until the next routine report"
+        },
+        {
+          "value": "B",
+          "label": "Assist by relaying the distress information to an appropriate station when necessary and practicable"
+        },
+        {
+          "value": "C",
+          "label": "Transmit unrelated traffic over the message"
+        },
+        {
+          "value": "D",
+          "label": "Ask the aircraft to repeat the message on an unapproved frequency without reason"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A station receiving distress traffic should provide assistance within its capability. If it cannot provide necessary assistance directly, relaying information can help ensure attention."
+    },
+    {
+      "id": 79,
+      "section": 18,
+      "topic": "Distress, Urgency and Maritime Procedures",
+      "question": "In distress communications, what is the purpose of stating the nature of the distress or urgency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a passenger manifest"
+        },
+        {
+          "value": "B",
+          "label": "To identify the aircraft's preferred airline"
+        },
+        {
+          "value": "C",
+          "label": "To help ATS understand the situation and determine the assistance required"
+        },
+        {
+          "value": "D",
+          "label": "To replace the aircraft identification"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Information about the nature of the emergency helps ATS assess the situation, coordinate assistance and give appropriate priority."
+    },
+    {
+      "id": 80,
+      "section": 18,
+      "topic": "Distress, Urgency and Maritime Procedures",
+      "question": "Which statement about distress communication in the maritime mobile service is most appropriate for an aviation radio operator to understand?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It uses the same aeronautical VHF channel plan everywhere"
+        },
+        {
+          "value": "B",
+          "label": "It is limited to routine weather broadcasts"
+        },
+        {
+          "value": "C",
+          "label": "It never uses the word MAYDAY"
+        },
+        {
+          "value": "D",
+          "label": "It has its own internationally standardised procedures and terminology, which should be followed when operating in that service"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The maritime mobile service has its own internationally standardised distress and urgency procedures. The RTR(A) syllabus explicitly includes distress communication in that service."
     }
   ],
   "notes": [
@@ -1118,6 +2206,7 @@
     "This MCQ bank does not replace the practical Signals examination, aural identification, visual signals or live radiotelephony practice.",
     "Apply current DGCA rules, AIP India procedures and the applicable commencement provisions when studying regulatory details.",
     "QA repair: malformed option arrays in starter questions 21-40 were reconstructed into four separate A-D option objects. The bank is being realigned to DGCA CAR Section 7 Series G Part VI Issue I and the RTR Rules 2025; written MCQs will not be represented as the practical test. Bank remains in_progress.",
-    "Answer-key audit of the 40-question starter set found mismatches in questions 6, 7, 22-25, 27-28, 30-32, 34-37, 39 and 40. These were corrected by aligning each key with the explanation-supported option and rebalancing the key positions. The bank remains in progress and is being expanded to the current DGCA RTR(A) syllabus."
+    "Answer-key audit of the 40-question starter set found mismatches in questions 6, 7, 22-25, 27-28, 30-32, 34-37, 39 and 40. These were corrected by aligning each key with the explanation-supported option and rebalancing the key positions. The bank remains in progress and is being expanded to the current DGCA RTR(A) syllabus.",
+    "Expansion to 80/200: questions 41-80 cover radio electrical quantities and wave relationships, VHF/HF propagation, receiver/audio-panel operation, aeronautical Q-codes, METAR/TAF and pre-flight briefing, NOTAM/AIP/FIR, general RT procedures, and distress/urgency and maritime distress principles. This 40-question batch has 10 answers in each A/B/C/D position. Items are original supplementary practice questions; verify local procedures and frequencies against current AIP India and DGCA material."
   ]
 }
