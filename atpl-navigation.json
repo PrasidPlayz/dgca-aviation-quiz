@@ -503,27 +503,27 @@
     {
       "id": 18,
       "section": 2,
-      "question": "Which factor most directly determines the amount of magnetic variation at a particular location?",
+      "question": "What does an isogonal line join on an aeronautical chart?",
       "options": [
         {
-          "value": "C",
-          "label": "The aircraft's heading"
+          "value": "A",
+          "label": "Positions having equal grid convergence"
         },
         {
           "value": "B",
-          "label": "The compass installation"
+          "label": "Positions having equal magnetic dip"
+        },
+        {
+          "value": "C",
+          "label": "Positions having equal grivation"
         },
         {
           "value": "D",
-          "label": "The angular difference between geographic and magnetic north at that location"
-        },
-        {
-          "value": "A",
-          "label": "The aircraft's latitude alone"
+          "label": "Positions having equal magnetic variation"
         }
       ],
       "answer": "D",
-      "explanation": "Magnetic variation is the angle between true north and magnetic north at a given place and date. It varies geographically and over time as the Earth's magnetic field changes; it is not determined by the aircraft's heading or installation."
+      "explanation": "An isogonal joins positions of equal magnetic variation for a specified epoch. It differs from an isogriv, which joins positions of equal grivation, the angular difference between grid north and magnetic north."
     },
     {
       "id": 19,
@@ -732,27 +732,27 @@
     {
       "id": 27,
       "section": 2,
-      "question": "Which quantity is directly measured by a conventional magnetic compass?",
+      "question": "Which is a useful pre-flight serviceability check for a direct-reading magnetic compass?",
       "options": [
         {
           "value": "A",
-          "label": "The direction of the Earth's magnetic field in the horizontal plane, as affected by aircraft deviation"
+          "label": "Check that the card moves freely, the fluid is clear and free of bubbles, the unit is secure and the illumination works"
         },
         {
           "value": "B",
-          "label": "True heading relative to geographic north"
+          "label": "Check that the compass indicates true north at every location"
         },
         {
           "value": "C",
-          "label": "Ground track relative to the chart grid"
+          "label": "Check that the compass automatically follows the aircraft's GNSS track"
         },
         {
           "value": "D",
-          "label": "The aircraft's drift angle"
+          "label": "Check that the compass card is locked before flight"
         }
       ],
       "answer": "A",
-      "explanation": "A Mercator projection is conformal and represents rhumb lines as straight lines, making constant-course plotting convenient. Great circles generally appear curved except for the equator and meridians. Scale increases with latitude, so distortion becomes substantial towards the poles."
+      "explanation": "A basic serviceability inspection checks free card movement, clear fluid without significant bubbles, secure mounting, legible markings and functioning illumination where fitted. Follow the aircraft checklist and maintenance instructions; this does not replace a compass swing."
     },
     {
       "id": 28,
@@ -1336,52 +1336,52 @@
     {
       "id": 51,
       "section": 3,
-      "question": "Which statement best describes a conformal chart projection?",
+      "question": "What is grid convergence at a position?",
       "options": [
         {
-          "value": "D",
-          "label": "It preserves the area of all represented regions"
-        },
-        {
           "value": "A",
-          "label": "It preserves local angles and shapes of sufficiently small features"
-        },
-        {
-          "value": "C",
-          "label": "It preserves every great-circle route as a straight line"
+          "label": "The angle between true north and grid north at that position"
         },
         {
           "value": "B",
-          "label": "It preserves all distances in every direction"
+          "label": "The angle between magnetic north and compass north"
+        },
+        {
+          "value": "C",
+          "label": "The angle between magnetic north and grid north"
+        },
+        {
+          "value": "D",
+          "label": "The angle between the aircraft's heading and track"
         }
       ],
       "answer": "A",
-      "explanation": "A conformal projection preserves local angles and therefore the shape of sufficiently small features. It does not generally preserve area or distance, and conformality alone does not make great circles straight."
+      "explanation": "Grid convergence is the angular difference between true north and grid north. It is used when converting between true and grid directions and is distinct from magnetic variation and grivation."
     },
     {
       "id": 52,
       "section": 3,
-      "question": "Which statement about a Lambert conformal conic chart is generally correct for mid-latitude route planning?",
+      "question": "Which description best fits a polar stereographic chart used for high-latitude navigation?",
       "options": [
         {
           "value": "A",
-          "label": "It is primarily designed to make all meridians parallel"
+          "label": "It is an equal-area projection with all meridians parallel"
         },
         {
           "value": "B",
-          "label": "Meridians are straight lines converging towards a common point, and parallels are arcs of circles"
+          "label": "It is conformal, with meridians represented as radial lines and parallels as concentric circles"
         },
         {
           "value": "C",
-          "label": "All great circles are represented as straight lines"
+          "label": "It represents every great circle as a straight line"
         },
         {
           "value": "D",
-          "label": "Its scale is constant everywhere"
+          "label": "It is designed only for equatorial regions and has no polar distortion"
         }
       ],
       "answer": "B",
-      "explanation": "On a Lambert conformal conic projection, meridians are straight lines that converge and parallels are arcs of concentric circles. It is widely useful for mid-latitude aeronautical charts because it combines conformality with relatively moderate distortion over its intended region."
+      "explanation": "Polar stereographic projection is useful for polar and high-latitude charts. Meridians radiate from the pole and parallels form concentric circles. It is conformal, but scale distortion increases away from its point or standard circle of true scale."
     },
     {
       "id": 53,
@@ -2324,27 +2324,27 @@
     {
       "id": 90,
       "section": 5,
-      "question": "An aircraft flies 150 NM in 1 hour 15 minutes. What is its average groundspeed?",
+      "question": "When does morning civil twilight begin?",
       "options": [
         {
           "value": "A",
-          "label": "100 kt"
+          "label": "When the centre of the Sun is on the horizon"
         },
         {
           "value": "B",
-          "label": "110 kt"
+          "label": "When the upper limb of the Sun is 6° above the horizon"
         },
         {
           "value": "C",
-          "label": "120 kt"
+          "label": "When the centre of the Sun is 6° below the horizon"
         },
         {
           "value": "D",
-          "label": "125 kt"
+          "label": "When the centre of the Sun is 12° below the horizon"
         }
       ],
       "answer": "C",
-      "explanation": "Convert 1 hour 15 minutes to 1.25 hours. Average groundspeed is distance divided by time: 150 ÷ 1.25 = 120 kt. Use groundspeed, rather than true airspeed, when calculating actual progress over the ground."
+      "explanation": "Morning civil twilight begins when the Sun's centre is 6° below the horizon and ends at sunrise. Evening civil twilight begins at sunset and ends when the Sun's centre reaches 6° below the horizon."
     },
     {
       "id": 91,
@@ -2399,27 +2399,27 @@
     {
       "id": 93,
       "section": 5,
-      "question": "During a climb, an aircraft covers 18 NM in 6 minutes. What is its average groundspeed during that interval?",
+      "question": "What is calibrated airspeed (CAS)?",
       "options": [
         {
-          "value": "D",
-          "label": "108 kt"
-        },
-        {
           "value": "A",
-          "label": "180 kt"
-        },
-        {
-          "value": "C",
-          "label": "150 kt"
+          "label": "Indicated airspeed corrected for instrument and position errors"
         },
         {
           "value": "B",
-          "label": "120 kt"
+          "label": "True airspeed corrected for density only"
+        },
+        {
+          "value": "C",
+          "label": "Groundspeed corrected for wind"
+        },
+        {
+          "value": "D",
+          "label": "Mach number corrected for temperature"
         }
       ],
       "answer": "A",
-      "explanation": "Six minutes is 0.1 hour. Average groundspeed = 18 ÷ 0.1 = 180 kt. For climb and descent navigation, use the average groundspeed over the segment rather than assuming cruise groundspeed."
+      "explanation": "CAS is IAS corrected for instrument and position errors. Equivalent airspeed applies a further compressibility correction, and TAS is obtained by correcting EAS for air density. Groundspeed also includes the wind vector."
     },
     {
       "id": 94,
@@ -4387,27 +4387,27 @@
     {
       "id": 172,
       "section": 9,
-      "question": "Fuel flow is 1,200 kg/h for 45 minutes. Fuel used?",
+      "question": "What is a key requirement when planning an ETOPS flight?",
       "options": [
         {
           "value": "A",
-          "label": "600 kg"
-        },
-        {
-          "value": "C",
-          "label": "1,000 kg"
+          "label": "Plan only the destination and disregard en-route alternates"
         },
         {
           "value": "B",
-          "label": "1,200 kg"
+          "label": "Use the nearest aerodrome regardless of weather or facilities"
+        },
+        {
+          "value": "C",
+          "label": "Assume the aircraft can divert to any aerodrome without performance checks"
         },
         {
           "value": "D",
-          "label": "900 kg"
+          "label": "Identify suitable en-route alternate aerodromes and verify diversion-time, weather, facilities, performance and fuel compliance under the approved ETOPS rules"
         }
       ],
       "answer": "D",
-      "explanation": "45 minutes is 0.75 hour. Fuel = 1,200 × 0.75 = 900 kg. Use phase-specific approved fuel-flow data in operational planning."
+      "explanation": "ETOPS planning requires suitable en-route alternates within the applicable diversion-time framework. Weather, aerodrome facilities, aircraft capability, route, performance and fuel must meet approved operational requirements. Exact limits depend on aircraft, approval and applicable regulations."
     },
     {
       "id": 173,
