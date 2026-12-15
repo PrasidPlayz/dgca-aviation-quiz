@@ -751,7 +751,7 @@ html[data-level="atpl"] .atpl-hero:after{
 .achievement{transition:transform 300ms var(--sl-ease),filter 300ms ease}
 .achievement:not(.locked){animation:slAchievement 650ms var(--sl-ease) both}
 .support-qr{transform-origin:top center}
-.support-qr.show{animation:slQrReveal 520ms var(--sl-ease) both}
+.support-qr.show,.support-qr.sl-qr-enter{animation:slQrReveal 520ms var(--sl-ease) both}
 .site-footer{transition:border-color 350ms ease,box-shadow 350ms ease}
 .attribution-details[open] .credit-note{animation:slQuestionEnter 420ms var(--sl-ease) both}
 #atplConfirmModal:not(.hidden) .atpl-confirm-dialog{animation:slModalIn 420ms var(--sl-ease) both}
@@ -1047,10 +1047,12 @@ $('quizHome').onclick=()=>{save('home');clearInterval(timer);$('quiz').classList
   });
  }
  function enterScreen(el){
-  if(!el||el.classList.contains('hidden')||el.classList.contains('atpl-hidden'))return;
+  if(!el||el.classList.contains('hidden')||el.classList.contains('atpl-hidden')||el.dataset.slScreenAnimating==='1')return;
+  el.dataset.slScreenAnimating='1';
   el.classList.remove('sl-screen-enter');
   void el.offsetWidth;
   el.classList.add('sl-screen-enter');
+  el.addEventListener('animationend',()=>{delete el.dataset.slScreenAnimating},{once:true});
   reveal(el);
  }
  function animateQuestion(){
