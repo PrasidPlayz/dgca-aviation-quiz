@@ -649,7 +649,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "During the compression stroke, the piston moves toward top dead centre with the valves closed, compressing the charge before ignition. The four strokes are intake, compression, power and exhaust, completed over two crankshaft revolutions in a conventional four-stroke engine."
     },
     {
       "id": 22,
@@ -678,7 +679,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Detonation is abnormal combustion in which the remaining unburned end-gas auto-ignites after normal spark initiation. It creates rapid pressure rises and shock waves that can damage engine components. It differs from pre-ignition, where the charge ignites before the scheduled spark."
     },
     {
       "id": 23,
@@ -707,7 +709,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Pre-ignition occurs when the fuel-air charge ignites before the scheduled spark, often due to an overheated component or deposit acting as an ignition source. It can cause severe overheating and damage and may lead to detonation."
     },
     {
       "id": 24,
@@ -736,7 +739,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A turbocharger uses energy from exhaust gases to drive a turbine connected to a compressor. The compressor raises intake manifold pressure, allowing the engine to maintain power at higher altitudes than a naturally aspirated engine, within its operating limits."
     },
     {
       "id": 25,
@@ -765,7 +769,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A constant-speed propeller governor senses RPM and adjusts blade angle to maintain the selected speed. When RPM tends to increase, the governor typically commands a coarser blade angle; when RPM tends to decrease, it commands a finer angle, within system limits."
     },
     {
       "id": 26,
@@ -794,7 +799,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Feathering turns the propeller blades to a high-pitch position that presents minimal frontal area to the airflow. This reduces drag from a windmilling propeller after an engine failure. The procedure and feathering system vary by aircraft."
     },
     {
       "id": 27,
@@ -823,7 +829,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Water contamination can freeze at low temperatures and obstruct filters or fuel lines, interrupting fuel flow. Water can also contribute to corrosion and microbial growth in some fuel systems. Fuel sampling, drainage and approved handling procedures help manage contamination."
     },
     {
       "id": 28,
@@ -852,7 +859,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A crossfeed system allows fuel to be supplied to an engine from a different tank or feed system when the aircraft design permits. It can support fuel balancing and abnormal operations, but valve configuration and limitations are aircraft-specific."
     },
     {
       "id": 29,
@@ -881,7 +889,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "An engine-driven fuel pump provides fuel at the pressure and flow required by the engine fuel-control system. Many aircraft also have electrically driven boost or auxiliary pumps for starting, backup, priming or other specified functions."
     },
     {
       "id": 30,
@@ -910,7 +919,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Lubricating oil forms a film between moving parts to reduce friction and wear. It also carries heat away, helps suspend contaminants for filtration, provides corrosion protection and may contribute to sealing in some engine designs."
     },
     {
       "id": 31,
@@ -939,7 +949,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Low oil pressure can indicate loss of lubrication supply or a system fault and may lead to rapid engine damage. The crew should verify indications as appropriate and follow the aircraft flight manual or checklist, considering associated oil temperature and other parameters."
     },
     {
       "id": 32,
@@ -968,7 +979,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A fire detection system senses temperature or other fire-related conditions in protected zones and provides cockpit warning. Detection and extinguishing are separate functions; the crew must carry out the aircraft-specific checklist and verify the correct system response."
     },
     {
       "id": 33,
@@ -997,7 +1009,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Fire-extinguishing agents and distribution systems are selected for particular hazards and installations. Effectiveness, material compatibility, toxicity, environmental constraints and aircraft design all matter. Flight crew should use the approved procedure and not substitute agents or techniques."
     },
     {
       "id": 34,
@@ -1026,7 +1039,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "As altitude increases, ambient pressure and oxygen partial pressure decrease. Supplemental oxygen helps maintain adequate oxygenation and cognitive function when cabin altitude or operating conditions require it. The applicable use requirements and equipment procedures depend on regulation and aircraft fit."
     },
     {
       "id": 35,
@@ -1055,7 +1069,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Rapid decompression is a sudden loss of cabin pressure, causing cabin altitude to rise quickly. It may be accompanied by noise, fogging, temperature change and structural effects. Immediate crew actions are governed by the aircraft checklist, including oxygen use and emergency descent where required."
     },
     {
       "id": 36,
@@ -1084,7 +1099,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A trim system reduces the control force the pilot must maintain by adjusting an aerodynamic trim surface or control system reference. It does not replace the primary flight controls and must be used in accordance with the aircraft's procedures and limitations."
     },
     {
       "id": 37,
@@ -1113,7 +1129,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Spoilers disrupt airflow over the wing, reducing lift and increasing drag. Depending on aircraft design, they may be used as speed brakes in flight, assist roll control, and deploy on landing to dump lift and improve wheel braking effectiveness."
     },
     {
       "id": 38,
@@ -1142,7 +1159,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Air-ground sensing provides the aircraft systems with information about whether the aircraft is on the ground or airborne. It may influence functions such as thrust reverser logic, landing gear warnings, flight control modes and other interlocks, depending on the aircraft."
     },
     {
       "id": 39,
@@ -1171,7 +1189,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "An anti-skid system monitors wheel deceleration or slip and modulates brake pressure to reduce the likelihood of wheel lock. This helps preserve tyre/runway friction, braking effectiveness and directional control. System logic and limitations vary by aircraft."
     },
     {
       "id": 40,
@@ -1200,7 +1219,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Anti-icing systems are intended to prevent or limit ice accretion on protected surfaces, while de-icing systems remove ice after it has accumulated. Some systems have combined capabilities. The aircraft manual defines the correct use, limitations and operating procedures."
     }
   ],
   "notes": [
