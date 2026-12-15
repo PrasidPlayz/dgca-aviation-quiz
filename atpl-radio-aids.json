@@ -50,6 +50,18 @@
         {
           "value": "A",
           "label": "To provide bearing information based on the aircraft's magnetic bearing from the station"
+        },
+        {
+          "value": "B",
+          "label": "The magnetic bearing from the VOR station to the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Slant-range distance between the aircraft and the ground transponder"
+        },
+        {
+          "value": "D",
+          "label": "DME reports slant range, including the vertical component"
         }
       ],
       "answer": "A",
@@ -62,11 +74,12 @@
       "question": "A VOR radial is defined as:",
       "options": [
         {
-          "value": "D",
-          "label": "The magnetic bearing from the aircraft to the station"
+          "value": "A",
+          "label": "The true track flown by the aircraft"
         },
         {
-          "label": "The true track flown by the aircraft"
+          "value": "B",
+          "label": "The magnetic bearing from the aircraft to the station"
         },
         {
           "value": "C",
@@ -74,10 +87,7 @@
         },
         {
           "value": "D",
-          "label": "The magnetic bearing from the aircraft to the station"
-        },
-        {
-          "label": "The true track flown by the aircraft"
+          "label": "To provide bearing information based on the aircraft's magnetic bearing from the station"
         }
       ],
       "answer": "C",
@@ -90,7 +100,7 @@
       "question": "What does a DME system measure directly?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "Ground distance along the route"
         },
         {
@@ -99,7 +109,11 @@
         },
         {
           "value": "C",
-          "label": "Ground distance along the route"
+          "label": "To provide bearing information based on the aircraft's magnetic bearing from the station"
+        },
+        {
+          "value": "D",
+          "label": "The magnetic bearing from the VOR station to the aircraft"
         }
       ],
       "answer": "B",
@@ -112,26 +126,20 @@
       "question": "Why can DME distance differ from the aircraft's horizontal distance to the station?",
       "options": [
         {
-          "label": "DME always uses true rather than magnetic north"
+          "value": "A",
+          "label": "DME corrects for wind automatically"
         },
         {
+          "value": "B",
           "label": "DME measures distance over the ground track flown"
         },
         {
-          "label": "DME corrects for wind automatically"
+          "value": "C",
+          "label": "DME always uses true rather than magnetic north"
         },
         {
           "value": "D",
           "label": "DME reports slant range, including the vertical component"
-        },
-        {
-          "label": "DME always uses true rather than magnetic north"
-        },
-        {
-          "label": "DME measures distance over the ground track flown"
-        },
-        {
-          "label": "DME corrects for wind automatically"
         }
       ],
       "answer": "D",
@@ -144,7 +152,7 @@
       "question": "An ADF receiver tuned to an NDB indicates the relative bearing of the station. To obtain the magnetic bearing to the station, the pilot should:",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "Subtract the relative bearing from the true heading"
         },
         {
@@ -153,7 +161,11 @@
         },
         {
           "value": "C",
-          "label": "Subtract the relative bearing from the true heading"
+          "label": "To provide bearing information based on the aircraft's magnetic bearing from the station"
+        },
+        {
+          "value": "D",
+          "label": "The magnetic bearing from the VOR station to the aircraft"
         }
       ],
       "answer": "B",
@@ -168,6 +180,18 @@
         {
           "value": "A",
           "label": "Localizer"
+        },
+        {
+          "value": "B",
+          "label": "Glide path"
+        },
+        {
+          "value": "C",
+          "label": "To identify specific positions along the approach path by coded audio and visual indications"
+        },
+        {
+          "value": "D",
+          "label": "It confirms that the receiver is tuned to the intended facility"
         }
       ],
       "answer": "A",
@@ -180,26 +204,20 @@
       "question": "Which ILS component provides vertical guidance along the nominal approach path?",
       "options": [
         {
-          "label": "Localizer"
+          "value": "A",
+          "label": "Approach lighting system"
         },
         {
+          "value": "B",
           "label": "Outer marker"
         },
         {
-          "label": "Approach lighting system"
+          "value": "C",
+          "label": "Localizer"
         },
         {
           "value": "D",
           "label": "Glide path"
-        },
-        {
-          "label": "Localizer"
-        },
-        {
-          "label": "Outer marker"
-        },
-        {
-          "label": "Approach lighting system"
         }
       ],
       "answer": "D",
@@ -212,11 +230,12 @@
       "question": "What is the main purpose of ILS marker beacons, where installed?",
       "options": [
         {
-          "value": "D",
-          "label": "To provide aircraft heading"
+          "value": "A",
+          "label": "To transmit the runway weather report"
         },
         {
-          "label": "To transmit the runway weather report"
+          "value": "B",
+          "label": "To provide aircraft heading"
         },
         {
           "value": "C",
@@ -224,10 +243,7 @@
         },
         {
           "value": "D",
-          "label": "To provide aircraft heading"
-        },
-        {
-          "label": "To transmit the runway weather report"
+          "label": "Localizer"
         }
       ],
       "answer": "C",
@@ -242,6 +258,18 @@
         {
           "value": "A",
           "label": "It confirms that the receiver is tuned to the intended facility"
+        },
+        {
+          "value": "B",
+          "label": "Localizer"
+        },
+        {
+          "value": "C",
+          "label": "Glide path"
+        },
+        {
+          "value": "D",
+          "label": "To identify specific positions along the approach path by coded audio and visual indications"
         }
       ],
       "answer": "A",
@@ -254,7 +282,7 @@
       "question": "What is the purpose of a back-course localizer indication, where a back-course procedure is published?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "To provide glide path guidance from the runway threshold"
         },
         {
@@ -263,7 +291,11 @@
         },
         {
           "value": "C",
-          "label": "To provide glide path guidance from the runway threshold"
+          "label": "Localizer"
+        },
+        {
+          "value": "D",
+          "label": "Glide path"
         }
       ],
       "answer": "B",
@@ -276,11 +308,12 @@
       "question": "What is the primary purpose of secondary surveillance radar (SSR) in cooperative surveillance?",
       "options": [
         {
-          "value": "D",
-          "label": "To detect aircraft solely from reflected primary radar energy"
+          "value": "A",
+          "label": "To measure runway friction"
         },
         {
-          "label": "To measure runway friction"
+          "value": "B",
+          "label": "To detect aircraft solely from reflected primary radar energy"
         },
         {
           "value": "C",
@@ -288,10 +321,7 @@
         },
         {
           "value": "D",
-          "label": "To detect aircraft solely from reflected primary radar energy"
-        },
-        {
-          "label": "To measure runway friction"
+          "label": "7700"
         }
       ],
       "answer": "C",
@@ -304,26 +334,20 @@
       "question": "Which transponder code is internationally recognised as the general emergency code?",
       "options": [
         {
-          "label": "7000"
-        },
-        {
+          "value": "A",
           "label": "7500"
         },
         {
-          "label": "7600"
+          "value": "B",
+          "label": "7000"
+        },
+        {
+          "value": "C",
+          "label": "To interrogate aircraft transponders and receive coded replies"
         },
         {
           "value": "D",
           "label": "7700"
-        },
-        {
-          "label": "7000"
-        },
-        {
-          "label": "7500"
-        },
-        {
-          "label": "7600"
         }
       ],
       "answer": "D",
@@ -336,7 +360,7 @@
       "question": "Which transponder code is associated with radio communication failure?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "7500"
         },
         {
@@ -345,7 +369,11 @@
         },
         {
           "value": "C",
-          "label": "7500"
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        },
+        {
+          "value": "D",
+          "label": "7700"
         }
       ],
       "answer": "B",
@@ -358,11 +386,12 @@
       "question": "What is the principal purpose of ACAS/TCAS?",
       "options": [
         {
-          "value": "D",
-          "label": "To provide weather radar imagery"
+          "value": "A",
+          "label": "To replace all ATC separation services"
         },
         {
-          "label": "To replace all ATC separation services"
+          "value": "B",
+          "label": "To provide weather radar imagery"
         },
         {
           "value": "C",
@@ -370,10 +399,7 @@
         },
         {
           "value": "D",
-          "label": "To provide weather radar imagery"
-        },
-        {
-          "label": "To replace all ATC separation services"
+          "label": "To interrogate aircraft transponders and receive coded replies"
         }
       ],
       "answer": "C",
@@ -388,6 +414,18 @@
         {
           "value": "A",
           "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "B",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        },
+        {
+          "value": "C",
+          "label": "7700"
+        },
+        {
+          "value": "D",
+          "label": "7600"
         }
       ],
       "answer": "A",
@@ -400,26 +438,20 @@
       "question": "What is the basic principle used by GNSS receivers to determine position?",
       "options": [
         {
-          "label": "Triangulation using only two satellites"
+          "value": "A",
+          "label": "Comparing localizer and glide path signals"
         },
         {
+          "value": "B",
           "label": "Dead reckoning using heading and airspeed only"
         },
         {
-          "label": "Comparing localizer and glide path signals"
+          "value": "C",
+          "label": "Triangulation using only two satellites"
         },
         {
           "value": "D",
           "label": "Trilateration using measured signal travel times from multiple satellites"
-        },
-        {
-          "label": "Triangulation using only two satellites"
-        },
-        {
-          "label": "Dead reckoning using heading and airspeed only"
-        },
-        {
-          "label": "Comparing localizer and glide path signals"
         }
       ],
       "answer": "D",
@@ -432,11 +464,12 @@
       "question": "What does RAIM provide in a GNSS navigation context?",
       "options": [
         {
-          "value": "D",
-          "label": "A direct measurement of radio altitude"
+          "value": "A",
+          "label": "A method of increasing engine thrust"
         },
         {
-          "label": "A method of increasing engine thrust"
+          "value": "B",
+          "label": "A direct measurement of radio altitude"
         },
         {
           "value": "C",
@@ -444,10 +477,7 @@
         },
         {
           "value": "D",
-          "label": "A direct measurement of radio altitude"
-        },
-        {
-          "label": "A method of increasing engine thrust"
+          "label": "Trilateration using measured signal travel times from multiple satellites"
         }
       ],
       "answer": "C",
@@ -460,7 +490,7 @@
       "question": "What is a key characteristic of an inertial navigation system (INS)?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "It requires continuous reception of ground radio signals to calculate position"
         },
         {
@@ -469,7 +499,11 @@
         },
         {
           "value": "C",
-          "label": "It requires continuous reception of ground radio signals to calculate position"
+          "label": "Trilateration using measured signal travel times from multiple satellites"
+        },
+        {
+          "value": "D",
+          "label": "An independent check on the integrity of satellite navigation measurements using redundant satellite information"
         }
       ],
       "answer": "B",
@@ -484,6 +518,18 @@
         {
           "value": "A",
           "label": "To manage navigation and performance functions using aircraft and route data"
+        },
+        {
+          "value": "B",
+          "label": "Trilateration using measured signal travel times from multiple satellites"
+        },
+        {
+          "value": "C",
+          "label": "An independent check on the integrity of satellite navigation measurements using redundant satellite information"
+        },
+        {
+          "value": "D",
+          "label": "It estimates motion and position from onboard sensors without relying on external radio navigation signals"
         }
       ],
       "answer": "A",
@@ -496,26 +542,20 @@
       "question": "What does a radio altimeter measure?",
       "options": [
         {
-          "label": "Altitude above mean sea level"
+          "value": "A",
+          "label": "Flight level relative to 1013.25 hPa"
         },
         {
+          "value": "B",
           "label": "Pressure altitude above the standard datum"
         },
         {
-          "label": "Flight level relative to 1013.25 hPa"
+          "value": "C",
+          "label": "Altitude above mean sea level"
         },
         {
           "value": "D",
           "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
-        },
-        {
-          "label": "Altitude above mean sea level"
-        },
-        {
-          "label": "Pressure altitude above the standard datum"
-        },
-        {
-          "label": "Flight level relative to 1013.25 hPa"
         }
       ],
       "answer": "D",
@@ -528,7 +568,7 @@
       "question": "What is the purpose of an attitude indicator?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "To display magnetic variation"
         },
         {
@@ -537,7 +577,11 @@
         },
         {
           "value": "C",
-          "label": "To display magnetic variation"
+          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
+        },
+        {
+          "value": "D",
+          "label": "To detect precipitation-related returns ahead of the aircraft"
         }
       ],
       "answer": "B",
@@ -550,11 +594,12 @@
       "question": "What is the main purpose of an aircraft weather radar?",
       "options": [
         {
-          "value": "D",
-          "label": "To identify all other aircraft regardless of transponder"
+          "value": "A",
+          "label": "To measure true airspeed directly"
         },
         {
-          "label": "To measure true airspeed directly"
+          "value": "B",
+          "label": "To identify all other aircraft regardless of transponder"
         },
         {
           "value": "C",
@@ -562,10 +607,7 @@
         },
         {
           "value": "D",
-          "label": "To identify all other aircraft regardless of transponder"
-        },
-        {
-          "label": "To measure true airspeed directly"
+          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
         }
       ],
       "answer": "C",
@@ -580,6 +622,18 @@
         {
           "value": "A",
           "label": "To provide terrain and obstacle awareness and alert the crew to potentially hazardous proximity"
+        },
+        {
+          "value": "B",
+          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
+        },
+        {
+          "value": "C",
+          "label": "To display aircraft pitch and bank attitude relative to a reference"
+        },
+        {
+          "value": "D",
+          "label": "To detect precipitation-related returns ahead of the aircraft"
         }
       ],
       "answer": "A",
