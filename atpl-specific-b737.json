@@ -1,0 +1,1379 @@
+{
+  "title": "DGCA ATPL Technical Specific - Boeing 737-800 NG (CFM56-7B)",
+  "aircraftConfiguration": "Boeing 737-800 NG baseline with CFM56-7B engine family. Engine rating, winglet fit, modification status and operator-specific equipment are not assumed.",
+  "durationMinutes": 60,
+  "passPercent": 70,
+  "status": "complete",
+  "plannedQuestions": 50,
+  "questionsCompleted": 50,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6.",
+    "Original student practice material based on broad aircraft-system architecture and manufacturer family-level descriptions.",
+    "No proprietary manuals or examination papers reproduced. No unverified limitations, memory items, switch positions, performance figures, dispatch rules or operator procedures are included.",
+    "Use current approved aircraft documentation for exact aircraft effectivity and operational procedures; independent type-rated instructor/SME validation remains outstanding."
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Aircraft Architecture & Flight Deck",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Flight Controls",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Hydraulic & Landing Gear Systems",
+      "start": 11,
+      "end": 15
+    },
+    {
+      "id": 4,
+      "title": "Electrical Power",
+      "start": 16,
+      "end": 20
+    },
+    {
+      "id": 5,
+      "title": "Engines & Fuel",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "id": 6,
+      "title": "Pneumatic & Pressurisation",
+      "start": 26,
+      "end": 30
+    },
+    {
+      "id": 7,
+      "title": "Fire & Ice Protection",
+      "start": 31,
+      "end": 35
+    },
+    {
+      "id": 8,
+      "title": "Avionics & Autoflight",
+      "start": 36,
+      "end": 40
+    },
+    {
+      "id": 9,
+      "title": "Instruments & Indications",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "id": 10,
+      "title": "Integrated Technical Scenarios",
+      "start": 46,
+      "end": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which control interface is characteristic of the 737NG flight deck?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conventional control columns and control wheels"
+        },
+        {
+          "value": "B",
+          "label": "Independent Airbus-style side-sticks"
+        },
+        {
+          "value": "C",
+          "label": "A single centre joystick"
+        },
+        {
+          "value": "D",
+          "label": "A yoke mechanically linked to both pilots' seats"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 737NG uses conventional control columns and control wheels, unlike side-stick fly-by-wire flight decks."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which statement is also correct about this system or design feature? Which control interface is characteristic of the 737NG flight deck?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Independent Airbus-style side-sticks"
+        },
+        {
+          "value": "B",
+          "label": "Conventional control columns and control wheels"
+        },
+        {
+          "value": "C",
+          "label": "A single centre joystick"
+        },
+        {
+          "value": "D",
+          "label": "A yoke mechanically linked to both pilots' seats"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 737NG uses conventional control columns and control wheels, unlike side-stick fly-by-wire flight decks."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "What is the principal purpose of the 737NG overhead panel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To display the primary navigation map only"
+        },
+        {
+          "value": "B",
+          "label": "To replace the flight management computer"
+        },
+        {
+          "value": "C",
+          "label": "To group controls and indications for many aircraft systems"
+        },
+        {
+          "value": "D",
+          "label": "To provide passenger entertainment controls"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The overhead panel groups controls and indications for electrical, hydraulic, fuel, pneumatic and other systems."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which statement is also correct about this system or design feature? What is the principal purpose of the 737NG overhead panel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To display the primary navigation map only"
+        },
+        {
+          "value": "B",
+          "label": "To replace the flight management computer"
+        },
+        {
+          "value": "C",
+          "label": "To provide passenger entertainment controls"
+        },
+        {
+          "value": "D",
+          "label": "To group controls and indications for many aircraft systems"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The overhead panel groups controls and indications for electrical, hydraulic, fuel, pneumatic and other systems."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which statement best describes the 737NG primary flight-control architecture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conventional mechanical control linkages with hydraulic power assistance for major surfaces"
+        },
+        {
+          "value": "B",
+          "label": "All primary controls are exclusively fly-by-wire"
+        },
+        {
+          "value": "C",
+          "label": "The autopilot directly moves the pilot seats"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft has no mechanical control path"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 737NG retains conventional mechanical control linkages, with hydraulic power assistance for major flight-control surfaces."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Which statement is also correct about this system or design feature? Which statement best describes the 737NG primary flight-control architecture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All primary controls are exclusively fly-by-wire"
+        },
+        {
+          "value": "B",
+          "label": "Conventional mechanical control linkages with hydraulic power assistance for major surfaces"
+        },
+        {
+          "value": "C",
+          "label": "The autopilot directly moves the pilot seats"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft has no mechanical control path"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 737NG retains conventional mechanical control linkages, with hydraulic power assistance for major flight-control surfaces."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "What is the purpose of the electronic flight instrument system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To generate hydraulic pressure"
+        },
+        {
+          "value": "B",
+          "label": "To distribute cabin oxygen"
+        },
+        {
+          "value": "C",
+          "label": "To present primary flight and navigation information electronically"
+        },
+        {
+          "value": "D",
+          "label": "To replace all standby instruments"
+        }
+      ],
+      "answer": "C",
+      "explanation": "EFIS presents flight and navigation data on electronic displays. Standby instruments and independent sources remain important."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of the electronic flight instrument system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To generate hydraulic pressure"
+        },
+        {
+          "value": "B",
+          "label": "To distribute cabin oxygen"
+        },
+        {
+          "value": "C",
+          "label": "To replace all standby instruments"
+        },
+        {
+          "value": "D",
+          "label": "To present primary flight and navigation information electronically"
+        }
+      ],
+      "answer": "D",
+      "explanation": "EFIS presents flight and navigation data on electronic displays. Standby instruments and independent sources remain important."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Why must a 737-800's exact configuration be identified for technical study?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine fit, equipment options and modifications can affect system details"
+        },
+        {
+          "value": "B",
+          "label": "Every 737-800 has identical equipment and procedures"
+        },
+        {
+          "value": "C",
+          "label": "Only cabin layout changes between aircraft"
+        },
+        {
+          "value": "D",
+          "label": "The model number defines every operator procedure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Engine fit, equipment options and modifications can affect details. This bank uses a CFM56-7B baseline."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Which statement is also correct about this system or design feature? Why must a 737-800's exact configuration be identified for technical study?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Every 737-800 has identical equipment and procedures"
+        },
+        {
+          "value": "B",
+          "label": "Engine fit, equipment options and modifications can affect system details"
+        },
+        {
+          "value": "C",
+          "label": "Only cabin layout changes between aircraft"
+        },
+        {
+          "value": "D",
+          "label": "The model number defines every operator procedure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Engine fit, equipment options and modifications can affect details. This bank uses a CFM56-7B baseline."
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "Which surfaces provide principal roll control on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Elevators only"
+        },
+        {
+          "value": "B",
+          "label": "Rudder only"
+        },
+        {
+          "value": "C",
+          "label": "Ailerons, with spoilers also contributing"
+        },
+        {
+          "value": "D",
+          "label": "Leading-edge slats"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ailerons provide primary roll control, while flight spoilers can augment roll control."
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "Which statement is also correct about this system or design feature? Which surfaces provide principal roll control on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Elevators only"
+        },
+        {
+          "value": "B",
+          "label": "Rudder only"
+        },
+        {
+          "value": "C",
+          "label": "Leading-edge slats"
+        },
+        {
+          "value": "D",
+          "label": "Ailerons, with spoilers also contributing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ailerons provide primary roll control, while flight spoilers can augment roll control."
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the primary function of the elevator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control pitch about the lateral axis"
+        },
+        {
+          "value": "B",
+          "label": "Control yaw about the vertical axis"
+        },
+        {
+          "value": "C",
+          "label": "Control roll about the longitudinal axis"
+        },
+        {
+          "value": "D",
+          "label": "Control engine thrust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The elevators primarily control pitch by changing aerodynamic force on the tail."
+    },
+    {
+      "id": 14,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "Which statement is also correct about this system or design feature? What is the primary function of the elevator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control yaw about the vertical axis"
+        },
+        {
+          "value": "B",
+          "label": "Control pitch about the lateral axis"
+        },
+        {
+          "value": "C",
+          "label": "Control roll about the longitudinal axis"
+        },
+        {
+          "value": "D",
+          "label": "Control engine thrust"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The elevators primarily control pitch by changing aerodynamic force on the tail."
+    },
+    {
+      "id": 15,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the primary function of the rudder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control cabin differential pressure"
+        },
+        {
+          "value": "B",
+          "label": "Extend the landing gear"
+        },
+        {
+          "value": "C",
+          "label": "Control yaw and directional movement"
+        },
+        {
+          "value": "D",
+          "label": "Vary wing camber"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The rudder controls yaw and supports directional control, including in asymmetric-thrust conditions."
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement is also correct about this system or design feature? What is the primary function of the rudder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control cabin differential pressure"
+        },
+        {
+          "value": "B",
+          "label": "Extend the landing gear"
+        },
+        {
+          "value": "C",
+          "label": "Vary wing camber"
+        },
+        {
+          "value": "D",
+          "label": "Control yaw and directional movement"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The rudder controls yaw and supports directional control, including in asymmetric-thrust conditions."
+    },
+    {
+      "id": 17,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What is the general purpose of speed-trim augmentation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide pitch-trim assistance under defined operating conditions"
+        },
+        {
+          "value": "B",
+          "label": "Control propeller blade angle"
+        },
+        {
+          "value": "C",
+          "label": "Replace the elevator feel system"
+        },
+        {
+          "value": "D",
+          "label": "Set nose-wheel steering angle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Speed trim is a stability-augmentation function that can provide pitch-trim assistance under defined conditions."
+    },
+    {
+      "id": 18,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement is also correct about this system or design feature? What is the general purpose of speed-trim augmentation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control propeller blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Provide pitch-trim assistance under defined operating conditions"
+        },
+        {
+          "value": "C",
+          "label": "Replace the elevator feel system"
+        },
+        {
+          "value": "D",
+          "label": "Set nose-wheel steering angle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Speed trim is a stability-augmentation function that can provide pitch-trim assistance under defined conditions."
+    },
+    {
+      "id": 19,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What does the stabilizer trim system adjust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine bypass ratio"
+        },
+        {
+          "value": "B",
+          "label": "Rudder travel only"
+        },
+        {
+          "value": "C",
+          "label": "The horizontal stabilizer setting to help balance pitch forces"
+        },
+        {
+          "value": "D",
+          "label": "Hydraulic reservoir pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Stabilizer trim changes the tailplane setting and helps reduce sustained control force."
+    },
+    {
+      "id": 20,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement is also correct about this system or design feature? What does the stabilizer trim system adjust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine bypass ratio"
+        },
+        {
+          "value": "B",
+          "label": "Rudder travel only"
+        },
+        {
+          "value": "C",
+          "label": "Hydraulic reservoir pressure"
+        },
+        {
+          "value": "D",
+          "label": "The horizontal stabilizer setting to help balance pitch forces"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Stabilizer trim changes the tailplane setting and helps reduce sustained control force."
+    },
+    {
+      "id": 21,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "How many principal hydraulic systems are installed on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Two systems, A and B, plus a standby system"
+        },
+        {
+          "value": "B",
+          "label": "One common system"
+        },
+        {
+          "value": "C",
+          "label": "Three systems named Green, Blue and Yellow"
+        },
+        {
+          "value": "D",
+          "label": "Four systems numbered 1 through 4"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 737NG has hydraulic systems A and B and a standby system, with distinct service assignments."
+    },
+    {
+      "id": 22,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "Which statement is also correct about this system or design feature? How many principal hydraulic systems are installed on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One common system"
+        },
+        {
+          "value": "B",
+          "label": "Two systems, A and B, plus a standby system"
+        },
+        {
+          "value": "C",
+          "label": "Three systems named Green, Blue and Yellow"
+        },
+        {
+          "value": "D",
+          "label": "Four systems numbered 1 through 4"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 737NG has hydraulic systems A and B and a standby system, with distinct service assignments."
+    },
+    {
+      "id": 23,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "What is a key purpose of the standby hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressurise the cabin"
+        },
+        {
+          "value": "B",
+          "label": "Supply fuel to both engines"
+        },
+        {
+          "value": "C",
+          "label": "Provide alternate hydraulic power to selected functions"
+        },
+        {
+          "value": "D",
+          "label": "Cool electrical generators"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The standby system can provide hydraulic power to selected functions under specified conditions."
+    },
+    {
+      "id": 24,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "Which statement is also correct about this system or design feature? What is a key purpose of the standby hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressurise the cabin"
+        },
+        {
+          "value": "B",
+          "label": "Supply fuel to both engines"
+        },
+        {
+          "value": "C",
+          "label": "Cool electrical generators"
+        },
+        {
+          "value": "D",
+          "label": "Provide alternate hydraulic power to selected functions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The standby system can provide hydraulic power to selected functions under specified conditions."
+    },
+    {
+      "id": 25,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "What does the landing gear control system manage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gear extension, retraction, sequencing and indications"
+        },
+        {
+          "value": "B",
+          "label": "Engine ignition timing"
+        },
+        {
+          "value": "C",
+          "label": "Cabin temperature schedules"
+        },
+        {
+          "value": "D",
+          "label": "Flight director bars"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The landing gear system manages movement, sequencing and associated indications."
+    },
+    {
+      "id": 26,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Which statement is also correct about this system or design feature? What does the landing gear control system manage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine ignition timing"
+        },
+        {
+          "value": "B",
+          "label": "Gear extension, retraction, sequencing and indications"
+        },
+        {
+          "value": "C",
+          "label": "Cabin temperature schedules"
+        },
+        {
+          "value": "D",
+          "label": "Flight director bars"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The landing gear system manages movement, sequencing and associated indications."
+    },
+    {
+      "id": 27,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "What is the purpose of nose-wheel steering?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pitch control in flight"
+        },
+        {
+          "value": "B",
+          "label": "Cabin pressure scheduling"
+        },
+        {
+          "value": "C",
+          "label": "Directional control during ground manoeuvring"
+        },
+        {
+          "value": "D",
+          "label": "Wing leading-edge device control"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nose-wheel steering assists directional control during taxi and other ground operations."
+    },
+    {
+      "id": 28,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of nose-wheel steering?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pitch control in flight"
+        },
+        {
+          "value": "B",
+          "label": "Cabin pressure scheduling"
+        },
+        {
+          "value": "C",
+          "label": "Wing leading-edge device control"
+        },
+        {
+          "value": "D",
+          "label": "Directional control during ground manoeuvring"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nose-wheel steering assists directional control during taxi and other ground operations."
+    },
+    {
+      "id": 29,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "What does anti-skid protection help prevent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Wheel lock during braking"
+        },
+        {
+          "value": "B",
+          "label": "All wheel rotation after touchdown"
+        },
+        {
+          "value": "C",
+          "label": "Cabin depressurisation"
+        },
+        {
+          "value": "D",
+          "label": "Automatic speed-brake deployment in cruise"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Anti-skid modulates braking to reduce wheel-lock tendency and improve directional control."
+    },
+    {
+      "id": 30,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Which statement is also correct about this system or design feature? What does anti-skid protection help prevent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All wheel rotation after touchdown"
+        },
+        {
+          "value": "B",
+          "label": "Wheel lock during braking"
+        },
+        {
+          "value": "C",
+          "label": "Cabin depressurisation"
+        },
+        {
+          "value": "D",
+          "label": "Automatic speed-brake deployment in cruise"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Anti-skid modulates braking to reduce wheel-lock tendency and improve directional control."
+    },
+    {
+      "id": 31,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "Which sources normally provide main AC generation on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft batteries only"
+        },
+        {
+          "value": "B",
+          "label": "Hydraulic pumps"
+        },
+        {
+          "value": "C",
+          "label": "Engine-driven generators and an APU generator"
+        },
+        {
+          "value": "D",
+          "label": "Pitot-static system"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Engine-driven generators provide normal AC power; the APU generator can provide another source when available."
+    },
+    {
+      "id": 32,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "Which statement is also correct about this system or design feature? Which sources normally provide main AC generation on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft batteries only"
+        },
+        {
+          "value": "B",
+          "label": "Hydraulic pumps"
+        },
+        {
+          "value": "C",
+          "label": "Pitot-static system"
+        },
+        {
+          "value": "D",
+          "label": "Engine-driven generators and an APU generator"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Engine-driven generators provide normal AC power; the APU generator can provide another source when available."
+    },
+    {
+      "id": 33,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the principal role of aircraft batteries?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Supply backup DC power to selected essential loads"
+        },
+        {
+          "value": "B",
+          "label": "Supply all normal high-load AC services indefinitely"
+        },
+        {
+          "value": "C",
+          "label": "Pressurise hydraulic reservoirs"
+        },
+        {
+          "value": "D",
+          "label": "Drive engine compressors"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Batteries support selected DC and standby functions, not the entire aircraft load indefinitely."
+    },
+    {
+      "id": 34,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "Which statement is also correct about this system or design feature? What is the principal role of aircraft batteries?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Supply all normal high-load AC services indefinitely"
+        },
+        {
+          "value": "B",
+          "label": "Supply backup DC power to selected essential loads"
+        },
+        {
+          "value": "C",
+          "label": "Pressurise hydraulic reservoirs"
+        },
+        {
+          "value": "D",
+          "label": "Drive engine compressors"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Batteries support selected DC and standby functions, not the entire aircraft load indefinitely."
+    },
+    {
+      "id": 35,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What does a transformer-rectifier unit do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Converts hydraulic pressure to frequency"
+        },
+        {
+          "value": "B",
+          "label": "Converts fuel flow into thrust"
+        },
+        {
+          "value": "C",
+          "label": "Converts AC electrical power to DC"
+        },
+        {
+          "value": "D",
+          "label": "Converts DC into pneumatic pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A transformer-rectifier converts AC input into DC output for the aircraft DC system."
+    },
+    {
+      "id": 36,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Which statement is also correct about this system or design feature? What does a transformer-rectifier unit do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Converts hydraulic pressure to frequency"
+        },
+        {
+          "value": "B",
+          "label": "Converts fuel flow into thrust"
+        },
+        {
+          "value": "C",
+          "label": "Converts DC into pneumatic pressure"
+        },
+        {
+          "value": "D",
+          "label": "Converts AC electrical power to DC"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A transformer-rectifier converts AC input into DC output for the aircraft DC system."
+    },
+    {
+      "id": 37,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Why are electrical buses separated into groups?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To distribute power and support load management and fault isolation"
+        },
+        {
+          "value": "B",
+          "label": "To connect every load to one unprotected source"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate circuit protection"
+        },
+        {
+          "value": "D",
+          "label": "To make all faults affect every system"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bus architecture distributes power and supports protection, isolation and reconfiguration."
+    },
+    {
+      "id": 38,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Which statement is also correct about this system or design feature? Why are electrical buses separated into groups?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To connect every load to one unprotected source"
+        },
+        {
+          "value": "B",
+          "label": "To distribute power and support load management and fault isolation"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate circuit protection"
+        },
+        {
+          "value": "D",
+          "label": "To make all faults affect every system"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bus architecture distributes power and supports protection, isolation and reconfiguration."
+    },
+    {
+      "id": 39,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "What is the purpose of circuit breakers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase generator voltage beyond design"
+        },
+        {
+          "value": "B",
+          "label": "Regulate fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "Protect circuits against excessive current"
+        },
+        {
+          "value": "D",
+          "label": "Move primary flight controls"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Circuit breakers protect wiring and equipment against overcurrent. Resetting them is governed by approved procedures."
+    },
+    {
+      "id": 40,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of circuit breakers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase generator voltage beyond design"
+        },
+        {
+          "value": "B",
+          "label": "Regulate fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "Move primary flight controls"
+        },
+        {
+          "value": "D",
+          "label": "Protect circuits against excessive current"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Circuit breakers protect wiring and equipment against overcurrent. Resetting them is governed by approved procedures."
+    },
+    {
+      "id": 41,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Which engine family is the baseline for this 737-800 bank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "CFM56-7B"
+        },
+        {
+          "value": "B",
+          "label": "PW127M"
+        },
+        {
+          "value": "C",
+          "label": "Trent 700"
+        },
+        {
+          "value": "D",
+          "label": "GE90"
+        }
+      ],
+      "answer": "A",
+      "explanation": "This study baseline is the 737-800 NG powered by the CFM56-7B family."
+    },
+    {
+      "id": 42,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Which statement is also correct about this system or design feature? Which engine family is the baseline for this 737-800 bank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PW127M"
+        },
+        {
+          "value": "B",
+          "label": "CFM56-7B"
+        },
+        {
+          "value": "C",
+          "label": "Trent 700"
+        },
+        {
+          "value": "D",
+          "label": "GE90"
+        }
+      ],
+      "answer": "B",
+      "explanation": "This study baseline is the 737-800 NG powered by the CFM56-7B family."
+    },
+    {
+      "id": 43,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "What type of engine is the CFM56-7B?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Free-turbine turboprop"
+        },
+        {
+          "value": "B",
+          "label": "Supercharged piston engine"
+        },
+        {
+          "value": "C",
+          "label": "High-bypass turbofan"
+        },
+        {
+          "value": "D",
+          "label": "Helicopter turboshaft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The CFM56-7B is a high-bypass turbofan designed for the 737NG family."
+    },
+    {
+      "id": 44,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Which statement is also correct about this system or design feature? What type of engine is the CFM56-7B?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Free-turbine turboprop"
+        },
+        {
+          "value": "B",
+          "label": "Supercharged piston engine"
+        },
+        {
+          "value": "C",
+          "label": "Helicopter turboshaft"
+        },
+        {
+          "value": "D",
+          "label": "High-bypass turbofan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The CFM56-7B is a high-bypass turbofan designed for the 737NG family."
+    },
+    {
+      "id": 45,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "What is the fan's principal contribution in a high-bypass turbofan?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Accelerates substantial airflow around the engine core to produce thrust"
+        },
+        {
+          "value": "B",
+          "label": "Operates landing gear doors"
+        },
+        {
+          "value": "C",
+          "label": "Generates cabin oxygen chemically"
+        },
+        {
+          "value": "D",
+          "label": "Acts as the engine oil pump"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The large fan accelerates a substantial airflow around the core, contributing significantly to thrust."
+    },
+    {
+      "id": 46,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Which statement is also correct about this system or design feature? What is the fan's principal contribution in a high-bypass turbofan?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Operates landing gear doors"
+        },
+        {
+          "value": "B",
+          "label": "Accelerates substantial airflow around the engine core to produce thrust"
+        },
+        {
+          "value": "C",
+          "label": "Generates cabin oxygen chemically"
+        },
+        {
+          "value": "D",
+          "label": "Acts as the engine oil pump"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The large fan accelerates a substantial airflow around the core, contributing significantly to thrust."
+    },
+    {
+      "id": 47,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Why is fuel stored in multiple tanks?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To eliminate fuel pumps"
+        },
+        {
+          "value": "B",
+          "label": "To cool the cabin directly"
+        },
+        {
+          "value": "C",
+          "label": "To provide storage and support fuel feed and aircraft balance requirements"
+        },
+        {
+          "value": "D",
+          "label": "To control hydraulic pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The tank arrangement supports fuel storage and feed management; exact sequencing is configuration-specific."
+    },
+    {
+      "id": 48,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Which statement is also correct about this system or design feature? Why is fuel stored in multiple tanks?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To eliminate fuel pumps"
+        },
+        {
+          "value": "B",
+          "label": "To cool the cabin directly"
+        },
+        {
+          "value": "C",
+          "label": "To control hydraulic pressure"
+        },
+        {
+          "value": "D",
+          "label": "To provide storage and support fuel feed and aircraft balance requirements"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The tank arrangement supports fuel storage and feed management; exact sequencing is configuration-specific."
+    },
+    {
+      "id": 49,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "What is the general purpose of engine fuel shutoff capability?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Isolate fuel supply to an engine when required by approved procedure"
+        },
+        {
+          "value": "B",
+          "label": "Increase fan blade angle"
+        },
+        {
+          "value": "C",
+          "label": "Supply hydraulic power to the rudder"
+        },
+        {
+          "value": "D",
+          "label": "Control APU starter speed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fuel shutoff capability allows the engine fuel supply to be isolated when required."
+    },
+    {
+      "id": 50,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Which statement is also correct about this system or design feature? What is the general purpose of engine fuel shutoff capability?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase fan blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Isolate fuel supply to an engine when required by approved procedure"
+        },
+        {
+          "value": "C",
+          "label": "Supply hydraulic power to the rudder"
+        },
+        {
+          "value": "D",
+          "label": "Control APU starter speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fuel shutoff capability allows the engine fuel supply to be isolated when required."
+    }
+  ]
+}
