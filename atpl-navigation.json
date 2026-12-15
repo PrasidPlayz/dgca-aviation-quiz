@@ -1361,27 +1361,27 @@
     {
       "id": 52,
       "section": 3,
-      "question": "Which description best fits a polar stereographic chart used for high-latitude navigation?",
+      "question": "How does scale distortion generally change on a polar stereographic chart as distance from its point or standard circle of true scale increases?",
       "options": [
         {
           "value": "A",
-          "label": "It is an equal-area projection with all meridians parallel"
+          "label": "Scale remains identical everywhere on the chart"
         },
         {
           "value": "B",
-          "label": "It is conformal, with meridians represented as radial lines and parallels as concentric circles"
+          "label": "Scale distortion increases with distance from the point or standard circle of true scale"
         },
         {
           "value": "C",
-          "label": "It represents every great circle as a straight line"
+          "label": "The projection becomes equal-area towards the poles"
         },
         {
           "value": "D",
-          "label": "It is designed only for equatorial regions and has no polar distortion"
+          "label": "All meridians become parallel at high latitudes"
         }
       ],
       "answer": "B",
-      "explanation": "Polar stereographic projection is useful for polar and high-latitude charts. Meridians radiate from the pole and parallels form concentric circles. It is conformal, but scale distortion increases away from its point or standard circle of true scale."
+      "explanation": "A polar stereographic projection is conformal, but it does not have uniform scale everywhere. Scale is true at the specified point or standard circle and distortion generally increases with distance from it."
     },
     {
       "id": 53,
@@ -1486,27 +1486,27 @@
     {
       "id": 57,
       "section": 3,
-      "question": "What is grid convergence at a position?",
+      "question": "What is grivation at a position?",
       "options": [
         {
-          "value": "D",
-          "label": "The angle between magnetic north and compass north"
+          "value": "A",
+          "label": "The angular difference between true north and magnetic north"
         },
         {
           "value": "B",
-          "label": "The angle between magnetic north and grid north"
-        },
-        {
-          "value": "A",
-          "label": "The angle between the aircraft's heading and track"
+          "label": "The angular difference between true north and grid north"
         },
         {
           "value": "C",
-          "label": "The angle between true north and grid north at that position"
+          "label": "The angular difference between magnetic north and grid north"
+        },
+        {
+          "value": "D",
+          "label": "The angular difference between compass north and the aircraft's heading"
         }
       ],
       "answer": "C",
-      "explanation": "Grid convergence is the angular difference between true north and grid north. It is used when converting between true and grid directions. It is distinct from variation and from grivation."
+      "explanation": "Grivation is the angular difference between magnetic north and grid north. Grid convergence is the difference between true north and grid north; magnetic variation is the difference between true and magnetic north."
     },
     {
       "id": 58,
