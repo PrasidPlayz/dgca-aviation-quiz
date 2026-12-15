@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 80,
+  "questionsCompleted": 100,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix A: Air Navigation"
   ],
@@ -134,6 +134,36 @@
       "title": "Navigation Planning & Coordinate Integrity",
       "start": 77,
       "end": 80
+    },
+    {
+      "id": 22,
+      "title": "Groundspeed, Time & Navigation Logs",
+      "start": 81,
+      "end": 84
+    },
+    {
+      "id": 23,
+      "title": "Track, Heading, Drift & Dead Reckoning",
+      "start": 85,
+      "end": 88
+    },
+    {
+      "id": 24,
+      "title": "Navigation Fixes & Lines of Position",
+      "start": 89,
+      "end": 92
+    },
+    {
+      "id": 25,
+      "title": "Compass Corrections & Magnetic References",
+      "start": 93,
+      "end": 96
+    },
+    {
+      "id": 26,
+      "title": "Position Integrity & Flight Monitoring",
+      "start": 97,
+      "end": 100
     }
   ],
   "questions": [
@@ -2176,6 +2206,506 @@
       ],
       "answer": "C",
       "explanation": "Coordinates referenced to different datums may not coincide exactly. The pilot or planner should verify the reference systems and use approved transformation or matching chart/database data. An arbitrary coordinate adjustment is unsafe."
+    },
+    {
+      "id": 81,
+      "section": 22,
+      "question": "An aircraft flies 150 NM in 1 hour 15 minutes. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "100 kt"
+        },
+        {
+          "value": "B",
+          "label": "110 kt"
+        },
+        {
+          "value": "C",
+          "label": "120 kt"
+        },
+        {
+          "value": "D",
+          "label": "125 kt"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Convert 1 hour 15 minutes to 1.25 hours. Average groundspeed is distance divided by time: 150 ÷ 1.25 = 120 kt. Use groundspeed, rather than true airspeed, when calculating actual progress over the ground."
+    },
+    {
+      "id": 82,
+      "section": 22,
+      "question": "A direct track is 045°T and the aircraft is found 6 NM right of track after covering 120 NM. Using the 1-in-60 rule, what approximate alteration is required to regain track?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3° left"
+        },
+        {
+          "value": "B",
+          "label": "3° left to regain track, plus 3° to remain on it"
+        },
+        {
+          "value": "C",
+          "label": "6° right"
+        },
+        {
+          "value": "D",
+          "label": "6° left"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The track error is approximately (6 ÷ 120) × 60 = 3°. To regain track over a further distance equal to the distance already flown, the closing angle is also about 3°. The total correction is therefore approximately 6° towards the left for that recovery geometry. The option wording distinguishes the regain and maintain components."
+    },
+    {
+      "id": 83,
+      "section": 22,
+      "question": "What is the primary purpose of a drift line or track line on an aeronautical chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To represent the aircraft's intended or actual path over the ground"
+        },
+        {
+          "value": "B",
+          "label": "To show the magnetic equator"
+        },
+        {
+          "value": "C",
+          "label": "To indicate the boundary of controlled airspace only"
+        },
+        {
+          "value": "D",
+          "label": "To connect points of equal pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A track line represents the path of the aircraft over the Earth's surface, normally expressed as a direction relative to true or magnetic north. It is distinct from heading, which is the direction the aircraft's nose points."
+    },
+    {
+      "id": 84,
+      "section": 22,
+      "question": "If the local magnetic variation is 8°W, what is the magnetic direction corresponding to a true direction of 100°T?",
+      "options": [
+        {
+          "value": "A",
+          "label": "092°M"
+        },
+        {
+          "value": "B",
+          "label": "108°M"
+        },
+        {
+          "value": "C",
+          "label": "100°M"
+        },
+        {
+          "value": "D",
+          "label": "108°M"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For conversion from true to magnetic, apply variation with the conventional east/west rule: west variation is added when converting true to magnetic. Thus 100°T + 8°W = 108°M. Deviation is then applied separately if a compass heading is required."
+    },
+    {
+      "id": 85,
+      "section": 23,
+      "question": "Which statement about the relationship between heading, track and drift is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Heading and track are always equal in still air and wind"
+        },
+        {
+          "value": "B",
+          "label": "Drift is the angle between magnetic north and true north"
+        },
+        {
+          "value": "C",
+          "label": "Drift is the angle between the aircraft's heading and its track"
+        },
+        {
+          "value": "D",
+          "label": "Drift is the difference between compass and magnetic heading"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Drift is the angular difference between the direction in which the aircraft is heading and the track it makes over the ground. Crosswind commonly causes drift. Variation and deviation are separate compass-reference corrections."
+    },
+    {
+      "id": 86,
+      "section": 23,
+      "question": "A flight plan gives a distance of 420 NM and an average groundspeed of 140 kt. What is the estimated time en route?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 hours 45 minutes"
+        },
+        {
+          "value": "B",
+          "label": "3 hours"
+        },
+        {
+          "value": "C",
+          "label": "3 hours 15 minutes"
+        },
+        {
+          "value": "D",
+          "label": "3 hours 30 minutes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Time en route is distance divided by groundspeed: 420 ÷ 140 = 3 hours. This is the basic calculation before adding any separately planned allowances for taxi, climb, descent or contingency."
+    },
+    {
+      "id": 87,
+      "section": 23,
+      "question": "Which statement best describes the purpose of a navigation log?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To record planned and actual navigation data for monitoring the flight"
+        },
+        {
+          "value": "B",
+          "label": "To replace the aircraft flight manual"
+        },
+        {
+          "value": "C",
+          "label": "To calculate magnetic variation automatically"
+        },
+        {
+          "value": "D",
+          "label": "To provide a record of maintenance defects only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A navigation log records items such as waypoints, tracks, headings, distances, groundspeeds, times, fuel information and actual progress. Comparing planned and actual values helps the crew detect deviations and update the plan."
+    },
+    {
+      "id": 88,
+      "section": 23,
+      "question": "An aircraft's groundspeed is 180 kt. Approximately how far will it travel in 20 minutes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "45 NM"
+        },
+        {
+          "value": "B",
+          "label": "50 NM"
+        },
+        {
+          "value": "C",
+          "label": "55 NM"
+        },
+        {
+          "value": "D",
+          "label": "60 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Twenty minutes is one-third of an hour. Distance equals speed multiplied by time: 180 × 1/3 = 60 NM. Ensure the time unit is converted to hours when using knots."
+    },
+    {
+      "id": 89,
+      "section": 24,
+      "question": "What is the main operational reason for checking the validity period of aeronautical charts and navigation data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the chart uses a conformal projection"
+        },
+        {
+          "value": "B",
+          "label": "To confirm that magnetic variation is zero"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the risk of using obsolete route, obstacle, airspace or procedure information"
+        },
+        {
+          "value": "D",
+          "label": "To ensure all distances are expressed in statute miles"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Aeronautical information changes. Out-of-date charts or databases may omit amended airspace, navigation facilities, obstacles, routes or procedures. Crews must use current approved information and comply with the applicable update and database-validation procedures."
+    },
+    {
+      "id": 90,
+      "section": 24,
+      "question": "In dead-reckoning navigation, which set of information is fundamental to estimating a future position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only the aircraft registration and pressure setting"
+        },
+        {
+          "value": "B",
+          "label": "A known position, direction, speed and elapsed time"
+        },
+        {
+          "value": "C",
+          "label": "Only the magnetic variation and compass deviation"
+        },
+        {
+          "value": "D",
+          "label": "The destination weather and runway direction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dead reckoning estimates position from a known starting position, direction of travel, speed and elapsed time. In practical air navigation, wind must also be considered because it changes the resulting track and groundspeed."
+    },
+    {
+      "id": 91,
+      "section": 24,
+      "question": "A pilot converts 12 minutes into a fraction of an hour for a distance-speed calculation. What fraction is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "0.2 hour"
+        },
+        {
+          "value": "B",
+          "label": "0.12 hour"
+        },
+        {
+          "value": "C",
+          "label": "0.25 hour"
+        },
+        {
+          "value": "D",
+          "label": "0.5 hour"
+        }
+      ],
+      "answer": "A",
+      "explanation": "There are 60 minutes in an hour. Twelve minutes is 12 ÷ 60 = 0.2 hour. Converting minutes correctly avoids common errors in time, distance and fuel calculations."
+    },
+    {
+      "id": 92,
+      "section": 24,
+      "question": "Which statement about a line of position (LOP) is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always identifies one exact position without additional information"
+        },
+        {
+          "value": "B",
+          "label": "It is necessarily a great-circle route"
+        },
+        {
+          "value": "C",
+          "label": "It represents a set of possible positions consistent with an observation"
+        },
+        {
+          "value": "D",
+          "label": "It is the same as an aircraft's heading"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A line of position is a line or curve on which the aircraft must lie, based on a navigation observation. A single LOP normally leaves uncertainty along the line; intersecting independent LOPs can provide a position fix."
+    },
+    {
+      "id": 93,
+      "section": 25,
+      "question": "What is the principal advantage of obtaining a position fix from two suitably intersecting lines of position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It removes all instrument errors"
+        },
+        {
+          "value": "B",
+          "label": "It provides groundspeed without timing"
+        },
+        {
+          "value": "C",
+          "label": "It determines the aircraft's fuel remaining"
+        },
+        {
+          "value": "D",
+          "label": "It narrows the possible position to their intersection"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Two independent lines of position intersect at a point, providing a fix in ideal geometry. In practice, observation errors and shallow intersection angles affect fix accuracy, so additional observations or a third LOP may improve confidence."
+    },
+    {
+      "id": 94,
+      "section": 25,
+      "question": "If two lines of position intersect at a very acute angle, what is the likely effect on the accuracy of the fix?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fix is always more accurate"
+        },
+        {
+          "value": "B",
+          "label": "Small observational errors can cause a relatively large position uncertainty"
+        },
+        {
+          "value": "C",
+          "label": "The fix becomes independent of instrument accuracy"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's groundspeed becomes zero"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A shallow intersection angle gives poor crossing geometry. Small errors in either line can move the intersection substantially, producing a larger uncertainty area. Lines intersecting closer to a right angle generally provide a stronger fix."
+    },
+    {
+      "id": 95,
+      "section": 25,
+      "question": "Which quantity is directly measured by a conventional magnetic compass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The direction of the Earth's magnetic field in the horizontal plane, as affected by aircraft deviation"
+        },
+        {
+          "value": "B",
+          "label": "True heading relative to geographic north"
+        },
+        {
+          "value": "C",
+          "label": "Ground track relative to the chart grid"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's drift angle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A magnetic compass aligns with the horizontal component of the Earth's magnetic field, but aircraft magnetism causes deviation and magnetic variation separates magnetic from true north. It does not directly indicate true heading or ground track."
+    },
+    {
+      "id": 96,
+      "section": 25,
+      "question": "What is the purpose of a compass deviation card?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To list magnetic variation at every world airport"
+        },
+        {
+          "value": "B",
+          "label": "To provide the aircraft's current pressure altitude"
+        },
+        {
+          "value": "C",
+          "label": "To show the maximum permitted bank angle"
+        },
+        {
+          "value": "D",
+          "label": "To show compass deviation corrections for specified headings"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A deviation card records the residual compass error for specified headings after compensation. Pilots use it to convert between compass and magnetic directions as applicable. Local magnetic variation is a separate geographical quantity."
+    },
+    {
+      "id": 97,
+      "section": 26,
+      "question": "Which statement about magnetic variation is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is the same as compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "It is caused only by electrical equipment in the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "It is the angle between true north and magnetic north at a location"
+        },
+        {
+          "value": "D",
+          "label": "It is the angle between heading and track"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Magnetic variation is the angular difference between true north and magnetic north at a given location. It changes with geographical position and over time. Aircraft-induced compass error is called deviation."
+    },
+    {
+      "id": 98,
+      "section": 26,
+      "question": "A route is 90 NM long. At a groundspeed of 150 kt, what is the estimated time for that leg?",
+      "options": [
+        {
+          "value": "A",
+          "label": "24 minutes"
+        },
+        {
+          "value": "B",
+          "label": "36 minutes"
+        },
+        {
+          "value": "C",
+          "label": "40 minutes"
+        },
+        {
+          "value": "D",
+          "label": "45 minutes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Time = distance ÷ groundspeed = 90 ÷ 150 hour = 0.6 hour. Multiplying by 60 gives 36 minutes. This calculation assumes the groundspeed remains constant for the leg."
+    },
+    {
+      "id": 99,
+      "section": 26,
+      "question": "Which factor can cause a GNSS-derived position to differ from a position plotted on a paper chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Different geodetic datums or coordinate reference assumptions"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's cabin temperature only"
+        },
+        {
+          "value": "C",
+          "label": "The number of passengers"
+        },
+        {
+          "value": "D",
+          "label": "The selected radio volume"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A chart and navigation system may use different geodetic datums or coordinate reference settings. Datum differences can create positional offsets. Crews should verify datum compatibility and use approved procedures rather than applying an arbitrary correction."
+    },
+    {
+      "id": 100,
+      "section": 26,
+      "question": "What is the most appropriate response when a navigation fix is inconsistent with the aircraft's expected position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore it if the aircraft is on autopilot"
+        },
+        {
+          "value": "B",
+          "label": "Immediately change the planned route without checking"
+        },
+        {
+          "value": "C",
+          "label": "Assume the navigation database is always correct"
+        },
+        {
+          "value": "D",
+          "label": "Cross-check the source, instruments, datum, timing and other independent navigation information"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An unexpected fix should trigger a disciplined cross-check. Verify the observation and its timing, instrument or sensor status, datum and chart information, then compare independent sources. Do not make an unverified correction based on one doubtful indication."
     }
   ]
 }
