@@ -5,9 +5,7 @@
   "status": "in_review",
   "plannedQuestions": 200,
   "questionsCompleted": 200,
-  "sourceBasis": [
-    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix B: Aviation Meteorology"
-  ],
+  "sourceBasis": "Original practice questions mapped to DGCA CAR Section 7, Series B, Part VI, Issue III (16 June 2011), Appendix B. Topic coverage and question style were benchmarked against publicly accessible samples and chapter structures from commercial DGCA preparation banks (including Ready Aviator, EATPL and AviationGrade). These are not official DGCA question papers; questions are original practice material.",
   "sections": [
     {
       "id": 1,
@@ -108,7 +106,7 @@
         },
         {
           "value": "B",
-          "label": "1013.25 hPa, 15°C, 1.225 kg/m³"
+          "label": "1013.25 hPa, +15°C, 1.225 kg/m³"
         },
         {
           "value": "C",
@@ -116,11 +114,11 @@
         },
         {
           "value": "D",
-          "label": "1025 hPa, 15°C, 1.000 kg/m³"
+          "label": "1025 hPa, +15°C, 1.000 kg/m³"
         }
       ],
-      "answer": "C",
-      "explanation": "ISA mean sea-level reference values are pressure 1013.25 hPa, temperature +15°C and density approximately 1.225 kg/m³. These values form the baseline for standard pressure-altitude and performance comparisons.",
+      "answer": "B",
+      "explanation": "ISA mean sea-level reference values are pressure 1013.25 hPa, temperature +15°C and density approximately 1.225 kg/m³. The option with 0°C is not the ISA sea-level temperature.",
       "topic": "Atmosphere, ISA & Altimetry"
     },
     {
@@ -204,27 +202,27 @@
     {
       "id": 6,
       "section": 1,
-      "question": "A temperature inversion is present in the lower atmosphere. Which effect is most likely under otherwise calm conditions?",
+      "question": "Which heat-transfer process transfers energy through direct molecular interaction without bulk movement of the air?",
       "options": [
         {
           "value": "A",
-          "label": "A guaranteed increase in surface wind"
+          "label": "Convection"
         },
         {
           "value": "B",
-          "label": "Enhanced vertical mixing"
+          "label": "Advection"
         },
         {
           "value": "C",
-          "label": "Rapid development of deep convection"
+          "label": "Radiation"
         },
         {
           "value": "D",
-          "label": "Suppression of vertical motion and trapping of pollutants or haze"
+          "label": "Conduction"
         }
       ],
       "answer": "D",
-      "explanation": "An inversion is a layer in which temperature increases with height. It is statically stable and resists vertical displacement, often suppressing mixing and allowing pollutants, smoke or haze to accumulate beneath it.",
+      "explanation": "Conduction transfers heat through molecular interactions between adjacent substances. Convection involves bulk fluid motion, advection is horizontal transport by the flow, and radiation transfers energy by electromagnetic waves.",
       "topic": "Atmosphere, ISA & Altimetry"
     },
     {
@@ -465,27 +463,27 @@
       "id": 16,
       "section": 1,
       "topic": "Atmosphere, ISA & Altimetry",
-      "question": "What is the standard ISA sea-level pressure?",
+      "question": "What does QFF represent in meteorological pressure reporting?",
       "options": [
         {
           "value": "A",
-          "label": "1000 hPa"
+          "label": "The pressure setting that makes an altimeter read aerodrome elevation"
         },
         {
           "value": "B",
-          "label": "1013.25 hPa"
+          "label": "The pressure setting that makes an altimeter read zero at a specified aerodrome datum"
         },
         {
           "value": "C",
-          "label": "1025 hPa"
+          "label": "Station pressure reduced to mean sea level using the actual atmospheric conditions"
         },
         {
           "value": "D",
-          "label": "1000 millibars exactly at every aerodrome"
+          "label": "The standard pressure datum of 1013.25 hPa"
         }
       ],
-      "answer": "B",
-      "explanation": "The ISA reference pressure at mean sea level is 1013.25 hPa. It is a standard datum used for pressure-altitude and flight-level calculations, not a local weather observation."
+      "answer": "C",
+      "explanation": "QFF is station pressure reduced to mean sea level using the actual atmospheric conditions. It is used in meteorological analysis and differs from QNH, which is an altimeter setting derived for aviation use."
     },
     {
       "id": 17,
@@ -1790,53 +1788,53 @@
     {
       "id": 67,
       "section": 4,
-      "question": "Which condition is most conducive to the formation of radiation fog?",
+      "question": "Which phenomenon can reduce visibility when fine solid particles such as smoke, dust or salt remain suspended in the air?",
       "options": [
         {
           "value": "A",
-          "label": "Clear skies, light wind and a moist surface layer cooling overnight"
+          "label": "Haze"
         },
         {
           "value": "B",
-          "label": "Warm air moving rapidly over a cold sea"
+          "label": "Radiation fog"
         },
         {
           "value": "C",
-          "label": "Strong wind and extensive cloud"
+          "label": "Drizzle"
         },
         {
           "value": "D",
-          "label": "Dry air with a large dew-point depression"
+          "label": "Virga"
         }
       ],
       "answer": "A",
-      "explanation": "Radiation fog commonly forms overnight when the ground loses heat by long-wave radiation, cooling the air near the surface to its dew point. Clear skies favour cooling, while light wind provides limited mixing. Strong wind usually prevents a shallow surface inversion from becoming established.",
+      "explanation": "Haze is caused by fine particles suspended in the atmosphere that scatter light and reduce horizontal visibility. Fog and mist involve suspended water droplets, while virga is precipitation that evaporates before reaching the ground.",
       "topic": "Clouds, Fog & Precipitation"
     },
     {
       "id": 68,
       "section": 4,
-      "question": "Which combination is most likely to produce advection fog?",
+      "question": "What is orographic fog?",
       "options": [
         {
           "value": "A",
-          "label": "Rapid nocturnal radiational cooling under clear skies"
+          "label": "Fog formed by nocturnal radiational cooling over level ground"
         },
         {
           "value": "B",
-          "label": "Subsiding dry air warming beneath a high-pressure system"
+          "label": "Fog formed when warm moist air moves over a colder surface"
         },
         {
           "value": "C",
-          "label": "Cold dry air moving over a warm land surface"
+          "label": "Fog formed when cold air passes over warmer water and gains moisture"
         },
         {
           "value": "D",
-          "label": "Moist air moving horizontally over a colder surface"
+          "label": "Fog or cloud formed when moist air is forced up rising terrain and cools to saturation"
         }
       ],
       "answer": "D",
-      "explanation": "Advection fog forms when moist air moves over a sufficiently colder surface and is cooled to its dew point. Unlike radiation fog, it depends on horizontal transport of the air mass and can occur with moderate wind.",
+      "explanation": "Orographic fog forms when moist air is forced to ascend terrain, cools adiabatically and reaches saturation. It is closely related to upslope cloud formation and may reduce visibility over elevated terrain.",
       "topic": "Clouds, Fog & Precipitation"
     },
     {
@@ -2077,27 +2075,27 @@
       "id": 78,
       "section": 4,
       "topic": "Clouds, Fog & Precipitation",
-      "question": "What is the aviation-weather meaning of virga?",
+      "question": "Which process is most important in producing precipitation in many deep, cold clouds containing both ice crystals and supercooled water droplets?",
       "options": [
         {
           "value": "A",
-          "label": "Precipitation reaching the surface as heavy rain"
+          "label": "Collision and coalescence between liquid droplets in warm clouds"
         },
         {
           "value": "B",
-          "label": "Precipitation that evaporates or sublimates before reaching the surface"
+          "label": "The Bergeron-Findeisen ice-crystal growth process"
         },
         {
           "value": "C",
-          "label": "A cloud base touching the ground"
+          "label": "Evaporation of all cloud droplets before they grow"
         },
         {
           "value": "D",
-          "label": "A precipitation shaft that remains entirely within the cloud"
+          "label": "Direct freezing of all water vapour into hailstones"
         }
       ],
       "answer": "B",
-      "explanation": "Virga is precipitation that evaporates or sublimates before reaching the ground. Evaporative cooling can strengthen downdrafts, so virga beneath convection may be a clue to potentially hazardous outflow."
+      "explanation": "In mixed-phase clouds, ice crystals can grow at the expense of supercooled droplets because saturation vapour pressure is lower over ice than over liquid water. This Bergeron-Findeisen process contributes to precipitation development."
     },
     {
       "id": 79,
@@ -2752,27 +2750,27 @@
     {
       "id": 104,
       "section": 6,
-      "question": "Which feature is commonly associated with a mature tropical cyclone?",
+      "question": "Which process can strengthen a tropical cyclone when environmental conditions remain favourable?",
       "options": [
         {
           "value": "A",
-          "label": "A frontal boundary separating polar and tropical air"
+          "label": "Increasing vertical wind shear that tilts the circulation"
         },
         {
           "value": "B",
-          "label": "A permanent surface anticyclone"
+          "label": "Movement over cooler water with dry-air entrainment"
         },
         {
           "value": "C",
-          "label": "A warm-core low with organised deep convection around a relatively calm eye"
+          "label": "Continued deep convection over warm ocean water with low vertical wind shear and efficient upper-level outflow"
         },
         {
           "value": "D",
-          "label": "A cold core throughout the troposphere"
+          "label": "Loss of the organised low-level circulation"
         }
       ],
       "answer": "C",
-      "explanation": "A mature tropical cyclone is generally a warm-core, non-frontal system. Deep convection and strong winds surround a comparatively calm eye, with the strongest winds often found in the eyewall. Its structure and intensity depend on oceanic and atmospheric conditions.",
+      "explanation": "A tropical cyclone can intensify when it remains over sufficiently warm water, maintains a moist convective core, experiences relatively weak vertical wind shear and has effective upper-level outflow. Cooler water, dry-air intrusion and strong shear tend to weaken it.",
       "topic": "Tropical & Indian Climatology"
     },
     {
@@ -2857,27 +2855,27 @@
       "id": 108,
       "section": 6,
       "topic": "Tropical & Indian Climatology",
-      "question": "What is the Intertropical Convergence Zone (ITCZ) generally characterised by?",
+      "question": "What is a westerly wave in mid-latitude meteorology?",
       "options": [
         {
           "value": "A",
-          "label": "A narrow zone of descending air at the subtropical highs"
+          "label": "A westward-moving disturbance in the tropical easterlies"
         },
         {
           "value": "B",
-          "label": "A permanent boundary between polar easterlies and westerlies"
+          "label": "A daily coastal wind reversal"
         },
         {
           "value": "C",
-          "label": "A region with no horizontal pressure gradient"
+          "label": "A stationary line of thunderstorms along a sea-breeze front"
         },
         {
           "value": "D",
-          "label": "A belt where trade-wind flows converge, favouring rising motion and convective cloud"
+          "label": "A large-scale wave disturbance in the prevailing westerly flow, associated with alternating ridges and troughs"
         }
       ],
       "answer": "D",
-      "explanation": "The ITCZ is a broad, seasonally migrating convergence zone where the trade-wind systems meet. Convergence promotes ascent, deep convection and frequent showers or thunderstorms, although its exact structure varies."
+      "explanation": "Westerly waves are large-scale disturbances embedded in the mid-latitude westerlies. Their troughs and ridges are associated with changing pressure patterns, fronts and migrating weather systems."
     },
     {
       "id": 109,
@@ -3065,79 +3063,79 @@
       "id": 116,
       "section": 6,
       "topic": "Tropical & Indian Climatology",
-      "question": "What is a western disturbance?",
+      "question": "Which description best fits the Mistral?",
       "options": [
         {
           "value": "A",
-          "label": "A westward-moving tropical easterly wave"
+          "label": "A hot, dusty south-easterly wind from the Sahara towards the Mediterranean"
         },
         {
           "value": "B",
-          "label": "A local pre-monsoon thunderstorm over Bengal"
+          "label": "A warm, dry downslope wind on the lee side of the Alps"
         },
         {
           "value": "C",
-          "label": "A hot, dry wind affecting north-western India"
+          "label": "A dry, dusty north-easterly trade wind affecting West Africa"
         },
         {
           "value": "D",
-          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
+          "label": "A strong, cold, dry northerly or north-westerly wind channelled down the Rhône Valley towards the Gulf of Lion"
         }
       ],
       "answer": "D",
-      "explanation": "Western disturbances are eastward-moving extra-tropical weather systems embedded in the mid-latitude westerlies. They commonly bring winter rain to north-western India and snowfall to the western Himalaya."
+      "explanation": "The Mistral is a strong, cold, generally dry northerly or north-westerly wind that is channelled down the Rhône Valley towards the Gulf of Lion. It can produce severe gusts and hazardous conditions over the western Mediterranean."
     },
     {
       "id": 117,
       "section": 6,
       "topic": "Tropical & Indian Climatology",
-      "question": "What is Kal Baisakhi?",
+      "question": "Which description best fits the Bora?",
       "options": [
         {
           "value": "A",
-          "label": "A wintertime frontal depression over north-western India"
+          "label": "A hot, dry pre-monsoon wind over northern India"
         },
         {
           "value": "B",
-          "label": "A warm, dry wind from the Sahara"
+          "label": "A warm, dry wind from the Sahara towards the Mediterranean"
         },
         {
           "value": "C",
-          "label": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh"
+          "label": "A cold, gusty downslope wind from the north-east affecting the Adriatic coast"
         },
         {
           "value": "D",
-          "label": "A tropical cyclone over the Bay of Bengal"
+          "label": "A moist south-westerly monsoon wind"
         }
       ],
       "answer": "C",
-      "explanation": "Kal Baisakhi is the regional name commonly used for severe pre-monsoon nor'westers in eastern India and Bangladesh. These thunderstorms can produce squalls, lightning, heavy rain and hail."
+      "explanation": "The Bora is a cold, often very gusty downslope wind that affects the eastern Adriatic coast, particularly in winter. It is associated with cold air spilling from the continental interior towards the relatively warmer sea."
     },
     {
       "id": 118,
       "section": 6,
       "topic": "Tropical & Indian Climatology",
-      "question": "What is the Loo?",
+      "question": "Which description best fits the Khamsin?",
       "options": [
         {
           "value": "A",
-          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
+          "label": "A hot, dry, dusty wind affecting Egypt and parts of the eastern Mediterranean"
         },
         {
           "value": "B",
-          "label": "A cold, dusty north-easterly wind affecting West Africa"
+          "label": "A cold, gusty north-easterly wind along the Adriatic coast"
         },
         {
           "value": "C",
-          "label": "A moist south-westerly wind over the Arabian Sea"
+          "label": "A moist south-westerly monsoon wind over India"
         },
         {
           "value": "D",
-          "label": "A downslope wind from the Himalaya"
+          "label": "A dry, dusty north-easterly trade wind over West Africa"
         }
       ],
       "answer": "A",
-      "explanation": "The Loo is a hot, dry and often gusty pre-monsoon wind affecting parts of northern India. It can create heat stress and very high surface temperatures."
+      "explanation": "The Khamsin is a hot, dry and often dusty wind affecting Egypt and nearby parts of the eastern Mediterranean, commonly associated with springtime synoptic conditions."
     },
     {
       "id": 119,
@@ -3428,27 +3426,27 @@
     {
       "id": 130,
       "section": 7,
-      "question": "Which statement best describes a microburst?",
+      "question": "What is a tornado in meteorological terms?",
       "options": [
         {
           "value": "A",
-          "label": "A broad, long-lasting upper-level jet stream"
+          "label": "A violently rotating column of air in contact with the ground and extending from a convective cloud"
         },
         {
           "value": "B",
-          "label": "A rotating column of air extending from a cloud to the ground"
+          "label": "A broad area of descending air beneath a high-pressure system"
         },
         {
           "value": "C",
-          "label": "A localised, intense downdraft that spreads out on reaching the surface and can create severe wind shear"
+          "label": "A strong straight-line wind burst spreading from a thunderstorm downdraft"
         },
         {
           "value": "D",
-          "label": "A gradual increase in wind speed with height over several hundred kilometres"
+          "label": "A rotating cloud feature that remains entirely above the ground"
         }
       ],
-      "answer": "C",
-      "explanation": "A microburst is a concentrated downdraft that descends from a convective cloud and spreads radially after reaching the surface. The resulting rapid changes in headwind, tailwind and vertical airflow can be extremely hazardous during take-off and landing.",
+      "answer": "A",
+      "explanation": "A tornado is a violently rotating column of air in contact with the ground and extending from a convective cloud base. It is distinct from a downburst, which produces damaging straight-line outflow.",
       "topic": "Flight Hazards"
     },
     {
@@ -3481,27 +3479,27 @@
       "id": 132,
       "section": 7,
       "topic": "Flight Hazards",
-      "question": "What is clear ice commonly associated with?",
+      "question": "What is mixed ice accretion?",
       "options": [
         {
           "value": "A",
-          "label": "Small droplets freezing instantly into opaque rough ice"
+          "label": "Only opaque, rough ice formed by small droplets freezing rapidly"
         },
         {
           "value": "B",
-          "label": "Ice crystals depositing directly from water vapour"
+          "label": "Only dense, transparent ice formed by large droplets spreading"
         },
         {
           "value": "C",
-          "label": "Larger supercooled droplets spreading before freezing"
+          "label": "A layer of dry snow that adheres mechanically to the airframe"
         },
         {
           "value": "D",
-          "label": "Hailstones striking the aircraft"
+          "label": "An accumulation containing both clear and rime ice characteristics"
         }
       ],
-      "answer": "C",
-      "explanation": "Clear ice is commonly associated with larger supercooled droplets that spread over a surface before freezing. It can be dense, difficult to detect and may accrete beyond the normally protected areas."
+      "answer": "D",
+      "explanation": "Mixed ice contains characteristics of both rime and clear ice. It can form when an aircraft encounters a range of supercooled droplet sizes and conditions, producing complex accretion and aerodynamic effects."
     },
     {
       "id": 133,
@@ -4001,27 +3999,27 @@
       "id": 152,
       "section": 8,
       "topic": "Mountain Meteorology",
-      "question": "What is the main cause of mechanical turbulence?",
+      "question": "During a typical daytime sea breeze, which surface wind direction is expected near a coastline?",
       "options": [
         {
           "value": "A",
-          "label": "Turbulence caused by strong convective updrafts"
+          "label": "From the land towards the sea"
         },
         {
           "value": "B",
-          "label": "Turbulence caused by clear-air wind shear near a jet"
+          "label": "Parallel to the coastline at all times"
         },
         {
           "value": "C",
-          "label": "Turbulence caused by thunderstorm electrification"
+          "label": "From the upper troposphere directly towards the surface"
         },
         {
           "value": "D",
-          "label": "Wind flowing over rough surfaces, buildings, trees or irregular terrain"
+          "label": "From the sea towards the warmer land"
         }
       ],
       "answer": "D",
-      "explanation": "Mechanical turbulence is generated when wind is disrupted by surface roughness and obstacles such as buildings, trees, ridges and irregular terrain. It is generally strongest at lower levels and increases with wind speed and roughness."
+      "explanation": "During the day, land generally heats faster than the sea. Rising air over the warmer land helps establish a near-surface pressure gradient from sea towards land, producing a sea breeze. The circulation commonly reverses at night as a land breeze."
     },
     {
       "id": 153,
@@ -4079,27 +4077,27 @@
       "id": 155,
       "section": 8,
       "topic": "Mountain Meteorology",
-      "question": "What is the main reason mountain waves may be well developed?",
+      "question": "Which cloud may form on the windward side of a mountain when moist air is forced to rise and cool to saturation?",
       "options": [
         {
           "value": "A",
-          "label": "Unstable air with weak winds parallel to the ridge"
+          "label": "A nocturnal radiation fog layer over flat ground"
         },
         {
           "value": "B",
-          "label": "Stable air crossing a mountain range with a suitable cross-barrier wind"
+          "label": "Orographic cloud"
         },
         {
           "value": "C",
-          "label": "A strong wind blowing along the ridge rather than across it"
+          "label": "A cloud-free subsidence layer beneath an anticyclone"
         },
         {
           "value": "D",
-          "label": "A layer of dry air with no vertical motion"
+          "label": "A dust plume produced by strong surface winds"
         }
       ],
       "answer": "B",
-      "explanation": "Mountain waves are favoured when stable air flows across a mountain range with a suitable cross-barrier wind. Strong waves may extend well above the ridge and produce severe turbulence and rotor activity."
+      "explanation": "Orographic cloud forms when moist airflow is forced up rising terrain and cools adiabatically to saturation. Continued lifting can produce precipitation on the windward slope, with drier descending air possible on the lee side."
     },
     {
       "id": 156,
@@ -4677,27 +4675,27 @@
       "id": 178,
       "section": 10,
       "topic": "Weather Reports & Flight Planning",
-      "question": "What is a pilot report (PIREP/AIREP) useful for?",
+      "question": "What is the purpose of a low-level windshear alert or detection system at an aerodrome?",
       "options": [
         {
           "value": "A",
-          "label": "Reporting only aircraft maintenance defects"
+          "label": "To measure upper-level jet-stream speed along the entire route"
         },
         {
           "value": "B",
-          "label": "Providing in-flight observations of actual weather and atmospheric conditions"
+          "label": "To detect or warn of significant wind changes near the runway and approach/departure paths"
         },
         {
           "value": "C",
-          "label": "Determining the aircraft's certified maximum mass"
+          "label": "To issue routine TAF forecasts for all aerodromes in the FIR"
         },
         {
           "value": "D",
-          "label": "Replacing all official forecasts"
+          "label": "To replace pilot reports of turbulence at cruise altitude"
         }
       ],
       "answer": "B",
-      "explanation": "Pilot reports provide observations of actual conditions encountered in flight, such as turbulence, icing, cloud, wind or other significant phenomena. They supplement forecasts and observations and can provide valuable real-time information to other crews and meteorological services."
+      "explanation": "Low-level windshear alerting systems use sensors and/or other observations to identify significant wind changes near runways and approach or departure paths. Timely warnings help crews assess the hazard during the most critical low-altitude phases."
     },
     {
       "id": 179,
@@ -4781,53 +4779,53 @@
       "id": 182,
       "section": 10,
       "topic": "Weather Reports & Flight Planning",
-      "question": "What is the main purpose of a SIGMET?",
+      "question": "When interpreting a SIGMET, which set of details should a flight crew check?",
       "options": [
         {
           "value": "A",
-          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
+          "label": "Phenomenon, affected area, vertical limits, validity period and any stated movement"
         },
         {
           "value": "B",
-          "label": "To provide a routine airport passenger forecast"
+          "label": "Only the issuing station's name"
         },
         {
           "value": "C",
-          "label": "To report runway braking action only"
+          "label": "Only the surface wind at the destination aerodrome"
         },
         {
           "value": "D",
-          "label": "To replace all METAR observations"
+          "label": "Only the forecast cloud base at the departure aerodrome"
         }
       ],
       "answer": "A",
-      "explanation": "A SIGMET provides information concerning specified significant meteorological phenomena that may affect the safety of aircraft operations. It is an en-route hazard advisory and should be considered with other current meteorological and operational information."
+      "explanation": "A SIGMET must be interpreted using the specified phenomenon, geographic area, vertical limits and validity period. Any stated movement or expected evolution is also important for assessing whether the planned route and flight level will be affected."
     },
     {
       "id": 183,
       "section": 10,
       "topic": "Weather Reports & Flight Planning",
-      "question": "What is the main difference between a METAR and a TAF?",
+      "question": "In a METAR, what does an RVR group such as R27/0600 indicate?",
       "options": [
         {
           "value": "A",
-          "label": "TAF reports only wind direction"
+          "label": "The runway is 600 metres long"
         },
         {
           "value": "B",
-          "label": "METAR is an aerodrome routine observation, while TAF is an aerodrome forecast"
+          "label": "Runway visual range for runway 27 is reported as 600 metres"
         },
         {
           "value": "C",
-          "label": "METAR is a route forecast, while TAF is a pilot report"
+          "label": "The prevailing visibility is exactly 600 metres at every point"
         },
         {
           "value": "D",
-          "label": "Both are forecasts but for different aircraft types"
+          "label": "The cloud base over runway 27 is 600 feet"
         }
       ],
       "answer": "B",
-      "explanation": "A METAR reports observed meteorological conditions at an aerodrome at a specified time. A TAF is a forecast of expected meteorological conditions for an aerodrome over a stated validity period. Both use standard coded formats and amendments may be issued when conditions warrant."
+      "explanation": "An RVR group reports runway visual range for the specified runway. In R27/0600, the runway designator is 27 and the reported RVR value is 600 metres, subject to any applicable tendency or variability indicators."
     },
     {
       "id": 184,
@@ -5119,27 +5117,27 @@
       "id": 195,
       "section": 10,
       "topic": "Weather Reports & Flight Planning",
-      "question": "What is a significant weather chart designed to show?",
+      "question": "What information is primarily shown on a surface analysis chart?",
       "options": [
         {
           "value": "A",
-          "label": "A chart of current runway braking action"
+          "label": "Only upper-level wind and temperature at 300 hPa"
         },
         {
           "value": "B",
-          "label": "A surface chart showing only station pressure"
+          "label": "Only cloud-top temperatures derived from infrared satellite imagery"
         },
         {
           "value": "C",
-          "label": "Forecast significant en-route weather phenomena over a specified area and validity period"
+          "label": "Analysed surface pressure patterns, fronts and associated surface weather features"
         },
         {
           "value": "D",
-          "label": "A chart showing only observed visibility at aerodromes"
+          "label": "Only runway visual range observations at major airports"
         }
       ],
       "answer": "C",
-      "explanation": "A significant weather chart depicts forecast weather features important to en-route operations over a defined area and validity time. Depending on the chart, these may include fronts, cumulonimbus, icing, turbulence and jet streams."
+      "explanation": "A surface analysis chart depicts analysed sea-level pressure patterns, isobars, fronts and significant surface features. It helps identify depressions, anticyclones, frontal boundaries and broad weather patterns at the surface."
     },
     {
       "id": 196,
