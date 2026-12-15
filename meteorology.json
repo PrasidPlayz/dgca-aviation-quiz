@@ -2581,7 +2581,8 @@
           "label": "Cirrostratus (Cs)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Cumulonimbus is the principal thunderstorm cloud and can contain strong updrafts and downdrafts, supercooled water, hail and intense electrical activity. It is associated with severe turbulence and potentially severe icing, lightning and heavy showers."
     },
     {
       "id": 102,
@@ -2605,7 +2606,8 @@
           "label": "Calm wind, clear sky, high pressure"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Cb development requires moisture, instability and a lifting mechanism. Moisture supplies water vapour, instability allows rising air to accelerate, and a trigger such as surface heating, convergence, a front or orographic lift initiates the updraft. The RH threshold in the option is a simplified rule, not a universal criterion."
     },
     {
       "id": 103,
@@ -2629,7 +2631,8 @@
           "label": "24 to 48 hours"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A single-cell thunderstorm typically lasts around 30–60 minutes, though some training texts describe a longer total life cycle depending on how stages are counted. The 2–3 hour answer in this bank should be treated cautiously and checked against the instructor's reference; multicell systems can persist much longer than an individual cell."
     },
     {
       "id": 104,
@@ -2653,7 +2656,8 @@
           "label": "Downdrafts only"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "During the developing cumulus stage, the cloud is dominated by updrafts. Warm, moist air rises, expands and cools, with condensation producing cloud droplets. Precipitation-driven downdrafts have not yet become established as the defining feature of the mature stage."
     },
     {
       "id": 105,
@@ -2677,7 +2681,8 @@
           "label": "Precipitation (rain) starts reaching the ground and downdrafts develop"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The mature stage begins when precipitation reaches the ground and downdrafts develop alongside continuing updrafts. This stage usually contains the strongest hazards, including heavy rain, lightning, hail, turbulence and wind shear."
     },
     {
       "id": 106,
@@ -2701,7 +2706,8 @@
           "label": "Negative (−ve); Positive (+ve)"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The charge structure of a thunderstorm is complex, but a common simplified model has a main negative charge region in the middle/lower cloud and a positive charge region near the upper cloud. The option's claim that updrafts carry a positive charge and downdrafts a negative charge is an oversimplification; charge separation depends on ice-particle collisions and storm microphysics. Verify this item with the instructor source before using the stated key."
     },
     {
       "id": 107,
@@ -2725,7 +2731,8 @@
           "label": "Updrafts only"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "As a single-cell storm dissipates, downdrafts dominate and cut off the supply of warm moist inflow. The upper cloud spreads into a fibrous anvil, often shaped by strong winds near the tropopause. The storm gradually loses its convective strength."
     },
     {
       "id": 108,
@@ -2749,7 +2756,8 @@
           "label": "Upper-level winds at the tropopause/cloud top"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The anvil is blown downwind by winds near the top of the cloud, commonly close to the tropopause. Its orientation can therefore provide a visual indication of upper-level wind direction, not surface wind direction."
     },
     {
       "id": 109,
@@ -2773,7 +2781,8 @@
           "label": "10,000 ft and 15,000 ft"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Thunderstorm movement is influenced by the mean wind through a deep layer, but the question bank gives 10,000–15,000 ft as the steering layer. In practice, steering depth varies with storm type and environment; use a deep-layer mean wind rather than assuming one fixed altitude band."
     },
     {
       "id": 110,
@@ -2797,7 +2806,8 @@
           "label": "Radiation fog lifts rapidly"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Weak steering winds can allow a thunderstorm to remain nearly stationary, repeatedly releasing heavy precipitation over a small area. When terrain enhances lifting and moisture supply, intense local rainfall and flash flooding can result. Cloudbursts are not defined solely by a stationary Cb; rainfall intensity and local meteorology matter."
     },
     {
       "id": 111,
@@ -2821,7 +2831,8 @@
           "label": "Sunrise"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Over inland India, solar heating typically promotes convective instability through the day, so thunderstorm activity often peaks during the afternoon, around or after 14:00 local time. Local terrain, moisture and synoptic conditions can shift the timing."
     },
     {
       "id": 112,
@@ -2845,7 +2856,8 @@
           "label": "Night / early morning"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Valley and coastal thunderstorm patterns can peak at night or in the early morning due to land/sea-breeze circulations, nocturnal cooling and terrain-driven convergence. The timing varies by region and season."
     },
     {
       "id": 113,
@@ -2869,7 +2881,8 @@
           "label": "Nor'westers / Kal Baisakhi"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Nor'westers, locally called Kal Baisakhi, are violent pre-monsoon thunderstorms that commonly affect West Bengal, Bihar, Odisha and adjoining areas. They are associated with squalls, heavy showers and sometimes hail."
     },
     {
       "id": 114,
@@ -2893,7 +2906,8 @@
           "label": "50 km; 30 mins; Hygrometer"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A microburst is a small, intense downdraft with damaging surface outflow. The bank's approximate dimensions are 4 km or less and duration around five minutes or less, with Doppler weather radar used to detect wind shear signatures. Actual dimensions and duration vary."
     },
     {
       "id": 115,
@@ -2917,7 +2931,8 @@
           "label": "10 kts; 15 kts"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Microburst downdrafts can be extremely strong, with vertical speeds around 5,500–6,000 ft/min and surface outflow winds potentially around 80 kt in severe cases. These are approximate maximum-type values, not guaranteed speeds in every event."
     },
     {
       "id": 116,
@@ -2941,7 +2956,8 @@
           "label": "Constant crosswind only"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "On entering a microburst, an aircraft may first encounter a headwind and apparent performance increase, then a strong downdraft, followed by a tailwind and rapid airspeed loss. This sequence can cause severe loss of lift and flight-path control close to the ground."
     },
     {
       "id": 117,
@@ -2965,7 +2981,8 @@
           "label": "Funnel Cloud (Tuba); Waterspout"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A funnel cloud (tuba) is a rotating funnel extending from a convective cloud that has not reached the ground. If the rotating column extends over water and contacts the surface, it is termed a waterspout."
     },
     {
       "id": 118,
@@ -2989,7 +3006,8 @@
           "label": "Cirrus Uncinus"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Altocumulus lenticularis are smooth, lens-shaped clouds that form in standing mountain waves. They can indicate strong wave activity and severe turbulence, particularly near and downwind of mountainous terrain, even when the cloud itself looks stationary."
     },
     {
       "id": 119,
@@ -3013,7 +3031,8 @@
           "label": "Cirrostratus"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Altocumulus castellanus has turret-like vertical protrusions and indicates mid-level instability. It can be a warning sign of possible later thunderstorm development if sufficient moisture and lifting are present."
     },
     {
       "id": 120,
@@ -3037,7 +3056,8 @@
           "label": "Tuba; Virga"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Cumulus congestus is a strongly developed cumulus cloud with cauliflower-like vertical growth. Cumulonimbus capillatus is the mature thunderstorm form with fibrous, hair-like ice-cloud structure, commonly including an anvil."
     },
     {
       "id": 121,
