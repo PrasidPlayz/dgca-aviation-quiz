@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 80,
+  "questionsCompleted": 120,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
     "General aircraft systems and principles; type-specific limitations excluded"
@@ -21,6 +21,12 @@
       "title": "Aircraft & Engine Technical General",
       "start": 6,
       "end": 80
+    },
+    {
+      "id": 3,
+      "title": "Piston Engines & Propellers",
+      "start": 81,
+      "end": 120
     }
   ],
   "questions": [
@@ -2103,6 +2109,1046 @@
       ],
       "answer": "D",
       "explanation": "Vibration monitoring can reveal imbalance, bearing or blade problems. Thresholds and required crew or maintenance actions are manufacturer-defined."
+    },
+    {
+      "id": 81,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "In a four-stroke piston engine, how many crankshaft revolutions complete one operating cycle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One crankshaft revolution"
+        },
+        {
+          "value": "B",
+          "label": "Two crankshaft revolutions"
+        },
+        {
+          "value": "C",
+          "label": "Four crankshaft revolutions"
+        },
+        {
+          "value": "D",
+          "label": "Half a crankshaft revolution"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A four-stroke cycle comprises intake, compression, power and exhaust. Each stroke occupies half a crankshaft revolution, so the complete cycle takes two revolutions."
+    },
+    {
+      "id": 82,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "During which stroke does a conventional spark-ignition piston engine compress the charge?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Power stroke"
+        },
+        {
+          "value": "B",
+          "label": "Exhaust stroke"
+        },
+        {
+          "value": "C",
+          "label": "Intake stroke"
+        },
+        {
+          "value": "D",
+          "label": "Compression stroke"
+        }
+      ],
+      "answer": "D",
+      "explanation": "During compression, the piston moves toward top dead centre with the valves closed, raising charge pressure and temperature before ignition."
+    },
+    {
+      "id": 83,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the principal function of the crankshaft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert reciprocating piston motion into rotary output"
+        },
+        {
+          "value": "B",
+          "label": "To meter fuel into each cylinder"
+        },
+        {
+          "value": "C",
+          "label": "To open the intake valve using electrical power"
+        },
+        {
+          "value": "D",
+          "label": "To cool the cylinder head with ram air"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Connecting rods transmit piston force to the crankshaft, which converts reciprocating motion into rotary torque delivered to the propeller or accessory drive."
+    },
+    {
+      "id": 84,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of a connecting rod in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate ignition timing electronically"
+        },
+        {
+          "value": "B",
+          "label": "To control fuel pressure in the carburettor"
+        },
+        {
+          "value": "C",
+          "label": "To transmit force between the piston and crankshaft"
+        },
+        {
+          "value": "D",
+          "label": "To drive the magneto directly from the propeller hub"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The connecting rod links the piston to the crankshaft and transmits combustion and inertia loads while allowing reciprocating and rotary motion."
+    },
+    {
+      "id": 85,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of piston rings?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel octane rating"
+        },
+        {
+          "value": "B",
+          "label": "To seal combustion gases, control oil and transfer heat to the cylinder wall"
+        },
+        {
+          "value": "C",
+          "label": "To set ignition timing"
+        },
+        {
+          "value": "D",
+          "label": "To control propeller blade angle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Compression rings limit gas leakage, while oil-control rings regulate lubricant on the cylinder wall. Rings also conduct heat from the piston to the cylinder."
+    },
+    {
+      "id": 86,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of the camshaft in a conventional four-stroke engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase the compression ratio during climb"
+        },
+        {
+          "value": "B",
+          "label": "To control the aircraft's fuel crossfeed valve"
+        },
+        {
+          "value": "C",
+          "label": "To convert AC power into DC"
+        },
+        {
+          "value": "D",
+          "label": "To operate the valves in the required timing sequence"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The camshaft operates intake and exhaust valves in synchronisation with crankshaft rotation. Valve timing is essential to the four-stroke cycle."
+    },
+    {
+      "id": 87,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is valve overlap?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A period near the end of exhaust and start of intake when both valves are open"
+        },
+        {
+          "value": "B",
+          "label": "A period when both valves remain closed during compression"
+        },
+        {
+          "value": "C",
+          "label": "The difference between intake and exhaust manifold pressure"
+        },
+        {
+          "value": "D",
+          "label": "A condition in which the piston contacts both valves"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Valve overlap occurs around the transition from exhaust to intake. It can improve cylinder scavenging and volumetric efficiency at appropriate engine speeds."
+    },
+    {
+      "id": 88,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of a magneto in a piston-engine ignition system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure cylinder head temperature"
+        },
+        {
+          "value": "B",
+          "label": "To pressurise the fuel tanks"
+        },
+        {
+          "value": "C",
+          "label": "To generate high-voltage ignition energy independently of the aircraft electrical supply"
+        },
+        {
+          "value": "D",
+          "label": "To regulate the propeller governor"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A magneto is an engine-driven self-contained ignition source. This independence allows the engine to continue operating if the aircraft electrical system fails, subject to system condition."
+    },
+    {
+      "id": 89,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why are two independent ignition systems commonly fitted to aircraft piston engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To double the engine's compression ratio"
+        },
+        {
+          "value": "B",
+          "label": "To improve combustion reliability and provide redundancy"
+        },
+        {
+          "value": "C",
+          "label": "To permit use of any fuel grade"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for mixture control"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dual ignition improves reliability and generally promotes more complete, even combustion through two spark plugs per cylinder in typical installations."
+    },
+    {
+      "id": 90,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What does a magneto drop check assess during an engine run-up?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The calibration of the fuel quantity gauge"
+        },
+        {
+          "value": "B",
+          "label": "The maximum landing mass"
+        },
+        {
+          "value": "C",
+          "label": "The operation of the cabin outflow valve"
+        },
+        {
+          "value": "D",
+          "label": "The operation of each ignition circuit and the effect of selecting it off"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The check compares engine operation on both magnetos and each selected circuit. Excessive or abnormal RPM drop may indicate ignition or plug problems; limits are aircraft-specific."
+    },
+    {
+      "id": 91,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is carburettor icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice formation that restricts airflow or fuel metering in the carburettor"
+        },
+        {
+          "value": "B",
+          "label": "Ice forming only on the propeller spinner"
+        },
+        {
+          "value": "C",
+          "label": "Fuel freezing only inside the wing tanks"
+        },
+        {
+          "value": "D",
+          "label": "Ice forming on the magneto distributor"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Carburettor icing can occur when pressure reduction and fuel vaporisation lower local temperature enough for moisture to freeze. It can occur even when outside air temperature is above freezing."
+    },
+    {
+      "id": 92,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why can carburettor icing occur in relatively warm, humid air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fuel becomes colder than the atmosphere because it is stored in the wing"
+        },
+        {
+          "value": "B",
+          "label": "The engine oil freezes at normal operating temperature"
+        },
+        {
+          "value": "C",
+          "label": "Pressure reduction and fuel vaporisation can cool the carburettor below freezing"
+        },
+        {
+          "value": "D",
+          "label": "The exhaust gas reverses direction"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Venturi pressure reduction and fuel evaporation cause cooling. In humid conditions, ice can accumulate on the throttle or venturi and restrict airflow."
+    },
+    {
+      "id": 93,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of carburettor heat on an aircraft equipped with it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel octane rating"
+        },
+        {
+          "value": "B",
+          "label": "To supply heated air to reduce or remove carburettor ice"
+        },
+        {
+          "value": "C",
+          "label": "To cool the cylinder head during take-off"
+        },
+        {
+          "value": "D",
+          "label": "To increase the engine's compression ratio"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Carburettor heat directs warmer air into the induction system. It is used according to the aircraft handbook because it can affect power and mixture strength."
+    },
+    {
+      "id": 94,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of an alternate air source in a piston-engine induction system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a second exhaust outlet"
+        },
+        {
+          "value": "B",
+          "label": "To cool the engine oil tank"
+        },
+        {
+          "value": "C",
+          "label": "To control the propeller governor"
+        },
+        {
+          "value": "D",
+          "label": "To provide an alternative intake path if the normal air inlet is obstructed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An alternate air source can maintain induction airflow if the normal inlet or filter is blocked. The source and selection method vary by aircraft."
+    },
+    {
+      "id": 95,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is volumetric efficiency in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The effectiveness with which the cylinder is filled with fresh charge compared with its displacement volume"
+        },
+        {
+          "value": "B",
+          "label": "The ratio of oil mass to fuel mass"
+        },
+        {
+          "value": "C",
+          "label": "The percentage of electrical energy converted to heat"
+        },
+        {
+          "value": "D",
+          "label": "The ratio of propeller diameter to blade chord"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Volumetric efficiency describes how effectively the cylinder fills with fresh charge. It is influenced by induction and exhaust flow, valve timing, engine speed and pressure conditions."
+    },
+    {
+      "id": 96,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is detonation in a spark-ignition engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignition of the charge before the scheduled spark from a hot spot"
+        },
+        {
+          "value": "B",
+          "label": "Normal flame propagation from the spark plug"
+        },
+        {
+          "value": "C",
+          "label": "Auto-ignition of the remaining end-gas after normal spark initiation, producing rapid pressure waves"
+        },
+        {
+          "value": "D",
+          "label": "A failure of the exhaust valve to open"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Detonation is abnormal combustion of the end-gas after normal ignition begins. It produces rapid pressure oscillations and can cause severe thermal and mechanical damage."
+    },
+    {
+      "id": 97,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is pre-ignition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Auto-ignition of end-gas after normal combustion begins"
+        },
+        {
+          "value": "B",
+          "label": "Ignition of the charge before the scheduled spark, often caused by a hot spot"
+        },
+        {
+          "value": "C",
+          "label": "A normal ignition event at the correct timing"
+        },
+        {
+          "value": "D",
+          "label": "A delay in fuel delivery after the exhaust stroke"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pre-ignition occurs when a hot component or deposit ignites the charge before the scheduled spark. It can cause severe overheating and may lead to detonation."
+    },
+    {
+      "id": 98,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why can an excessively lean mixture cause high cylinder-head temperature in some operating conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always lowers combustion temperature to ambient"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates combustion in every cylinder"
+        },
+        {
+          "value": "C",
+          "label": "It increases the cooling effect of fuel in all cases"
+        },
+        {
+          "value": "D",
+          "label": "Reduced evaporative cooling and altered combustion conditions can raise component temperatures"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mixture effects depend on engine design and power setting. Leaning can raise temperatures in some ranges, so pilots must use the approved mixture procedures and limits."
+    },
+    {
+      "id": 99,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the primary purpose of mixture control on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To adjust the fuel-air ratio supplied to the cylinders"
+        },
+        {
+          "value": "B",
+          "label": "To set the ignition magneto timing"
+        },
+        {
+          "value": "C",
+          "label": "To control the propeller governor speed"
+        },
+        {
+          "value": "D",
+          "label": "To adjust hydraulic system pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mixture control changes fuel metering relative to inducted air. Correct use supports performance, fuel economy and temperature management within the engine's approved operating envelope."
+    },
+    {
+      "id": 100,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why is fuel density relevant when determining the mass of aviation fuel loaded?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel density determines the aircraft's magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "Fuel density is identical for all fuels and temperatures"
+        },
+        {
+          "value": "C",
+          "label": "A given fuel volume has a mass that varies with density and temperature"
+        },
+        {
+          "value": "D",
+          "label": "Fuel density changes the runway slope"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel mass is volume multiplied by density. Density varies with fuel type and temperature, so accurate mass calculations require the correct density basis."
+    },
+    {
+      "id": 101,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of a turbocharger on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drive the propeller directly from the exhaust"
+        },
+        {
+          "value": "B",
+          "label": "To use exhaust energy to drive a compressor that raises induction-air pressure"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the compression ratio to zero"
+        },
+        {
+          "value": "D",
+          "label": "To cool engine oil using fuel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A turbocharger uses an exhaust-driven turbine to drive a compressor. Increasing induction pressure helps maintain power as ambient pressure falls with altitude, within limits."
+    },
+    {
+      "id": 102,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the main difference between a turbocharger and a mechanically driven supercharger?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A turbocharger uses battery power while a supercharger uses ram air"
+        },
+        {
+          "value": "B",
+          "label": "A supercharger is fitted only to turbine engines"
+        },
+        {
+          "value": "C",
+          "label": "A turbocharger does not compress induction air"
+        },
+        {
+          "value": "D",
+          "label": "A turbocharger is driven by exhaust gas; a supercharger is mechanically driven by the engine"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Both compress induction air, but their driving source differs. A turbocharger uses exhaust energy, whereas a mechanically driven supercharger takes power from the engine."
+    },
+    {
+      "id": 103,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of an intercooler in a boosted induction system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool compressed induction air and increase its density"
+        },
+        {
+          "value": "B",
+          "label": "To heat the fuel before the carburettor"
+        },
+        {
+          "value": "C",
+          "label": "To cool engine oil by spraying it into the exhaust"
+        },
+        {
+          "value": "D",
+          "label": "To reduce propeller blade pitch"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Compression heats the induction air. An intercooler removes some of this heat, increasing charge density and helping manage detonation and temperature margins."
+    },
+    {
+      "id": 104,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why must a turbocharged engine's wastegate be controlled?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drain oil from the sump"
+        },
+        {
+          "value": "B",
+          "label": "To select the aircraft's alternate static source"
+        },
+        {
+          "value": "C",
+          "label": "To regulate exhaust gas flow through the turbine and control boost pressure"
+        },
+        {
+          "value": "D",
+          "label": "To control the cabin pressure schedule"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The wastegate controls how much exhaust gas drives the turbocharger turbine. Its regulation helps maintain the commanded manifold pressure within system limits."
+    },
+    {
+      "id": 105,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of a dry-sump lubrication system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To operate without any oil reservoir"
+        },
+        {
+          "value": "B",
+          "label": "To store oil in a separate tank and scavenge it from the engine sump"
+        },
+        {
+          "value": "C",
+          "label": "To use fuel as the primary lubricant"
+        },
+        {
+          "value": "D",
+          "label": "To keep all oil permanently inside the crankcase"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A dry-sump system stores oil in a separate tank. Pressure pumps supply lubrication and scavenge pumps return oil from the engine, supporting reliable lubrication in varied attitudes and installations."
+    },
+    {
+      "id": 106,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of an oil cooler?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase oil contamination"
+        },
+        {
+          "value": "B",
+          "label": "To raise fuel pressure"
+        },
+        {
+          "value": "C",
+          "label": "To prevent the oil pump from operating"
+        },
+        {
+          "value": "D",
+          "label": "To transfer heat from the lubricating oil to a cooling medium"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An oil cooler rejects heat from the lubricant to maintain temperature within the approved range. Cooling arrangements may use air or a fluid heat exchanger."
+    },
+    {
+      "id": 107,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why is oil viscosity important in an engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It affects the oil film, flow through clearances and lubrication across temperature ranges"
+        },
+        {
+          "value": "B",
+          "label": "It determines the octane rating of the fuel"
+        },
+        {
+          "value": "C",
+          "label": "It sets the magneto firing order"
+        },
+        {
+          "value": "D",
+          "label": "It controls the aircraft's tyre pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Viscosity influences lubrication film strength and the ability of oil to flow through the system. Correct grade and temperature limits are specified by the engine manufacturer."
+    },
+    {
+      "id": 108,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of an oil pressure relief valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel flow during take-off"
+        },
+        {
+          "value": "B",
+          "label": "To stop the propeller from feathering"
+        },
+        {
+          "value": "C",
+          "label": "To limit system pressure by bypassing or regulating excess pump output"
+        },
+        {
+          "value": "D",
+          "label": "To vent cabin pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The relief valve prevents excessive oil pressure by controlling pump discharge pressure. Its setting and operation are engine-specific."
+    },
+    {
+      "id": 109,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What can a blocked oil filter indicate or cause?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An automatic increase in fuel octane"
+        },
+        {
+          "value": "B",
+          "label": "Increased differential pressure and possible filter bypass, depending on design"
+        },
+        {
+          "value": "C",
+          "label": "A reduction in cylinder compression"
+        },
+        {
+          "value": "D",
+          "label": "An increase in propeller blade area"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A blocked filter raises differential pressure. Some systems open a bypass to preserve oil flow, so the indication and maintenance action must follow the engine documentation."
+    },
+    {
+      "id": 110,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of cylinder cooling fins on an air-cooled piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase combustion chamber volume"
+        },
+        {
+          "value": "B",
+          "label": "To reduce the crankshaft's rotational speed"
+        },
+        {
+          "value": "C",
+          "label": "To provide a path for fuel injection"
+        },
+        {
+          "value": "D",
+          "label": "To increase surface area for heat transfer to the cooling air"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cooling fins increase the exposed surface area of the cylinder and head, improving heat transfer to the airflow. Baffles and cowl design guide cooling air."
+    },
+    {
+      "id": 111,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the function of cowl flaps on some air-cooled piston aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate cooling-air flow through the engine compartment"
+        },
+        {
+          "value": "B",
+          "label": "To control the aircraft's cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To change propeller blade pitch"
+        },
+        {
+          "value": "D",
+          "label": "To adjust the fuel octane rating"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cowl flaps alter the exit area for cooling air and therefore influence airflow through the engine compartment. Their use balances cooling needs and drag."
+    },
+    {
+      "id": 112,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a constant-speed propeller governor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain a constant aircraft groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To change blade pitch to maintain the selected propeller RPM"
+        },
+        {
+          "value": "D",
+          "label": "To regulate fuel temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The governor senses RPM and adjusts blade angle to maintain the selected speed. It changes blade pitch in response to load and airspeed variations."
+    },
+    {
+      "id": 113,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What happens when a constant-speed propeller governor commands a coarser blade angle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Blade angle decreases to the fine-pitch stop"
+        },
+        {
+          "value": "B",
+          "label": "Blade angle increases, generally increasing aerodynamic load on the propeller"
+        },
+        {
+          "value": "C",
+          "label": "The propeller stops rotating immediately"
+        },
+        {
+          "value": "D",
+          "label": "The engine's compression ratio increases"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Coarser pitch increases blade angle and normally increases the torque absorbed by the propeller at a given RPM. Exact governor response depends on the system."
+    },
+    {
+      "id": 114,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the aerodynamic purpose of feathering a propeller after an engine failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase thrust from the failed engine"
+        },
+        {
+          "value": "B",
+          "label": "To reverse the engine's direction of rotation"
+        },
+        {
+          "value": "C",
+          "label": "To increase blade camber for climb"
+        },
+        {
+          "value": "D",
+          "label": "To align the blades more nearly with the airflow and reduce windmilling drag"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Feathering moves the blades toward a high-pitch position that reduces their drag when the engine is not producing power. The system and procedure vary by aircraft."
+    },
+    {
+      "id": 115,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a propeller synchronising system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce differences in rotational speed between propellers"
+        },
+        {
+          "value": "B",
+          "label": "To equalise fuel quantity in the wing tanks"
+        },
+        {
+          "value": "C",
+          "label": "To control the aircraft's pitch trim"
+        },
+        {
+          "value": "D",
+          "label": "To maintain constant cabin altitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Synchronising systems adjust one propeller's RPM to match another. This can reduce beat noise and vibration; synchrophasing may also control relative blade phase."
+    },
+    {
+      "id": 116,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "Why is propeller efficiency affected by aircraft airspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The blade chord changes automatically with altitude"
+        },
+        {
+          "value": "B",
+          "label": "Fuel density sets propeller efficiency directly"
+        },
+        {
+          "value": "C",
+          "label": "The blade's relative airflow and advance ratio change with forward speed"
+        },
+        {
+          "value": "D",
+          "label": "Propeller efficiency is constant at all airspeeds"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The relative velocity and inflow angle at each blade section change with forward speed and RPM. Propeller efficiency therefore varies with operating condition and blade pitch."
+    },
+    {
+      "id": 117,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a propeller overspeed governor or governing function?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase RPM without limit"
+        },
+        {
+          "value": "B",
+          "label": "To prevent RPM exceeding the selected or permitted value by adjusting blade pitch"
+        },
+        {
+          "value": "C",
+          "label": "To control engine oil temperature only"
+        },
+        {
+          "value": "D",
+          "label": "To extend the landing gear"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The governor adjusts blade angle to maintain RPM and helps prevent overspeed. Independent overspeed protection may also be provided depending on the installation."
+    },
+    {
+      "id": 118,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is a feathering pump or accumulator intended to support in some propeller systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel transfer between wing tanks"
+        },
+        {
+          "value": "B",
+          "label": "Operation of the cabin outflow valve"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's emergency lighting"
+        },
+        {
+          "value": "D",
+          "label": "Movement of the blades toward feather when normal engine-driven pressure is unavailable"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Some systems provide stored hydraulic energy or an electric pump to support feathering after an engine failure. Exact architecture is propeller-specific."
+    },
+    {
+      "id": 119,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a propeller de-icing system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove or shed ice from propeller blades to preserve aerodynamic performance"
+        },
+        {
+          "value": "B",
+          "label": "To heat the engine oil sump"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all icing on the aircraft fuselage"
+        },
+        {
+          "value": "D",
+          "label": "To control propeller RPM during taxi"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Propeller ice changes blade shape, increases vibration and reduces thrust. De-icing systems use approved methods such as electrical heating or fluid delivery."
+    },
+    {
+      "id": 120,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "Why should propeller blade damage be assessed using approved limits?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Any blade damage is harmless below cruise power"
+        },
+        {
+          "value": "B",
+          "label": "A blade can be reshaped by hand without inspection"
+        },
+        {
+          "value": "C",
+          "label": "Small defects can create stress concentrations and affect balance or structural integrity"
+        },
+        {
+          "value": "D",
+          "label": "Blade damage affects only cabin noise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Blade defects can concentrate stress, disturb balance and progress under centrifugal and aerodynamic loads. Inspection, repair and serviceability limits come from approved data."
     }
   ],
   "notes": [
