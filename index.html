@@ -1418,6 +1418,8 @@ async function skyleadTransition(title,tone,phase){
   enter.disabled=true;
   app.removeAttribute('inert');
   gate.setAttribute('aria-hidden','true');
+  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduced){gate.hidden=true;document.body.style.overflow='';return;}
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',()=>{gate.hidden=true;document.body.style.overflow=''}, {once:true});
  });
