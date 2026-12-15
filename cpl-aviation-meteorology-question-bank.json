@@ -1,0 +1,5063 @@
+{
+  "title": "DGCA Aviation Meteorology",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "sections": [
+    {
+      "id": 1,
+      "title": "The Atmosphere & ISA",
+      "start": 1,
+      "end": 25
+    },
+    {
+      "id": 2,
+      "title": "Atmospheric Heating & Heat Budget",
+      "start": 26,
+      "end": 45
+    },
+    {
+      "id": 3,
+      "title": "Atmospheric Pressure & Pressure Systems",
+      "start": 46,
+      "end": 70
+    },
+    {
+      "id": 4,
+      "title": "Temperature, Humidity, Stability & Oktas",
+      "start": 71,
+      "end": 95
+    },
+    {
+      "id": 5,
+      "title": "Clouds, Thunderstorms & Severe Weather",
+      "start": 96,
+      "end": 125
+    },
+    {
+      "id": 6,
+      "title": "Fog, Mist, Haze & Visibility",
+      "start": 126,
+      "end": 145
+    },
+    {
+      "id": 7,
+      "title": "Winds, Forces & Local Circulations",
+      "start": 146,
+      "end": 165
+    },
+    {
+      "id": 8,
+      "title": "Airframe & Structural Icing",
+      "start": 166,
+      "end": 180
+    },
+    {
+      "id": 9,
+      "title": "Air Masses & Fronts",
+      "start": 181,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "By volume, the approximate composition of dry air in the lower atmosphere is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Nitrogen 78%, Oxygen 21%, Argon 0.93%, CO2 0.035%"
+        },
+        {
+          "value": "B",
+          "label": "Nitrogen 75%, Oxygen 23%, Argon 1.28%, CO2 0.05%"
+        },
+        {
+          "value": "C",
+          "label": "Oxygen 78%, Nitrogen 21%, Argon 1%"
+        },
+        {
+          "value": "D",
+          "label": "Nitrogen 70%, Oxygen 28%, Water vapour 2%"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dry air is composed mainly of nitrogen and oxygen: approximately 78% and 21% by volume. Argon is close to 0.93%; carbon dioxide varies and is now around 0.04%, so the 0.035% in this option is an older approximate figure."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "By weight, the approximate proportion of Nitrogen and Oxygen in dry air is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "78% and 21%"
+        },
+        {
+          "value": "B",
+          "label": "80% and 19%"
+        },
+        {
+          "value": "C",
+          "label": "60% and 40%"
+        },
+        {
+          "value": "D",
+          "label": "75.5% and 23.1%"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The percentages by weight differ from those by volume because oxygen molecules are heavier than nitrogen molecules. Nitrogen is about 75.5% and oxygen about 23.1% of dry air by mass."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "Half (50%) of the total mass of the Earth's atmosphere is contained below approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "36,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "50,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "20,000 ft (5.5–6 km)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Atmospheric mass is concentrated near the surface because pressure and density decrease with height. Roughly half the atmosphere's mass lies below about 5.5 km (around 18,000 ft), making 20,000 ft the nearest option."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "Nearly 99% of the total mass of the atmosphere lies below an altitude of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "11 km"
+        },
+        {
+          "value": "B",
+          "label": "32 km"
+        },
+        {
+          "value": "C",
+          "label": "20 km"
+        },
+        {
+          "value": "D",
+          "label": "80 km"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Because air density falls rapidly with altitude, nearly all atmospheric mass is in the lower atmosphere. About 99% lies below roughly 30–32 km, so 32 km is the best option."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "question": "Most of the atmospheric water vapour is confined below:",
+      "options": [
+        {
+          "value": "A",
+          "label": "50,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "30,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "20,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "10,000 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Water vapour enters the atmosphere mainly through evaporation at the surface and is concentrated in the troposphere. Its amount generally decreases with altitude, with most of it found below roughly 30,000 ft."
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "question": "The maximum concentration of water vapour in warm, humid tropical air is approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "3% to 4%"
+        },
+        {
+          "value": "B",
+          "label": "0.03%"
+        },
+        {
+          "value": "C",
+          "label": "0.93%"
+        },
+        {
+          "value": "D",
+          "label": "15% to 20%"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Warm air can contain substantially more water vapour than cold air. In very warm, humid tropical conditions, the water-vapour fraction may approach roughly 3–4% by volume. This is a high-end approximate value, not a fixed concentration; actual moisture content changes with temperature and weather."
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "question": "Which statement best describes the thermal conductivity of the atmosphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conductivity increases to infinity at the tropopause"
+        },
+        {
+          "value": "B",
+          "label": "It conducts heat rapidly but blocks electricity"
+        },
+        {
+          "value": "C",
+          "label": "It is an excellent conductor of heat and electricity"
+        },
+        {
+          "value": "D",
+          "label": "It is a bad conductor of heat and electricity"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The atmosphere is a poor conductor of both heat and electricity. Much of the heating and cooling of the lower atmosphere occurs through radiation, convection and advection rather than direct molecular conduction through the air. That is why the atmosphere is often described as an insulating medium."
+    },
+    {
+      "id": 8,
+      "section": 1,
+      "question": "The word \"Tropos\" from which Troposphere is derived means:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Layered"
+        },
+        {
+          "value": "B",
+          "label": "Turning / Mixing"
+        },
+        {
+          "value": "C",
+          "label": "Calm"
+        },
+        {
+          "value": "D",
+          "label": "Freezing"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Greek word tropos means turning or mixing. The troposphere is the lowest atmospheric layer and is characterised by vigorous vertical mixing, convection and most of the weather that affects aviation."
+    },
+    {
+      "id": 9,
+      "section": 1,
+      "question": "In the International Standard Atmosphere (ISA), the MSL temperature, pressure, and density are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "+15°C, 1013.25 hPa, 1.225 kg/m3"
+        },
+        {
+          "value": "B",
+          "label": "+15°C, 29.92 hPa, 1.225 kg/m3"
+        },
+        {
+          "value": "C",
+          "label": "0°C, 1000 hPa, 1.000 kg/m3"
+        },
+        {
+          "value": "D",
+          "label": "+20°C, 1013.25 hPa, 1.250 kg/m3"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ISA mean sea-level reference values are +15°C temperature, 1013.25 hPa pressure and 1.225 kg/m³ density. These standardised values provide a common reference for altimetry, aircraft performance and atmospheric calculations."
+    },
+    {
+      "id": 10,
+      "section": 1,
+      "question": "What is the ISA lapse rate in the troposphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3°C / 1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "2.5°C / 1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "1.98°C / 1000 ft (6.5°C / km)"
+        },
+        {
+          "value": "D",
+          "label": "1.5°C / 1000 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The ISA temperature lapse rate in the troposphere is 6.5°C per kilometre, approximately 1.98°C per 1,000 ft. This is the standard rate used when calculating ISA temperature with height in the troposphere."
+    },
+    {
+      "id": 11,
+      "section": 1,
+      "question": "In ISA, the tropopause is located at ______ where the temperature reaches ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "8 km; −45°C"
+        },
+        {
+          "value": "B",
+          "label": "20 km; 0°C"
+        },
+        {
+          "value": "C",
+          "label": "16 km; −80°C"
+        },
+        {
+          "value": "D",
+          "label": "11 km (36,090 ft); −56.5°C"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the ISA, the tropopause is defined at about 11 km (36,090 ft), where the standard temperature has fallen to approximately −56.5°C. These are ISA reference values; the actual tropopause height and temperature vary with latitude, season and weather."
+    },
+    {
+      "id": 12,
+      "section": 1,
+      "question": "From 11 km to 20 km in the ISA, the temperature:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Drops to −90°C"
+        },
+        {
+          "value": "B",
+          "label": "Increases at 2°C/km"
+        },
+        {
+          "value": "C",
+          "label": "Remains constant (isothermal) at −56.5°C"
+        },
+        {
+          "value": "D",
+          "label": "Decreases at 6.5°C/km"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In the ISA lower stratosphere, from about 11 km to 20 km, temperature remains constant at approximately −56.5°C. This is an isothermal layer, so the tropospheric temperature decrease of 6.5°C/km no longer applies there."
+    },
+    {
+      "id": 13,
+      "section": 1,
+      "question": "An aircraft cruises at 29,000 ft in an atmosphere with ISA lapse rate where surface temperature is +22°C. What is the OAT?",
+      "options": [
+        {
+          "value": "A",
+          "label": "−35.4°C"
+        },
+        {
+          "value": "B",
+          "label": "−42.4°C"
+        },
+        {
+          "value": "C",
+          "label": "−56.5°C"
+        },
+        {
+          "value": "D",
+          "label": "−25.4°C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Apply the tropospheric lapse rate to the stated surface temperature: 1.98°C × 29 (thousand feet) ≈ 57.4°C of cooling. Therefore, +22°C − 57.4°C ≈ −35.4°C. This assumes the stated ISA lapse rate continues through the altitude in question."
+    },
+    {
+      "id": 14,
+      "section": 1,
+      "question": "At FL 240, the actual OAT is −25°C (ISA = −32.5°C). What is the ISA temperature deviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ISA +7.5°C"
+        },
+        {
+          "value": "B",
+          "label": "ISA −7.5°C"
+        },
+        {
+          "value": "C",
+          "label": "ISA −10°C"
+        },
+        {
+          "value": "D",
+          "label": "ISA +10°C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ISA deviation is actual temperature minus ISA temperature. Here, −25°C − (−32.5°C) = +7.5°C. The actual air is 7.5°C warmer than standard, so the condition is ISA +7.5°C."
+    },
+    {
+      "id": 15,
+      "section": 1,
+      "question": "How does the height of the tropopause vary from the Equator to the Poles?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases from 8 km at Equator to 18 km at Poles"
+        },
+        {
+          "value": "B",
+          "label": "Decreases from 16–18 km at Equator to 8–10 km at Poles"
+        },
+        {
+          "value": "C",
+          "label": "Remains constant at 11 km everywhere"
+        },
+        {
+          "value": "D",
+          "label": "Highest at 45° latitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The tropopause is generally highest over the Equator, around 16–18 km, and lowest over the poles, around 8–10 km. Strong tropical heating and deep convection produce a higher tropopause, while colder polar air is associated with a lower one."
+    },
+    {
+      "id": 16,
+      "section": 1,
+      "question": "Comparing the tropopause temperature over the Equator and over the Poles:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Equatorial tropopause is warmer than Polar tropopause"
+        },
+        {
+          "value": "B",
+          "label": "Equatorial tropopause is much colder (~−80°C) than Polar tropopause (~−45°C)"
+        },
+        {
+          "value": "C",
+          "label": "Polar tropopause is −100°C"
+        },
+        {
+          "value": "D",
+          "label": "Both have the exact same temperature"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The equatorial tropopause is much colder than the polar tropopause. Deep tropical convection carries air to greater heights, producing a high, very cold tropopause, often near −80°C. The polar tropopause is lower and generally warmer, around −45°C as a broad climatological approximation."
+    },
+    {
+      "id": 17,
+      "section": 1,
+      "question": "In summer over mid-latitudes, the tropopause height ______ and its temperature ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases; increases"
+        },
+        {
+          "value": "B",
+          "label": "Remains unchanged; increases"
+        },
+        {
+          "value": "C",
+          "label": "Increases; decreases (becomes colder)"
+        },
+        {
+          "value": "D",
+          "label": "Decreases; increases"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In mid-latitudes, the tropopause is generally higher in summer than in winter. Its temperature tends to be lower at the higher summer tropopause. These are broad seasonal tendencies; actual values vary with latitude, weather systems and jet-stream structure."
+    },
+    {
+      "id": 18,
+      "section": 1,
+      "question": "Discontinuities or \"breaks\" in the tropopause occur around 40° latitude and are associated with:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Land breezes"
+        },
+        {
+          "value": "B",
+          "label": "Radiation fog"
+        },
+        {
+          "value": "C",
+          "label": "Jet Streams"
+        },
+        {
+          "value": "D",
+          "label": "Anticyclones"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tropopause breaks or discontinuities near the mid-latitudes are associated with jet streams. Strong horizontal temperature gradients and changes in tropopause height occur near the polar and subtropical jet regions, which are important to aviation because of associated wind shear and possible clear-air turbulence."
+    },
+    {
+      "id": 19,
+      "section": 1,
+      "question": "The temperature inversion (negative lapse rate) in the Stratosphere is caused by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Latent heat of condensation"
+        },
+        {
+          "value": "B",
+          "label": "Friction from meteors"
+        },
+        {
+          "value": "C",
+          "label": "Conduction from the ground"
+        },
+        {
+          "value": "D",
+          "label": "Absorption of solar UV radiation by the Ozone layer (20–35 km)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The stratospheric temperature inversion is mainly caused by ozone absorbing incoming solar ultraviolet radiation. This absorption warms the stratosphere with height, producing the temperature increase that contrasts with the usual decrease through the troposphere."
+    },
+    {
+      "id": 20,
+      "section": 1,
+      "question": "Rare Nacreous (Mother-of-Pearl) clouds occur in winter in which atmospheric layer?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Stratosphere (20–30 km)"
+        },
+        {
+          "value": "B",
+          "label": "Troposphere"
+        },
+        {
+          "value": "C",
+          "label": "Mesosphere"
+        },
+        {
+          "value": "D",
+          "label": "Thermosphere"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nacreous, or mother-of-pearl, clouds are rare polar stratospheric clouds. They form in the very cold stratosphere, typically around 20–30 km, and are especially associated with winter at high latitudes."
+    },
+    {
+      "id": 21,
+      "section": 1,
+      "question": "Noctilucent clouds are observed in summer at approximately 80 km in the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tropopause"
+        },
+        {
+          "value": "B",
+          "label": "Mesosphere"
+        },
+        {
+          "value": "C",
+          "label": "Stratosphere"
+        },
+        {
+          "value": "D",
+          "label": "Troposphere"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Noctilucent clouds occur in the mesosphere, typically around 80–85 km. They are extremely high, thin clouds made of ice crystals and are most often seen during summer at high latitudes, when the upper mesosphere can be exceptionally cold."
+    },
+    {
+      "id": 22,
+      "section": 1,
+      "question": "The coldest temperatures in the Earth's atmosphere (around −90°C to −100°C) occur at the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Stratopause"
+        },
+        {
+          "value": "B",
+          "label": "Surface"
+        },
+        {
+          "value": "C",
+          "label": "Tropopause"
+        },
+        {
+          "value": "D",
+          "label": "Mesopause (80 km)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The coldest atmospheric temperatures occur near the mesopause, around 80–90 km altitude. Temperatures can fall to roughly −90°C or lower. The mesopause marks the boundary between the mesosphere and thermosphere."
+    },
+    {
+      "id": 23,
+      "section": 1,
+      "question": "Which region of the upper atmosphere reflects HF radio waves for long-distance aviation communication?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ionosphere"
+        },
+        {
+          "value": "B",
+          "label": "Tropopause"
+        },
+        {
+          "value": "C",
+          "label": "Troposphere"
+        },
+        {
+          "value": "D",
+          "label": "Ozone layer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The ionosphere contains electrically charged particles that can refract or reflect certain radio frequencies, especially HF, back toward Earth. This enables long-distance radio communication beyond the normal line-of-sight range. Actual propagation depends on frequency, ionisation and solar conditions."
+    },
+    {
+      "id": 24,
+      "section": 1,
+      "question": "A layer in which temperature remains constant with increasing altitude has a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Positive lapse rate"
+        },
+        {
+          "value": "B",
+          "label": "Super-adiabatic lapse rate"
+        },
+        {
+          "value": "C",
+          "label": "Zero lapse rate (Isothermal layer)"
+        },
+        {
+          "value": "D",
+          "label": "Negative lapse rate"
+        }
+      ],
+      "answer": "C",
+      "explanation": "If temperature does not change with height, the lapse rate is zero. Such a layer is called isothermal. A positive lapse rate conventionally means temperature decreases with height; a temperature inversion means temperature increases with height."
+    },
+    {
+      "id": 25,
+      "section": 1,
+      "question": "In the real atmosphere, the Environmental Lapse Rate (ELR):",
+      "options": [
+        {
+          "value": "A",
+          "label": "Is always fixed at 1.98°C/1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "Never exceeds 1°C/1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "Can take any value and varies with time and location"
+        },
+        {
+          "value": "D",
+          "label": "Is always negative"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Environmental Lapse Rate is the actual temperature change with height in the surrounding atmosphere at a particular time and place. Unlike the ISA lapse rate, it is not fixed and can vary widely, including becoming zero or negative in an inversion."
+    },
+    {
+      "id": 26,
+      "section": 2,
+      "question": "Which phase transitions of water ABSORB latent heat from the surrounding air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Deposition only"
+        },
+        {
+          "value": "B",
+          "label": "Melting, Evaporation, Sublimation"
+        },
+        {
+          "value": "C",
+          "label": "Freezing and Condensation only"
+        },
+        {
+          "value": "D",
+          "label": "Condensation, Freezing, Deposition"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Melting, evaporation and sublimation absorb latent heat from their surroundings. Energy is used to change the state of water rather than immediately raising the temperature. Evaporation cools a surface; melting and sublimation likewise require energy input."
+    },
+    {
+      "id": 27,
+      "section": 2,
+      "question": "Which phase transitions RELEASE latent heat and warm the surrounding air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Condensation, Freezing, and Deposition"
+        },
+        {
+          "value": "B",
+          "label": "Evaporation and Melting"
+        },
+        {
+          "value": "C",
+          "label": "Melting only"
+        },
+        {
+          "value": "D",
+          "label": "Sublimation only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Condensation, freezing and deposition release latent heat to the surrounding environment. Water vapour condensing to liquid, liquid water freezing to ice, and vapour depositing directly as ice all release energy during the phase change."
+    },
+    {
+      "id": 28,
+      "section": 2,
+      "question": "The direct transition of water vapour into ice without passing through the liquid state is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Deposition / Sublimation"
+        },
+        {
+          "value": "B",
+          "label": "Melting"
+        },
+        {
+          "value": "C",
+          "label": "Evaporation"
+        },
+        {
+          "value": "D",
+          "label": "Advection"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Deposition is the direct change from water vapour to ice without first becoming liquid. Some texts also use 'reverse sublimation' for this process. Sublimation in the strict meteorological sense is the opposite change, ice directly to vapour."
+    },
+    {
+      "id": 29,
+      "section": 2,
+      "question": "Vertical transfer of heat in the atmosphere by upward-moving air parcels is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radiation"
+        },
+        {
+          "value": "B",
+          "label": "Advection"
+        },
+        {
+          "value": "C",
+          "label": "Conduction"
+        },
+        {
+          "value": "D",
+          "label": "Convection"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Convection is vertical heat transfer by the movement of air. Warm, less-dense air rises and cooler air tends to sink, transporting heat and contributing to vertical mixing and cloud development."
+    },
+    {
+      "id": 30,
+      "section": 2,
+      "question": "Horizontal transfer of heat by wind moving across surfaces of differing temperatures is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Convection"
+        },
+        {
+          "value": "B",
+          "label": "Conduction"
+        },
+        {
+          "value": "C",
+          "label": "Insolation"
+        },
+        {
+          "value": "D",
+          "label": "Advection"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Advection is the horizontal transport of heat or other atmospheric properties by wind. For example, warm air moving over a colder region produces warm advection; cold air moving into a warmer region produces cold advection."
+    },
+    {
+      "id": 31,
+      "section": 2,
+      "question": "Solar radiation (Insolation) reaches the Earth primarily as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radio waves"
+        },
+        {
+          "value": "B",
+          "label": "Conduction currents"
+        },
+        {
+          "value": "C",
+          "label": "Short-wave visible and ultraviolet radiation"
+        },
+        {
+          "value": "D",
+          "label": "Long-wave infrared radiation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Incoming solar energy reaches Earth mainly as short-wave radiation, including visible light and ultraviolet, along with near-infrared. It travels through space by radiation, not by conduction currents. The Earth then emits energy mainly as long-wave infrared."
+    },
+    {
+      "id": 32,
+      "section": 2,
+      "question": "In Earth's solar heat budget, approximately what percentage of incoming solar radiation is reflected back to space (Albedo)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "30%"
+        },
+        {
+          "value": "B",
+          "label": "10%"
+        },
+        {
+          "value": "C",
+          "label": "50%"
+        },
+        {
+          "value": "D",
+          "label": "70%"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Earth's planetary albedo is approximately 30%, meaning roughly 30% of incoming solar radiation is reflected back to space by clouds, the atmosphere and the surface. The exact fraction varies with cloud cover, surface type and climate conditions."
+    },
+    {
+      "id": 33,
+      "section": 2,
+      "question": "Approximately what percentage of incoming solar radiation is absorbed directly by the atmosphere and reached by Earth's surface respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "50% atmosphere; 20% Earth's surface"
+        },
+        {
+          "value": "B",
+          "label": "70% atmosphere; 0% Earth's surface"
+        },
+        {
+          "value": "C",
+          "label": "20% atmosphere; 50% Earth's surface"
+        },
+        {
+          "value": "D",
+          "label": "10% atmosphere; 80% Earth's surface"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A simplified global energy budget assigns roughly 20% of incoming solar radiation to absorption by the atmosphere and about 50% to absorption by Earth's surface. The remainder is largely reflected back to space. These are rounded climatological proportions, not fixed daily values."
+    },
+    {
+      "id": 34,
+      "section": 2,
+      "question": "Which surface has the HIGHEST Albedo (reflectivity)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fresh snow (80–90%)"
+        },
+        {
+          "value": "B",
+          "label": "Coniferous forest"
+        },
+        {
+          "value": "C",
+          "label": "Dark ocean water"
+        },
+        {
+          "value": "D",
+          "label": "Black asphalt runway"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fresh snow has a very high albedo, commonly around 80–90%, so it reflects most incoming sunlight. Dark ocean water, forests and asphalt absorb a much larger proportion of the sunlight and therefore have lower albedo."
+    },
+    {
+      "id": 35,
+      "section": 2,
+      "question": "The troposphere is heated primarily:",
+      "options": [
+        {
+          "value": "A",
+          "label": "By friction from winds"
+        },
+        {
+          "value": "B",
+          "label": "From above by direct absorption of short-wave sunlight"
+        },
+        {
+          "value": "C",
+          "label": "By cosmic rays"
+        },
+        {
+          "value": "D",
+          "label": "From below by outgoing long-wave terrestrial infrared radiation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The troposphere is heated mainly from below. Earth's surface absorbs solar energy and emits long-wave terrestrial infrared radiation, which greenhouse gases and clouds absorb and re-emit. Conduction and convection then help distribute heat through the lower atmosphere."
+    },
+    {
+      "id": 36,
+      "section": 2,
+      "question": "Which atmospheric gas is the single most effective absorber of outgoing terrestrial long-wave radiation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Oxygen"
+        },
+        {
+          "value": "B",
+          "label": "Nitrogen"
+        },
+        {
+          "value": "C",
+          "label": "Water vapour (followed by CO2)"
+        },
+        {
+          "value": "D",
+          "label": "Argon"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Water vapour is the most important naturally occurring greenhouse gas and is a very effective absorber of outgoing terrestrial long-wave radiation. Carbon dioxide is another important absorber, but nitrogen and oxygen absorb relatively little in the main terrestrial infrared bands."
+    },
+    {
+      "id": 37,
+      "section": 2,
+      "question": "On a clear day, the maximum surface air temperature normally occurs around:",
+      "options": [
+        {
+          "value": "A",
+          "label": "12:00 noon"
+        },
+        {
+          "value": "B",
+          "label": "14:00 to 15:00 local time"
+        },
+        {
+          "value": "C",
+          "label": "Sunset"
+        },
+        {
+          "value": "D",
+          "label": "17:00 local time"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The surface usually continues warming after local noon because incoming solar energy can exceed outgoing energy for a while. The daily maximum commonly occurs in mid-afternoon, around 14:00–15:00 local time, although clouds, wind and local conditions can shift it."
+    },
+    {
+      "id": 38,
+      "section": 2,
+      "question": "The minimum surface air temperature in a 24-hour cycle normally occurs:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour before sunrise"
+        },
+        {
+          "value": "B",
+          "label": "At midnight"
+        },
+        {
+          "value": "C",
+          "label": "At 10:00 AM"
+        },
+        {
+          "value": "D",
+          "label": "Approximately 30 minutes after sunrise"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The surface often reaches its minimum temperature shortly after sunrise. During the night, the ground loses energy by long-wave radiation; after sunrise, it takes time for incoming solar energy to overcome the continuing heat loss. The minimum therefore commonly occurs around sunrise or shortly afterwards."
+    },
+    {
+      "id": 39,
+      "section": 2,
+      "question": "Why is the diurnal temperature range over oceans much smaller than over inland deserts?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Oceans have zero water vapour"
+        },
+        {
+          "value": "B",
+          "label": "Water has a much higher specific heat than land (heats slowly, cools slowly)"
+        },
+        {
+          "value": "C",
+          "label": "There is no wind over oceans"
+        },
+        {
+          "value": "D",
+          "label": "Oceans reflect 100% of sunlight"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Water has a much higher specific heat capacity than land, so it warms and cools more slowly. The ocean also mixes heat vertically and loses energy through evaporation. These effects moderate the daily temperature swing compared with dry inland areas."
+    },
+    {
+      "id": 40,
+      "section": 2,
+      "question": "How does a thick overcast cloud layer affect diurnal surface temperatures?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Colder days (reflects sunlight) and warmer nights (traps outgoing IR)"
+        },
+        {
+          "value": "B",
+          "label": "Warmer days and colder nights"
+        },
+        {
+          "value": "C",
+          "label": "Colder days and colder nights"
+        },
+        {
+          "value": "D",
+          "label": "No effect"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Thick cloud cover reduces daytime heating by reflecting and absorbing incoming solar radiation. At night, clouds absorb and re-emit outgoing terrestrial infrared radiation, reducing radiative cooling. The result is generally cooler days and warmer nights, with a smaller diurnal range."
+    },
+    {
+      "id": 41,
+      "section": 2,
+      "question": "How does strong surface wind affect diurnal temperatures compared to calm conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hotter days and colder nights"
+        },
+        {
+          "value": "B",
+          "label": "Colder days and warmer nights (due to vertical mixing)"
+        },
+        {
+          "value": "C",
+          "label": "Warmer days and warmer nights"
+        },
+        {
+          "value": "D",
+          "label": "Colder days and colder nights"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Strong wind mixes the air vertically and reduces near-surface temperature extremes. During the day, mixing can bring cooler air down and limit surface heating; at night, it can bring relatively warmer air from above toward the surface, limiting radiational cooling. The effect depends on stability and wind strength."
+    },
+    {
+      "id": 42,
+      "section": 2,
+      "question": "In the Standard Isobaric Table, the 500 hPa pressure level corresponds approximately to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "FL 300"
+        },
+        {
+          "value": "B",
+          "label": "FL 050"
+        },
+        {
+          "value": "C",
+          "label": "FL 180"
+        },
+        {
+          "value": "D",
+          "label": "FL 100"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 500 hPa pressure surface is near 18,000 ft, approximately FL180 in the standard atmosphere. Pressure surfaces are not fixed geometric heights, but this is the useful standard-atmosphere correspondence used in upper-air charts."
+    },
+    {
+      "id": 43,
+      "section": 2,
+      "question": "Which standard isobaric level corresponds approximately to FL 300 (30,000 ft)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "200 hPa"
+        },
+        {
+          "value": "B",
+          "label": "700 hPa"
+        },
+        {
+          "value": "C",
+          "label": "500 hPa"
+        },
+        {
+          "value": "D",
+          "label": "300 hPa"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The 300 hPa surface is approximately around FL300. Pressure-to-flight-level relationships are approximate because actual heights of pressure surfaces vary with atmospheric temperature and density."
+    },
+    {
+      "id": 44,
+      "section": 2,
+      "question": "The 850 hPa and 700 hPa levels correspond approximately to which Flight Levels?",
+      "options": [
+        {
+          "value": "A",
+          "label": "FL 240 and FL 340"
+        },
+        {
+          "value": "B",
+          "label": "FL 050 and FL 100"
+        },
+        {
+          "value": "C",
+          "label": "FL 100 and FL 180"
+        },
+        {
+          "value": "D",
+          "label": "FL 340 and FL 380"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 850 hPa level is roughly FL050 and the 700 hPa level roughly FL100 in the standard atmosphere. These are approximate chart-reading correspondences, not exact heights in every weather situation."
+    },
+    {
+      "id": 45,
+      "section": 2,
+      "question": "The 200 hPa standard pressure level corresponds approximately to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "FL 300"
+        },
+        {
+          "value": "B",
+          "label": "FL 240"
+        },
+        {
+          "value": "C",
+          "label": "FL 380 / 390"
+        },
+        {
+          "value": "D",
+          "label": "FL 340"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 200 hPa pressure surface is found around 38,000–39,000 ft, approximately FL380/390. Actual geopotential height varies with the temperature structure of the atmosphere."
+    },
+    {
+      "id": 46,
+      "section": 3,
+      "question": "At approximately constant pressure, when an air parcel is warmed, its density generally:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases"
+        },
+        {
+          "value": "B",
+          "label": "Decreases as the parcel expands"
+        },
+        {
+          "value": "C",
+          "label": "Becomes zero"
+        },
+        {
+          "value": "D",
+          "label": "Remains unchanged"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At approximately constant pressure, warming an air parcel makes it expand. Its mass stays the same while its volume increases, so density (mass per unit volume) decreases. This is one reason warm air is generally less dense than cold air at the same pressure."
+    },
+    {
+      "id": 47,
+      "section": 3,
+      "question": "With increasing altitude, atmospheric pressure decreases:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Linearly"
+        },
+        {
+          "value": "B",
+          "label": "Only above the tropopause"
+        },
+        {
+          "value": "C",
+          "label": "Exponentially (rapidly at low levels, slower at high levels)"
+        },
+        {
+          "value": "D",
+          "label": "At 1 hPa per 100 ft everywhere"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Atmospheric pressure decreases approximately exponentially with altitude because each higher layer supports less overlying air and air density itself decreases with height. It does not fall by a fixed number of hectopascals per fixed altitude interval."
+    },
+    {
+      "id": 48,
+      "section": 3,
+      "question": "What is the approximate vertical height change for 1 hPa at MSL, 10,000 ft, and 30,000 ft respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "10 ft, 50 ft, 100 ft"
+        },
+        {
+          "value": "B",
+          "label": "64 ft, 37 ft, 27 ft"
+        },
+        {
+          "value": "C",
+          "label": "27 ft, 27 ft, 27 ft"
+        },
+        {
+          "value": "D",
+          "label": "27 ft, 37 ft, 64 ft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The vertical distance represented by a 1 hPa pressure change increases with altitude because air density becomes lower. The approximate values in this question are 27 ft near MSL, 37 ft around 10,000 ft and 64 ft around 30,000 ft. These are rule-of-thumb values."
+    },
+    {
+      "id": 49,
+      "section": 3,
+      "question": "In the semi-diurnal variation of atmospheric pressure, the two maxima occur at ______ and the two minima occur at ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1200 & 0000; 0600 & 1800"
+        },
+        {
+          "value": "B",
+          "label": "10:00 AM & 10:00 PM; 4:00 PM & 4:00 AM"
+        },
+        {
+          "value": "C",
+          "label": "0400 & 1600; 1000 & 2200"
+        },
+        {
+          "value": "D",
+          "label": "Sunrise & Sunset; Noon & Midnight"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The atmospheric tide produces two pressure maxima and two minima each day. The approximate maxima occur around 10:00 and 22:00 local solar time, and minima around 04:00 and 16:00. The timing is a broad climatological pattern, not a precise operational forecast."
+    },
+    {
+      "id": 50,
+      "section": 3,
+      "question": "Semi-diurnal pressure variation is most pronounced in:",
+      "options": [
+        {
+          "value": "A",
+          "label": "High latitudes in winter"
+        },
+        {
+          "value": "B",
+          "label": "The Tropics (e.g., India)"
+        },
+        {
+          "value": "C",
+          "label": "Polar regions"
+        },
+        {
+          "value": "D",
+          "label": "The Stratosphere"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The semi-diurnal pressure tide is most pronounced in tropical latitudes. Solar heating of the atmosphere drives the atmospheric oscillation, which is especially evident in the tropics."
+    },
+    {
+      "id": 51,
+      "section": 3,
+      "question": "Isobars on a surface synoptic weather chart join places of equal:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QFE"
+        },
+        {
+          "value": "B",
+          "label": "Temperature"
+        },
+        {
+          "value": "C",
+          "label": "QNH"
+        },
+        {
+          "value": "D",
+          "label": "QFF (MSL pressure under actual conditions)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surface isobars join locations having equal pressure reduced to mean sea level under actual atmospheric conditions, commonly represented as QFF on synoptic charts. QNH is an altimeter setting reduced using the standard atmosphere assumption."
+    },
+    {
+      "id": 52,
+      "section": 3,
+      "question": "Pressure Gradient is defined as the horizontal rate of change of pressure per unit distance, usually measured per:",
+      "options": [
+        {
+          "value": "A",
+          "label": "500 NM"
+        },
+        {
+          "value": "B",
+          "label": "10 NM"
+        },
+        {
+          "value": "C",
+          "label": "100 NM"
+        },
+        {
+          "value": "D",
+          "label": "1,000 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pressure gradient is the horizontal change in pressure over a given distance. In synoptic meteorology it is commonly expressed as a pressure change per 100 nautical miles, allowing comparison of gradient strength between chart locations."
+    },
+    {
+      "id": 53,
+      "section": 3,
+      "question": "Closely spaced isobars on a surface weather chart indicate:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A stationary front"
+        },
+        {
+          "value": "B",
+          "label": "A zero pressure gradient"
+        },
+        {
+          "value": "C",
+          "label": "A steep pressure gradient and generally stronger winds"
+        },
+        {
+          "value": "D",
+          "label": "A weak pressure gradient and generally light winds"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Closely spaced isobars mean pressure changes rapidly over a short horizontal distance, indicating a steep pressure gradient. This generally supports stronger winds, although friction, stability and terrain also influence the actual wind."
+    },
+    {
+      "id": 54,
+      "section": 3,
+      "question": "Widely spaced isobars on a surface weather chart indicate:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A weak pressure gradient and generally lighter winds"
+        },
+        {
+          "value": "B",
+          "label": "A steep pressure gradient and strong gales"
+        },
+        {
+          "value": "C",
+          "label": "A zero pressure gradient in all conditions"
+        },
+        {
+          "value": "D",
+          "label": "A thunderstorm boundary"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Widely spaced isobars indicate a small pressure change over distance, hence a weak pressure gradient. Winds are generally lighter than in areas with tightly packed isobars, all else being equal."
+    },
+    {
+      "id": 55,
+      "section": 3,
+      "question": "Pressure Tendency is calculated over ______ in tropical countries like India, and over ______ in mid-latitudes:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour; 12 hours"
+        },
+        {
+          "value": "B",
+          "label": "24 hours; 3 hours"
+        },
+        {
+          "value": "C",
+          "label": "3 hours; 24 hours"
+        },
+        {
+          "value": "D",
+          "label": "6 hours; 6 hours"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The question bank states a 24-hour pressure-tendency period for tropical countries such as India and 3 hours for mid-latitude reporting practice. Reporting conventions depend on the meteorological product and national procedures, so use the period specified by the relevant chart or observation format."
+    },
+    {
+      "id": 56,
+      "section": 3,
+      "question": "Around a Low Pressure system, surface winds blow:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Anti-clockwise and inward in NH; Clockwise and inward in SH"
+        },
+        {
+          "value": "B",
+          "label": "Anti-clockwise in SH"
+        },
+        {
+          "value": "C",
+          "label": "Clockwise and outward in NH"
+        },
+        {
+          "value": "D",
+          "label": "Straight outward"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At the surface, friction causes winds around a low to cross the isobars toward lower pressure. The resulting circulation is anticlockwise and inward in the Northern Hemisphere, and clockwise and inward in the Southern Hemisphere."
+    },
+    {
+      "id": 57,
+      "section": 3,
+      "question": "In a Low Pressure system, vertical air motion is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Downward compression"
+        },
+        {
+          "value": "B",
+          "label": "Convergence aloft and subsidence"
+        },
+        {
+          "value": "C",
+          "label": "Pure horizontal flow"
+        },
+        {
+          "value": "D",
+          "label": "Surface convergence, rising air (updrafts), and divergence aloft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A surface low is associated with convergence near the ground and rising air. As air ascends, it generally spreads out aloft (diverges). Rising motion favours cloud formation and precipitation when sufficient moisture is present."
+    },
+    {
+      "id": 58,
+      "section": 3,
+      "question": "According to Buys Ballot's Law, if you stand with your back to the wind in the Northern Hemisphere, Low Pressure is on your:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Back"
+        },
+        {
+          "value": "B",
+          "label": "Left"
+        },
+        {
+          "value": "C",
+          "label": "Front"
+        },
+        {
+          "value": "D",
+          "label": "Right"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buys Ballot's Law: in the Northern Hemisphere, with your back to the wind, low pressure lies to your left (and high pressure to your right), approximately. This is a broad rule for the large-scale flow, with local effects and friction modifying it near the surface."
+    },
+    {
+      "id": 59,
+      "section": 3,
+      "question": "If an aircraft flies from higher pressure into lower pressure without resetting its altimeter, its true altitude will be:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lower than the indicated altitude"
+        },
+        {
+          "value": "B",
+          "label": "Higher than the indicated altitude"
+        },
+        {
+          "value": "C",
+          "label": "Equal to the indicated altitude"
+        },
+        {
+          "value": "D",
+          "label": "Unaffected by the pressure change"
+        }
+      ],
+      "answer": "A",
+      "explanation": "When moving from high pressure to low pressure without resetting the altimeter, the indicated altitude is greater than the true altitude. In other words, true altitude is lower than indicated: 'high to low, look out below.'"
+    },
+    {
+      "id": 60,
+      "section": 3,
+      "question": "A line extending from a Low Pressure area along which pressure is lowest and away from which pressure increases is a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Isobar"
+        },
+        {
+          "value": "B",
+          "label": "Col"
+        },
+        {
+          "value": "C",
+          "label": "Ridge of High"
+        },
+        {
+          "value": "D",
+          "label": "Trough of Low"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A trough is an elongated region of relatively low pressure, extending away from a low-pressure centre. Pressure is lowest along its axis and increases away from it. A ridge is the corresponding elongated area of higher pressure."
+    },
+    {
+      "id": 61,
+      "section": 3,
+      "question": "According to IMD / IC Joshi classification, a Low Pressure system with surface winds of 17–27 kts is a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Low Pressure Area"
+        },
+        {
+          "value": "B",
+          "label": "Deep Depression"
+        },
+        {
+          "value": "C",
+          "label": "Depression"
+        },
+        {
+          "value": "D",
+          "label": "Cyclonic Storm"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Under the IMD classification used in this bank, a depression has maximum sustained surface winds of about 17–27 kt. A low-pressure area is weaker, while a deep depression and cyclonic storm have higher wind-speed ranges."
+    },
+    {
+      "id": 62,
+      "section": 3,
+      "question": "In IMD classification, a Cyclonic Storm and a Severe Cyclonic Storm have wind speeds of ______ and ______ respectively:",
+      "options": [
+        {
+          "value": "A",
+          "label": "34–47 kts; 48–63 kts"
+        },
+        {
+          "value": "B",
+          "label": "48–63 kts; ≥ 64 kts"
+        },
+        {
+          "value": "C",
+          "label": "17–27 kts; 28–33 kts"
+        },
+        {
+          "value": "D",
+          "label": "28–33 kts; 34–47 kts"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the IMD system, a Cyclonic Storm has maximum sustained winds of 34–47 kt, while a Severe Cyclonic Storm has 48–63 kt. Higher categories are defined by progressively stronger sustained winds."
+    },
+    {
+      "id": 63,
+      "section": 3,
+      "question": "Surface winds in a Low Pressure system are reported as 33 m/s (1 m/s ≈ 1.94 kts). How is this system classified?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cyclonic Storm"
+        },
+        {
+          "value": "B",
+          "label": "Deep Depression"
+        },
+        {
+          "value": "C",
+          "label": "Very Severe Cyclonic Storm (VSCS; 64–90 kt)"
+        },
+        {
+          "value": "D",
+          "label": "Severe Cyclonic Storm"
+        }
+      ],
+      "answer": "C",
+      "explanation": "33 m/s × 1.94 ≈ 64 kt. Under IMD classification, 64–90 kt corresponds to a Very Severe Cyclonic Storm (VSCS). The conversion is important because the classification thresholds are commonly expressed in knots."
+    },
+    {
+      "id": 64,
+      "section": 3,
+      "question": "A High Pressure system (Anticyclone) is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Closely packed isobars and severe turbulence"
+        },
+        {
+          "value": "B",
+          "label": "Updrafts and Cb clouds"
+        },
+        {
+          "value": "C",
+          "label": "Anti-clockwise winds in NH and heavy rain"
+        },
+        {
+          "value": "D",
+          "label": "Clockwise winds in NH, convergence aloft, subsidence, and fair/dry weather"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the Northern Hemisphere, surface winds around an anticyclone circulate clockwise and spiral outward due to friction. Air generally sinks in the system, with upper-level convergence and surface divergence, which often favours stable, dry and fair weather."
+    },
+    {
+      "id": 65,
+      "section": 3,
+      "question": "A U-shaped extension of high pressure from an anticyclone is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Trough"
+        },
+        {
+          "value": "B",
+          "label": "Col"
+        },
+        {
+          "value": "C",
+          "label": "Front"
+        },
+        {
+          "value": "D",
+          "label": "Ridge (Wedge) of High"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A ridge is an elongated extension of relatively high pressure from an anticyclone. On a chart it often appears as a U-shaped or tongue-like bulge of higher pressure, also called a wedge of high pressure."
+    },
+    {
+      "id": 66,
+      "section": 3,
+      "question": "A region of uniform pressure and light/calm variable winds situated between two Highs and two Lows is a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Col"
+        },
+        {
+          "value": "B",
+          "label": "Ridge"
+        },
+        {
+          "value": "C",
+          "label": "Trough"
+        },
+        {
+          "value": "D",
+          "label": "Depression"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A col is a region of slack pressure gradient between two highs and two lows. Winds are often light and variable because the isobars are relatively widely spaced in the saddle-shaped pressure pattern."
+    },
+    {
+      "id": 67,
+      "section": 3,
+      "question": "For an airfield located ABOVE Mean Sea Level on a day that is COLDER than ISA, which relationship holds true?",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH < QFF"
+        },
+        {
+          "value": "B",
+          "label": "QNH = QFF"
+        },
+        {
+          "value": "C",
+          "label": "QFE > QNH"
+        },
+        {
+          "value": "D",
+          "label": "QFF < QNH"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For an aerodrome above MSL on a colder-than-ISA day, the actual air column between the aerodrome and sea level is colder and denser than the ISA column. Reducing the aerodrome pressure to MSL using the actual temperature therefore gives a larger pressure correction and a higher QFF than the ISA-based QNH. Hence QNH < QFF."
+    },
+    {
+      "id": 68,
+      "section": 3,
+      "question": "For an airfield located ABOVE MSL on a day that is HOTTER than ISA:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH < QFF"
+        },
+        {
+          "value": "B",
+          "label": "QFF < QNH"
+        },
+        {
+          "value": "C",
+          "label": "QFF = QFE"
+        },
+        {
+          "value": "D",
+          "label": "QNH = QFF"
+        }
+      ],
+      "answer": "B",
+      "explanation": "For an elevated aerodrome in warmer-than-ISA conditions, the actual temperature-based reduction to MSL produces a QFF greater than the ISA-based QNH in the convention used by this bank. Hence QFF > QNH. The exact comparison depends on elevation and the temperature profile."
+    },
+    {
+      "id": 69,
+      "section": 3,
+      "question": "For an airfield located BELOW MSL on a COLDER-than-ISA day:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH < QFF"
+        },
+        {
+          "value": "B",
+          "label": "QFE < QNH"
+        },
+        {
+          "value": "C",
+          "label": "QFF < QNH"
+        },
+        {
+          "value": "D",
+          "label": "QNH = QFF"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For an aerodrome below MSL in colder-than-ISA air, the pressure reduction relationship reverses compared with an elevated field. The bank's stated relationship is QFF < QNH; interpret QNH/QFF carefully because national definitions and reduction procedures matter."
+    },
+    {
+      "id": 70,
+      "section": 3,
+      "question": "When is QNH exactly equal to QFF at any aerodrome?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only at night"
+        },
+        {
+          "value": "B",
+          "label": "Only in winter"
+        },
+        {
+          "value": "C",
+          "label": "When the airfield is at MSL or when the temperature equals ISA"
+        },
+        {
+          "value": "D",
+          "label": "Never"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At MSL, the aerodrome pressure already represents pressure at mean sea level, so no vertical reduction is needed and QNH equals QFF. They are also equal when the actual temperature profile matches ISA, so the standard and actual reductions coincide."
+    },
+    {
+      "id": 71,
+      "section": 4,
+      "question": "Why are Alcohol thermometers used instead of Mercury thermometers in extremely cold polar regions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Alcohol is heavier"
+        },
+        {
+          "value": "B",
+          "label": "Alcohol is cheaper"
+        },
+        {
+          "value": "C",
+          "label": "Mercury boils at 0°C"
+        },
+        {
+          "value": "D",
+          "label": "Mercury freezes at −39°C, whereas alcohol freezes at −114°C"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mercury freezes at approximately −39°C, so it cannot reliably measure very low polar temperatures below that point. Alcohol has a much lower freezing point, around −114°C, making it suitable for thermometers used in extremely cold conditions."
+    },
+    {
+      "id": 72,
+      "section": 4,
+      "question": "At what temperature do the Celsius and Fahrenheit scales give the exact same numerical reading?",
+      "options": [
+        {
+          "value": "A",
+          "label": "−40°"
+        },
+        {
+          "value": "B",
+          "label": "0°"
+        },
+        {
+          "value": "C",
+          "label": "−32°"
+        },
+        {
+          "value": "D",
+          "label": "+100°"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Celsius and Fahrenheit scales intersect at −40 degrees. Substituting −40 into F = (9/5)C + 32 gives −40°F, the same numerical value as −40°C."
+    },
+    {
+      "id": 73,
+      "section": 4,
+      "question": "Convert +25°C to Fahrenheit and Kelvin:",
+      "options": [
+        {
+          "value": "A",
+          "label": "57°F and 298 K"
+        },
+        {
+          "value": "B",
+          "label": "77°F and 248 K"
+        },
+        {
+          "value": "C",
+          "label": "77°F and 298 K"
+        },
+        {
+          "value": "D",
+          "label": "45°F and 273 K"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Convert Celsius to Fahrenheit using F = (9/5 × C) + 32: 25°C = 77°F. Kelvin = °C + 273.15, so 25°C ≈ 298 K."
+    },
+    {
+      "id": 74,
+      "section": 4,
+      "question": "A Stevenson Screen is mounted at a standard height of ______ above grass and has ______ walls painted white:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.25 m (4 ft); louvered"
+        },
+        {
+          "value": "B",
+          "label": "3 m (10 ft); solid glass"
+        },
+        {
+          "value": "C",
+          "label": "10 m; solid wood"
+        },
+        {
+          "value": "D",
+          "label": "0.5 m; black metal"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A Stevenson Screen is installed about 1.25 m (4 ft) above a grass surface and has white-painted louvred sides. The height and ventilation help shield instruments from direct solar radiation and ground effects while allowing free air circulation."
+    },
+    {
+      "id": 75,
+      "section": 4,
+      "question": "Wet Bulb Temperature is measured by covering a thermometer bulb with a wet muslin cloth and relies on the principle of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compression"
+        },
+        {
+          "value": "B",
+          "label": "Conduction"
+        },
+        {
+          "value": "C",
+          "label": "Radiation"
+        },
+        {
+          "value": "D",
+          "label": "Evaporative cooling (adiabatic saturation)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A wet-bulb thermometer is covered with a wetted muslin wick. Evaporation from the wick removes heat and lowers the indicated temperature; the amount of cooling depends on the air's moisture content and ventilation."
+    },
+    {
+      "id": 76,
+      "section": 4,
+      "question": "The temperature to which a parcel of air must be cooled at constant pressure to become 100% saturated is the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dry Bulb Temperature"
+        },
+        {
+          "value": "B",
+          "label": "Dew Point Temperature"
+        },
+        {
+          "value": "C",
+          "label": "Wet Bulb Temperature"
+        },
+        {
+          "value": "D",
+          "label": "Virtual Temperature"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dew point is the temperature to which air must be cooled at constant pressure for it to become saturated with respect to water. At that point, relative humidity is 100% and further cooling can lead to condensation."
+    },
+    {
+      "id": 77,
+      "section": 4,
+      "question": "How does the density of moist air compare to dry air at the same temperature and pressure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Both have identical density"
+        },
+        {
+          "value": "B",
+          "label": "Moist air is LESS dense than dry air (water vapour is ~5/8 as dense as dry air)"
+        },
+        {
+          "value": "C",
+          "label": "Moist air is twice as heavy"
+        },
+        {
+          "value": "D",
+          "label": "Moist air is denser than dry air"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Moist air is less dense than dry air at the same temperature and pressure because water-vapour molecules (molecular mass 18) are lighter than the average dry-air molecule (about 29). Replacing some nitrogen and oxygen with water vapour reduces the mixture's density."
+    },
+    {
+      "id": 78,
+      "section": 4,
+      "question": "As air temperature increases, the capacity of air to hold water vapour:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases"
+        },
+        {
+          "value": "B",
+          "label": "Remains constant"
+        },
+        {
+          "value": "C",
+          "label": "Drops to zero"
+        },
+        {
+          "value": "D",
+          "label": "Decreases"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The saturation vapour pressure of water rises rapidly with temperature. Thus warmer air can contain more water vapour before reaching saturation, although the actual moisture content still depends on evaporation and atmospheric conditions."
+    },
+    {
+      "id": 79,
+      "section": 4,
+      "question": "Relative Humidity (RH) is measured using an instrument called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Psychrometer (wet & dry bulb) / Hygrometer"
+        },
+        {
+          "value": "B",
+          "label": "Barometer"
+        },
+        {
+          "value": "C",
+          "label": "Anemometer"
+        },
+        {
+          "value": "D",
+          "label": "Transmissometer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A psychrometer uses paired dry-bulb and wet-bulb thermometers to determine humidity from their temperature difference. A hygrometer is the broader instrument category for measuring humidity."
+    },
+    {
+      "id": 80,
+      "section": 4,
+      "question": "If the temperature of an unsaturated air parcel increases while its water vapour content remains unchanged, its Relative Humidity will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Remain 100%"
+        },
+        {
+          "value": "B",
+          "label": "Decrease"
+        },
+        {
+          "value": "C",
+          "label": "Increase"
+        },
+        {
+          "value": "D",
+          "label": "Not change"
+        }
+      ],
+      "answer": "B",
+      "explanation": "If temperature rises while water-vapour content remains constant, the saturation vapour pressure increases but the actual vapour pressure changes little. Relative humidity, the ratio of actual to saturation vapour pressure, therefore decreases."
+    },
+    {
+      "id": 81,
+      "section": 4,
+      "question": "When Dry Bulb Temperature equals Dew Point Temperature, the Relative Humidity is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "75%"
+        },
+        {
+          "value": "B",
+          "label": "50%"
+        },
+        {
+          "value": "C",
+          "label": "100%"
+        },
+        {
+          "value": "D",
+          "label": "0%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "When dry-bulb temperature equals dew point, the air is saturated. Relative humidity is the ratio of actual vapour pressure to saturation vapour pressure; at saturation the two are equal, so RH is 100%."
+    },
+    {
+      "id": 82,
+      "section": 4,
+      "question": "According to aviation rules of thumb, if (Dry Bulb − Dew Point) is greater than 10°C, the air is classified as ______, and if less than 10°C, as ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Unstable; Stable"
+        },
+        {
+          "value": "B",
+          "label": "Saturated; Super-saturated"
+        },
+        {
+          "value": "C",
+          "label": "Dry; Moist"
+        },
+        {
+          "value": "D",
+          "label": "Moist; Dry"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A large dry-bulb/dew-point spread indicates relatively dry air, while a small spread indicates moist air close to saturation. The 10°C threshold is a rough aviation rule of thumb, not a strict meteorological definition of dry or moist air."
+    },
+    {
+      "id": 83,
+      "section": 4,
+      "question": "The mass of water vapour present per unit mass of DRY air (in g/kg) is called ______, whereas per unit mass of MOIST air is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Specific Humidity; Humidity Mixing Ratio"
+        },
+        {
+          "value": "B",
+          "label": "Relative Humidity; Dew Point"
+        },
+        {
+          "value": "C",
+          "label": "Absolute Humidity; Vapour Pressure"
+        },
+        {
+          "value": "D",
+          "label": "Humidity Mixing Ratio; Specific Humidity"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Humidity mixing ratio is the mass of water vapour per unit mass of dry air. Specific humidity is the mass of water vapour per unit mass of moist air. Because their denominators differ, the values are close but not identical."
+    },
+    {
+      "id": 84,
+      "section": 4,
+      "question": "Which combination of atmospheric conditions produces the WORST aircraft take-off and climb performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sea level, cold, humid"
+        },
+        {
+          "value": "B",
+          "label": "High elevation, cold, dry"
+        },
+        {
+          "value": "C",
+          "label": "Low elevation, cold, dry"
+        },
+        {
+          "value": "D",
+          "label": "High elevation, hot, humid (\"High, Hot, and Humid\")"
+        }
+      ],
+      "answer": "D",
+      "explanation": "High elevation, high temperature and high humidity all reduce aircraft performance. High elevation lowers air density, heat further reduces density, and water vapour is lighter than dry air, reducing density slightly more. This combination increases take-off distance and reduces climb performance."
+    },
+    {
+      "id": 85,
+      "section": 4,
+      "question": "In aviation weather reports, sky coverage is reported in Oktas, which divides the sky into:",
+      "options": [
+        {
+          "value": "A",
+          "label": "12 sectors"
+        },
+        {
+          "value": "B",
+          "label": "4 quarters"
+        },
+        {
+          "value": "C",
+          "label": "8 eighths"
+        },
+        {
+          "value": "D",
+          "label": "10 tenths"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An okta is one eighth of the sky dome. Cloud amount is reported in eighths, from 0 oktas (clear) to 8 oktas (overcast), with special conventions for obscured sky."
+    },
+    {
+      "id": 86,
+      "section": 4,
+      "question": "Which Okta ranges correspond to FEW, SCATTERED, BROKEN, and OVERCAST respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1–2, 3–4, 5–7, 8"
+        },
+        {
+          "value": "B",
+          "label": "1–2, 3–5, 6–7, 8"
+        },
+        {
+          "value": "C",
+          "label": "0–1, 2–4, 5–6, 7–8"
+        },
+        {
+          "value": "D",
+          "label": "1–3, 4–5, 6–7, 8"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The standard cloud-amount groups are FEW 1–2 oktas, SCT 3–4 oktas, BKN 5–7 oktas and OVC 8 oktas. These codes describe the fraction of the sky covered by cloud, not cloud height."
+    },
+    {
+      "id": 87,
+      "section": 4,
+      "question": "By ICAO/DGCA definition, the \"Ceiling\" is the height of the lowest cloud layer covering:",
+      "options": [
+        {
+          "value": "A",
+          "label": "8 oktas only"
+        },
+        {
+          "value": "B",
+          "label": "More than half the sky — 5 to 8 oktas (BKN or OVC)"
+        },
+        {
+          "value": "C",
+          "label": "1–2 oktas (FEW)"
+        },
+        {
+          "value": "D",
+          "label": "3–4 oktas (SCT)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ceiling is the height above ground or water of the base of the lowest cloud layer reported as BKN or OVC, or vertical visibility into an obscuration. These layers cover more than half the sky, corresponding to 5–8 oktas."
+    },
+    {
+      "id": 88,
+      "section": 4,
+      "question": "The Dry Adiabatic Lapse Rate (DALR) for unsaturated rising air is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.5°C / 1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "3.0°C / 1000 ft (9.8°C / km)"
+        },
+        {
+          "value": "C",
+          "label": "1.98°C / 1000 ft"
+        },
+        {
+          "value": "D",
+          "label": "5.0°C / 1000 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Dry Adiabatic Lapse Rate is approximately 9.8°C per kilometre, or about 3°C per 1,000 ft. It applies to unsaturated air moving vertically without heat exchange with its surroundings."
+    },
+    {
+      "id": 89,
+      "section": 4,
+      "question": "Why is the Saturated Adiabatic Lapse Rate (SALR ≈ 1.5°C/1000 ft) less than the DALR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sunlight heats the cloud"
+        },
+        {
+          "value": "B",
+          "label": "Saturated air is heavier"
+        },
+        {
+          "value": "C",
+          "label": "Gravity is weaker in clouds"
+        },
+        {
+          "value": "D",
+          "label": "Latent heat released during condensation partially offsets adiabatic cooling"
+        }
+      ],
+      "answer": "D",
+      "explanation": "When saturated air rises and water vapour condenses, latent heat is released. This energy offsets part of the cooling caused by expansion, so the saturated adiabatic lapse rate is generally less than the dry adiabatic rate. Its exact value varies with temperature and moisture."
+    },
+    {
+      "id": 90,
+      "section": 4,
+      "question": "The atmosphere is said to be ABSOLUTELY UNSTABLE when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "ELR = 0"
+        },
+        {
+          "value": "B",
+          "label": "ELR < SALR"
+        },
+        {
+          "value": "C",
+          "label": "ELR > DALR (> 3°C / 1000 ft)"
+        },
+        {
+          "value": "D",
+          "label": "SALR < ELR < DALR"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An atmosphere is absolutely unstable when the environmental lapse rate is steeper than the dry adiabatic lapse rate. Both unsaturated and saturated parcels then tend to be warmer and less dense than their surroundings when displaced upward, so they continue rising."
+    },
+    {
+      "id": 91,
+      "section": 4,
+      "question": "Conditional Instability exists when the Environmental Lapse Rate (ELR) lies:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Below SALR"
+        },
+        {
+          "value": "B",
+          "label": "Between SALR and DALR (1.5°C < ELR < 3.0°C per 1000 ft)"
+        },
+        {
+          "value": "C",
+          "label": "Above DALR"
+        },
+        {
+          "value": "D",
+          "label": "Below 0°C/1000 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Conditional instability occurs when ELR lies between the saturated and dry adiabatic lapse rates. An unsaturated parcel is initially stable, but if lifted to saturation it can become warmer than the environment and continue rising."
+    },
+    {
+      "id": 92,
+      "section": 4,
+      "question": "If Surface Temperature is 32°C and Dew Point is 24°C, what is the approximate convective cloud base?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,600 ft AGL"
+        },
+        {
+          "value": "B",
+          "label": "4,800 ft AGL"
+        },
+        {
+          "value": "C",
+          "label": "8,000 ft AGL"
+        },
+        {
+          "value": "D",
+          "label": "3,200 ft AGL"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The approximate convective condensation level is 400 ft for each 1°C of temperature-dew point spread. Spread = 32 − 24 = 8°C; 8 × 400 = 3,200 ft AGL. This is a rule of thumb for estimating cloud base in a convective boundary layer."
+    },
+    {
+      "id": 93,
+      "section": 4,
+      "question": "A temperature inversion (temperature increasing with height) represents:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Marked atmospheric stability"
+        },
+        {
+          "value": "B",
+          "label": "Super-adiabatic conditions"
+        },
+        {
+          "value": "C",
+          "label": "Conditional instability"
+        },
+        {
+          "value": "D",
+          "label": "Extreme instability"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A temperature inversion has temperature increasing with height. This strongly suppresses vertical motion because a rising parcel becomes colder and denser than the surrounding air, so the layer is stable and can trap haze or pollutants below it."
+    },
+    {
+      "id": 94,
+      "section": 4,
+      "question": "When an unsaturated parcel of air subsides (descends) adiabatically, it warms at:",
+      "options": [
+        {
+          "value": "A",
+          "label": "3.0°C / 1000 ft (DALR)"
+        },
+        {
+          "value": "B",
+          "label": "0°C / 1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "1.98°C / 1000 ft"
+        },
+        {
+          "value": "D",
+          "label": "1.5°C / 1000 ft"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An unsaturated parcel descending adiabatically is compressed by increasing pressure and warms at the dry adiabatic lapse rate, approximately 3°C per 1,000 ft. The DALR applies to both rising and descending unsaturated parcels, with opposite temperature direction."
+    },
+    {
+      "id": 95,
+      "section": 4,
+      "question": "If a parcel of air is lifted to its Condensation Level and then continues rising, its cooling rate changes from:",
+      "options": [
+        {
+          "value": "A",
+          "label": "ELR to DALR"
+        },
+        {
+          "value": "B",
+          "label": "Zero to 3°C/1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "DALR to SALR"
+        },
+        {
+          "value": "D",
+          "label": "SALR to DALR"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Before reaching saturation, a rising unsaturated parcel cools at the DALR. After reaching its condensation level, latent heat released by condensation reduces the cooling rate to the SALR, whose value varies with moisture and temperature."
+    },
+    {
+      "id": 96,
+      "section": 5,
+      "question": "Which statement best describes typical high-level clouds such as Cirrus, Cirrostratus, and Cirrocumulus?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They are composed entirely of hail and indicate thunderstorms"
+        },
+        {
+          "value": "B",
+          "label": "They form only below 2,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "They consist mainly of ice crystals and generally do not produce significant airframe icing"
+        },
+        {
+          "value": "D",
+          "label": "They consist mainly of liquid water droplets and commonly produce structural icing"
+        }
+      ],
+      "answer": "C",
+      "explanation": "High-level clouds such as Cirrus, Cirrostratus and Cirrocumulus form in very cold air and consist mainly of ice crystals. They generally do not produce significant airframe icing because their ice-crystal clouds contain little supercooled liquid water, though conditions can vary."
+    },
+    {
+      "id": 97,
+      "section": 5,
+      "question": "Which cloud produces an optical \"Halo\" around the Sun or Moon?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cirrostratus (Cs)"
+        },
+        {
+          "value": "B",
+          "label": "Cumulus (Cu)"
+        },
+        {
+          "value": "C",
+          "label": "Stratus (St)"
+        },
+        {
+          "value": "D",
+          "label": "Altostratus (As)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cirrostratus is a thin, widespread high cloud composed mainly of ice crystals. Refraction of sunlight or moonlight through the crystals produces a halo, often indicating increasing moisture ahead of an approaching frontal system."
+    },
+    {
+      "id": 98,
+      "section": 5,
+      "question": "Which cloud produces a \"Corona\" effect and continuous light rain or drizzle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altostratus (As)"
+        },
+        {
+          "value": "B",
+          "label": "Fair-weather Cumulus"
+        },
+        {
+          "value": "C",
+          "label": "Cirrocumulus (Cc)"
+        },
+        {
+          "value": "D",
+          "label": "Cirrus (Ci)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Altostratus is a middle-level layered cloud that can produce continuous light precipitation. A corona is an optical ring caused by diffraction through small cloud droplets or ice particles; the question's combined wording is simplified, as corona is not exclusive to Altostratus."
+    },
+    {
+      "id": 99,
+      "section": 5,
+      "question": "Precipitation falling from a cloud base that evaporates before reaching the Earth's surface is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mammatus"
+        },
+        {
+          "value": "B",
+          "label": "Halo"
+        },
+        {
+          "value": "C",
+          "label": "Tuba"
+        },
+        {
+          "value": "D",
+          "label": "Virga"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Virga is precipitation that falls from a cloud but evaporates or sublimates before reaching the ground. It can create local downdrafts and turbulence as the precipitation evaporates into the surrounding air."
+    },
+    {
+      "id": 100,
+      "section": 5,
+      "question": "Which cloud is typically associated with widespread continuous precipitation and can produce significant airframe icing, often with less turbulence than Cumulonimbus?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Stratus (St)"
+        },
+        {
+          "value": "B",
+          "label": "Altocumulus (Ac)"
+        },
+        {
+          "value": "C",
+          "label": "Nimbostratus (Ns)"
+        },
+        {
+          "value": "D",
+          "label": "Cumulonimbus (Cb)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nimbostratus is a thick, widespread precipitation cloud associated with prolonged, steady rain or snow. It can create icing in suitable sub-zero conditions, often with less vigorous convective turbulence than Cumulonimbus, though icing and turbulence severity depend on the actual conditions."
+    },
+    {
+      "id": 101,
+      "section": 5,
+      "question": "Which cloud is associated with BOTH severe icing and severe turbulence, plus hail, lightning, and showers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cumulonimbus (Cb)"
+        },
+        {
+          "value": "B",
+          "label": "Nimbostratus (Ns)"
+        },
+        {
+          "value": "C",
+          "label": "Stratocumulus (Sc)"
+        },
+        {
+          "value": "D",
+          "label": "Cirrostratus (Cs)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cumulonimbus is the principal thunderstorm cloud and can contain strong updrafts and downdrafts, supercooled water, hail and intense electrical activity. It is associated with severe turbulence and potentially severe icing, lightning and heavy showers."
+    },
+    {
+      "id": 102,
+      "section": 5,
+      "question": "What are the three essential conditions required for the formation of a Cumulonimbus (Cb) cloud?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold sea, warm land, subsidence"
+        },
+        {
+          "value": "B",
+          "label": "RH > 75%, steep ELR (instability), and an uplifting/triggering action"
+        },
+        {
+          "value": "C",
+          "label": "RH < 50%, inversion, subsidence"
+        },
+        {
+          "value": "D",
+          "label": "Calm wind, clear sky, high pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cb development requires moisture, instability and a lifting mechanism. Moisture supplies water vapour, instability allows rising air to accelerate, and a trigger such as surface heating, convergence, a front or orographic lift initiates the updraft. The RH threshold in the option is a simplified rule, not a universal criterion."
+    },
+    {
+      "id": 103,
+      "section": 5,
+      "question": "The total life cycle of a single-cell Cumulonimbus (Cb) cloud is approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15–20 minutes"
+        },
+        {
+          "value": "B",
+          "label": "2 to 3 hours"
+        },
+        {
+          "value": "C",
+          "label": "12 hours"
+        },
+        {
+          "value": "D",
+          "label": "24 to 48 hours"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A single-cell thunderstorm typically lasts around 30–60 minutes, though some training texts describe a longer total life cycle depending on how stages are counted. The 2–3 hour answer in this bank should be treated cautiously and checked against the instructor's reference; multicell systems can persist much longer than an individual cell."
+    },
+    {
+      "id": 104,
+      "section": 5,
+      "question": "During Stage 1 (Cumulus / Developing Stage, lasting 20–30 mins) of a Cb cloud, air motion consists of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Equal updrafts and downdrafts"
+        },
+        {
+          "value": "B",
+          "label": "Horizontal winds only"
+        },
+        {
+          "value": "C",
+          "label": "Updrafts only (up to 100 fps / 6,000 fpm)"
+        },
+        {
+          "value": "D",
+          "label": "Downdrafts only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "During the developing cumulus stage, the cloud is dominated by updrafts. Warm, moist air rises, expands and cools, with condensation producing cloud droplets. Precipitation-driven downdrafts have not yet become established as the defining feature of the mature stage."
+    },
+    {
+      "id": 105,
+      "section": 5,
+      "question": "The Mature Stage (Stage 2) of a thunderstorm begins when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Updrafts stop completely"
+        },
+        {
+          "value": "B",
+          "label": "The cloud dissipates"
+        },
+        {
+          "value": "C",
+          "label": "The anvil forms"
+        },
+        {
+          "value": "D",
+          "label": "Precipitation (rain) starts reaching the ground and downdrafts develop"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The mature stage begins when precipitation reaches the ground and downdrafts develop alongside continuing updrafts. This stage usually contains the strongest hazards, including heavy rain, lightning, hail, turbulence and wind shear."
+    },
+    {
+      "id": 106,
+      "section": 5,
+      "question": "In the Mature Stage of a Cb, updrafts (100 fps / 6,000 fpm) carry a ______ charge in the upper cloud, while downdrafts (40 fps / 2,400 fpm) carry a ______ charge near the base:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Negative (−ve); Neutral"
+        },
+        {
+          "value": "B",
+          "label": "Positive (+ve); Negative (−ve)"
+        },
+        {
+          "value": "C",
+          "label": "Neutral; Positive (+ve)"
+        },
+        {
+          "value": "D",
+          "label": "Negative (−ve); Positive (+ve)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The charge structure of a thunderstorm is complex, but a common simplified model has a main negative charge region in the middle/lower cloud and a positive charge region near the upper cloud. The option's claim that updrafts carry a positive charge and downdrafts a negative charge is an oversimplification; charge separation depends on ice-particle collisions and storm microphysics. Verify this item with the instructor source before using the stated key."
+    },
+    {
+      "id": 107,
+      "section": 5,
+      "question": "Stage 3 (Dissipating Stage, ~30 mins) of a Cb cloud is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rapid vertical growth"
+        },
+        {
+          "value": "B",
+          "label": "Downdrafts only (40 fps / 2,400 fpm) and formation of a fibrous Anvil"
+        },
+        {
+          "value": "C",
+          "label": "Maximum rainfall rate"
+        },
+        {
+          "value": "D",
+          "label": "Updrafts only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "As a single-cell storm dissipates, downdrafts dominate and cut off the supply of warm moist inflow. The upper cloud spreads into a fibrous anvil, often shaped by strong winds near the tropopause. The storm gradually loses its convective strength."
+    },
+    {
+      "id": 108,
+      "section": 5,
+      "question": "The direction in which a Cb Anvil spreads indicates the direction of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Surface wind"
+        },
+        {
+          "value": "B",
+          "label": "True North"
+        },
+        {
+          "value": "C",
+          "label": "Updrafts"
+        },
+        {
+          "value": "D",
+          "label": "Upper-level winds at the tropopause/cloud top"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The anvil is blown downwind by winds near the top of the cloud, commonly close to the tropopause. Its orientation can therefore provide a visual indication of upper-level wind direction, not surface wind direction."
+    },
+    {
+      "id": 109,
+      "section": 5,
+      "question": "The horizontal movement of a thunderstorm is steered primarily by winds between:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Surface and 2,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "30,000 ft and 40,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "50,000 ft and 60,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "10,000 ft and 15,000 ft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Thunderstorm movement is influenced by the mean wind through a deep layer, but the question bank gives 10,000–15,000 ft as the steering layer. In practice, steering depth varies with storm type and environment; use a deep-layer mean wind rather than assuming one fixed altitude band."
+    },
+    {
+      "id": 110,
+      "section": 5,
+      "question": "A \"Cloud Burst\" (such as the Kedarnath disaster) occurs when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Two cold fronts collide over the ocean"
+        },
+        {
+          "value": "B",
+          "label": "Winds at 10,000–15,000 ft are weak/calm, keeping the Cb stationary over mountains so it dumps all its water in one spot"
+        },
+        {
+          "value": "C",
+          "label": "A thunderstorm moves at 100 kts"
+        },
+        {
+          "value": "D",
+          "label": "Radiation fog lifts rapidly"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Weak steering winds can allow a thunderstorm to remain nearly stationary, repeatedly releasing heavy precipitation over a small area. When terrain enhances lifting and moisture supply, intense local rainfall and flash flooding can result. Cloudbursts are not defined solely by a stationary Cb; rainfall intensity and local meteorology matter."
+    },
+    {
+      "id": 111,
+      "section": 5,
+      "question": "Over inland India, thunderstorm activity reaches its diurnal maximum:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Early morning"
+        },
+        {
+          "value": "B",
+          "label": "Midnight"
+        },
+        {
+          "value": "C",
+          "label": "Afternoon (~14:00 onwards) due to intense solar heating"
+        },
+        {
+          "value": "D",
+          "label": "Sunrise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Over inland India, solar heating typically promotes convective instability through the day, so thunderstorm activity often peaks during the afternoon, around or after 14:00 local time. Local terrain, moisture and synoptic conditions can shift the timing."
+    },
+    {
+      "id": 112,
+      "section": 5,
+      "question": "In well-defined valleys (e.g., Mawsynram/Cherrapunji) and over coastal seas, thunderstorm activity is maximum during:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Midday"
+        },
+        {
+          "value": "B",
+          "label": "10:00 AM"
+        },
+        {
+          "value": "C",
+          "label": "Afternoon"
+        },
+        {
+          "value": "D",
+          "label": "Night / early morning"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Valley and coastal thunderstorm patterns can peak at night or in the early morning due to land/sea-breeze circulations, nocturnal cooling and terrain-driven convergence. The timing varies by region and season."
+    },
+    {
+      "id": 113,
+      "section": 5,
+      "question": "Violent pre-monsoon afternoon thunderstorms in West Bengal, Bihar, and Odisha are locally known as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Western Disturbances"
+        },
+        {
+          "value": "B",
+          "label": "Mango showers"
+        },
+        {
+          "value": "C",
+          "label": "Loo"
+        },
+        {
+          "value": "D",
+          "label": "Nor'westers / Kal Baisakhi"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nor'westers, locally called Kal Baisakhi, are violent pre-monsoon thunderstorms that commonly affect West Bengal, Bihar, Odisha and adjoining areas. They are associated with squalls, heavy showers and sometimes hail."
+    },
+    {
+      "id": 114,
+      "section": 5,
+      "question": "A Microburst has a horizontal diameter of ______, lasts ______, and is best detected by ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "≤ 4 km (2 NM); ≤ 5 minutes (peak 1–2 mins); Doppler Radar"
+        },
+        {
+          "value": "B",
+          "label": "100 m; 10 seconds; Altimeter"
+        },
+        {
+          "value": "C",
+          "label": "20 NM; 1 hour; Barometer"
+        },
+        {
+          "value": "D",
+          "label": "50 km; 30 mins; Hygrometer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A microburst is a small, intense downdraft with damaging surface outflow. The bank's approximate dimensions are 4 km or less and duration around five minutes or less, with Doppler weather radar used to detect wind shear signatures. Actual dimensions and duration vary."
+    },
+    {
+      "id": 115,
+      "section": 5,
+      "question": "During a microburst, vertical downdrafts can reach ______ and horizontal outflow winds can reach ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "20 kts; 30 kts"
+        },
+        {
+          "value": "B",
+          "label": "100 kts; 200 kts"
+        },
+        {
+          "value": "C",
+          "label": "55 kts (~5500–6000 fpm); 80 kts"
+        },
+        {
+          "value": "D",
+          "label": "10 kts; 15 kts"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Microburst downdrafts can be extremely strong, with vertical speeds around 5,500–6,000 ft/min and surface outflow winds potentially around 80 kt in severe cases. These are approximate maximum-type values, not guaranteed speeds in every event."
+    },
+    {
+      "id": 116,
+      "section": 5,
+      "question": "An aircraft flying into a microburst on final approach experiences:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Smooth laminar flow"
+        },
+        {
+          "value": "B",
+          "label": "Sudden Headwind (pitch/climb) → Violent Downdraft → Sudden Tailwind (airspeed loss/sink)"
+        },
+        {
+          "value": "C",
+          "label": "Tailwind → Updraft → Headwind"
+        },
+        {
+          "value": "D",
+          "label": "Constant crosswind only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "On entering a microburst, an aircraft may first encounter a headwind and apparent performance increase, then a strong downdraft, followed by a tailwind and rapid airspeed loss. This sequence can cause severe loss of lift and flight-path control close to the ground."
+    },
+    {
+      "id": 117,
+      "section": 5,
+      "question": "A rotating column of air extending from a Cb cloud that does NOT touch the ground is a ______, whereas if it touches water it is a ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tornado; Microburst"
+        },
+        {
+          "value": "B",
+          "label": "Roll cloud; Squall"
+        },
+        {
+          "value": "C",
+          "label": "Virga; Mammatus"
+        },
+        {
+          "value": "D",
+          "label": "Funnel Cloud (Tuba); Waterspout"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A funnel cloud (tuba) is a rotating funnel extending from a convective cloud that has not reached the ground. If the rotating column extends over water and contacts the surface, it is termed a waterspout."
+    },
+    {
+      "id": 118,
+      "section": 5,
+      "question": "Lens-shaped clouds that form over/downwind of mountains and indicate Mountain Waves and severe Clear Air Turbulence (CAT) are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altocumulus Castellanus"
+        },
+        {
+          "value": "B",
+          "label": "Cumulus Humilis"
+        },
+        {
+          "value": "C",
+          "label": "Altocumulus Lenticularis"
+        },
+        {
+          "value": "D",
+          "label": "Cirrus Uncinus"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Altocumulus lenticularis are smooth, lens-shaped clouds that form in standing mountain waves. They can indicate strong wave activity and severe turbulence, particularly near and downwind of mountainous terrain, even when the cloud itself looks stationary."
+    },
+    {
+      "id": 119,
+      "section": 5,
+      "question": "Turret-shaped mid-level clouds that indicate upper instability and have the highest chance of developing into Cb are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altocumulus Lenticularis"
+        },
+        {
+          "value": "B",
+          "label": "Stratus Fractus"
+        },
+        {
+          "value": "C",
+          "label": "Altocumulus Castellanus"
+        },
+        {
+          "value": "D",
+          "label": "Cirrostratus"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Altocumulus castellanus has turret-like vertical protrusions and indicates mid-level instability. It can be a warning sign of possible later thunderstorm development if sufficient moisture and lifting are present."
+    },
+    {
+      "id": 120,
+      "section": 5,
+      "question": "Match the cloud species: Cumulus with cauliflower-like vertical growth is ______, while Cb with a fibrous anvil is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Humilis; Calvus"
+        },
+        {
+          "value": "B",
+          "label": "Congestus; Capillatus"
+        },
+        {
+          "value": "C",
+          "label": "Mediocris; Mammatus"
+        },
+        {
+          "value": "D",
+          "label": "Tuba; Virga"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cumulus congestus is a strongly developed cumulus cloud with cauliflower-like vertical growth. Cumulonimbus capillatus is the mature thunderstorm form with fibrous, hair-like ice-cloud structure, commonly including an anvil."
+    },
+    {
+      "id": 121,
+      "section": 5,
+      "question": "In aviation meteorology, SIGMET stands for:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Significant Meteorological Information"
+        },
+        {
+          "value": "B",
+          "label": "Signal Meteorology"
+        },
+        {
+          "value": "C",
+          "label": "Surface Ice & Gust Measurement"
+        },
+        {
+          "value": "D",
+          "label": "Significant METAR Report"
+        }
+      ],
+      "answer": "A",
+      "explanation": "SIGMET means Significant Meteorological Information. It warns of specified en-route weather phenomena that may affect the safety of aircraft operations, such as severe turbulence, severe icing, thunderstorms, tropical cyclones or volcanic ash, according to the applicable SIGMET criteria."
+    },
+    {
+      "id": 122,
+      "section": 5,
+      "question": "A sudden increase in wind speed lasting LESS than 1 minute is a ______, whereas one lasting 1 minute or more is a ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Veering; Backing"
+        },
+        {
+          "value": "B",
+          "label": "Microburst; Tornado"
+        },
+        {
+          "value": "C",
+          "label": "Squall; Gust"
+        },
+        {
+          "value": "D",
+          "label": "Gust; Squall"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A gust is a short-duration increase in wind speed, conventionally lasting less than one minute. A squall is a more sustained, significant increase, lasting at least one minute under the definition used in this question bank. Reporting definitions can include additional speed thresholds."
+    },
+    {
+      "id": 123,
+      "section": 5,
+      "question": "A narrow band of active thunderstorms often forming ahead of a fast-moving cold front is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Squall line"
+        },
+        {
+          "value": "B",
+          "label": "Warm sector"
+        },
+        {
+          "value": "C",
+          "label": "Col"
+        },
+        {
+          "value": "D",
+          "label": "Ridge"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A squall line is a narrow band of active thunderstorms, often organised ahead of or along a fast-moving cold front. It can produce severe turbulence, strong gusts, heavy rain and rapid changes in wind direction."
+    },
+    {
+      "id": 124,
+      "section": 5,
+      "question": "By what minimum distance should an aircraft circumnavigate a severe Cumulonimbus cell?",
+      "options": [
+        {
+          "value": "A",
+          "label": "5 NM"
+        },
+        {
+          "value": "B",
+          "label": "20 NM"
+        },
+        {
+          "value": "C",
+          "label": "100 NM"
+        },
+        {
+          "value": "D",
+          "label": "2 NM"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Severe Cumulonimbus should be avoided by a wide margin because of turbulence, hail, lightning and wind shear. The bank's 20 NM value is a commonly taught minimum avoidance distance, but actual avoidance should be greater when possible and follow current operational guidance; never treat 20 NM as a guarantee of safety."
+    },
+    {
+      "id": 125,
+      "section": 5,
+      "question": "In a heavy tropical downpour, horizontal visibility can drop to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tens of metres"
+        },
+        {
+          "value": "B",
+          "label": "10 NM"
+        },
+        {
+          "value": "C",
+          "label": "2 km"
+        },
+        {
+          "value": "D",
+          "label": "5 km"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Very heavy tropical rain can reduce horizontal visibility to only tens of metres. Visibility depends on rainfall intensity, droplet size, lighting and background contrast, so the value is an extreme possible condition rather than a fixed limit."
+    },
+    {
+      "id": 126,
+      "section": 6,
+      "question": "Horizontal visibility at an aerodrome is measured instrumentally by a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Barograph"
+        },
+        {
+          "value": "B",
+          "label": "Transmissometer"
+        },
+        {
+          "value": "C",
+          "label": "Ceilometer"
+        },
+        {
+          "value": "D",
+          "label": "Psychrometer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A transmissometer measures atmospheric transparency by measuring how much light is transmitted through a known path. It is used to derive instrumental visibility and can support runway visual range measurements."
+    },
+    {
+      "id": 127,
+      "section": 6,
+      "question": "Runway Visual Range (RVR) is issued worldwide when visibility falls below ______, and in India when it falls below ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,000 m; 1,500 m"
+        },
+        {
+          "value": "B",
+          "label": "500 m; 1,000 m"
+        },
+        {
+          "value": "C",
+          "label": "2,000 m; 3,000 m"
+        },
+        {
+          "value": "D",
+          "label": "1,500 m; 2,000 m"
+        }
+      ],
+      "answer": "D",
+      "explanation": "RVR reporting thresholds depend on ICAO provisions, State implementation and local aerodrome procedures. This bank's answer gives 1,500 m worldwide and 2,000 m in India, but the exact trigger and reporting requirements should be checked against the current ICAO Annex 3 and Indian AIP/meteorological regulations."
+    },
+    {
+      "id": 128,
+      "section": 6,
+      "question": "What is the ICAO visibility threshold for reporting FOG (FG)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Less than 2,000 m"
+        },
+        {
+          "value": "B",
+          "label": "Less than 100 m"
+        },
+        {
+          "value": "C",
+          "label": "Less than 1,000 m"
+        },
+        {
+          "value": "D",
+          "label": "Less than 5,000 m"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fog (FG) is reported when visibility is less than 1,000 m due to suspended water droplets or ice crystals near the surface. At or above 1,000 m, the appropriate obscuration descriptor may be mist or another phenomenon depending on conditions."
+    },
+    {
+      "id": 129,
+      "section": 6,
+      "question": "Under Indian aviation meteorological reporting criteria, Mist (BR) is reported when visibility is ______, relative humidity is ______, and the obscuration is due to ______.",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,000 m to 5,000 m; more than 75%; hydrometeors"
+        },
+        {
+          "value": "B",
+          "label": "More than 5,000 m; less than 75%; hydrometeors"
+        },
+        {
+          "value": "C",
+          "label": "Less than 1,000 m; any RH; lithometeors"
+        },
+        {
+          "value": "D",
+          "label": "1,000 m to 2,000 m only; 100%; lithometeors"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Under the Indian criteria used in this bank, mist (BR) is reported with visibility from 1,000 m to 5,000 m, relative humidity above 75%, and obscuration due to hydrometeors such as tiny water droplets. This distinguishes mist from haze, which is associated with dry particles."
+    },
+    {
+      "id": 130,
+      "section": 6,
+      "question": "Under Indian aviation meteorological reporting criteria, Haze (HZ) is reported when visibility is ______, relative humidity is ______, and the obscuration is due to ______.",
+      "options": [
+        {
+          "value": "A",
+          "label": "More than 5,000 m; more than 75%; lithometeors"
+        },
+        {
+          "value": "B",
+          "label": "Less than 1,000 m; any RH; hydrometeors"
+        },
+        {
+          "value": "C",
+          "label": "1,000 m to 5,000 m; more than 75%; hydrometeors"
+        },
+        {
+          "value": "D",
+          "label": "5,000 m or less; less than 75%; lithometeors"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Under the Indian criteria used in this bank, haze (HZ) is reported with visibility 5,000 m or less and relative humidity below 75%, with obscuration caused by lithometeors such as dust, smoke or other dry particles. Use the applicable national reporting standard when coding an actual METAR."
+    },
+    {
+      "id": 131,
+      "section": 6,
+      "question": "Which three conditions are essential for the formation of Radiation Fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Overcast sky, strong wind (> 20 kts), low RH"
+        },
+        {
+          "value": "B",
+          "label": "Heavy rain, steep ELR, high pressure"
+        },
+        {
+          "value": "C",
+          "label": "Warm sea, cold land, afternoon heating"
+        },
+        {
+          "value": "D",
+          "label": "High RH (> 75%), Clear sky, Light wind (2–5 kts)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Radiation fog typically requires high relative humidity, clear skies and light winds. Clear skies allow strong nocturnal radiational cooling, high humidity means only slight cooling is needed to reach saturation, and light wind mixes the cooled surface air through a shallow layer."
+    },
+    {
+      "id": 132,
+      "section": 6,
+      "question": "Why is a clear sky necessary for Radiation Fog formation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It allows outgoing terrestrial radiation to escape freely, cooling the ground rapidly to form a nocturnal inversion"
+        },
+        {
+          "value": "B",
+          "label": "It prevents evaporation"
+        },
+        {
+          "value": "C",
+          "label": "It increases wind speed"
+        },
+        {
+          "value": "D",
+          "label": "It makes nights warmer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "With clear skies, outgoing terrestrial long-wave radiation escapes efficiently, allowing the ground to cool rapidly at night. The air in contact with the ground cools, and a surface-based inversion can form; if the air reaches its dew point, radiation fog develops."
+    },
+    {
+      "id": 133,
+      "section": 6,
+      "question": "Why does Radiation Fog require a light wind (2–5 kts) rather than dead calm (0 kts)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Calm air is too warm"
+        },
+        {
+          "value": "B",
+          "label": "Dead calm only forms dew/frost on grass; light wind mixes cooled air upward to thicken the fog layer"
+        },
+        {
+          "value": "C",
+          "label": "Wind brings moisture from the stratosphere"
+        },
+        {
+          "value": "D",
+          "label": "Wind prevents condensation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In perfectly calm conditions, cooling may remain confined to a very shallow layer near the ground, producing dew or a very shallow fog. Light wind provides enough mixing to spread the cooled saturated air upward and deepen the fog. The ideal wind range is approximate and varies by site."
+    },
+    {
+      "id": 134,
+      "section": 6,
+      "question": "If wind speed increases above 10–15 kts in a Radiation Fog area, the fog will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Turn into advection fog"
+        },
+        {
+          "value": "B",
+          "label": "Become denser at the surface"
+        },
+        {
+          "value": "C",
+          "label": "Lift off the ground into low Stratus clouds (or disperse)"
+        },
+        {
+          "value": "D",
+          "label": "Turn into hail"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Stronger winds mix the fog layer with warmer, drier air above, often lifting the fog into low stratus or dispersing it. The exact wind speed at which this occurs depends on stability, moisture and terrain; it is not a universal 10–15 kt threshold."
+    },
+    {
+      "id": 135,
+      "section": 6,
+      "question": "Radiation fog is strictly a ______ fog and in North India occurs predominantly in winter after the passage of ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sea; Tropical cyclones"
+        },
+        {
+          "value": "B",
+          "label": "Land; Western Disturbances"
+        },
+        {
+          "value": "C",
+          "label": "Mountain; Sea breezes"
+        },
+        {
+          "value": "D",
+          "label": "Coastal; Monsoons"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radiation fog forms over land as the surface cools by radiation during the night. In North India, winter fog is often favoured after the passage of Western Disturbances, which can leave moist low-level air followed by clear, calm conditions."
+    },
+    {
+      "id": 136,
+      "section": 6,
+      "question": "Radiation fog normally dissipates ______ hours after sunrise due to solar heating:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 to 3 hours"
+        },
+        {
+          "value": "B",
+          "label": "Never dissipates"
+        },
+        {
+          "value": "C",
+          "label": "8 to 10 hours"
+        },
+        {
+          "value": "D",
+          "label": "Immediately at dawn"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Radiation fog commonly begins to dissipate after sunrise as solar heating warms the surface and the air, reducing relative humidity. It often clears within 1–3 hours, although thick fog, weak sunshine and persistent inversions can delay dissipation."
+    },
+    {
+      "id": 137,
+      "section": 6,
+      "question": "Fog formed when warm, moist air blows horizontally over a colder land or sea surface is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radiation Fog"
+        },
+        {
+          "value": "B",
+          "label": "Steaming Fog"
+        },
+        {
+          "value": "C",
+          "label": "Hill Fog"
+        },
+        {
+          "value": "D",
+          "label": "Advection Fog"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Advection fog forms when warm, moist air moves horizontally over a colder land or sea surface. The air is cooled from below to its dew point, producing fog; it can occur by day or night and requires some wind for the transport."
+    },
+    {
+      "id": 138,
+      "section": 6,
+      "question": "Unlike Radiation Fog, Advection Fog:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Can form day or night, moves in as a thick bank, and forms over both land and sea"
+        },
+        {
+          "value": "B",
+          "label": "Occurs only in deserts"
+        },
+        {
+          "value": "C",
+          "label": "Forms only at night"
+        },
+        {
+          "value": "D",
+          "label": "Requires dead calm winds"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Advection fog can form over land or sea and is transported by the wind, often arriving as a broad bank. Unlike radiation fog, it is not restricted to clear, calm nights and may persist during daytime if the cooling and moisture conditions remain."
+    },
+    {
+      "id": 139,
+      "section": 6,
+      "question": "Steaming Fog (Arctic Sea Smoke) forms when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm air blows over cold ice"
+        },
+        {
+          "value": "B",
+          "label": "Air descends a mountain"
+        },
+        {
+          "value": "C",
+          "label": "Very cold air blows over a much warmer water body"
+        },
+        {
+          "value": "D",
+          "label": "Rain falls through dry air"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Steaming fog, or Arctic sea smoke, forms when very cold air passes over relatively warm water. Evaporation adds water vapour to the cold air, which quickly becomes saturated and condenses into visible wisps of fog."
+    },
+    {
+      "id": 140,
+      "section": 6,
+      "question": "Frontal Fog is most commonly associated with the passage of a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm front (warm rain saturating cold air below)"
+        },
+        {
+          "value": "B",
+          "label": "Cold front"
+        },
+        {
+          "value": "C",
+          "label": "Sea breeze"
+        },
+        {
+          "value": "D",
+          "label": "Ridge of high pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Frontal fog is commonly associated with a warm front. Rain falling from the warm air aloft evaporates into the cooler air ahead of the front, increasing its moisture until saturation and fog occur. It can reduce visibility over a broad area."
+    },
+    {
+      "id": 141,
+      "section": 6,
+      "question": "Hill (Upslope) Fog forms because warm, moist air blowing up a slope cools:",
+      "options": [
+        {
+          "value": "A",
+          "label": "By radiation"
+        },
+        {
+          "value": "B",
+          "label": "Adiabatically by expansion to its dew point"
+        },
+        {
+          "value": "C",
+          "label": "By compression"
+        },
+        {
+          "value": "D",
+          "label": "By conduction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hill or upslope fog forms when moist air is forced to rise along sloping terrain. As it rises, pressure decreases and the air expands and cools adiabatically. If it cools to its dew point, condensation forms fog or low cloud."
+    },
+    {
+      "id": 142,
+      "section": 6,
+      "question": "Freezing Fog consists of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Snowflakes"
+        },
+        {
+          "value": "B",
+          "label": "Ice crystals only"
+        },
+        {
+          "value": "C",
+          "label": "Supercooled water droplets at sub-zero temperatures that freeze on impact"
+        },
+        {
+          "value": "D",
+          "label": "Dry dust"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Freezing fog contains supercooled liquid water droplets at temperatures below 0°C. When these droplets contact an aircraft or surface, they freeze and can form rime or clear ice depending on droplet size and conditions."
+    },
+    {
+      "id": 143,
+      "section": 6,
+      "question": "In a METAR report, 2400 1400SW indicates:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Wind 240° at 14 kts"
+        },
+        {
+          "value": "B",
+          "label": "RVR 1400 m"
+        },
+        {
+          "value": "C",
+          "label": "Prevailing visibility 2400 m, with minimum visibility 1400 m to the Southwest (Multidirectional visibility)"
+        },
+        {
+          "value": "D",
+          "label": "Cloud base 2400 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The code indicates prevailing visibility of 2,400 m, with a minimum visibility of 1,400 m in the southwest direction. Directional minimum visibility is reported when it differs significantly from the prevailing visibility and the direction is operationally relevant."
+    },
+    {
+      "id": 144,
+      "section": 6,
+      "question": "Why is Slant Visibility on final approach often worse than reported horizontal visibility in shallow fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altimeter lag"
+        },
+        {
+          "value": "B",
+          "label": "Fog is thicker at 10,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "Windshields magnify fog"
+        },
+        {
+          "value": "D",
+          "label": "The pilot looks diagonally through a longer path of fog than a horizontal sensor"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Horizontal visibility is measured along a horizontal path, but a pilot on final approach looks through the fog at a slant. This longer optical path through the shallow fog layer can produce much poorer slant visibility than the reported horizontal value."
+    },
+    {
+      "id": 145,
+      "section": 6,
+      "question": "Which condition is MOST favourable for Radiation Fog to thicken slightly just after sunrise before dissipating?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Heavy hail"
+        },
+        {
+          "value": "B",
+          "label": "Initial gentle solar warming evaporating dew and causing slight convective mixing"
+        },
+        {
+          "value": "C",
+          "label": "Sudden pressure rise of 20 hPa"
+        },
+        {
+          "value": "D",
+          "label": "Strong gale winds"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gentle solar heating just after sunrise can initially increase evaporation from wet surfaces and create slight mixing, temporarily thickening or lifting the fog before continued heating causes it to dissipate. This is a transient effect and depends on local moisture and stability."
+    },
+    {
+      "id": 146,
+      "section": 7,
+      "question": "The Inter-Tropical Convergence Zone (ITCZ) migrates seasonally between approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "66½°N and 66½°S"
+        },
+        {
+          "value": "B",
+          "label": "23½°N and 23½°S"
+        },
+        {
+          "value": "C",
+          "label": "30°N and 60°N"
+        },
+        {
+          "value": "D",
+          "label": "0° and 10°N"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ITCZ migrates seasonally with the zone of maximum solar heating, generally shifting between about 23.5°N and 23.5°S. Its exact position varies with season, land-sea distribution and monsoon circulation; it does not move as a perfectly fixed narrow line."
+    },
+    {
+      "id": 147,
+      "section": 7,
+      "question": "The Coriolis Force acts at 90° to the wind direction, deflecting moving air to the ______ in the NH and to the ______ in the SH:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Left; Right"
+        },
+        {
+          "value": "B",
+          "label": "Left; Left"
+        },
+        {
+          "value": "C",
+          "label": "Right; Right"
+        },
+        {
+          "value": "D",
+          "label": "Right; Left"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Coriolis effect deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. It acts perpendicular to the motion and is zero at the Equator, increasing toward the poles."
+    },
+    {
+      "id": 148,
+      "section": 7,
+      "question": "The formula for Coriolis Force (CF) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 × ρ × Ω × V × sin(Lat)"
+        },
+        {
+          "value": "B",
+          "label": "ρ × V2 / r"
+        },
+        {
+          "value": "C",
+          "label": "P / (ρ × T)"
+        },
+        {
+          "value": "D",
+          "label": "2 × ρ × Ω × V × cos(Lat)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Coriolis force per unit volume is commonly written 2ρΩV sin(latitude), where ρ is air density, Ω is Earth's angular rotation rate and V is wind speed. The sine term explains why the effect is zero at the Equator and greatest at the poles."
+    },
+    {
+      "id": 149,
+      "section": 7,
+      "question": "Where is the Coriolis Force ZERO, and where is it MAXIMUM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Constant at all latitudes"
+        },
+        {
+          "value": "B",
+          "label": "Zero at 45°; Max at Equator"
+        },
+        {
+          "value": "C",
+          "label": "Zero at Poles; Max at Equator"
+        },
+        {
+          "value": "D",
+          "label": "Zero at Equator (0°); Max at Poles (90°)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Coriolis force is proportional to sin(latitude). It is therefore zero at 0° latitude (Equator) and reaches its maximum magnitude at 90° latitude (the poles), for the same density and wind speed."
+    },
+    {
+      "id": 150,
+      "section": 7,
+      "question": "Geostrophic Wind is the theoretical wind resulting from the exact balance between:",
+      "options": [
+        {
+          "value": "A",
+          "label": "PGF and Centripetal Force"
+        },
+        {
+          "value": "B",
+          "label": "Coriolis and Friction"
+        },
+        {
+          "value": "C",
+          "label": "Pressure Gradient Force (PGF) and Coriolis Force"
+        },
+        {
+          "value": "D",
+          "label": "Gravity and Lift"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Geostrophic wind is the idealised flow that results when the horizontal pressure-gradient force is balanced by the Coriolis force. In this balance, wind flows parallel to straight, evenly spaced isobars above the friction layer."
+    },
+    {
+      "id": 151,
+      "section": 7,
+      "question": "Geostrophic Wind blows:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Perpendicular to isobars from High to Low"
+        },
+        {
+          "value": "B",
+          "label": "Parallel to straight, parallel isobars above the friction layer"
+        },
+        {
+          "value": "C",
+          "label": "At 45° across isobars"
+        },
+        {
+          "value": "D",
+          "label": "In tight circles around tornadoes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "With pressure-gradient and Coriolis forces balanced, geostrophic wind flows parallel to straight, parallel isobars. This idealisation applies above the friction layer and assumes negligible curvature and friction."
+    },
+    {
+      "id": 152,
+      "section": 7,
+      "question": "Gradient Wind blows parallel to curved isobars and represents a balance of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "PGF, Coriolis Force, and Centripetal Force"
+        },
+        {
+          "value": "B",
+          "label": "Coriolis and Gravity"
+        },
+        {
+          "value": "C",
+          "label": "PGF only"
+        },
+        {
+          "value": "D",
+          "label": "PGF and Friction"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gradient wind flows parallel to curved isobars and includes the effects of pressure-gradient force, Coriolis force and centripetal acceleration. The exact force balance differs around cyclones and anticyclones."
+    },
+    {
+      "id": 153,
+      "section": 7,
+      "question": "Cyclostrophic Wind (balance of PGF and Centripetal Force where Coriolis is negligible) occurs in:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sea breezes"
+        },
+        {
+          "value": "B",
+          "label": "Jet streams"
+        },
+        {
+          "value": "C",
+          "label": "Tornadoes, dust devils, and intense small-scale vortices near the Equator"
+        },
+        {
+          "value": "D",
+          "label": "Large mid-latitude highs"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cyclostrophic balance occurs in small, intense vortices where the pressure-gradient force is balanced mainly by centripetal acceleration and Coriolis is negligible. Tornadoes and dust devils are common examples, particularly at low latitudes or small scales."
+    },
+    {
+      "id": 154,
+      "section": 7,
+      "question": "Below 2,000–3,000 ft AGL (the Friction Layer) in the Northern Hemisphere, surface friction slows the wind and causes it to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Veer and increase"
+        },
+        {
+          "value": "B",
+          "label": "Back and cross the isobars (~30° over land, 10–15° over sea) toward Low Pressure"
+        },
+        {
+          "value": "C",
+          "label": "Blow toward High Pressure"
+        },
+        {
+          "value": "D",
+          "label": "Blow parallel to isobars"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surface friction slows the wind, reducing Coriolis force while the pressure-gradient force remains. The wind therefore crosses isobars toward lower pressure. In the Northern Hemisphere it backs with height toward the surface and crosses isobars at an angle, commonly around 30° over land and less over sea."
+    },
+    {
+      "id": 155,
+      "section": 7,
+      "question": "As an aircraft climbs from the surface up to 3,000 ft in the Northern Hemisphere, the wind normally:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reverses by 180°"
+        },
+        {
+          "value": "B",
+          "label": "Remains unchanged"
+        },
+        {
+          "value": "C",
+          "label": "Veers and increases in speed"
+        },
+        {
+          "value": "D",
+          "label": "Backs and decreases"
+        }
+      ],
+      "answer": "C",
+      "explanation": "As an aircraft climbs out of the friction layer in the Northern Hemisphere, friction decreases. Wind speed generally increases and the direction veers, becoming more nearly parallel to the isobars. Local effects can modify this pattern."
+    },
+    {
+      "id": 156,
+      "section": 7,
+      "question": "A change in wind direction from 220° to 260° is called ______, whereas from 260° to 220° is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gusting; Squalling"
+        },
+        {
+          "value": "B",
+          "label": "Drift; Topple"
+        },
+        {
+          "value": "C",
+          "label": "Backing; Veering"
+        },
+        {
+          "value": "D",
+          "label": "Veering (clockwise); Backing (anti-clockwise)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A clockwise change in wind direction is veering; an anticlockwise change is backing. 220° to 260° is a clockwise increase and therefore veering, while 260° to 220° is backing."
+    },
+    {
+      "id": 157,
+      "section": 7,
+      "question": "A Sea Breeze blows during the ______ from ______ to ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Night; Sea to Land"
+        },
+        {
+          "value": "B",
+          "label": "Day; Land to Sea"
+        },
+        {
+          "value": "C",
+          "label": "Night; Land to Sea"
+        },
+        {
+          "value": "D",
+          "label": "Day; Cool Sea (High P) to Warm Land (Low P)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "During the day, land heats more quickly than the sea, creating relatively lower pressure over land. Cooler, higher-pressure air flows from sea to land, producing a sea breeze."
+    },
+    {
+      "id": 158,
+      "section": 7,
+      "question": "Typical maximum speed, inland penetration, and vertical depth of a Sea Breeze are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "7 kts, 5 NM, 500 ft"
+        },
+        {
+          "value": "B",
+          "label": "15–35 kts, ~25 NM (50 km) inland, ~3,000 ft (1 km) thick"
+        },
+        {
+          "value": "C",
+          "label": "2 kts, 1 NM, 100 ft"
+        },
+        {
+          "value": "D",
+          "label": "60 kts, 200 NM, 30,000 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A typical sea breeze can reach around 15–35 kt, penetrate roughly 25 NM inland and extend to around 3,000 ft, although all these values vary with coastline, background wind and atmospheric stability."
+    },
+    {
+      "id": 159,
+      "section": 7,
+      "question": "A Land Breeze blows at night from Land to Sea and is much weaker than a Sea Breeze (typically up to ______ kts) because:",
+      "options": [
+        {
+          "value": "A",
+          "label": "~25 kts; land heats up at night"
+        },
+        {
+          "value": "B",
+          "label": "0 kts; wind stops at night"
+        },
+        {
+          "value": "C",
+          "label": "~7 kts; the night temperature contrast between land and sea is smaller than during the day"
+        },
+        {
+          "value": "D",
+          "label": "~40 kts; Coriolis is stronger at night"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At night, land cools faster than the sea, so the temperature and pressure contrast is usually smaller than during the day. The resulting land breeze is generally weaker, often around 7 kt in the simplified training value, and blows from land to sea."
+    },
+    {
+      "id": 160,
+      "section": 7,
+      "question": "Daytime upslope mountain winds are called ______ winds, while nighttime cold downslope winds are ______ winds:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Katabatic; Anabatic"
+        },
+        {
+          "value": "B",
+          "label": "Geostrophic; Gradient"
+        },
+        {
+          "value": "C",
+          "label": "Föhn; Chinook"
+        },
+        {
+          "value": "D",
+          "label": "Anabatic; Katabatic"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Anabatic winds are daytime upslope flows caused by solar heating of mountain slopes. Katabatic winds are nighttime or cold-condition downslope flows as cooled, dense air drains down the slope under gravity."
+    },
+    {
+      "id": 161,
+      "section": 7,
+      "question": "Compared to Geostrophic Wind for the same isobar spacing, Gradient Wind around a Low is ______ and around a High is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sub-geostrophic (slower); Super-geostrophic (faster)"
+        },
+        {
+          "value": "B",
+          "label": "Identical; Identical"
+        },
+        {
+          "value": "C",
+          "label": "Super-geostrophic; Sub-geostrophic"
+        },
+        {
+          "value": "D",
+          "label": "Zero; Infinite"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For curved isobars around a low in the Northern Hemisphere, the pressure-gradient force and Coriolis force are balanced with the required centripetal acceleration. The resulting gradient wind is slower than geostrophic wind for the same isobar spacing. Around a high, the gradient wind is faster (super-geostrophic) in the simplified model."
+    },
+    {
+      "id": 162,
+      "section": 7,
+      "question": "If the Pressure Gradient Force doubles at a constant latitude, the Geostrophic Wind speed will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Remain unchanged"
+        },
+        {
+          "value": "B",
+          "label": "Double"
+        },
+        {
+          "value": "C",
+          "label": "Quadruple"
+        },
+        {
+          "value": "D",
+          "label": "Halve"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Geostrophic wind speed is directly proportional to the pressure-gradient force when latitude, air density and other factors are constant. If the pressure-gradient force doubles, the balanced geostrophic wind speed doubles."
+    },
+    {
+      "id": 163,
+      "section": 7,
+      "question": "For the same isobar spacing (constant PGF), Geostrophic Wind speed at 60°N compared to 30°N is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slower at 60°N (because sin 60° > sin 30°, so larger Coriolis balances PGF at lower speed)"
+        },
+        {
+          "value": "B",
+          "label": "Identical"
+        },
+        {
+          "value": "C",
+          "label": "Faster at 60°N"
+        },
+        {
+          "value": "D",
+          "label": "Zero at 60°N"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a fixed pressure-gradient force, geostrophic wind speed is inversely proportional to the Coriolis parameter, which varies with sin(latitude). Since sin 60° is greater than sin 30°, the same gradient is balanced at a lower wind speed at 60°N."
+    },
+    {
+      "id": 164,
+      "section": 7,
+      "question": "In the Northern Hemisphere, over the sea, surface friction turns the wind from the geostrophic direction by approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "30° to 45°"
+        },
+        {
+          "value": "B",
+          "label": "60°"
+        },
+        {
+          "value": "C",
+          "label": "10° to 15°"
+        },
+        {
+          "value": "D",
+          "label": "90°"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Over the sea, surface friction is weaker than over land, so the surface wind crosses isobars toward lower pressure by a smaller angle, commonly about 10–15°. The exact angle varies with sea state, stability and wind speed."
+    },
+    {
+      "id": 165,
+      "section": 7,
+      "question": "In the Southern Hemisphere, surface friction causes wind to blow across the isobars:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clockwise inward toward Low Pressure"
+        },
+        {
+          "value": "B",
+          "label": "Clockwise outward from Low Pressure"
+        },
+        {
+          "value": "C",
+          "label": "Anti-clockwise inward toward Low Pressure"
+        },
+        {
+          "value": "D",
+          "label": "Straight North"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the Southern Hemisphere, friction causes surface wind to cross isobars toward lower pressure. Around a low, the circulation is clockwise and inward; this is the mirror image of the Northern Hemisphere pattern."
+    },
+    {
+      "id": 166,
+      "section": 8,
+      "question": "Supercooled Water Droplets (SCWD) can remain in a liquid state down to ______ due to the absence of ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "−100°C; pressure"
+        },
+        {
+          "value": "B",
+          "label": "−40°C; freezing nuclei (dust/binding particles)"
+        },
+        {
+          "value": "C",
+          "label": "−10°C; salt"
+        },
+        {
+          "value": "D",
+          "label": "0°C; wind"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Supercooled water droplets can remain liquid below 0°C when suitable ice nuclei are absent. In clouds, droplets may persist down to about −40°C, below which homogeneous freezing becomes increasingly likely. The exact freezing behaviour depends on droplet size and nuclei."
+    },
+    {
+      "id": 167,
+      "section": 8,
+      "question": "White, feathery crystalline ice deposited directly from water vapour (sublimation/deposition) on a cold-soaked aircraft is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clear Ice"
+        },
+        {
+          "value": "B",
+          "label": "Rime Ice"
+        },
+        {
+          "value": "C",
+          "label": "Freezing Rain"
+        },
+        {
+          "value": "D",
+          "label": "Hoar Frost"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hoar frost is a white, feathery crystalline deposit formed when water vapour changes directly to ice on a surface below freezing. This is deposition (also called desublimation), not freezing of liquid droplets."
+    },
+    {
+      "id": 168,
+      "section": 8,
+      "question": "Hoar Frost can form in flight when an aircraft flying for a long time at sub-zero temperatures:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flies into dry desert air"
+        },
+        {
+          "value": "B",
+          "label": "Climbs into the stratosphere"
+        },
+        {
+          "value": "C",
+          "label": "Accelerates to Mach 0.85"
+        },
+        {
+          "value": "D",
+          "label": "Descends rapidly into warm, humid air"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A cold-soaked aircraft descending from sub-zero conditions into warmer, humid air can collect hoar frost as water vapour deposits directly onto the cold aircraft skin. This can occur even when the surrounding air temperature is above 0°C if the aircraft surface remains below freezing."
+    },
+    {
+      "id": 169,
+      "section": 8,
+      "question": "Rime Ice is formed by ______ supercooled water droplets, has a ______ appearance, and is ______ to shed:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Small; opaque/milky rough brittle; relatively easy"
+        },
+        {
+          "value": "B",
+          "label": "Large; transparent; impossible"
+        },
+        {
+          "value": "C",
+          "label": "Ice crystals; feathery; heavy"
+        },
+        {
+          "value": "D",
+          "label": "Large; glossy; very difficult"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rime ice forms when small supercooled droplets strike a surface and freeze rapidly, trapping air and producing an opaque, rough, brittle deposit. It is generally less dense and easier to remove than clear ice, though it remains hazardous."
+    },
+    {
+      "id": 170,
+      "section": 8,
+      "question": "Clear (Glaze) Ice forms from ______ supercooled droplets that spread backward before freezing, creating a ______ leading edge:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dry; brittle"
+        },
+        {
+          "value": "B",
+          "label": "Large; heavy, glossy, blunt horn-shaped"
+        },
+        {
+          "value": "C",
+          "label": "Frozen; smooth"
+        },
+        {
+          "value": "D",
+          "label": "Small; sharp"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Clear or glaze ice forms when larger supercooled droplets spread over the surface before freezing. The resulting ice is dense, transparent or glossy and can form heavy, blunt horn-like shapes that seriously distort the wing profile."
+    },
+    {
+      "id": 171,
+      "section": 8,
+      "question": "Severe icing (Clear Ice) occurs most frequently in which temperature range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "0°C to −7°C (up to −10°C)"
+        },
+        {
+          "value": "B",
+          "label": "Above +5°C"
+        },
+        {
+          "value": "C",
+          "label": "−20°C to −40°C"
+        },
+        {
+          "value": "D",
+          "label": "−12°C to −20°C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Clear ice is most commonly associated with large supercooled droplets in relatively warm sub-zero conditions, often between 0°C and about −7°C (sometimes extending colder). Temperature alone does not determine icing type; droplet size and liquid water content are important."
+    },
+    {
+      "id": 172,
+      "section": 8,
+      "question": "Which statement best describes severe airframe icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice accumulation remains below the rate of sublimation"
+        },
+        {
+          "value": "B",
+          "label": "Ice protection systems cannot keep up with accumulation, requiring immediate exit from the icing conditions"
+        },
+        {
+          "value": "C",
+          "label": "Occasional cycling of de-icing equipment is always sufficient"
+        },
+        {
+          "value": "D",
+          "label": "Ice forms only on unprotected surfaces and is not hazardous"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Severe icing exists when ice accumulation exceeds the capability of the aircraft's ice-protection systems or is so rapid that those systems cannot maintain safe operation. The correct response is to leave the icing conditions promptly using the approved aircraft procedure."
+    },
+    {
+      "id": 173,
+      "section": 8,
+      "question": "Freezing Rain occurs when rain formed in a warm layer aloft falls through a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hot dry layer"
+        },
+        {
+          "value": "B",
+          "label": "Stratospheric inversion"
+        },
+        {
+          "value": "C",
+          "label": "Sub-zero (< 0°C) air layer near the ground, becoming supercooled and freezing on impact"
+        },
+        {
+          "value": "D",
+          "label": "Vacuum"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Freezing rain forms when precipitation melts in a warm layer aloft, then falls through a shallow sub-zero layer near the surface. The drops become supercooled and freeze on contact with aircraft or the ground, often producing dangerous clear ice."
+    },
+    {
+      "id": 174,
+      "section": 8,
+      "question": "Encountering Freezing Rain in flight is a reliable indicator that:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A cold front has passed"
+        },
+        {
+          "value": "B",
+          "label": "Air is colder at all altitudes above"
+        },
+        {
+          "value": "C",
+          "label": "Warmer air (a temperature inversion above 0°C) exists at a higher altitude"
+        },
+        {
+          "value": "D",
+          "label": "Hail is impossible"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Freezing rain indicates a warm layer aloft above a sub-zero layer near the surface, commonly associated with a temperature inversion. It is a strong warning of a potentially severe icing environment, but the exact vertical temperature profile must be assessed."
+    },
+    {
+      "id": 175,
+      "section": 8,
+      "question": "Which four aerodynamic effects occur simultaneously when ice accumulates on an aircraft wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift ↑, Drag ↓, Weight ↓, Thrust ↑"
+        },
+        {
+          "value": "B",
+          "label": "Lift ↓, Drag ↑, Weight ↑, Thrust ↓ (and Stall Speed ↑)"
+        },
+        {
+          "value": "C",
+          "label": "No change in stall speed"
+        },
+        {
+          "value": "D",
+          "label": "Lift ↑, Drag ↑, Weight ↓, Thrust ↓"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ice contamination disrupts airflow and changes the wing shape, reducing lift and increasing drag. The added mass increases weight, and the extra drag can reduce climb/performance margin; stall speed also increases because the maximum lift coefficient is reduced."
+    },
+    {
+      "id": 176,
+      "section": 8,
+      "question": "Why is Mixed Ice particularly hazardous to aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It melts immediately"
+        },
+        {
+          "value": "B",
+          "label": "It occurs only above 40,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "It only forms on the tail"
+        },
+        {
+          "value": "D",
+          "label": "It combines the rapid accretion of rime with the heavy, tenacious, shape-distorting glaze of clear ice"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mixed ice combines characteristics of rime and clear ice. It can accrete quickly while also forming dense, irregular shapes that distort the aerofoil and are difficult to shed, making it particularly hazardous."
+    },
+    {
+      "id": 177,
+      "section": 8,
+      "question": "Below −40°C in clouds, airframe icing is virtually negligible because:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressure is too low"
+        },
+        {
+          "value": "B",
+          "label": "Air is too dry"
+        },
+        {
+          "value": "C",
+          "label": "Almost all water droplets have already frozen into ice crystals, which bounce off the airframe"
+        },
+        {
+          "value": "D",
+          "label": "Kinetic heating melts them"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At temperatures colder than about −40°C, most cloud water is present as ice crystals rather than supercooled liquid droplets. Ice crystals generally have less tendency to adhere and freeze to the airframe than liquid droplets, so conventional airframe icing becomes much less likely, though high ice-crystal ingestion hazards can still occur in engines."
+    },
+    {
+      "id": 178,
+      "section": 8,
+      "question": "Even a thin layer of Hoar Frost left on wings before take-off must be removed because it:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Weighs 5,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "Corrodes aluminum instantly"
+        },
+        {
+          "value": "C",
+          "label": "Disrupts smooth boundary-layer airflow, increasing drag and causing premature stall"
+        },
+        {
+          "value": "D",
+          "label": "Blocks the pitot tube"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Even a thin frost layer roughens the wing surface and disrupts smooth airflow over the aerofoil. This increases drag and can reduce maximum lift, causing the wing to stall at a higher speed and compromising take-off performance. Critical surfaces must be clean before flight."
+    },
+    {
+      "id": 179,
+      "section": 8,
+      "question": "In which cloud type are large supercooled water droplets most abundant between 0°C and −7°C?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Nimbostratus (Ns) and Cumulonimbus (Cb)"
+        },
+        {
+          "value": "B",
+          "label": "Cirrostratus"
+        },
+        {
+          "value": "C",
+          "label": "Cirrus"
+        },
+        {
+          "value": "D",
+          "label": "Fair-weather Cumulus"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Large supercooled droplets are common in deep, thick clouds with substantial liquid water content, including Nimbostratus and Cumulonimbus in suitable temperature zones. They can produce severe clear or mixed icing, especially near the freezing level."
+    },
+    {
+      "id": 180,
+      "section": 8,
+      "question": "Kinetic (aerodynamic) heating on high-speed aircraft wings:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cools the wing below OAT"
+        },
+        {
+          "value": "B",
+          "label": "Has no effect"
+        },
+        {
+          "value": "C",
+          "label": "Increases rime ice"
+        },
+        {
+          "value": "D",
+          "label": "Raises skin temperature above SAT, sometimes preventing icing when SAT is slightly below 0°C"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At high speed, aerodynamic compression and friction warm the aircraft skin above the static air temperature. This kinetic heating can raise the surface above 0°C even when SAT is slightly below freezing, reducing or preventing ice accretion on some surfaces."
+    },
+    {
+      "id": 181,
+      "section": 9,
+      "question": "A Maritime Tropical (mT) air mass is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold and moist air"
+        },
+        {
+          "value": "B",
+          "label": "Cold and dry air"
+        },
+        {
+          "value": "C",
+          "label": "Hot and dry air"
+        },
+        {
+          "value": "D",
+          "label": "Warm and moist air"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Maritime Tropical air masses form over warm tropical oceans. They are generally warm and moist, often producing humid conditions, extensive cloud and precipitation when lifted or moving over cooler surfaces."
+    },
+    {
+      "id": 182,
+      "section": 9,
+      "question": "A Continental Polar (cP) air mass originating over Siberia in winter is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold and dry"
+        },
+        {
+          "value": "B",
+          "label": "Warm and dry"
+        },
+        {
+          "value": "C",
+          "label": "Warm and moist"
+        },
+        {
+          "value": "D",
+          "label": "Cold and moist"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Continental Polar air masses originate over cold continental regions such as Siberia in winter. They are typically cold and dry because they form over land in a cold source region with limited moisture supply."
+    },
+    {
+      "id": 183,
+      "section": 9,
+      "question": "The formation or intensification of a front is called ______, while its dissipation is called ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Frontolysis; Frontogenesis"
+        },
+        {
+          "value": "B",
+          "label": "Frontogenesis; Frontolysis"
+        },
+        {
+          "value": "C",
+          "label": "Subsidence; Convection"
+        },
+        {
+          "value": "D",
+          "label": "Occlusion; Cyclogenesis"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Frontogenesis is the formation or intensification of a frontal zone, usually through strengthening horizontal temperature gradients and deformation of air masses. Frontolysis is the weakening or dissipation of a front."
+    },
+    {
+      "id": 184,
+      "section": 9,
+      "question": "In a Warm Front, warm air overrides retreating cold air along a gentle slope of approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 : 10"
+        },
+        {
+          "value": "B",
+          "label": "1 : 50"
+        },
+        {
+          "value": "C",
+          "label": "1 : 1"
+        },
+        {
+          "value": "D",
+          "label": "1 : 100 (to 1 : 150)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A warm front has a gentle slope, commonly around 1:100 to 1:150. Warm, less-dense air gradually overruns retreating cold air, producing widespread layered cloud and often prolonged precipitation ahead of the surface boundary."
+    },
+    {
+      "id": 185,
+      "section": 9,
+      "question": "Which sequence of clouds heralds the approach of a Warm Front from 500 NM ahead to the surface front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "St → As → Ci"
+        },
+        {
+          "value": "B",
+          "label": "Cb → Cu → Sc"
+        },
+        {
+          "value": "C",
+          "label": "Cirrus (Ci) → Cirrostratus (Cs) → Altostratus (As) → Nimbostratus (Ns) & Stratus (St)"
+        },
+        {
+          "value": "D",
+          "label": "Ac Lenticularis → Cb"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The typical warm-front cloud sequence as it approaches is Cirrus, Cirrostratus, Altostratus, then Nimbostratus and lower Stratus near the front. This progression reflects the gradual lifting and thickening of warm air over the colder air mass."
+    },
+    {
+      "id": 186,
+      "section": 9,
+      "question": "Continuous rain ahead of a Warm Front typically begins about ______ ahead of the surface front:",
+      "options": [
+        {
+          "value": "A",
+          "label": "200 NM"
+        },
+        {
+          "value": "B",
+          "label": "50 NM"
+        },
+        {
+          "value": "C",
+          "label": "1,000 NM"
+        },
+        {
+          "value": "D",
+          "label": "500 NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Continuous precipitation ahead of a warm front can begin roughly 200 NM before the surface front reaches a location, because the warm air overruns the cold air along a long, shallow slope. The distance varies with frontal structure and speed."
+    },
+    {
+      "id": 187,
+      "section": 9,
+      "question": "As a Warm Front approaches a station, the wind ______ and pressure ______; during passage, the wind ______ and temperature ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Backs; rises; veers; falls"
+        },
+        {
+          "value": "B",
+          "label": "Backs; falls; veers; rises"
+        },
+        {
+          "value": "C",
+          "label": "Remains steady"
+        },
+        {
+          "value": "D",
+          "label": "Veers; rises; backs; falls"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ahead of a warm front in the Northern Hemisphere, pressure generally falls and wind often backs as the front approaches. During passage, wind commonly veers and temperature rises as the warmer air arrives. Local pressure and wind patterns can vary."
+    },
+    {
+      "id": 188,
+      "section": 9,
+      "question": "A Warm Front is typically associated with ______, whereas a Cold Front is more often associated with ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Subsidence; Calm"
+        },
+        {
+          "value": "B",
+          "label": "Dryness; Drought"
+        },
+        {
+          "value": "C",
+          "label": "Stability (stratiform clouds); Instability (cumuliform clouds)"
+        },
+        {
+          "value": "D",
+          "label": "Instability; Stability"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Warm fronts are often associated with stable, layered (stratiform) cloud and widespread steady precipitation, while cold fronts more often produce unstable, cumuliform cloud and showers or thunderstorms. These are typical patterns, not absolute rules; Q188 was deliberately worded to reflect that qualification."
+    },
+    {
+      "id": 189,
+      "section": 9,
+      "question": "A Cold Front has a steeper slope (~1 : 50), moves faster (~1 day passage), and produces heavy showers/thunderstorms in a band of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,000 NM behind"
+        },
+        {
+          "value": "B",
+          "label": "500 NM ahead"
+        },
+        {
+          "value": "C",
+          "label": "50 to 150 NM around the front"
+        },
+        {
+          "value": "D",
+          "label": "Zero width"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A cold front has a steeper slope, often around 1:50, and can move faster than a warm front. Its active weather band may extend roughly 50–150 NM around the boundary, with showers, thunderstorms, turbulence and wind shifts."
+    },
+    {
+      "id": 190,
+      "section": 9,
+      "question": "Upon the passage of a Cold Front in the Northern Hemisphere:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radiation fog forms"
+        },
+        {
+          "value": "B",
+          "label": "Temperature rises, QNH falls, wind backs"
+        },
+        {
+          "value": "C",
+          "label": "Cloud base lowers to 100 ft for 3 days"
+        },
+        {
+          "value": "D",
+          "label": "Temperature drops sharply, pressure (QNH/QFE) rises, and wind veers sharply"
+        }
+      ],
+      "answer": "D",
+      "explanation": "After a cold front passes in the Northern Hemisphere, colder air arrives, pressure commonly rises and the wind veers sharply. Showers may occur near or behind the front, followed by improving visibility as the air mass changes."
+    },
+    {
+      "id": 191,
+      "section": 9,
+      "question": "An Occluded Front forms when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Trade winds meet at the Equator"
+        },
+        {
+          "value": "B",
+          "label": "A faster-moving cold front overtakes a warm front, lifting the warm air mass off the ground"
+        },
+        {
+          "value": "C",
+          "label": "Two warm fronts merge"
+        },
+        {
+          "value": "D",
+          "label": "A high pressure ridge splits"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An occluded front forms when a faster-moving cold front catches up with a warm front. The warm-sector air is forced aloft, leaving the surface boundary between two cooler air masses."
+    },
+    {
+      "id": 192,
+      "section": 9,
+      "question": "On a surface synoptic weather chart, a Warm Front, Cold Front, and Occluded Front are drawn with:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Crosses; Circles; Squares"
+        },
+        {
+          "value": "B",
+          "label": "Triangles; Semi-circles; Alternating symbols"
+        },
+        {
+          "value": "C",
+          "label": "Red semi-circles; Blue triangles; Purple alternating semi-circles and triangles"
+        },
+        {
+          "value": "D",
+          "label": "Dashed lines; Dotted lines; Solid lines"
+        }
+      ],
+      "answer": "C",
+      "explanation": "On standard synoptic charts, warm fronts are shown by red semicircles, cold fronts by blue triangles, and occluded fronts by purple alternating semicircles and triangles on the same side of the line. Stationary fronts use alternating symbols on opposite sides."
+    },
+    {
+      "id": 193,
+      "section": 9,
+      "question": "A frontal depression moves in the direction of the isobars in the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm sector (area behind warm front and ahead of cold front)"
+        },
+        {
+          "value": "B",
+          "label": "Stratosphere"
+        },
+        {
+          "value": "C",
+          "label": "Cold sector behind"
+        },
+        {
+          "value": "D",
+          "label": "Cold sector ahead"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A frontal depression generally moves approximately along the isobars in its warm sector, between the warm front ahead and cold front behind. This is a useful synoptic rule of thumb rather than an exact trajectory in every system."
+    },
+    {
+      "id": 194,
+      "section": 9,
+      "question": "In a Cold Occlusion, the air behind the cold front is ______ than the air ahead of the warm front:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Colder (so it undercuts both the warm sector and the cool air ahead)"
+        },
+        {
+          "value": "B",
+          "label": "Warmer"
+        },
+        {
+          "value": "C",
+          "label": "Identical in temperature"
+        },
+        {
+          "value": "D",
+          "label": "Drier and warmer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In a cold occlusion, the air behind the cold front is colder and denser than the air ahead of the warm front. It undercuts both the warm-sector air and the cooler air ahead, lifting the warm air aloft."
+    },
+    {
+      "id": 195,
+      "section": 9,
+      "question": "A stationary region of heavy, cold air trapped inside a valley or basin causing persistent poor visibility is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Squall line"
+        },
+        {
+          "value": "B",
+          "label": "Warm sector"
+        },
+        {
+          "value": "C",
+          "label": "Col"
+        },
+        {
+          "value": "D",
+          "label": "Cold air pool"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A cold air pool is a dense, relatively stagnant body of cold air trapped in a valley or basin. It can persist under an inversion and lead to fog, frost, poor visibility and poor air quality."
+    },
+    {
+      "id": 196,
+      "section": 9,
+      "question": "Flying ACROSS/THROUGH a front in the Northern Hemisphere typically encounters ______ winds, whereas flying ALONG/PARALLEL to it encounters ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Calm; Hurricane force"
+        },
+        {
+          "value": "B",
+          "label": "Zero wind; Constant tailwind"
+        },
+        {
+          "value": "C",
+          "label": "Headwind; Tailwind"
+        },
+        {
+          "value": "D",
+          "label": "Backing & turbulent; Veering / calmer"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Crossing a front in the Northern Hemisphere often involves a wind shift and turbulence, with backing/veering depending on the front and the side of passage. Flying parallel to a front may produce a more consistent wind direction, often with veering along the route in the simplified pattern used here."
+    },
+    {
+      "id": 197,
+      "section": 9,
+      "question": "Which front is associated with severe icing due to Freezing Rain ahead of the surface boundary?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm Front"
+        },
+        {
+          "value": "B",
+          "label": "Sea breeze front"
+        },
+        {
+          "value": "C",
+          "label": "Cold Front"
+        },
+        {
+          "value": "D",
+          "label": "ITCZ"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Warm fronts can produce severe icing ahead of the surface boundary because precipitation formed in a warm layer aloft may fall through a shallow sub-zero layer as freezing rain. This creates supercooled large droplets and potentially rapid clear-ice accretion."
+    },
+    {
+      "id": 198,
+      "section": 9,
+      "question": "Western Disturbances that bring winter rain and snow to Northwest India originate as frontal depressions over the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bay of Bengal"
+        },
+        {
+          "value": "B",
+          "label": "Australian desert"
+        },
+        {
+          "value": "C",
+          "label": "Mediterranean Sea / Atlantic region"
+        },
+        {
+          "value": "D",
+          "label": "South China Sea"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Western Disturbances affecting Northwest India generally originate as extra-tropical/frontal systems moving eastward from the Mediterranean region and adjoining Atlantic-European sector. They bring winter rain to the plains and snowfall to the Himalayas."
+    },
+    {
+      "id": 199,
+      "section": 9,
+      "question": "A Stationary Front is represented on a weather map by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Triangles on the same side"
+        },
+        {
+          "value": "B",
+          "label": "Alternating red semi-circles and blue triangles on OPPOSITE sides of the line"
+        },
+        {
+          "value": "C",
+          "label": "Double dashed lines"
+        },
+        {
+          "value": "D",
+          "label": "Semi-circles on the same side"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A stationary front is shown by alternating red semicircles and blue triangles on opposite sides of the frontal line. The symbols indicate the opposing warm and cold air masses and the fact that neither is advancing decisively."
+    },
+    {
+      "id": 200,
+      "section": 9,
+      "question": "When an aircraft maintains the same indicated altitude while entering a colder-than-standard air mass, with the pressure setting unchanged, its true altitude will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Be impossible to determine from temperature alone"
+        },
+        {
+          "value": "B",
+          "label": "Be lower than the indicated altitude"
+        },
+        {
+          "value": "C",
+          "label": "Be higher than the indicated altitude"
+        },
+        {
+          "value": "D",
+          "label": "Be equal to the indicated altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In colder-than-standard air, pressure levels are closer together vertically than the standard atmosphere assumes. If the altimeter setting and indicated altitude remain unchanged, the aircraft's true altitude is lower than indicated. This is the cold-temperature altimeter error: 'cold to warm, you're higher than you think; warm to cold, you're lower than you think.'"
+    }
+  ]
+}
