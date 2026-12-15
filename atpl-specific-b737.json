@@ -1379,5 +1379,6 @@
   "notes": [
     "50 original supplementary Technical Specific MCQs for the stated baseline configuration. Broad system principles only; not a substitute for current approved FCOM/AFM/QRH or operator procedures.",
     "Independent type-rated instructor/SME factual validation remains outstanding. Confirm aircraft effectivity, engine sub-rating, modification status and optional equipment before applying technical detail."
-  ]
+  ],
+  "contentReviewStatus": "type_rated_instructor_validation_required; 50 original practice items"
 }
