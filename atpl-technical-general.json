@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 20,
+  "questionsCompleted": 40,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
     "General aircraft systems and principles; type-specific limitations excluded"
@@ -51,6 +51,54 @@
       "title": "Ice & Rain Protection",
       "start": 20,
       "end": 20
+    },
+    {
+      "id": 8,
+      "title": "Piston Engines",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "id": 9,
+      "title": "Propellers",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "id": 10,
+      "title": "Fuel Systems",
+      "start": 27,
+      "end": 29
+    },
+    {
+      "id": 11,
+      "title": "Lubrication Systems",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "id": 12,
+      "title": "Fire Protection",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "id": 13,
+      "title": "Oxygen & Pressurisation",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "id": 14,
+      "title": "Flight Controls",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "id": 15,
+      "title": "Landing Gear, Brakes & Ice Protection",
+      "start": 38,
+      "end": 40
     }
   ],
   "questions": [
@@ -573,6 +621,586 @@
       ],
       "answer": "D",
       "explanation": "Ice changes wing shape and surface roughness. It can cause earlier flow separation, increase drag and weight, reduce lift and raise stall speed, so approved detection and protection procedures must be followed."
+    },
+    {
+      "id": 21,
+      "section": 8,
+      "topic": "Piston Engines",
+      "question": "In a four-stroke piston engine, during which stroke is the fuel-air charge compressed?",
+      "options": [
+        {
+          "value": "A",
+          "label": [
+            "Compression stroke",
+            "Power stroke",
+            "Exhaust stroke",
+            "Intake stroke"
+          ]
+        },
+        {
+          "value": "B",
+          "label": "A"
+        },
+        {
+          "value": "C",
+          "label": "During the compression stroke, the piston moves toward top dead centre with the valves closed, compressing the charge before ignition. The four strokes are intake, compression, power and exhaust, completed over two crankshaft revolutions in a conventional four-stroke engine."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "section": 8,
+      "topic": "Piston Engines",
+      "question": "What is detonation in a spark-ignition piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": [
+            "Abnormal rapid combustion of the unburned end-gas after normal ignition, producing pressure waves",
+            "Ignition of the charge before the spark occurs",
+            "Normal flame propagation across the combustion chamber",
+            "A failure of the exhaust valve to open"
+          ]
+        },
+        {
+          "value": "C",
+          "label": "Detonation is abnormal combustion in which the remaining unburned end-gas auto-ignites after normal spark initiation. It creates rapid pressure rises and shock waves that can damage engine components. It differs from pre-ignition, where the charge ignites before the scheduled spark."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "section": 8,
+      "topic": "Piston Engines",
+      "question": "What is pre-ignition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "Pre-ignition occurs when the fuel-air charge ignites before the scheduled spark, often due to an overheated component or deposit acting as an ignition source. It can cause severe overheating and damage and may lead to detonation."
+        },
+        {
+          "value": "C",
+          "label": [
+            "Ignition of the charge before the scheduled spark, often from a hot spot",
+            "Normal combustion after the spark plug fires",
+            "A delay in exhaust valve opening",
+            "Fuel vapour forming in the tank"
+          ]
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "section": 8,
+      "topic": "Piston Engines",
+      "question": "What is the main purpose of a turbocharger on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "A turbocharger uses energy from exhaust gases to drive a turbine connected to a compressor. The compressor raises intake manifold pressure, allowing the engine to maintain power at higher altitudes than a naturally aspirated engine, within its operating limits."
+        },
+        {
+          "value": "C"
+        },
+        {
+          "value": "D",
+          "label": [
+            "To use exhaust-gas energy to drive a compressor that increases intake air pressure",
+            "To reduce the compression ratio to zero",
+            "To cool engine oil by ram air",
+            "To drive the propeller directly"
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "section": 9,
+      "topic": "Propellers",
+      "question": "What is the purpose of a constant-speed propeller governor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": [
+            "To adjust blade pitch to maintain the selected engine/propeller RPM",
+            "To keep the aircraft at a constant groundspeed",
+            "To control cabin pressure",
+            "To regulate fuel temperature"
+          ]
+        },
+        {
+          "value": "C",
+          "label": "A constant-speed propeller governor senses RPM and adjusts blade angle to maintain the selected speed. When RPM tends to increase, the governor typically commands a coarser blade angle; when RPM tends to decrease, it commands a finer angle, within system limits."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "section": 9,
+      "topic": "Propellers",
+      "question": "What is the aerodynamic purpose of feathering a propeller?",
+      "options": [
+        {
+          "value": "A",
+          "label": [
+            "To align the blades more nearly with the airflow and reduce drag after an engine failure",
+            "To increase propeller thrust at idle",
+            "To reverse the engine rotation",
+            "To increase blade camber for take-off"
+          ]
+        },
+        {
+          "value": "B",
+          "label": "A"
+        },
+        {
+          "value": "C",
+          "label": "Feathering turns the propeller blades to a high-pitch position that presents minimal frontal area to the airflow. This reduces drag from a windmilling propeller after an engine failure. The procedure and feathering system vary by aircraft."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "section": 10,
+      "topic": "Fuel Systems",
+      "question": "Why is water contamination in aviation fuel hazardous?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "Water contamination can freeze at low temperatures and obstruct filters or fuel lines, interrupting fuel flow. Water can also contribute to corrosion and microbial growth in some fuel systems. Fuel sampling, drainage and approved handling procedures help manage contamination."
+        },
+        {
+          "value": "C"
+        },
+        {
+          "value": "D",
+          "label": [
+            "Water can freeze, obstruct filters or lines, and interrupt fuel delivery",
+            "Water increases the fuel's energy content",
+            "Water improves combustion stability",
+            "Water prevents microbial growth in all tanks"
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "section": 10,
+      "topic": "Fuel Systems",
+      "question": "What is the purpose of a fuel crossfeed system in a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "A crossfeed system allows fuel to be supplied to an engine from a different tank or feed system when the aircraft design permits. It can support fuel balancing and abnormal operations, but valve configuration and limitations are aircraft-specific."
+        },
+        {
+          "value": "C",
+          "label": [
+            "To allow fuel from one tank or system to supply an engine normally fed from another side, as designed",
+            "To transfer hydraulic fluid between systems",
+            "To increase fuel octane rating",
+            "To drain all tanks simultaneously"
+          ]
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "section": 10,
+      "topic": "Fuel Systems",
+      "question": "What is the main purpose of an engine-driven fuel pump?",
+      "options": [
+        {
+          "value": "A",
+          "label": [
+            "To supply fuel at the pressure and flow required by the engine fuel system",
+            "To increase the aircraft's electrical frequency",
+            "To cool the landing gear brakes",
+            "To measure fuel density directly"
+          ]
+        },
+        {
+          "value": "B",
+          "label": "A"
+        },
+        {
+          "value": "C",
+          "label": "An engine-driven fuel pump provides fuel at the pressure and flow required by the engine fuel-control system. Many aircraft also have electrically driven boost or auxiliary pumps for starting, backup, priming or other specified functions."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "section": 11,
+      "topic": "Lubrication Systems",
+      "question": "Which is a primary function of engine lubricating oil?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": [
+            "Reduce friction and wear while helping remove heat and contaminants",
+            "Increase combustion chamber pressure",
+            "Replace the need for engine cooling",
+            "Control propeller blade angle directly"
+          ]
+        },
+        {
+          "value": "C",
+          "label": "Lubricating oil forms a film between moving parts to reduce friction and wear. It also carries heat away, helps suspend contaminants for filtration, provides corrosion protection and may contribute to sealing in some engine designs."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "section": 11,
+      "topic": "Lubrication Systems",
+      "question": "What should a pilot consider when an abnormal low oil-pressure indication occurs?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "Low oil pressure can indicate loss of lubrication supply or a system fault and may lead to rapid engine damage. The crew should verify indications as appropriate and follow the aircraft flight manual or checklist, considering associated oil temperature and other parameters."
+        },
+        {
+          "value": "C",
+          "label": [
+            "Treat it as a potentially serious condition and follow the aircraft's checklist and limitations",
+            "Assume it is harmless if oil temperature is normal",
+            "Increase power to restore pressure without reference to procedure",
+            "Ignore it until the next scheduled inspection"
+          ]
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "section": 12,
+      "topic": "Fire Protection",
+      "question": "What is the purpose of an aircraft engine fire detection system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "A fire detection system senses temperature or other fire-related conditions in protected zones and provides cockpit warning. Detection and extinguishing are separate functions; the crew must carry out the aircraft-specific checklist and verify the correct system response."
+        },
+        {
+          "value": "C"
+        },
+        {
+          "value": "D",
+          "label": [
+            "To detect conditions indicative of fire or overheat and alert the crew",
+            "To extinguish every fire automatically in all installations",
+            "To control fuel quantity",
+            "To monitor cabin oxygen pressure"
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "section": 12,
+      "topic": "Fire Protection",
+      "question": "Why must the correct fire-extinguishing agent and procedure be used for a particular aircraft installation?",
+      "options": [
+        {
+          "value": "A",
+          "label": [
+            "Agent effectiveness, material compatibility and system design differ by hazard and installation",
+            "All agents are interchangeable in every aircraft",
+            "The agent is selected only by cabin temperature",
+            "The same procedure applies to every engine type"
+          ]
+        },
+        {
+          "value": "B",
+          "label": "A"
+        },
+        {
+          "value": "C",
+          "label": "Fire-extinguishing agents and distribution systems are selected for particular hazards and installations. Effectiveness, material compatibility, toxicity, environmental constraints and aircraft design all matter. Flight crew should use the approved procedure and not substitute agents or techniques."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "section": 13,
+      "topic": "Oxygen & Pressurisation",
+      "question": "What is the main purpose of supplemental oxygen for flight crew at altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": [
+            "To maintain adequate oxygenation when ambient pressure is insufficient",
+            "To increase cabin pressure mechanically",
+            "To cool the flight deck",
+            "To replace the aircraft's pressurisation controller"
+          ]
+        },
+        {
+          "value": "C",
+          "label": "As altitude increases, ambient pressure and oxygen partial pressure decrease. Supplemental oxygen helps maintain adequate oxygenation and cognitive function when cabin altitude or operating conditions require it. The applicable use requirements and equipment procedures depend on regulation and aircraft fit."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "section": 13,
+      "topic": "Oxygen & Pressurisation",
+      "question": "What is a rapid decompression?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "Rapid decompression is a sudden loss of cabin pressure, causing cabin altitude to rise quickly. It may be accompanied by noise, fogging, temperature change and structural effects. Immediate crew actions are governed by the aircraft checklist, including oxygen use and emergency descent where required."
+        },
+        {
+          "value": "C"
+        },
+        {
+          "value": "D",
+          "label": [
+            "A rapid loss of cabin pressure that causes cabin altitude to rise quickly",
+            "A slow increase in cabin pressure during climb",
+            "A normal cabin pressure schedule change",
+            "A reduction in outside air temperature only"
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "section": 14,
+      "topic": "Flight Controls",
+      "question": "What is the primary function of a trim system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "A trim system reduces the control force the pilot must maintain by adjusting an aerodynamic trim surface or control system reference. It does not replace the primary flight controls and must be used in accordance with the aircraft's procedures and limitations."
+        },
+        {
+          "value": "C",
+          "label": [
+            "To relieve sustained control forces by adjusting the aerodynamic balance of the aircraft",
+            "To replace the primary flight controls",
+            "To increase engine thrust",
+            "To control cabin temperature"
+          ]
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "section": 14,
+      "topic": "Flight Controls",
+      "question": "What is a common function of spoilers on an aircraft wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": [
+            "To reduce lift and increase drag when deployed",
+            "To increase lift without increasing drag",
+            "To control fuel pressure",
+            "To provide yaw stability only"
+          ]
+        },
+        {
+          "value": "C",
+          "label": "Spoilers disrupt airflow over the wing, reducing lift and increasing drag. Depending on aircraft design, they may be used as speed brakes in flight, assist roll control, and deploy on landing to dump lift and improve wheel braking effectiveness."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "section": 15,
+      "topic": "Landing Gear & Brakes",
+      "question": "What is the purpose of a landing gear squat switch or air-ground sensor?",
+      "options": [
+        {
+          "value": "A",
+          "label": [
+            "To provide an indication of whether the aircraft is on the ground or airborne for system logic",
+            "To measure tyre pressure during flight",
+            "To control the aircraft's magnetic compass",
+            "To determine runway slope"
+          ]
+        },
+        {
+          "value": "B",
+          "label": "A"
+        },
+        {
+          "value": "C",
+          "label": "Air-ground sensing provides the aircraft systems with information about whether the aircraft is on the ground or airborne. It may influence functions such as thrust reverser logic, landing gear warnings, flight control modes and other interlocks, depending on the aircraft."
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "section": 15,
+      "topic": "Landing Gear & Brakes",
+      "question": "What is the purpose of an anti-skid braking system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "An anti-skid system monitors wheel deceleration or slip and modulates brake pressure to reduce the likelihood of wheel lock. This helps preserve tyre/runway friction, braking effectiveness and directional control. System logic and limitations vary by aircraft."
+        },
+        {
+          "value": "C",
+          "label": [
+            "To reduce wheel locking and optimise braking while maintaining directional control",
+            "To increase brake pressure continuously regardless of wheel speed",
+            "To replace the parking brake",
+            "To extend the landing gear automatically"
+          ]
+        },
+        {
+          "value": "D"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "section": 15,
+      "topic": "Ice & Environmental Systems",
+      "question": "What is the difference between anti-icing and de-icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A"
+        },
+        {
+          "value": "B",
+          "label": "Anti-icing systems are intended to prevent or limit ice accretion on protected surfaces, while de-icing systems remove ice after it has accumulated. Some systems have combined capabilities. The aircraft manual defines the correct use, limitations and operating procedures."
+        },
+        {
+          "value": "C"
+        },
+        {
+          "value": "D",
+          "label": [
+            "Anti-icing prevents or limits ice accretion; de-icing removes ice after it has formed",
+            "Anti-icing removes ice only after landing; de-icing prevents all cloud formation",
+            "They are identical terms for every aircraft system",
+            "De-icing is used only for windscreen heating"
+          ]
+        }
+      ],
+      "answer": "D"
     }
   ],
   "notes": [
