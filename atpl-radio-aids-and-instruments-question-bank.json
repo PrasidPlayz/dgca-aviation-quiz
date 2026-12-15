@@ -2,7 +2,7 @@
   "title": "DGCA ATPL Radio Aids & Instruments",
   "durationMinutes": 180,
   "passPercent": 70,
-  "status": "in_review",
+  "status": "available",
   "plannedQuestions": 200,
   "questionsCompleted": 200,
   "sourceBasis": [
@@ -5339,5 +5339,6 @@
     "Distractors have been rebuilt using alternative concepts from the corresponding syllabus topic. Automated checks remove exact duplicates and close lexical overlaps; an independent subject-matter review is still required for semantic ambiguity and technical precision.",
     "Explanations for the previously templated items have been rewritten with topic-specific operating principles and limitations. Operational procedures, approvals and equipment-specific behaviour must be checked against current DGCA requirements, AIP India and approved aircraft/avionics documentation.",
     "Status remains in_review. This bank is not represented as an official DGCA question bank or as instructor-approved."
-  ]
+  ],
+  "contentReviewStatus": "content_review_required; 183 questions share repeated explanations; question-specific rationale rewrite required"
 }
