@@ -1,0 +1,565 @@
+{
+  "title": "DGCA ATPL Radio Telephony (RTR-A) Practice Bank",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "in_progress",
+  "plannedQuestions": 200,
+  "questionsCompleted": 20,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.8: Radio Telephony procedures, phraseology and communication failure",
+    "ICAO radiotelephony phraseology principles"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Radiotelephony Fundamentals",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Distress & Urgency",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "ATC Clearances & Readback",
+      "start": 11,
+      "end": 14
+    },
+    {
+      "id": 4,
+      "title": "Communication Failure & Operational Phraseology",
+      "start": 15,
+      "end": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Radiotelephony Fundamentals",
+      "question": "Why is standard radiotelephony phraseology used?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce ambiguity and improve the accuracy and efficiency of communications"
+        },
+        {
+          "value": "B",
+          "label": "To make all transmissions longer"
+        },
+        {
+          "value": "C",
+          "label": "To replace the need for listening"
+        },
+        {
+          "value": "D",
+          "label": "To allow pilots to use informal expressions"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Radiotelephony Fundamentals",
+      "question": "What is the purpose of the phonetic alphabet in aviation communications?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To encode altitude in metres"
+        },
+        {
+          "value": "B",
+          "label": "To transmit letters clearly when ordinary pronunciation may be misunderstood"
+        },
+        {
+          "value": "C",
+          "label": "To replace numerical readbacks"
+        },
+        {
+          "value": "D",
+          "label": "To identify aircraft performance category"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Radiotelephony Fundamentals",
+      "question": "When transmitting numbers by radiotelephony, why should pilots use standard pronunciation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure every number has the same meaning worldwide regardless of context"
+        },
+        {
+          "value": "B",
+          "label": "To avoid reading back clearances"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the risk of misunderstanding similar-sounding digits and groups"
+        },
+        {
+          "value": "D",
+          "label": "To shorten every transmission to one word"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Radiotelephony Fundamentals",
+      "question": "What is the primary purpose of a readback?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm that the aircraft has completed the manoeuvre"
+        },
+        {
+          "value": "B",
+          "label": "To transfer responsibility for separation to the pilot"
+        },
+        {
+          "value": "C",
+          "label": "To replace the controller's original clearance"
+        },
+        {
+          "value": "D",
+          "label": "To allow the transmitting station to check that critical instructions and information were correctly received"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Radiotelephony Fundamentals",
+      "question": "Which items normally require particular attention in an ATC readback?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only the weather report"
+        },
+        {
+          "value": "B",
+          "label": "Runway, level, heading, speed and route or clearance limits when instructed"
+        },
+        {
+          "value": "C",
+          "label": "Only the aircraft registration"
+        },
+        {
+          "value": "D",
+          "label": "Only the controller's name"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Distress & Urgency",
+      "question": "Which radiotelephony signal indicates distress?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PAN PAN"
+        },
+        {
+          "value": "B",
+          "label": "MAYDAY"
+        },
+        {
+          "value": "C",
+          "label": "SECURITÉ"
+        },
+        {
+          "value": "D",
+          "label": "STANDBY"
+        }
+      ],
+      "answer": "A",
+      "explanation": "B"
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Distress & Urgency",
+      "question": "Which radiotelephony signal indicates urgency but not the same degree of imminent danger as distress?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PAN PAN"
+        },
+        {
+          "value": "B",
+          "label": "ROGER"
+        },
+        {
+          "value": "C",
+          "label": "WILCO"
+        },
+        {
+          "value": "D",
+          "label": "MAYDAY"
+        }
+      ],
+      "answer": "D",
+      "explanation": "B"
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Distress & Urgency",
+      "question": "What is the general purpose of the word MAYDAY repeated three times at the beginning of a distress call?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate that the aircraft is changing frequency"
+        },
+        {
+          "value": "B",
+          "label": "To request a routine weather report"
+        },
+        {
+          "value": "C",
+          "label": "To alert stations that a distress message follows and distinguish it from routine traffic"
+        },
+        {
+          "value": "D",
+          "label": "To indicate that the message is confidential"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Distress & Urgency",
+      "question": "What should a pilot generally do after declaring an emergency to ATC?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transmit the nature of the emergency and intentions when able, and follow the applicable emergency procedures"
+        },
+        {
+          "value": "B",
+          "label": "Stop all radio transmissions permanently"
+        },
+        {
+          "value": "C",
+          "label": "Wait for ATC to diagnose the aircraft fault"
+        },
+        {
+          "value": "D",
+          "label": "Continue the flight plan without change"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Distress & Urgency",
+      "question": "What does the expression PAN PAN MEDICAL relate to?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A routine request for a medical report"
+        },
+        {
+          "value": "B",
+          "label": "An urgency message concerning a medical situation"
+        },
+        {
+          "value": "C",
+          "label": "A distress call for unlawful interference only"
+        },
+        {
+          "value": "D",
+          "label": "A request to cancel an IFR flight plan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "ATC Clearances & Readback",
+      "question": "If a pilot is uncertain about an ATC instruction, what is the appropriate response?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Guess the intended meaning and continue"
+        },
+        {
+          "value": "B",
+          "label": "Ask another aircraft to interpret it"
+        },
+        {
+          "value": "C",
+          "label": "Request clarification before acting on an uncertain instruction"
+        },
+        {
+          "value": "D",
+          "label": "Ignore the instruction without advising ATC"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "ATC Clearances & Readback",
+      "question": "What does the phrase WILCO mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "I have received your message but will not comply"
+        },
+        {
+          "value": "B",
+          "label": "Your transmission is unreadable"
+        },
+        {
+          "value": "C",
+          "label": "Repeat your last transmission"
+        },
+        {
+          "value": "D",
+          "label": "I have received your message and will comply"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "ATC Clearances & Readback",
+      "question": "What does the phrase ROGER mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "I have received all of your last transmission"
+        },
+        {
+          "value": "B",
+          "label": "I will comply with the instruction"
+        },
+        {
+          "value": "C",
+          "label": "I am unable to comply"
+        },
+        {
+          "value": "D",
+          "label": "The transmission is urgent"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 14,
+      "section": 3,
+      "topic": "ATC Clearances & Readback",
+      "question": "What is the meaning of the phrase SAY AGAIN?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cancel the previous clearance"
+        },
+        {
+          "value": "B",
+          "label": "Repeat all or the specified part of your last transmission"
+        },
+        {
+          "value": "C",
+          "label": "Confirm that the runway is clear"
+        },
+        {
+          "value": "D",
+          "label": "Change to the next frequency"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "topic": "Communication Failure",
+      "question": "If two-way radio communication fails in flight, what is the first general priority?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Immediately shut down the transponder"
+        },
+        {
+          "value": "B",
+          "label": "Continue all manoeuvres without regard to clearance"
+        },
+        {
+          "value": "C",
+          "label": "Land at the nearest field regardless of conditions"
+        },
+        {
+          "value": "D",
+          "label": "Maintain safe aircraft control and attempt to establish or re-establish communication using appropriate procedures"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "topic": "Communication Failure",
+      "question": "Why should a pilot check the selected frequency and audio panel during a suspected communication failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It automatically resets the aircraft's navigation database"
+        },
+        {
+          "value": "B",
+          "label": "It changes the aircraft's transponder code to emergency"
+        },
+        {
+          "value": "C",
+          "label": "The problem may be caused by an incorrect selection or audio routing rather than a complete radio failure"
+        },
+        {
+          "value": "D",
+          "label": "It verifies the altimeter setting"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 17,
+      "section": 4,
+      "topic": "Communication Failure",
+      "question": "If a pilot can hear ATC but cannot transmit, which description best fits the situation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Complete navigation failure"
+        },
+        {
+          "value": "B",
+          "label": "One-way communication failure"
+        },
+        {
+          "value": "C",
+          "label": "Total electrical failure"
+        },
+        {
+          "value": "D",
+          "label": "Loss of transponder altitude reporting"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 18,
+      "section": 4,
+      "topic": "Communication Failure",
+      "question": "What is the purpose of using another aircraft as a relay during a radio communication problem?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To pass messages between the aircraft and ATC when direct communication is not possible"
+        },
+        {
+          "value": "B",
+          "label": "To provide navigation guidance from the other aircraft's compass"
+        },
+        {
+          "value": "C",
+          "label": "To transfer the aircraft's flight plan automatically"
+        },
+        {
+          "value": "D",
+          "label": "To replace the need for an emergency declaration"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 19,
+      "section": 4,
+      "topic": "Operational Phraseology",
+      "question": "What does the phrase NEGATIVE indicate in standard radiotelephony?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft is descending"
+        },
+        {
+          "value": "B",
+          "label": "The message has been received and will be complied with"
+        },
+        {
+          "value": "C",
+          "label": "No, or permission is not granted, or that is not correct, depending on context"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft is declaring distress"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 20,
+      "section": 4,
+      "topic": "Operational Phraseology",
+      "question": "What does the phrase CORRECTION indicate when used by a station?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The previous clearance has been cancelled in full"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft is changing its callsign"
+        },
+        {
+          "value": "C",
+          "label": "The transmission is a distress call"
+        },
+        {
+          "value": "D",
+          "label": "The speaker has made an error in the transmission and is about to provide the corrected version"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    }
+  ],
+  "notes": [
+    "Original practice questions, not official DGCA examination questions.",
+    "This MCQ bank does not replace the practical Signals examination, aural identification, visual signals or live radiotelephony practice.",
+    "Apply current DGCA rules, AIP India procedures and the applicable commencement provisions when studying regulatory details."
+  ]
+}
