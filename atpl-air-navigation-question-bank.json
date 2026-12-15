@@ -5,7 +5,7 @@
   "status": "available",
   "plannedQuestions": 200,
   "questionsCompleted": 200,
-  "sourceBasis": "Original DGCA-aligned practice questions mapped to CAR Section 7, Series B, Part VI, Issue III (16 June 2011), Appendix A. Scope includes Air Navigation, Mass and Balance, Performance, and Flight Planning and Monitoring. Cross-checked against DGCA Pariksha ATPL study-material list. Not official DGCA examination questions.",
+  "sourceBasis": "Original questions mapped to DGCA CAR Section 7, Series B, Part VI, Issue III (16 June 2011), Appendix A. Reviewed against the DGCA Pariksha ATPL reference-book list and publicly accessible sample questions/topic structures from commercial DGCA Air Navigation practice banks (including Ready Aviator and Wrexa Edge). Questions are original practice material, not official DGCA examination questions or reproduced papers.",
   "sections": [
     {
       "id": 1,
@@ -173,27 +173,27 @@
       "id": 5,
       "section": 1,
       "topic": "Time & Celestial Navigation",
-      "question": "What is the approximate time difference corresponding to 15 degrees of longitude?",
+      "question": "What does the equation of time describe in solar navigation?",
       "options": [
         {
+          "value": "A",
+          "label": "The difference between apparent solar time and mean solar time"
+        },
+        {
           "value": "B",
-          "label": "30 minutes"
+          "label": "The difference between UTC and standard time at every longitude"
         },
         {
           "value": "C",
-          "label": "15 minutes"
-        },
-        {
-          "value": "A",
-          "label": "1 hour"
+          "label": "The time required for the Sun to cross one degree of longitude"
         },
         {
           "value": "D",
-          "label": "2 hours"
+          "label": "The difference between sunrise and civil twilight"
         }
       ],
       "answer": "A",
-      "explanation": "The Earth rotates 15° of longitude per hour, so 15° corresponds to one hour of local mean time difference. One degree corresponds to four minutes."
+      "explanation": "The equation of time is the difference between apparent solar time, measured from the actual Sun, and mean solar time, measured from a fictitious mean Sun moving uniformly. It varies through the year because of the Earth's orbital eccentricity and axial tilt. It is distinct from longitude-based LMT and UTC conversions."
     },
     {
       "id": 6,
@@ -984,27 +984,27 @@
     {
       "id": 37,
       "section": 3,
-      "question": "What is the primary purpose of a drift line or track line on an aeronautical chart?",
+      "question": "What does a track line on an aeronautical chart represent?",
       "options": [
         {
+          "value": "A",
+          "label": "The boundary of controlled airspace"
+        },
+        {
           "value": "B",
-          "label": "To represent the aircraft's intended or actual path over the ground"
+          "label": "The aircraft's intended or actual path over the ground"
         },
         {
           "value": "C",
-          "label": "To show the magnetic equator"
-        },
-        {
-          "value": "A",
-          "label": "To indicate the boundary of controlled airspace only"
+          "label": "A line joining positions of equal magnetic variation"
         },
         {
           "value": "D",
-          "label": "To connect points of equal pressure"
+          "label": "A line joining points of equal pressure"
         }
       ],
       "answer": "B",
-      "explanation": "A track line represents the path of the aircraft over the Earth's surface, normally expressed as a direction relative to true or magnetic north. It is distinct from heading, which is the direction the aircraft's nose points."
+      "explanation": "A track line represents the aircraft's path over the Earth's surface, normally expressed as a direction relative to true, magnetic or grid north as appropriate. It is distinct from heading, which is the direction in which the aircraft's nose points."
     },
     {
       "id": 38,
@@ -1536,27 +1536,27 @@
     {
       "id": 59,
       "section": 3,
-      "question": "What is the principal purpose of a minimum safe altitude on an en-route chart?",
+      "question": "On a Lambert conformal conic chart, at which latitude does chart convergence equal the Earth's meridian convergence?",
       "options": [
         {
-          "value": "B",
-          "label": "To provide terrain and obstacle clearance within its defined area and conditions"
+          "value": "A",
+          "label": "At the Equator in every Lambert chart"
         },
         {
-          "value": "A",
-          "label": "To guarantee radio reception"
+          "value": "B",
+          "label": "At either standard parallel in every Lambert chart"
         },
         {
           "value": "C",
-          "label": "To indicate the aircraft's optimum cruise altitude"
+          "label": "At the parallel of origin"
         },
         {
           "value": "D",
-          "label": "To replace instrument approach minima"
+          "label": "At the pole, regardless of chart construction"
         }
       ],
-      "answer": "B",
-      "explanation": "Minimum safe altitudes provide specified terrain and obstacle clearance within their defined area and assumptions. Their use must follow chart notes and applicable procedures."
+      "answer": "C",
+      "explanation": "For a Lambert conformal conic chart, chart convergence equals the Earth's meridian convergence at the parallel of origin. Do not confuse this with the standard parallels, where the projection scale is true for a secant cone."
     },
     {
       "id": 60,
@@ -1891,27 +1891,27 @@
       "id": 73,
       "section": 4,
       "topic": "Dead Reckoning & Wind",
-      "question": "An aircraft tracks 090°T while the wind blows from the north. Which way does the wind push the aircraft?",
+      "question": "An aircraft has TAS 200 kt and must maintain 090°T. The wind is 030°/40 kt. Approximately what heading and groundspeed are required?",
       "options": [
         {
-          "value": "C",
-          "label": "Southward"
+          "value": "A",
+          "label": "080°T and 177 kt"
         },
         {
           "value": "B",
-          "label": "Northward"
+          "label": "100°T and 220 kt"
         },
         {
-          "value": "A",
-          "label": "Eastward"
+          "value": "C",
+          "label": "090°T and 180 kt"
         },
         {
           "value": "D",
-          "label": "Westward"
+          "label": "080°T and 200 kt"
         }
       ],
-      "answer": "C",
-      "explanation": "Wind direction is reported as the direction from which it blows. A wind from the north therefore moves the aircraft southward. To maintain an easterly track, the pilot must apply a correction into the wind, steering north of the desired track."
+      "answer": "A",
+      "explanation": "The wind is from 030°, so it blows towards 210° and has a 20 kt headwind component and about 34.6 kt of southward crosswind component relative to the 090° track. The aircraft must steer about 10° left, to 080°T, to cancel the southward drift. The along-track airspeed component is about 197 kt; subtracting the 20 kt headwind gives a groundspeed of approximately 177 kt."
     },
     {
       "id": 74,
@@ -1968,7 +1968,7 @@
     {
       "id": 76,
       "section": 4,
-      "question": "A direct track is 045°T and the aircraft is found 6 NM right of track after covering 120 NM. Using the 1-in-60 rule, what approximate alteration is required to regain track?",
+      "question": "An aircraft is 6 NM right of its intended track after flying 120 NM. If it is to regain track over the next 120 NM, what approximate heading correction from the intended track is required?",
       "options": [
         {
           "value": "A",
@@ -1976,19 +1976,19 @@
         },
         {
           "value": "B",
-          "label": "3° left to regain track, plus 3° to remain on it"
+          "label": "6° left"
         },
         {
           "value": "C",
-          "label": "6° right"
+          "label": "3° right"
         },
         {
           "value": "D",
-          "label": "6° left"
+          "label": "6° right"
         }
       ],
       "answer": "B",
-      "explanation": "The track error is approximately (6 ÷ 120) × 60 = 3°. To regain track over a further distance equal to the distance already flown, the closing angle is also about 3°. The total correction is therefore approximately 6° towards the left for that recovery geometry. The option wording distinguishes the regain and maintain components."
+      "explanation": "The track error is approximately (6 ÷ 120) × 60 = 3°. To regain the track over a further 120 NM, a further closing angle of about 3° is required. The total correction is therefore approximately 6° left. Once back on track, remove the closing correction and steer the heading required to maintain track."
     },
     {
       "id": 77,
@@ -3062,27 +3062,27 @@
       "id": 119,
       "section": 6,
       "topic": "Navigation Systems",
-      "question": "What is the main advantage of combining GNSS with inertial navigation in an integrated system?",
+      "question": "An aircraft climbs from 3,000 ft to 9,000 ft at an average vertical speed of 1,000 ft/min. If its average groundspeed during the climb is 180 kt, approximately how far does it travel over the ground?",
       "options": [
         {
           "value": "A",
-          "label": "It eliminates the need for database updates"
+          "label": "12 NM"
         },
         {
           "value": "B",
-          "label": "It guarantees immunity to jamming"
+          "label": "15 NM"
         },
         {
           "value": "C",
-          "label": "GNSS can update inertial position while inertial data can provide continuity during brief GNSS interruptions"
+          "label": "18 NM"
         },
         {
           "value": "D",
-          "label": "It makes all navigation sensors unnecessary"
+          "label": "24 NM"
         }
       ],
       "answer": "C",
-      "explanation": "An integrated GNSS/INS system combines the long-term position accuracy of satellite navigation with the continuity and high-rate motion information of inertial sensors. GNSS can correct accumulated inertial drift, while the INS can bridge short periods of degraded or unavailable satellite updates."
+      "explanation": "The climb is 6,000 ft. At 1,000 ft/min, it takes 6 minutes, or 0.1 hour. Distance = groundspeed × time = 180 × 0.1 = 18 NM. In operational planning, use the appropriate average groundspeed and performance data for the actual climb."
     },
     {
       "id": 120,
@@ -3162,7 +3162,7 @@
     {
       "id": 123,
       "section": 7,
-      "question": "DOM is 4,200 kg. Traffic load is 650 kg and usable fuel is 900 kg. What is take-off mass, ignoring taxi burn?",
+      "question": "DOM is 4,200 kg, traffic load is 650 kg and take-off fuel is 900 kg. What is take-off mass, ignoring any taxi-fuel burn?",
       "options": [
         {
           "value": "A",
@@ -3182,7 +3182,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "For this simplified example, take-off mass = 4,200 + 650 + 900 = 5,750 kg. Apply the operator's approved mass definitions and taxi-fuel method in actual planning."
+      "explanation": "Take-off mass = DOM + traffic load + take-off fuel = 4,200 + 650 + 900 = 5,750 kg. In actual planning, use the approved mass definitions and account for taxi fuel and any other applicable items."
     },
     {
       "id": 124,
@@ -4262,27 +4262,27 @@
     {
       "id": 167,
       "section": 8,
-      "question": "In the LCN method of runway pavement assessment, what does the runway's LCN indicate?",
+      "question": "In the LCN method of runway pavement assessment, what does the runway's LCN represent?",
       "options": [
         {
-          "value": "D",
-          "label": "A pavement bearing-strength rating used for comparison with the aircraft's loading classification"
-        },
-        {
-          "value": "B",
+          "value": "A",
           "label": "The runway's declared take-off distance"
         },
         {
-          "value": "A",
-          "label": "The maximum crosswind component"
+          "value": "B",
+          "label": "The maximum permitted aircraft crosswind"
         },
         {
           "value": "C",
           "label": "The runway's magnetic direction"
+        },
+        {
+          "value": "D",
+          "label": "A pavement bearing-strength classification used with the aircraft's loading classification and wheel-loading data, including single isolated wheel loading"
         }
       ],
       "answer": "D",
-      "explanation": "The Load Classification Number expresses pavement bearing strength in the LCN system. The aircraft's corresponding loading classification and wheel-loading characteristics are compared with the pavement rating using the applicable method and published data."
+      "explanation": "The Load Classification Number expresses pavement bearing strength in the LCN system. It is assessed against the aircraft's corresponding loading classification and wheel-loading characteristics, including single isolated wheel loading, using the applicable published method."
     },
     {
       "id": 168,
@@ -4487,27 +4487,27 @@
     {
       "id": 176,
       "section": 9,
-      "question": "What additional information is essential for calculating PSR?",
+      "question": "What information is essential when calculating a point of safe return (PSR)?",
       "options": [
         {
+          "value": "A",
+          "label": "Magnetic variation and runway width only"
+        },
+        {
           "value": "B",
-          "label": "Magnetic variation alone"
+          "label": "Aircraft empty mass and destination elevation only"
         },
         {
           "value": "C",
-          "label": "Usable fuel and the fuel/reserve assumptions for the relevant flight"
-        },
-        {
-          "value": "A",
-          "label": "Aircraft empty mass alone"
+          "label": "Usable fuel, fuel-consumption and reserve assumptions, and the applicable outbound and return groundspeeds"
         },
         {
           "value": "D",
-          "label": "Destination runway width"
+          "label": "Destination time zone and compass deviation only"
         }
       ],
       "answer": "C",
-      "explanation": "PSR is fuel-limited. Its calculation depends on usable fuel, consumption and protected reserve assumptions, together with the applicable groundspeeds."
+      "explanation": "PSR is a fuel-limited planning point. Its calculation depends on usable fuel, fuel consumption, protected reserve assumptions and the groundspeeds for the relevant outbound and return portions. The precise method must match the stated flight profile and operational definition."
     },
     {
       "id": 177,
