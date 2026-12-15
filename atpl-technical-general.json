@@ -63,10 +63,22 @@
         {
           "value": "A",
           "label": "It increases"
+        },
+        {
+          "value": "B",
+          "label": "It reduces wing camber and maximum lift"
+        },
+        {
+          "value": "C",
+          "label": "It decreases in proportion to load factor"
+        },
+        {
+          "value": "D",
+          "label": "It generally reduces longitudinal static stability"
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "In steady level flight, lift must balance weight. If weight increases while speed, density and configuration remain unchanged, the wing must produce a higher lift coefficient, normally requiring a higher angle of attack."
     },
     {
       "id": 2,
@@ -75,7 +87,7 @@
       "question": "What is the principal aerodynamic effect of extending a conventional trailing-edge flap?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "It increases camber and usually increases both lift and drag"
         },
         {
@@ -84,11 +96,15 @@
         },
         {
           "value": "C",
-          "label": "It increases camber and usually increases both lift and drag"
+          "label": "It increases"
+        },
+        {
+          "value": "D",
+          "label": "It decreases in proportion to load factor"
         }
       ],
       "answer": "B",
-      "explanation": "B"
+      "explanation": "A conventional trailing-edge flap increases wing camber and often effective wing area. This raises lift capability at a given angle of attack but also increases drag; the exact effect depends on flap design and setting."
     },
     {
       "id": 3,
@@ -97,11 +113,12 @@
       "question": "For a given aircraft configuration and weight, what happens to stall speed when load factor increases?",
       "options": [
         {
-          "value": "D",
-          "label": "It remains unchanged"
+          "value": "A",
+          "label": "It increases with the square root of load factor"
         },
         {
-          "label": "It increases with the square root of load factor"
+          "value": "B",
+          "label": "It remains unchanged"
         },
         {
           "value": "C",
@@ -109,14 +126,11 @@
         },
         {
           "value": "D",
-          "label": "It remains unchanged"
-        },
-        {
-          "label": "It increases with the square root of load factor"
+          "label": "It increases"
         }
       ],
       "answer": "C",
-      "explanation": "C"
+      "explanation": "In a coordinated level turn, required lift increases with load factor. Stall speed varies with the square root of load factor, assuming the same weight, configuration and conditions, so increasing load factor raises stall speed."
     },
     {
       "id": 4,
@@ -127,10 +141,22 @@
         {
           "value": "A",
           "label": "The pressure difference around a finite wing producing trailing vortices and downwash"
+        },
+        {
+          "value": "B",
+          "label": "It increases"
+        },
+        {
+          "value": "C",
+          "label": "It reduces wing camber and maximum lift"
+        },
+        {
+          "value": "D",
+          "label": "Correct principle"
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "Pressure differences around a finite wing create trailing vortices and downwash. The lift vector is tilted rearwards, producing induced drag, which becomes especially significant at high lift coefficients and low speeds."
     },
     {
       "id": 5,
@@ -139,20 +165,24 @@
       "question": "What is the usual aerodynamic consequence of moving an aircraft's centre of gravity aft, within approved limits?",
       "options": [
         {
-          "label": "It always increases longitudinal static stability",
-          "value": "C"
+          "value": "A",
+          "label": "It always increases longitudinal static stability"
         },
         {
           "value": "B",
           "label": "It generally reduces longitudinal static stability"
         },
         {
-          "label": "It always increases longitudinal static stability",
-          "value": "C"
+          "value": "C",
+          "label": "It increases"
+        },
+        {
+          "value": "D",
+          "label": "It reduces wing camber and maximum lift"
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Moving the centre of gravity aft generally reduces the stabilising moment arm between the centre of gravity and tailplane, reducing longitudinal static stability. Exceeding the approved aft limit can make handling and recovery unsafe."
     },
     {
       "id": 6,
@@ -163,10 +193,22 @@
         {
           "value": "A",
           "label": "To extract useful shaft power from the exhaust"
+        },
+        {
+          "value": "B",
+          "label": "To increase air pressure by mechanical compression"
+        },
+        {
+          "value": "C",
+          "label": "To control airflow incidence and maintain compressor stability over a range of operating conditions"
+        },
+        {
+          "value": "D",
+          "label": "A stable increase in compressor pressure ratio"
         }
       ],
       "answer": "A",
-      "explanation": "B"
+      "explanation": "The compressor raises the pressure of incoming air before it enters the combustor. This supports efficient combustion and expansion through the turbine; compressor work is a major part of the engine's internal power requirement."
     },
     {
       "id": 7,
@@ -177,10 +219,22 @@
         {
           "value": "A",
           "label": "To drive the compressor and accessory loads by extracting energy from the gas stream"
+        },
+        {
+          "value": "B",
+          "label": "To extract useful shaft power from the exhaust"
+        },
+        {
+          "value": "C",
+          "label": "To increase air pressure by mechanical compression"
+        },
+        {
+          "value": "D",
+          "label": "Correct principle"
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "The turbine extracts energy from the hot gas leaving the combustor. This energy drives the compressor and accessories, while remaining gas energy contributes to exhaust thrust."
     },
     {
       "id": 8,
@@ -189,11 +243,12 @@
       "question": "What is the purpose of a combustor in a gas turbine engine?",
       "options": [
         {
-          "value": "D",
-          "label": "To burn fuel in the compressed airflow and raise its temperature"
+          "value": "A",
+          "label": "To cool the exhaust below ambient temperature"
         },
         {
-          "label": "To cool the exhaust below ambient temperature"
+          "value": "B",
+          "label": "To burn fuel in the compressed airflow and raise its temperature"
         },
         {
           "value": "C",
@@ -201,14 +256,11 @@
         },
         {
           "value": "D",
-          "label": "To burn fuel in the compressed airflow and raise its temperature"
-        },
-        {
-          "label": "To cool the exhaust below ambient temperature"
+          "label": "To extract useful shaft power from the exhaust"
         }
       ],
       "answer": "C",
-      "explanation": "B"
+      "explanation": "The combustor mixes fuel with compressed air and burns it continuously. It raises gas temperature and energy while limiting pressure loss before the gas expands through the turbine and exhaust."
     },
     {
       "id": 9,
@@ -219,10 +271,22 @@
         {
           "value": "A",
           "label": "To control airflow incidence and maintain compressor stability over a range of operating conditions"
+        },
+        {
+          "value": "B",
+          "label": "To extract useful shaft power from the exhaust"
+        },
+        {
+          "value": "C",
+          "label": "Correct principle"
+        },
+        {
+          "value": "D",
+          "label": "To increase air pressure by mechanical compression"
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "Variable stator vanes change airflow angle into downstream compressor stages. This helps maintain suitable incidence and efficiency as engine speed and airflow change, reducing the risk of stall or surge."
     },
     {
       "id": 10,
@@ -231,7 +295,7 @@
       "question": "What is compressor surge?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "A severe breakdown of normal compressor airflow, potentially involving flow reversal and large pressure fluctuations"
         },
         {
@@ -240,11 +304,15 @@
         },
         {
           "value": "C",
-          "label": "A severe breakdown of normal compressor airflow, potentially involving flow reversal and large pressure fluctuations"
+          "label": "To extract useful shaft power from the exhaust"
+        },
+        {
+          "value": "D",
+          "label": "Correct principle"
         }
       ],
       "answer": "B",
-      "explanation": "B"
+      "explanation": "Compressor surge is an unstable condition in which the compressor cannot sustain its required pressure rise and normal airflow. It may involve oscillating or reversed flow, bangs, vibration and parameter fluctuations."
     },
     {
       "id": 11,
@@ -255,10 +323,22 @@
         {
           "value": "A",
           "label": "To change AC voltage levels by electromagnetic induction"
+        },
+        {
+          "value": "B",
+          "label": "To convert hydraulic pressure into AC"
+        },
+        {
+          "value": "C",
+          "label": "Correct principle"
+        },
+        {
+          "value": "D",
+          "label": "To isolate faults and distribute electrical power to essential and non-essential loads"
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "A transformer transfers energy between AC circuits through electromagnetic induction and changes voltage and current according to its turns ratio. A conventional transformer requires changing magnetic flux and does not directly transform steady DC."
     },
     {
       "id": 12,
@@ -267,26 +347,24 @@
       "question": "What is the purpose of a rectifier?",
       "options": [
         {
-          "value": "D",
-          "label": "To convert hydraulic pressure into AC"
-        },
-        {
-          "label": "To convert hydraulic pressure into AC"
-        },
-        {
-          "value": "C",
+          "value": "A",
           "label": "To convert AC into DC"
         },
         {
-          "value": "D",
-          "label": "To convert hydraulic pressure into AC"
+          "value": "B",
+          "label": "Correct principle"
         },
         {
+          "value": "C",
+          "label": "To isolate faults and distribute electrical power to essential and non-essential loads"
+        },
+        {
+          "value": "D",
           "label": "To convert hydraulic pressure into AC"
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "A rectifier converts alternating current into direct current, commonly using semiconductor devices. Aircraft transformer-rectifier units supply DC buses from AC generation, with regulation and filtering as required."
     },
     {
       "id": 13,
@@ -297,10 +375,22 @@
         {
           "value": "A",
           "label": "To isolate faults and distribute electrical power to essential and non-essential loads"
+        },
+        {
+          "value": "B",
+          "label": "Correct principle"
+        },
+        {
+          "value": "C",
+          "label": "To convert hydraulic pressure into AC"
+        },
+        {
+          "value": "D",
+          "label": "It increases"
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "Electrical buses distribute power and allow faulty sections or loads to be isolated. Essential buses can preserve power to critical equipment after certain failures, while circuit protection limits damage."
     },
     {
       "id": 14,
@@ -309,20 +399,24 @@
       "question": "Why are hydraulic systems widely used for high-force aircraft actuation?",
       "options": [
         {
-          "label": "Hydraulic fluid is lighter than air in all conditions",
-          "value": "C"
+          "value": "A",
+          "label": "Hydraulic fluid is lighter than air in all conditions"
         },
         {
           "value": "B",
           "label": "Hydraulic fluid is effectively incompressible and can transmit large forces through compact actuators"
         },
         {
-          "label": "Hydraulic fluid is lighter than air in all conditions",
-          "value": "C"
+          "value": "C",
+          "label": "It increases"
+        },
+        {
+          "value": "D",
+          "label": "It reduces wing camber and maximum lift"
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Hydraulic systems transmit force through pressurised fluid. Because hydraulic fluid is relatively incompressible, high forces can be produced with compact actuators and precise control, but pumps, reservoirs, filters and valves are required."
     },
     {
       "id": 15,
@@ -333,10 +427,22 @@
         {
           "value": "A",
           "label": "To store energy in the form of pressurised fluid and help absorb pressure fluctuations"
+        },
+        {
+          "value": "B",
+          "label": "Hydraulic fluid is effectively incompressible and can transmit large forces through compact actuators"
+        },
+        {
+          "value": "C",
+          "label": "It increases"
+        },
+        {
+          "value": "D",
+          "label": "Correct principle"
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "A hydraulic accumulator stores energy by holding fluid under pressure against a gas charge, spring or other mechanism. It can supplement pump output, damp pressure pulsations and provide limited reserve operation depending on design."
     },
     {
       "id": 16,
@@ -345,11 +451,12 @@
       "question": "What is the primary purpose of a fail-safe structural design philosophy?",
       "options": [
         {
-          "value": "D",
+          "value": "A",
           "label": "To guarantee that fatigue cracks can never occur"
         },
         {
-          "label": "To guarantee that fatigue cracks can never occur"
+          "value": "B",
+          "label": "Progressive damage caused by repeated or fluctuating stress cycles"
         },
         {
           "value": "C",
@@ -357,14 +464,11 @@
         },
         {
           "value": "D",
-          "label": "To guarantee that fatigue cracks can never occur"
-        },
-        {
-          "label": "To guarantee that fatigue cracks can never occur"
+          "label": "It increases"
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "Fail-safe design seeks to prevent local structural failure from immediately causing catastrophic loss. Alternate load paths or load redistribution may be used, but inspection and maintenance remain essential."
     },
     {
       "id": 17,
@@ -373,7 +477,7 @@
       "question": "What is metal fatigue?",
       "options": [
         {
-          "value": "C",
+          "value": "A",
           "label": "A one-time overload that always produces immediate fracture"
         },
         {
@@ -382,11 +486,15 @@
         },
         {
           "value": "C",
-          "label": "A one-time overload that always produces immediate fracture"
+          "label": "To ensure that local structural failure does not immediately lead to catastrophic failure, through alternate load paths or other protective features"
+        },
+        {
+          "value": "D",
+          "label": "It increases"
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Fatigue is progressive material damage caused by repeated or fluctuating stresses. Cracks can initiate and grow even when individual stress cycles are below ultimate strength, making inspection and life management essential."
     },
     {
       "id": 18,
@@ -397,10 +505,22 @@
         {
           "value": "A",
           "label": "To maintain cabin pressure at a level suitable for occupants within system limits"
+        },
+        {
+          "value": "B",
+          "label": "It increases"
+        },
+        {
+          "value": "C",
+          "label": "It reduces wing camber and maximum lift"
+        },
+        {
+          "value": "D",
+          "label": "It decreases in proportion to load factor"
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "Cabin pressurisation maintains a controlled cabin altitude by regulating air inflow and outflow. It permits flight at altitudes where outside pressure is too low for normal occupant function, within system and structural limits."
     },
     {
       "id": 19,
@@ -411,10 +531,22 @@
         {
           "value": "A",
           "label": "The difference between cabin pressure and outside ambient pressure"
+        },
+        {
+          "value": "B",
+          "label": "To maintain cabin pressure at a level suitable for occupants within system limits"
+        },
+        {
+          "value": "C",
+          "label": "Correct principle"
+        },
+        {
+          "value": "D",
+          "label": "It increases"
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "Cabin differential pressure is the pressure inside the pressurised fuselage minus outside ambient pressure. It is a key structural limit because the fuselage must withstand the resulting pressure load."
     },
     {
       "id": 20,
@@ -423,26 +555,24 @@
       "question": "Why is ice accretion on an aircraft wing hazardous?",
       "options": [
         {
-          "value": "D",
-          "label": "It always improves laminar flow"
-        },
-        {
-          "label": "It always improves laminar flow"
-        },
-        {
-          "value": "C",
+          "value": "A",
           "label": "It can disrupt airflow, increase drag and weight, and reduce maximum lift"
         },
         {
-          "value": "D",
-          "label": "It always improves laminar flow"
+          "value": "B",
+          "label": "It increases"
         },
         {
+          "value": "C",
+          "label": "It reduces wing camber and maximum lift"
+        },
+        {
+          "value": "D",
           "label": "It always improves laminar flow"
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "Ice changes wing shape and surface roughness. It can cause earlier flow separation, increase drag and weight, reduce lift and raise stall speed, so approved detection and protection procedures must be followed."
     }
   ],
   "notes": [
