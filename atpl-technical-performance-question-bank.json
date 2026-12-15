@@ -80,11 +80,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Take-off distance generally increases and climb performance generally decreases"
+          "label": "Take-off distance always decreases"
         },
         {
           "value": "B",
-          "label": "Take-off distance always decreases"
+          "label": "Take-off distance generally increases and climb performance generally decreases"
         },
         {
           "value": "C",
@@ -95,7 +95,7 @@
           "label": "Runway slope becomes irrelevant"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "A heavier aircraft requires more lift and generally accelerates less readily for a given thrust and configuration. This usually increases take-off distance and reduces climb performance. The actual change depends on aircraft-specific performance data, atmosphere, runway and operating technique."
     },
     {
@@ -121,7 +121,7 @@
           "label": "It guarantees a shorter ground roll"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "Higher pressure altitude corresponds to lower ambient pressure and generally lower air density. Engine thrust or power and aerodynamic performance are affected, so take-off distance typically increases and climb capability decreases. Approved performance data must be used for the actual conditions."
     },
     {
