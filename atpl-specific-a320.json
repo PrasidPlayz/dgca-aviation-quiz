@@ -5,7 +5,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 40,
+  "questionsCompleted": 41,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6 (Technical Specific, particular aircraft and its systems).",
     "Airbus official A320 Family public information for family-level context; this is not a substitute for approved aircraft manuals.",
@@ -52,7 +52,7 @@
       "id": 7,
       "title": "Avionics, Autoflight & Indications",
       "start": 36,
-      "end": 40
+      "end": 41
     }
   ],
   "questions": [
@@ -1126,6 +1126,7 @@
   "notes": [
     "Initial batch 1-40 covers aircraft architecture, flight deck, fly-by-wire, hydraulic, landing gear, electrical, fuel, CFM56-5B family, pneumatic, air conditioning, pressurisation, avionics and autoflight.",
     "No operational memory items, exact limitations, switch positions, abnormal checklists, dispatch rules or performance figures are included without applicable approved source data.",
-    "Supplementary study material only, not an official DGCA paper or DGCA-endorsed resource. Independent A320 type-rated instructor/SME validation is required before treating the bank as technically approved."
+    "Supplementary study material only, not an official DGCA paper or DGCA-endorsed resource. Independent A320 type-rated instructor/SME validation is required before treating the bank as technically approved.",
+    "Structural QA after initial batch: 41 sequential IDs; 7 contiguous section ranges; four distinct option labels per question; valid answer keys; explanations on every item; no duplicate stems; answer positions A=11, B=10, C=10, D=10. Content accuracy still requires type-rated instructor/SME validation."
   ]
 }
