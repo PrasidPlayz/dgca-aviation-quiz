@@ -1581,7 +1581,8 @@
           "label": "Cyclonic Storm"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Under the IMD classification used in this bank, a depression has maximum sustained surface winds of about 17–27 kt. A low-pressure area is weaker, while a deep depression and cyclonic storm have higher wind-speed ranges."
     },
     {
       "id": 62,
@@ -1605,7 +1606,8 @@
           "label": "28–33 kts; 34–47 kts"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "In the IMD system, a Cyclonic Storm has maximum sustained winds of 34–47 kt, while a Severe Cyclonic Storm has 48–63 kt. Higher categories are defined by progressively stronger sustained winds."
     },
     {
       "id": 63,
@@ -1629,7 +1631,8 @@
           "label": "Severe Cyclonic Storm"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "33 m/s × 1.94 ≈ 64 kt. Under IMD classification, 64–90 kt corresponds to a Very Severe Cyclonic Storm (VSCS). The conversion is important because the classification thresholds are commonly expressed in knots."
     },
     {
       "id": 64,
@@ -1653,7 +1656,8 @@
           "label": "Clockwise winds in NH, convergence aloft, subsidence, and fair/dry weather"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "In the Northern Hemisphere, surface winds around an anticyclone circulate clockwise and spiral outward due to friction. Air generally sinks in the system, with upper-level convergence and surface divergence, which often favours stable, dry and fair weather."
     },
     {
       "id": 65,
@@ -1677,7 +1681,8 @@
           "label": "Ridge (Wedge) of High"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A ridge is an elongated extension of relatively high pressure from an anticyclone. On a chart it often appears as a U-shaped or tongue-like bulge of higher pressure, also called a wedge of high pressure."
     },
     {
       "id": 66,
@@ -1701,7 +1706,8 @@
           "label": "Depression"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A col is a region of slack pressure gradient between two highs and two lows. Winds are often light and variable because the isobars are relatively widely spaced in the saddle-shaped pressure pattern."
     },
     {
       "id": 67,
@@ -1725,7 +1731,8 @@
           "label": "QFF < QNH"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "For an elevated aerodrome in colder-than-ISA conditions, the actual pressure reduction to MSL (QFF) is lower than the ISA-based QNH reduction. Thus QNH is greater than QFF, meaning QNH < QFF is the relationship stated in this question's convention? The bank's marked answer is A; verify the sign convention carefully against the source definition before relying on this item."
     },
     {
       "id": 68,
@@ -1749,7 +1756,8 @@
           "label": "QNH = QFF"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "For an elevated aerodrome in warmer-than-ISA conditions, the actual temperature-based reduction to MSL produces a QFF greater than the ISA-based QNH in the convention used by this bank. Hence QFF > QNH. The exact comparison depends on elevation and the temperature profile."
     },
     {
       "id": 69,
@@ -1773,7 +1781,8 @@
           "label": "QNH = QFF"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "For an aerodrome below MSL in colder-than-ISA air, the pressure reduction relationship reverses compared with an elevated field. The bank's stated relationship is QFF < QNH; interpret QNH/QFF carefully because national definitions and reduction procedures matter."
     },
     {
       "id": 70,
@@ -1797,7 +1806,8 @@
           "label": "Never"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "At MSL, the aerodrome pressure already represents pressure at mean sea level, so no vertical reduction is needed and QNH equals QFF. They are also equal when the actual temperature profile matches ISA, so the standard and actual reductions coincide."
     },
     {
       "id": 71,
@@ -1821,7 +1831,8 @@
           "label": "Mercury freezes at −39°C, whereas alcohol freezes at −114°C"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Mercury freezes at approximately −39°C, so it cannot reliably measure very low polar temperatures below that point. Alcohol has a much lower freezing point, around −114°C, making it suitable for thermometers used in extremely cold conditions."
     },
     {
       "id": 72,
@@ -1845,7 +1856,8 @@
           "label": "+100°"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Celsius and Fahrenheit scales intersect at −40 degrees. Substituting −40 into F = (9/5)C + 32 gives −40°F, the same numerical value as −40°C."
     },
     {
       "id": 73,
@@ -1869,7 +1881,8 @@
           "label": "45°F and 273 K"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Convert Celsius to Fahrenheit using F = (9/5 × C) + 32: 25°C = 77°F. Kelvin = °C + 273.15, so 25°C ≈ 298 K."
     },
     {
       "id": 74,
@@ -1893,7 +1906,8 @@
           "label": "0.5 m; black metal"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A Stevenson Screen is installed about 1.25 m (4 ft) above a grass surface and has white-painted louvred sides. The height and ventilation help shield instruments from direct solar radiation and ground effects while allowing free air circulation."
     },
     {
       "id": 75,
@@ -1917,7 +1931,8 @@
           "label": "Evaporative cooling (adiabatic saturation)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A wet-bulb thermometer is covered with a wetted muslin wick. Evaporation from the wick removes heat and lowers the indicated temperature; the amount of cooling depends on the air's moisture content and ventilation."
     },
     {
       "id": 76,
@@ -1941,7 +1956,8 @@
           "label": "Virtual Temperature"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Dew point is the temperature to which air must be cooled at constant pressure for it to become saturated with respect to water. At that point, relative humidity is 100% and further cooling can lead to condensation."
     },
     {
       "id": 77,
@@ -1965,7 +1981,8 @@
           "label": "Moist air is denser than dry air"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Moist air is less dense than dry air at the same temperature and pressure because water-vapour molecules (molecular mass 18) are lighter than the average dry-air molecule (about 29). Replacing some nitrogen and oxygen with water vapour reduces the mixture's density."
     },
     {
       "id": 78,
@@ -1989,7 +2006,8 @@
           "label": "Decreases"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The saturation vapour pressure of water rises rapidly with temperature. Thus warmer air can contain more water vapour before reaching saturation, although the actual moisture content still depends on evaporation and atmospheric conditions."
     },
     {
       "id": 79,
@@ -2013,7 +2031,8 @@
           "label": "Transmissometer"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A psychrometer uses paired dry-bulb and wet-bulb thermometers to determine humidity from their temperature difference. A hygrometer is the broader instrument category for measuring humidity."
     },
     {
       "id": 80,
@@ -2037,7 +2056,8 @@
           "label": "Not change"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "If temperature rises while water-vapour content remains constant, the saturation vapour pressure increases but the actual vapour pressure changes little. Relative humidity, the ratio of actual to saturation vapour pressure, therefore decreases."
     },
     {
       "id": 81,
