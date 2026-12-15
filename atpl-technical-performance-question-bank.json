@@ -176,7 +176,7 @@
         },
         {
           "value": "D",
-          "label": "It increases the headwind component"
+          "label": "It increases the groundspeed required to achieve the target take-off airspeed"
         }
       ],
       "answer": "D",
@@ -1282,7 +1282,7 @@
       "options": [
         {
           "value": "A",
-          "label": "About 0.95%"
+          "label": "About 0.49%"
         },
         {
           "value": "B",
@@ -1290,15 +1290,15 @@
         },
         {
           "value": "C",
-          "label": "About 0.95%"
+          "label": "About 4.9%"
         },
         {
           "value": "D",
-          "label": "About 0.49%"
+          "label": "About 0.95%"
         }
       ],
       "answer": "C",
-      "explanation": "Two nautical miles equal 12,152 ft approximately. A 600 ft rise divided by 12,152 ft horizontal distance is about 4.94%, not 0.95%. Therefore the correct answer is approximately 4.9%."
+      "explanation": "Two nautical miles equal 12,152 ft approximately. Climb gradient = vertical gain ÷ horizontal distance × 100 = 600 ÷ 12,152 × 100 ≈ 4.94%. The closest answer is 4.9%."
     },
     {
       "id": 48,
@@ -1642,6 +1642,7 @@
   "notes": [
     "Original practice questions, not official DGCA examination questions.",
     "This bank covers general performance principles only. Numerical performance questions must use verified charts and data for the exact aircraft variant and approved operating assumptions.",
-    "QA note: repeated section title disambiguated. This bank covers generic performance principles only; no aircraft-specific speeds, limits or chart values are invented. Bank remains in_progress pending expansion and technical review."
+    "QA note: repeated section title disambiguated. This bank covers generic performance principles only; no aircraft-specific speeds, limits or chart values are invented. Bank remains in_progress pending expansion and technical review.",
+    "Starter-set content audit 16 December 2026: corrected Q4's tailwind distractor so it describes the increase in groundspeed needed to attain the target airspeed; corrected Q47's answer options and explanation alignment (600 ft over 2 NM is approximately 4.94%). Structural checks on the 60-question starter set found 60 items, four distinct option labels per question, valid answer keys, explanations on all questions, unique stems and balanced answer positions (15 each A/B/C/D). Further subject-matter review and expansion remain in progress."
   ]
 }
