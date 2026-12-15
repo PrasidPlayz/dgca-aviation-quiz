@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 60,
+  "questionsCompleted": 80,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.7: Technical Performance",
     "General performance principles; aircraft-specific chart values and limitations intentionally excluded"
@@ -75,6 +75,30 @@
       "title": "Operational Calculations & Performance Margins",
       "start": 41,
       "end": 60
+    },
+    {
+      "id": 12,
+      "title": "Aerodynamic Performance",
+      "start": 61,
+      "end": 65
+    },
+    {
+      "id": 13,
+      "title": "Climb & Descent Performance",
+      "start": 66,
+      "end": 70
+    },
+    {
+      "id": 14,
+      "title": "Cruise, Range & Endurance",
+      "start": 71,
+      "end": 75
+    },
+    {
+      "id": 15,
+      "title": "Mass, Fuel & Operational Performance",
+      "start": 76,
+      "end": 80
     }
   ],
   "questions": [
@@ -1637,12 +1661,533 @@
       ],
       "answer": "D",
       "explanation": "Approved performance data specify whether and how interpolation may be performed. Extrapolation or inappropriate interpolation can create unsupported performance figures and unsafe margins."
+    },
+    {
+      "id": 61,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "In steady level flight, what condition must exist between lift and weight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift must equal weight"
+        },
+        {
+          "value": "B",
+          "label": "Lift must be twice the weight"
+        },
+        {
+          "value": "C",
+          "label": "Drag must equal weight"
+        },
+        {
+          "value": "D",
+          "label": "Thrust must equal lift"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In steady, unaccelerated level flight, vertical forces balance: lift equals weight. This does not mean drag equals weight; in the horizontal axis, thrust balances drag."
+    },
+    {
+      "id": 62,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "For a conventional aircraft in steady level flight, what happens to induced drag as speed is reduced while weight and configuration remain constant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It decreases in proportion to speed"
+        },
+        {
+          "value": "B",
+          "label": "It remains constant"
+        },
+        {
+          "value": "C",
+          "label": "It generally increases"
+        },
+        {
+          "value": "D",
+          "label": "It becomes zero at the stall"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At lower speed the wing must operate at a higher lift coefficient to support the same weight. Induced drag therefore rises, approximately with the square of lift coefficient in the relevant regime."
+    },
+    {
+      "id": 63,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "What is the aerodynamic significance of the lift-to-drag ratio (L/D)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It measures the ratio of thrust to weight"
+        },
+        {
+          "value": "B",
+          "label": "It expresses aerodynamic efficiency for a given flight condition"
+        },
+        {
+          "value": "C",
+          "label": "It is the ratio of fuel flow to range"
+        },
+        {
+          "value": "D",
+          "label": "It indicates the maximum operating Mach number"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Lift-to-drag ratio compares useful aerodynamic lift with drag. A higher L/D means less drag is required to support a given lift, representing greater aerodynamic efficiency at that condition."
+    },
+    {
+      "id": 64,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "An aircraft in steady level flight has 40 kN of thrust available and 32 kN of thrust required. What is the excess thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "72 kN"
+        },
+        {
+          "value": "B",
+          "label": "32 kN"
+        },
+        {
+          "value": "C",
+          "label": "40 kN"
+        },
+        {
+          "value": "D",
+          "label": "8 kN"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Excess thrust is thrust available minus thrust required: 40 kN − 32 kN = 8 kN. In a simplified steady climb analysis, excess thrust is available to overcome the component of weight along the flight path."
+    },
+    {
+      "id": 65,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "For a jet aircraft, which condition generally corresponds to maximum endurance in level flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The speed for minimum thrust required"
+        },
+        {
+          "value": "B",
+          "label": "The speed for maximum lift-to-drag ratio in all cases"
+        },
+        {
+          "value": "C",
+          "label": "Maximum operating Mach"
+        },
+        {
+          "value": "D",
+          "label": "The speed for maximum parasite drag"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a jet aircraft, maximum endurance in level flight is associated with minimum thrust required, because this minimises the thrust and approximately fuel flow required to remain airborne, subject to engine fuel-consumption characteristics and operating limits."
+    },
+    {
+      "id": 66,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "In a steady climb at constant speed, what primarily provides the energy to gain height?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A reduction in aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "An increase in parasite drag"
+        },
+        {
+          "value": "C",
+          "label": "Excess power or thrust above that required for level flight"
+        },
+        {
+          "value": "D",
+          "label": "The vertical component of lift alone"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In a steady climb, excess power or thrust is used to overcome the component of weight along the flight path and increase potential energy. The precise relationship depends on whether performance is expressed in power or thrust terms."
+    },
+    {
+      "id": 67,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "If the rate of climb is 900 ft/min and groundspeed is 180 kt, what is the approximate climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3.0%"
+        },
+        {
+          "value": "B",
+          "label": "5.0%"
+        },
+        {
+          "value": "C",
+          "label": "7.5%"
+        },
+        {
+          "value": "D",
+          "label": "10.0%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At 180 kt the aircraft travels 3 NM per minute, or 18,228 ft/min. Gradient = 900 ÷ 18,228 × 100 ≈ 4.94%, approximately 5.0%."
+    },
+    {
+      "id": 68,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "What is the usual effect of increasing altitude on the climb rate of a normally aspirated piston aircraft, assuming no other changes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases indefinitely"
+        },
+        {
+          "value": "B",
+          "label": "It remains constant"
+        },
+        {
+          "value": "C",
+          "label": "It is determined only by runway slope"
+        },
+        {
+          "value": "D",
+          "label": "It generally decreases as available engine power falls"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A normally aspirated piston engine generally produces less power as altitude increases because the air mass inducted decreases. The aircraft's excess power and rate of climb therefore generally reduce with altitude."
+    },
+    {
+      "id": 69,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "During a constant-speed descent, what does reducing thrust below that required for level flight generally do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It creates a net force component along the descent path and permits descent"
+        },
+        {
+          "value": "B",
+          "label": "It increases the aircraft's mass"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates drag"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees a constant descent angle regardless of speed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "With thrust reduced below the level-flight requirement, the aircraft can descend while converting potential energy into kinetic energy and overcoming drag. A constant speed or path still requires appropriate control and energy management."
+    },
+    {
+      "id": 70,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "What is the purpose of a drift-down ceiling after an engine failure at altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The highest altitude at which all engines can cruise"
+        },
+        {
+          "value": "B",
+          "label": "The altitude at which the aircraft first becomes pressurised"
+        },
+        {
+          "value": "C",
+          "label": "The level at which the aircraft can maintain level flight under the defined engine-out condition"
+        },
+        {
+          "value": "D",
+          "label": "The altitude at which maximum cruise speed is reached"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The drift-down ceiling is the altitude at which the aircraft can just maintain level flight under the specified engine-out condition, after descending from the altitude at which the failure occurred. Actual values are aircraft and condition specific."
+    },
+    {
+      "id": 71,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "What does specific air range express?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel consumed per unit of time"
+        },
+        {
+          "value": "B",
+          "label": "Distance travelled through the air per unit of fuel consumed"
+        },
+        {
+          "value": "C",
+          "label": "Ground distance per unit of elapsed time"
+        },
+        {
+          "value": "D",
+          "label": "Altitude gained per unit of fuel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Specific air range is distance travelled through the air per unit of fuel. It differs from ground range because wind changes groundspeed without changing the aircraft's air-relative distance rate."
+    },
+    {
+      "id": 72,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "For a given fuel quantity, what is the distinction between range and endurance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Range is time airborne; endurance is distance covered"
+        },
+        {
+          "value": "B",
+          "label": "Both describe the same quantity"
+        },
+        {
+          "value": "C",
+          "label": "Range is fuel flow; endurance is specific fuel consumption"
+        },
+        {
+          "value": "D",
+          "label": "Range is distance travelled; endurance is time airborne"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Range describes distance covered, while endurance describes time airborne. The condition that maximises one does not necessarily maximise the other."
+    },
+    {
+      "id": 73,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "For a jet aircraft, which aerodynamic condition is associated with maximum still-air range in the simplified idealised case?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum lift-to-drag ratio"
+        },
+        {
+          "value": "B",
+          "label": "Minimum lift coefficient"
+        },
+        {
+          "value": "C",
+          "label": "Maximum drag"
+        },
+        {
+          "value": "D",
+          "label": "Minimum thrust available"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the simplified jet range model, maximum still-air range is associated with the speed for maximum lift-to-drag ratio. Real operating schedules also account for engine specific fuel consumption, mass change, altitude, Mach limits and operational constraints."
+    },
+    {
+      "id": 74,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "A flight covers 600 NM in 2 hours. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "200 kt"
+        },
+        {
+          "value": "B",
+          "label": "250 kt"
+        },
+        {
+          "value": "C",
+          "label": "300 kt"
+        },
+        {
+          "value": "D",
+          "label": "350 kt"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Average groundspeed equals distance divided by time: 600 NM ÷ 2 h = 300 kt."
+    },
+    {
+      "id": 75,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "If the same aircraft maintains the same airspeed but encounters a stronger headwind, what happens to still-air range and ground range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Both necessarily increase"
+        },
+        {
+          "value": "B",
+          "label": "Still-air range is unchanged by wind alone, while ground range decreases"
+        },
+        {
+          "value": "C",
+          "label": "Still-air range decreases but ground range is unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Neither is affected"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A headwind reduces groundspeed for a given true airspeed, reducing distance over the ground for a given fuel endurance. It does not by itself change the aircraft's still-air range, which is measured relative to the air mass."
+    },
+    {
+      "id": 76,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "An aircraft has 8,000 kg of usable fuel and burns 2,000 kg per hour. Ignoring reserves and unusable fuel, what is the endurance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 hours"
+        },
+        {
+          "value": "B",
+          "label": "3 hours"
+        },
+        {
+          "value": "C",
+          "label": "5 hours"
+        },
+        {
+          "value": "D",
+          "label": "4 hours"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Endurance is fuel quantity divided by fuel flow: 8,000 kg ÷ 2,000 kg/h = 4 hours. Operational planning must separately account for reserves, contingency fuel and other applicable requirements."
+    },
+    {
+      "id": 77,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "An aircraft's mass decreases during cruise as fuel is burned. What is the general effect on the lift required in steady level flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The required lift decreases with aircraft weight"
+        },
+        {
+          "value": "B",
+          "label": "The required lift increases"
+        },
+        {
+          "value": "C",
+          "label": "The required lift remains fixed at maximum take-off mass"
+        },
+        {
+          "value": "D",
+          "label": "Lift becomes independent of mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In steady level flight, lift balances weight. As fuel burn reduces aircraft mass, weight and therefore the lift required for level flight decrease, assuming no acceleration or vertical manoeuvre."
+    },
+    {
+      "id": 78,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "Why can an aft centre of gravity improve cruise performance in some conventional aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases induced drag"
+        },
+        {
+          "value": "B",
+          "label": "It removes the need for a tailplane"
+        },
+        {
+          "value": "C",
+          "label": "It can reduce the tail-down force and associated trim drag"
+        },
+        {
+          "value": "D",
+          "label": "It increases aircraft weight"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An aft CG can reduce the tail-down force required to balance the aircraft, reducing the extra lift and trim drag associated with that force. The permissible CG range and handling/stability limits remain controlling."
+    },
+    {
+      "id": 79,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "A flight's planned trip fuel is 5,400 kg for a 3-hour sector. What is the average planned trip fuel flow?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,200 kg/h"
+        },
+        {
+          "value": "B",
+          "label": "1,800 kg/h"
+        },
+        {
+          "value": "C",
+          "label": "2,000 kg/h"
+        },
+        {
+          "value": "D",
+          "label": "2,400 kg/h"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Average trip fuel flow is trip fuel divided by flight time: 5,400 kg ÷ 3 h = 1,800 kg/h. This is an average planning value, not a constant instantaneous engine fuel flow."
+    },
+    {
+      "id": 80,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "Why must a crew avoid using a generic aircraft performance figure in place of the approved data for the aircraft being operated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Generic figures always include larger safety margins"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft performance is independent of variant"
+        },
+        {
+          "value": "C",
+          "label": "Generic figures are acceptable if the aircraft has the same number of engines"
+        },
+        {
+          "value": "D",
+          "label": "Performance varies with aircraft design, engine, configuration, mass and approved assumptions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Performance depends on the exact aircraft model and variant, engine fit, configuration, mass, atmosphere, runway and certification assumptions. The approved AFM/performance manual or operator-approved system for the aircraft must be used."
     }
   ],
   "notes": [
     "Original practice questions, not official DGCA examination questions.",
     "This bank covers general performance principles only. Numerical performance questions must use verified charts and data for the exact aircraft variant and approved operating assumptions.",
     "QA note: repeated section title disambiguated. This bank covers generic performance principles only; no aircraft-specific speeds, limits or chart values are invented. Bank remains in_progress pending expansion and technical review.",
-    "Starter-set content audit 16 December 2026: corrected Q4's tailwind distractor so it describes the increase in groundspeed needed to attain the target airspeed; corrected Q47's answer options and explanation alignment (600 ft over 2 NM is approximately 4.94%). Structural checks on the 60-question starter set found 60 items, four distinct option labels per question, valid answer keys, explanations on all questions, unique stems and balanced answer positions (15 each A/B/C/D). Further subject-matter review and expansion remain in progress."
+    "Starter-set content audit 16 December 2026: corrected Q4's tailwind distractor so it describes the increase in groundspeed needed to attain the target airspeed; corrected Q47's answer options and explanation alignment (600 ft over 2 NM is approximately 4.94%). Structural checks on the 60-question starter set found 60 items, four distinct option labels per question, valid answer keys, explanations on all questions, unique stems and balanced answer positions (15 each A/B/C/D). Further subject-matter review and expansion remain in progress.",
+    "Expansion batch 16 December 2026: added questions 61-80 covering aerodynamic efficiency, drag, excess thrust, climb gradient calculations, engine-out drift-down, jet range/endurance, wind effects, fuel endurance, mass reduction and CG/trim effects. Calculations were independently checked; aircraft-specific numerical limits remain excluded. The DGCA clause 2.1.7 defines the paper as performance of the aircraft and its systems and applies to heavy aircraft over 5,700 kg MTOW or twin-engine aeroplanes. Structural QA and balance check performed after addition."
   ]
 }
