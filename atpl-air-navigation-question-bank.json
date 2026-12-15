@@ -176,11 +176,11 @@
       "question": "What does the equation of time describe in solar navigation?",
       "options": [
         {
-          "value": "A",
+          "value": "B",
           "label": "The difference between apparent solar time and mean solar time"
         },
         {
-          "value": "B",
+          "value": "A",
           "label": "The difference between UTC and standard time at every longitude"
         },
         {
@@ -192,7 +192,7 @@
           "label": "The difference between sunrise and civil twilight"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The equation of time is the difference between apparent solar time, measured from the actual Sun, and mean solar time, measured from a fictitious mean Sun moving uniformly. It varies through the year because of the Earth's orbital eccentricity and axial tilt. It is distinct from longitude-based LMT and UTC conversions."
     },
     {
