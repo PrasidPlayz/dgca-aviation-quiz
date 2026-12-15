@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 120,
+  "questionsCompleted": 140,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
     "General aircraft systems and principles; type-specific limitations excluded"
@@ -27,6 +27,12 @@
       "title": "Piston Engines & Propellers",
       "start": 81,
       "end": 120
+    },
+    {
+      "id": 4,
+      "title": "Aircraft Systems & Structures",
+      "start": 121,
+      "end": 140
     }
   ],
   "questions": [
@@ -3149,6 +3155,526 @@
       ],
       "answer": "C",
       "explanation": "Blade defects can concentrate stress, disturb balance and progress under centrifugal and aerodynamic loads. Inspection, repair and serviceability limits come from approved data."
+    },
+    {
+      "id": 121,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "Which structural member primarily carries bending loads along the span of a conventional wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The wing spar"
+        },
+        {
+          "value": "B",
+          "label": "The wing rib"
+        },
+        {
+          "value": "C",
+          "label": "The wing skin alone"
+        },
+        {
+          "value": "D",
+          "label": "The wing tip fairing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The wing spar is a principal longitudinal structural member and carries major bending loads. Ribs maintain the aerofoil shape and transfer aerodynamic loads to the spars and skin."
+    },
+    {
+      "id": 122,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the principal function of wing ribs?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To carry all torsional loads without assistance"
+        },
+        {
+          "value": "B",
+          "label": "To maintain the aerofoil section and support the wing skin"
+        },
+        {
+          "value": "C",
+          "label": "To replace the wing spars"
+        },
+        {
+          "value": "D",
+          "label": "To provide a fuel-tight tank boundary"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ribs preserve the wing's aerofoil profile, support the skin and help transfer aerodynamic pressure loads to the main structural members."
+    },
+    {
+      "id": 123,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "In a stressed-skin structure, what is the role of the skin?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It serves only as a weather seal"
+        },
+        {
+          "value": "B",
+          "label": "It carries no load after assembly"
+        },
+        {
+          "value": "C",
+          "label": "It contributes to carrying structural loads"
+        },
+        {
+          "value": "D",
+          "label": "It prevents all aerodynamic deformation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In stressed-skin construction, the skin is not merely a covering. It participates in carrying shear, tension and compression loads, working with frames, stringers and other members."
+    },
+    {
+      "id": 124,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the primary purpose of a fuselage frame or former?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To act as the primary longitudinal tension member"
+        },
+        {
+          "value": "B",
+          "label": "To provide a fuel-tight barrier"
+        },
+        {
+          "value": "C",
+          "label": "To support only the cabin floor"
+        },
+        {
+          "value": "D",
+          "label": "To maintain cross-sectional shape and distribute local loads"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Frames and formers help maintain the fuselage cross-section, support the skin and distribute loads. Longerons and stringers provide longitudinal strength."
+    },
+    {
+      "id": 125,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "Which type of stress is associated with a member being pulled apart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tension"
+        },
+        {
+          "value": "B",
+          "label": "Compression"
+        },
+        {
+          "value": "C",
+          "label": "Shear"
+        },
+        {
+          "value": "D",
+          "label": "Torsion"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tension is a pulling load that tends to elongate a member. Compression tends to shorten it, while shear acts parallel to a cross-section."
+    },
+    {
+      "id": 126,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the main concern with fatigue cracking in an aircraft structure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A single overload always causes immediate fracture"
+        },
+        {
+          "value": "B",
+          "label": "Repeated cyclic loading can cause crack initiation and growth"
+        },
+        {
+          "value": "C",
+          "label": "It occurs only in composite materials"
+        },
+        {
+          "value": "D",
+          "label": "It is unrelated to load history"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fatigue damage can develop under repeated loading, sometimes below the material's static strength. Inspection and approved repair limits are therefore essential."
+    },
+    {
+      "id": 127,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "Why are dissimilar metals treated carefully in aircraft construction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They always have identical corrosion rates"
+        },
+        {
+          "value": "B",
+          "label": "They cannot conduct electricity"
+        },
+        {
+          "value": "C",
+          "label": "They can form a galvanic couple in the presence of an electrolyte"
+        },
+        {
+          "value": "D",
+          "label": "They eliminate the need for protective coatings"
+        }
+      ],
+      "answer": "C",
+      "explanation": "When dissimilar metals are electrically connected in an electrolyte, galvanic corrosion may occur. Material selection, isolation, coatings and approved maintenance practices reduce the risk."
+    },
+    {
+      "id": 128,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the purpose of a firewall in an aircraft engine installation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To absorb engine vibration"
+        },
+        {
+          "value": "B",
+          "label": "To provide a structural mounting point only"
+        },
+        {
+          "value": "C",
+          "label": "To reduce exhaust noise"
+        },
+        {
+          "value": "D",
+          "label": "To resist fire penetration and separate the engine compartment from other areas"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A firewall is designed to resist flame and hot-gas penetration for a specified period and helps protect occupied or vulnerable areas. Penetrations and fittings must retain the required fire protection."
+    },
+    {
+      "id": 129,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the principal function of an aircraft hydraulic accumulator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To store hydraulic energy under pressure"
+        },
+        {
+          "value": "B",
+          "label": "To measure fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "To remove water from the fuel"
+        },
+        {
+          "value": "D",
+          "label": "To regulate cabin pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An accumulator stores energy by compressing gas or another resilient medium as hydraulic fluid enters. It can help damp pressure pulsations and provide a limited reserve of fluid under pressure."
+    },
+    {
+      "id": 130,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of a hydraulic system filter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel octane"
+        },
+        {
+          "value": "B",
+          "label": "To remove contaminants from hydraulic fluid"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all fuel evaporation"
+        },
+        {
+          "value": "D",
+          "label": "To measure tank quantity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Filters capture particles that could damage pumps, valves and actuators. Correct filter condition and bypass indications are important maintenance considerations."
+    },
+    {
+      "id": 131,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the main purpose of a pressure-relief valve in a hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase pump speed"
+        },
+        {
+          "value": "B",
+          "label": "To reduce fluid viscosity"
+        },
+        {
+          "value": "C",
+          "label": "To limit system pressure to a designed value"
+        },
+        {
+          "value": "D",
+          "label": "To filter hydraulic fluid"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pressure-relief valve opens when pressure reaches its set threshold, diverting fluid to prevent excessive system pressure. Its setting and maintenance are controlled by approved data."
+    },
+    {
+      "id": 132,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "Why are aircraft electrical circuits protected by circuit breakers or fuses?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase normal operating current"
+        },
+        {
+          "value": "B",
+          "label": "To provide a manual hydraulic backup"
+        },
+        {
+          "value": "C",
+          "label": "To regulate bus voltage"
+        },
+        {
+          "value": "D",
+          "label": "To interrupt excessive current and reduce the risk of wiring damage or fire"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Overcurrent protection disconnects a circuit when current exceeds a defined limit. Protection devices must be correctly rated and operated in accordance with the aircraft's procedures."
+    },
+    {
+      "id": 133,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of bonding in aircraft electrical installations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide electrical continuity and reduce potential differences between components"
+        },
+        {
+          "value": "B",
+          "label": "To increase static friction"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all lightning strikes"
+        },
+        {
+          "value": "D",
+          "label": "To replace circuit protection"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bonding provides a low-resistance electrical path between conductive parts. It helps control static charge, reduce electrical interference and support lightning protection."
+    },
+    {
+      "id": 134,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the primary purpose of an aircraft fuel boost pump?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To return unused fuel to the tank only"
+        },
+        {
+          "value": "B",
+          "label": "To provide positive fuel pressure to the downstream fuel system"
+        },
+        {
+          "value": "C",
+          "label": "To measure fuel density"
+        },
+        {
+          "value": "D",
+          "label": "To cool the cabin"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A boost pump supplies fuel under pressure to help prevent vapour formation and maintain feed to engine-driven pumps or other downstream components, depending on system design."
+    },
+    {
+      "id": 135,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "Why are fuel tank vents required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain a constant fuel temperature"
+        },
+        {
+          "value": "B",
+          "label": "To separate fuel from hydraulic fluid"
+        },
+        {
+          "value": "C",
+          "label": "To allow air to enter or leave as fuel quantity and temperature change"
+        },
+        {
+          "value": "D",
+          "label": "To prevent fuel expansion"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tank venting prevents damaging pressure or vacuum differentials as fuel is consumed, replenished or changes temperature. Vent design also addresses fuel loss and contamination risks."
+    },
+    {
+      "id": 136,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of a fuel crossfeed system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transfer fuel between all tanks automatically"
+        },
+        {
+          "value": "B",
+          "label": "To balance aircraft electrical loads"
+        },
+        {
+          "value": "C",
+          "label": "To isolate the hydraulic systems"
+        },
+        {
+          "value": "D",
+          "label": "To permit fuel from one tank system to supply an engine normally fed by another side"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Crossfeed arrangements can provide operational flexibility and help manage fuel supply or balance. The exact permitted use and valve sequence are aircraft-specific and must follow the AFM/FCOM."
+    },
+    {
+      "id": 137,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the primary function of an aircraft cabin pressurisation outflow valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate the discharge of cabin air and thereby control cabin pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control the rate of air entering the cabin only"
+        },
+        {
+          "value": "C",
+          "label": "To measure cabin oxygen concentration"
+        },
+        {
+          "value": "D",
+          "label": "To maintain engine oil pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The outflow valve meters air leaving the pressurised fuselage. Together with the inflow of conditioned bleed or conditioned air, it controls cabin pressure according to the pressurisation schedule."
+    },
+    {
+      "id": 138,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of an aircraft environmental control system (ECS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide thrust augmentation"
+        },
+        {
+          "value": "B",
+          "label": "To manage cabin air conditioning, ventilation and related environmental functions"
+        },
+        {
+          "value": "C",
+          "label": "To control engine compressor speed"
+        },
+        {
+          "value": "D",
+          "label": "To operate the landing gear"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ECS provides functions such as temperature control, ventilation and, where applicable, pressurisation support. Its architecture varies between aircraft types."
+    },
+    {
+      "id": 139,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of an engine fire detection loop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To extinguish a fire automatically in every installation"
+        },
+        {
+          "value": "B",
+          "label": "To detect smoke in passenger cabins only"
+        },
+        {
+          "value": "C",
+          "label": "To sense conditions associated with an engine fire or overheat and provide an alert"
+        },
+        {
+          "value": "D",
+          "label": "To monitor fuel quantity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fire detection systems monitor a designated zone for abnormal heat or fire conditions and provide cockpit warnings. Detection and extinguishing arrangements differ by aircraft."
+    },
+    {
+      "id": 140,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "Why are emergency oxygen systems provided in pressurised transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain cabin temperature only"
+        },
+        {
+          "value": "B",
+          "label": "To replace crew oxygen equipment"
+        },
+        {
+          "value": "C",
+          "label": "To provide engine starting air"
+        },
+        {
+          "value": "D",
+          "label": "To provide breathable oxygen when cabin altitude or another emergency makes it necessary"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Emergency oxygen supports occupants if cabin pressure is lost or another condition requires supplemental oxygen. The system type, duration and deployment logic are aircraft-specific."
     }
   ],
   "notes": [
