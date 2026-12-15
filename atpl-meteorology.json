@@ -615,15 +615,15 @@
       "options": [
         {
           "value": "A",
-          "label": "To the right of its direction of motion"
-        },
-        {
-          "value": "B",
           "label": "Always towards the nearest low-pressure centre"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Directly towards the equator"
+        },
+        {
+          "value": "C",
+          "label": "To the right of its direction of motion"
         },
         {
           "value": "D",
@@ -1288,11 +1288,11 @@
         },
         {
           "value": "B",
-          "label": "The atmosphere is absolutely stable"
+          "label": "The atmosphere is absolutely unstable for unsaturated parcels"
         },
         {
           "value": "C",
-          "label": "The atmosphere is absolutely unstable for unsaturated parcels"
+          "label": "The atmosphere is absolutely stable"
         },
         {
           "value": "D",
@@ -1680,11 +1680,11 @@
         },
         {
           "value": "C",
-          "label": "Cumulonimbus"
+          "label": "Cirrostratus"
         },
         {
           "value": "D",
-          "label": "Cirrostratus"
+          "label": "Cumulonimbus"
         }
       ],
       "answer": "D",
@@ -4522,15 +4522,15 @@
         },
         {
           "value": "B",
-          "label": "A strong pressure gradient and stronger geostrophic wind, all else being equal"
-        },
-        {
-          "value": "C",
           "label": "A region with no Coriolis force"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "A surface temperature inversion"
+        },
+        {
+          "value": "D",
+          "label": "A strong pressure gradient and stronger geostrophic wind, all else being equal"
         }
       ],
       "answer": "D",
