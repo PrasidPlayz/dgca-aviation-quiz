@@ -4538,7 +4538,7 @@
       "id": 168,
       "section": 26,
       "topic": "Climb & Descent Scheduling",
-      "question": "Why can a tailwind on descent affect the distance needed to lose a given altitude at a fixed descent gradient?",
+      "question": "At a fixed rate of descent, how does a tailwind affect the horizontal distance covered while descending through a given altitude band?",
       "options": [
         {
           "value": "A",
@@ -4558,7 +4558,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A tailwind increases groundspeed for a given airspeed. At a fixed descent gradient, the relationship between vertical and horizontal distance remains, but distance covered per unit time and timing to a constraint change."
+      "explanation": "At a fixed vertical rate, a tailwind increases groundspeed. The aircraft therefore covers more horizontal distance during the same time needed to descend through the specified altitude band."
     },
     {
       "id": 169,
