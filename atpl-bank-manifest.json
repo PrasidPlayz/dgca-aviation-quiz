@@ -20,8 +20,8 @@
       "label": "Aviation Meteorology",
       "file": "atpl-meteorology.json",
       "target": 200,
-      "completed": 100,
-      "status": "in_progress",
+      "completed": 200,
+      "status": "in_review",
       "syllabus": "Appendix B"
     },
     {
@@ -105,7 +105,8 @@
     "Air Regulations content must be date-aware: Bharatiya Vayuyan Adhiniyam, 2024 is in force from 1 January 2025; the Bharatiya Vayuyan Niyam, 2026 is notified to commence 1 January 2027. Until then, legacy Aircraft Rules provisions continue to the extent applicable; check official commencement and transitional provisions before writing rule-specific questions.",
     "Air Navigation now includes separate Appendix A coverage for mass and balance, aircraft performance, flight planning and monitoring, and EFIS/FMS/GPWS/TCAS. Questions are original practice material, not official DGCA examination questions.",
     "Air Navigation content review: 200 original questions. Expanded coverage includes isogonals/isogrives and grid convergence; hard/soft iron, remote compass and pre-flight serviceability; Mercator, Lambert, polar stereographic, transverse and oblique Mercator; solar declination and civil twilight; navigation computer, radius of action, IAS/CAS/TAS/Mach and cold-temperature altimetry; QFE; EFIS controls; VMCG/VMCA, LCN and performance calculations; fuel density conversion, ETOPS and radio planning; GPWS and TCAS. Structural QA passed; independent subject-matter validation remains.",
-    "ATPL Aviation Meteorology has been expanded to 100 original questions. Added dedicated Indian climatology/monsoon coverage and METAR/TAF/observation practice. Structural checks: four distinct options, valid answer keys, explanations, unique question stems, and balanced answer distribution. Further syllabus coverage and independent subject-matter review remain before release.",
-    "Air Navigation: 200 original questions are connected to the ATPL dashboard and available in the website. Structural QA passed: four distinct options, valid answer keys, explanations, unique question stems, exact 50/50/50/50 answer distribution and section coverage. This is an independent student-made practice bank; independent instructor/SME factual sign-off remains recommended."
+    "Air Navigation: 200 original questions are connected to the ATPL dashboard and available in the website. Structural QA passed: four distinct options, valid answer keys, explanations, unique question stems, exact 50/50/50/50 answer distribution and section coverage. This is an independent student-made practice bank; independent instructor/SME factual sign-off remains recommended.",
+    "ATPL Aviation Meteorology: 200 original questions completed and grouped into 10 syllabus-oriented sections. Structural QA passed: four distinct options, valid answer keys, written explanations, unique question stems, contiguous section ranges and exact 50/50/50/50 answer distribution with no three-identical-answer run. Bank remains in_review pending independent aviation subject-matter/source validation; it is not yet released in the public ATPL dashboard.",
+    "ATPL Air Navigation is available in the website through the ATPL dashboard. The shared quiz engine loads atpl-navigation.json, supports the existing exam/practice/randomizer and review flows, and stores ATPL progress separately from CPL attempts."
   ]
 }
