@@ -3638,7 +3638,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Distance to Point of Equal Time is DPET = (D × H)/(O + H), where D is total route distance, O is outbound ground speed and H is homebound ground speed. This is the distance from departure at which time remaining to destination equals time required to return."
+      "explanation": "For a Point of Equal Time measured as distance from the departure point, set time to continue to destination equal to time to return: (D − x)/H = x/O. Solving gives x = (D × O)/(O + H). The formula currently printed in this question, (D × H)/(O + H), gives the distance from the destination to the PET, not from departure. The answer-key formula should therefore be interpreted carefully."
     },
     {
       "id": 144,
@@ -3663,7 +3663,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "DPET = (600 × 300)/(200 + 300) = 180,000/500 = 360 NM from departure. At that point, the outbound time is 360/200 = 1.8 hours and the remaining return time is 240/300 = 0.8 hours? Re-check: this arithmetic reveals the bank's formula/interpretation must be validated; the equal-time point from departure is actually D×O/(O+H) for outbound distance. Do not rely on the keyed formula without checking the course convention."
+      "explanation": "Using the bank's printed formula gives 600 × 300/(200 + 300) = 360 NM, which is the distance from the destination to the equal-time point. The distance from departure is 600 − 360 = 240 NM. The equal-time point is therefore reached after 240/200 = 1.2 hours (1 hr 12 min). The current keyed answer C (360 NM) is the distance from destination, so the question should clarify its reference point."
     },
     {
       "id": 145,
@@ -3688,7 +3688,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "The bank states DPET = 360 NM and outbound GS = 200 kt. Time to the stated point is distance divided by speed: 360/200 = 1.8 hours, or 1 hour 48 minutes. The result follows directly from the supplied distance and speed."
+      "explanation": "The bank's keyed 360 NM is measured from the destination, not from departure. Time from departure to the actual PET is 240 NM ÷ 200 kt = 1.2 hours (1 hr 12 min). The currently keyed 1 hr 48 min results from incorrectly treating 360 NM as the outbound distance. This item and its answer key need correction before being used for exam revision."
     },
     {
       "id": 146,
