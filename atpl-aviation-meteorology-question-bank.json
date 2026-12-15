@@ -417,11 +417,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The tropical troposphere is deeper due to stronger heating and convection"
+          "label": "The Coriolis force is strongest at the equator"
         },
         {
           "value": "B",
-          "label": "The Coriolis force is strongest at the equator"
+          "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
           "value": "C",
@@ -495,11 +495,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Higher than indicated altitude"
+          "label": "Lower than indicated altitude"
         },
         {
           "value": "B",
-          "label": "Lower than indicated altitude"
+          "label": "Higher than indicated altitude"
         },
         {
           "value": "C",
@@ -555,11 +555,11 @@
         },
         {
           "value": "C",
-          "label": "+15°C"
+          "label": "-25°C"
         },
         {
           "value": "D",
-          "label": "+25°C"
+          "label": "+15°C"
         }
       ],
       "answer": "D",
@@ -573,15 +573,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The weight of the overlying air column decreases"
-        },
-        {
-          "value": "B",
           "label": "The Coriolis force becomes weaker with height"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Solar radiation is absorbed by water vapour"
+        },
+        {
+          "value": "C",
+          "label": "The weight of the overlying air column decreases"
         },
         {
           "value": "D",
@@ -937,11 +937,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Unequal solar heating between latitudes, modified by Earth's rotation"
+          "label": "Tidal forces exerted by the Moon"
         },
         {
           "value": "B",
-          "label": "Tidal forces exerted by the Moon"
+          "label": "Unequal solar heating between latitudes, modified by Earth's rotation"
         },
         {
           "value": "C",
@@ -1019,15 +1019,15 @@
         },
         {
           "value": "B",
-          "label": "A stronger pressure gradient and generally stronger wind"
-        },
-        {
-          "value": "C",
           "label": "A reversal of the Coriolis force"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "A reduction in air density without a wind response"
+        },
+        {
+          "value": "D",
+          "label": "A stronger pressure gradient and generally stronger wind"
         }
       ],
       "answer": "D",
@@ -1405,11 +1405,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The actual temperature change with height in the surrounding atmosphere"
+          "label": "The standard ISA temperature decrease only"
         },
         {
           "value": "B",
-          "label": "The standard ISA temperature decrease only"
+          "label": "The actual temperature change with height in the surrounding atmosphere"
         },
         {
           "value": "C",
@@ -1431,11 +1431,11 @@
       "options": [
         {
           "value": "A",
-          "label": "About 6.5°C per kilometre"
+          "label": "About 9.8°C per kilometre"
         },
         {
           "value": "B",
-          "label": "About 9.8°C per kilometre"
+          "label": "About 6.5°C per kilometre"
         },
         {
           "value": "C",
@@ -1603,7 +1603,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "The level where surface-heated air rising freely becomes saturated. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "The convective condensation level is reached when a surface-heated parcel rises dry adiabatically until it becomes saturated. It is associated with free convection and can help estimate the base of cumuliform cloud."
     },
     {
       "id": 60,
@@ -1629,7 +1629,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Relative humidity generally decreases while dew point stays nearly constant. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "If unsaturated air is heated without adding moisture, its saturation vapour pressure rises while its actual water-vapour content changes little. Relative humidity therefore falls, while dew point remains approximately constant."
     },
     {
       "id": 61,
@@ -1655,7 +1655,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A stable layer formed when sinking air warms by compression above cooler air. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "A subsidence inversion develops as air sinks and warms by compression above a cooler lower layer. It is common beneath subtropical highs and can cap convection and trap haze below the inversion."
     },
     {
       "id": 62,
@@ -2097,7 +2097,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Stratiform cloud forms broad layers; cumuliform cloud has greater vertical development. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Stratiform clouds tend to spread horizontally in stable conditions and form extensive layers. Cumuliform clouds develop vertically where buoyant ascent is stronger, and may range from fair-weather cumulus to cumulonimbus."
     },
     {
       "id": 79,
@@ -2123,7 +2123,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Nimbostratus. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Nimbostratus is a deep, widespread layer cloud commonly associated with prolonged, relatively continuous precipitation. Embedded convection and icing may occur, so crews should assess cloud depth and temperature structure."
     },
     {
       "id": 80,
@@ -2149,7 +2149,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Cirrostratus. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Cirrostratus is a thin, widespread ice-crystal cloud that can refract sunlight or moonlight to produce a halo. Its arrival may precede a larger-scale frontal cloud sequence."
     },
     {
       "id": 81,
@@ -2175,7 +2175,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A low, uniform layer that may produce mist or drizzle. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Stratus is a low, generally uniform cloud layer. It may reduce ceiling and visibility and can produce drizzle, making it operationally significant near aerodromes."
     },
     {
       "id": 82,
@@ -2305,7 +2305,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Precipitation that evaporates or sublimates before reaching the surface. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Virga is precipitation that evaporates or sublimates before reaching the ground. Evaporative cooling can strengthen downdrafts, so virga beneath convection may be a clue to potentially hazardous outflow."
     },
     {
       "id": 87,
@@ -2331,7 +2331,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "They provide surfaces on which water vapour can condense into droplets. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Cloud condensation nuclei are tiny aerosol particles on which water vapour can condense. They facilitate droplet formation when air becomes sufficiently saturated; their properties influence cloud microphysics."
     },
     {
       "id": 88,
@@ -3085,7 +3085,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "The Coriolis parameter is too small to provide sufficient initial rotation. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "The Coriolis parameter approaches zero at the equator, so a developing tropical disturbance has difficulty acquiring the organised rotation needed for a tropical cyclone. Formation is therefore uncommon very close to the equator."
     },
     {
       "id": 117,
@@ -3111,7 +3111,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Strong vertical wind shear. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "Strong vertical wind shear tilts and disrupts the vertical structure of a developing cyclone, separating its circulation from deep convection and inhibiting intensification."
     },
     {
       "id": 118,
@@ -3137,7 +3137,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "The ring of intense convection surrounding the eye, usually containing the strongest winds. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "The eyewall is the ring of deep convective cloud surrounding the relatively calm eye. It typically contains the cyclone's strongest sustained winds and intense rainfall."
     },
     {
       "id": 119,
@@ -3189,7 +3189,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "June to September. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "The South-West monsoon is the principal summer rainy season over much of India, broadly spanning June to September. Onset, withdrawal and regional rainfall vary from year to year."
     },
     {
       "id": 121,
@@ -3215,7 +3215,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "Western disturbances are eastward-moving extra-tropical weather systems embedded in the mid-latitude westerlies. They commonly bring winter rain to north-western India and snowfall to the western Himalaya."
     },
     {
       "id": 122,
@@ -3267,7 +3267,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A hot, dry pre-monsoon wind affecting parts of northern India. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "The Loo is a hot, dry and often gusty pre-monsoon wind affecting parts of northern India. It can create heat stress and very high surface temperatures."
     },
     {
       "id": 124,
@@ -3319,7 +3319,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "The Sirocco is a warm to hot wind originating over the Sahara and moving toward the Mediterranean. It may carry dust and can affect visibility and weather in parts of southern Europe."
     },
     {
       "id": 126,
@@ -3579,7 +3579,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A change in wind speed and/or direction over a short distance. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Wind shear is a change in wind speed, wind direction or both over a short distance. It may be horizontal or vertical and is especially hazardous close to the ground during take-off and landing."
     },
     {
       "id": 136,
@@ -3605,7 +3605,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A concentrated downdraught that spreads outward on reaching the surface. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "A microburst is a small-scale, intense downdraft that reaches the ground and spreads outward. Its outflow can produce rapid headwind-to-tailwind changes and severe low-level wind shear."
     },
     {
       "id": 137,
@@ -3631,7 +3631,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A gust front. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "A gust front marks the leading edge of thunderstorm outflow. It may arrive ahead of the precipitation core and produce a sudden wind shift, gusts and turbulence."
     },
     {
       "id": 138,
@@ -3657,7 +3657,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "An organised line or band of active thunderstorms. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "A squall line is an organised line or band of thunderstorms. It can contain strong gust fronts, heavy precipitation, lightning and embedded severe cells, making penetration hazardous."
     },
     {
       "id": 139,
@@ -3683,7 +3683,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Charge separation within the cloud creates an electric field that can discharge. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Thunderstorm electrification involves charge separation within the cloud, influenced by collisions among ice crystals, graupel and supercooled droplets. When the electric field becomes strong enough, lightning discharges occur."
     },
     {
       "id": 140,
@@ -3709,7 +3709,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Potential structural, windshield, radome and engine damage. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Hail can cause serious impact damage to the airframe, windscreens, radome, propellers and engines. Large hail may also damage weather-radar radomes and degrade engine performance."
     },
     {
       "id": 141,
@@ -3735,7 +3735,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "It can disrupt airflow, increase drag and reduce maximum lift. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Ice accretion changes the wing's aerodynamic shape and surface roughness. It can increase drag, reduce maximum lift, raise stall speed and degrade control effectiveness."
     },
     {
       "id": 142,
@@ -3813,7 +3813,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A daytime upslope wind caused by heating of the slope. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "Anabatic wind is a daytime upslope flow caused by solar heating of mountain slopes. The warmed air becomes buoyant and rises along the terrain."
     },
     {
       "id": 145,
@@ -3839,7 +3839,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A downslope flow of relatively cold, dense air under gravity. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "Katabatic wind is a downslope flow of relatively cold, dense air under gravity. It is often favoured by radiational cooling over elevated terrain, especially at night."
     },
     {
       "id": 146,
@@ -3865,7 +3865,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A warm, dry downslope wind on the lee side of a mountain range. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "A foehn is a warm, dry downslope wind on the lee side of a mountain range. Descent and compression warm the air, often producing rapid temperature rises and lower relative humidity."
     },
     {
       "id": 147,
@@ -3891,7 +3891,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A lens-shaped cloud that may mark standing mountain waves. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "A lenticular cloud is a smooth, lens-shaped cloud that may form in standing mountain waves. It can indicate strong wave activity, although the cloud itself does not define the full extent of turbulence."
     },
     {
       "id": 148,
@@ -3917,7 +3917,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "A rotor is a turbulent, rolling circulation that can develop beneath a mountain wave, often on the lee side. It may produce severe turbulence and rapid changes in vertical airflow."
     },
     {
       "id": 149,
@@ -3995,7 +3995,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Cold dense air pooling in a valley beneath warmer air. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "A valley inversion occurs when cold, dense air drains into and pools on the valley floor beneath warmer air. It can trap fog and pollutants and create marked temperature differences with height."
     },
     {
       "id": 152,
@@ -4021,7 +4021,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Stable air crossing a mountain range with a suitable cross-barrier wind. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "Mountain waves are favoured when stable air flows across a mountain range with a suitable cross-barrier wind. Strong waves may extend well above the ridge and produce severe turbulence and rotor activity."
     },
     {
       "id": 153,
@@ -5035,7 +5035,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Information about specified en-route weather phenomena that may affect aircraft safety. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "A SIGMET advises of specified significant en-route meteorological phenomena that may affect aircraft safety. Crews should check its phenomenon, area, vertical limits, validity and movement before deciding on route or altitude changes."
     },
     {
       "id": 192,
@@ -5061,7 +5061,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "Information about snow, ice, slush or associated runway surface conditions. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "A SNOWTAM communicates information about snow, ice, slush or associated runway surface conditions. It supports assessment of runway condition and take-off or landing performance; it is not a general weather forecast."
     },
     {
       "id": 193,
@@ -5087,7 +5087,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "ATIS provides aerodrome-specific information; VOLMET broadcasts selected meteorological information to aircraft in flight. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "ATIS is a continuous broadcast of current aerodrome information for arriving and departing aircraft. VOLMET broadcasts selected meteorological reports and forecasts for aircraft in flight over a wider area."
     },
     {
       "id": 194,
@@ -5113,7 +5113,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "It can transmit meteorological reports and operational data between aircraft and ground systems. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "ACARS is a digital data-link system used to exchange operational messages between aircraft and ground systems. Meteorological observations and reports can be transmitted through it where the service is available."
     },
     {
       "id": 195,
@@ -5139,7 +5139,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Forecast significant en-route weather phenomena over a specified area and validity period. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "A significant weather chart depicts forecast weather features important to en-route operations over a defined area and validity time. Depending on the chart, these may include fronts, cumulonimbus, icing, turbulence and jet streams."
     },
     {
       "id": 196,
@@ -5165,7 +5165,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "Mid-tropospheric flow and geopotential-height patterns. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "A 500 hPa chart depicts geopotential-height patterns and winds in the middle troposphere. It is useful for identifying troughs, ridges and broad steering flow associated with weather systems."
     },
     {
       "id": 197,
@@ -5191,7 +5191,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Relevant observations, forecasts, charts and warnings for the planned route and time. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "A pre-flight meteorological briefing combines observations, forecasts, significant-weather charts and warnings relevant to the route, aerodromes and planned time. The information must be current and assessed for operational impact."
     },
     {
       "id": 198,
@@ -5243,7 +5243,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "To revise groundspeed, ETA and fuel predictions when conditions differ from the plan. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "Comparing observed winds with forecast winds helps crews update groundspeed, estimated arrival times and fuel predictions. Significant differences may require revised planning or operational decisions."
     },
     {
       "id": 200,
