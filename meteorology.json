@@ -2081,7 +2081,8 @@
           "label": "0%"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "When dry-bulb temperature equals dew point, the air is saturated. Relative humidity is the ratio of actual vapour pressure to saturation vapour pressure; at saturation the two are equal, so RH is 100%."
     },
     {
       "id": 82,
@@ -2105,7 +2106,8 @@
           "label": "Moist; Dry"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A large dry-bulb/dew-point spread indicates relatively dry air, while a small spread indicates moist air close to saturation. The 10°C threshold is a rough aviation rule of thumb, not a strict meteorological definition of dry or moist air."
     },
     {
       "id": 83,
@@ -2129,7 +2131,8 @@
           "label": "Humidity Mixing Ratio; Specific Humidity"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Humidity mixing ratio is the mass of water vapour per unit mass of dry air. Specific humidity is the mass of water vapour per unit mass of moist air. Because their denominators differ, the values are close but not identical."
     },
     {
       "id": 84,
@@ -2153,7 +2156,8 @@
           "label": "High elevation, hot, humid (\"High, Hot, and Humid\")"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "High elevation, high temperature and high humidity all reduce aircraft performance. High elevation lowers air density, heat further reduces density, and water vapour is lighter than dry air, reducing density slightly more. This combination increases take-off distance and reduces climb performance."
     },
     {
       "id": 85,
@@ -2177,7 +2181,8 @@
           "label": "10 tenths"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "An okta is one eighth of the sky dome. Cloud amount is reported in eighths, from 0 oktas (clear) to 8 oktas (overcast), with special conventions for obscured sky."
     },
     {
       "id": 86,
@@ -2201,7 +2206,8 @@
           "label": "1–3, 4–5, 6–7, 8"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The standard cloud-amount groups are FEW 1–2 oktas, SCT 3–4 oktas, BKN 5–7 oktas and OVC 8 oktas. These codes describe the fraction of the sky covered by cloud, not cloud height."
     },
     {
       "id": 87,
@@ -2225,7 +2231,8 @@
           "label": "3–4 oktas (SCT)"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Ceiling is the height above ground or water of the base of the lowest cloud layer reported as BKN or OVC, or vertical visibility into an obscuration. These layers cover more than half the sky, corresponding to 5–8 oktas."
     },
     {
       "id": 88,
@@ -2249,7 +2256,8 @@
           "label": "5.0°C / 1000 ft"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The Dry Adiabatic Lapse Rate is approximately 9.8°C per kilometre, or about 3°C per 1,000 ft. It applies to unsaturated air moving vertically without heat exchange with its surroundings."
     },
     {
       "id": 89,
@@ -2273,7 +2281,8 @@
           "label": "Latent heat released during condensation partially offsets adiabatic cooling"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "When saturated air rises and water vapour condenses, latent heat is released. This energy offsets part of the cooling caused by expansion, so the saturated adiabatic lapse rate is generally less than the dry adiabatic rate. Its exact value varies with temperature and moisture."
     },
     {
       "id": 90,
@@ -2297,7 +2306,8 @@
           "label": "SALR < ELR < DALR"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "An atmosphere is absolutely unstable when the environmental lapse rate is steeper than the dry adiabatic lapse rate. Both unsaturated and saturated parcels then tend to be warmer and less dense than their surroundings when displaced upward, so they continue rising."
     },
     {
       "id": 91,
@@ -2321,7 +2331,8 @@
           "label": "Below 0°C/1000 ft"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Conditional instability occurs when ELR lies between the saturated and dry adiabatic lapse rates. An unsaturated parcel is initially stable, but if lifted to saturation it can become warmer than the environment and continue rising."
     },
     {
       "id": 92,
@@ -2345,7 +2356,8 @@
           "label": "3,200 ft AGL"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The approximate convective condensation level is 400 ft for each 1°C of temperature-dew point spread. Spread = 32 − 24 = 8°C; 8 × 400 = 3,200 ft AGL. This is a rule of thumb for estimating cloud base in a convective boundary layer."
     },
     {
       "id": 93,
@@ -2369,7 +2381,8 @@
           "label": "Extreme instability"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A temperature inversion has temperature increasing with height. This strongly suppresses vertical motion because a rising parcel becomes colder and denser than the surrounding air, so the layer is stable and can trap haze or pollutants below it."
     },
     {
       "id": 94,
@@ -2393,7 +2406,8 @@
           "label": "1.5°C / 1000 ft"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "An unsaturated parcel descending adiabatically is compressed by increasing pressure and warms at the dry adiabatic lapse rate, approximately 3°C per 1,000 ft. The DALR applies to both rising and descending unsaturated parcels, with opposite temperature direction."
     },
     {
       "id": 95,
@@ -2417,7 +2431,8 @@
           "label": "SALR to DALR"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Before reaching saturation, a rising unsaturated parcel cools at the DALR. After reaching its condensation level, latent heat released by condensation reduces the cooling rate to the SALR, whose value varies with moisture and temperature."
     },
     {
       "id": 96,
@@ -2441,7 +2456,8 @@
           "label": "They consist mainly of liquid water droplets and commonly produce structural icing"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "High-level clouds such as Cirrus, Cirrostratus and Cirrocumulus form in very cold air and consist mainly of ice crystals. They generally do not produce significant airframe icing because their ice-crystal clouds contain little supercooled liquid water, though conditions can vary."
     },
     {
       "id": 97,
@@ -2465,7 +2481,8 @@
           "label": "Altostratus (As)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Cirrostratus is a thin, widespread high cloud composed mainly of ice crystals. Refraction of sunlight or moonlight through the crystals produces a halo, often indicating increasing moisture ahead of an approaching frontal system."
     },
     {
       "id": 98,
@@ -2489,7 +2506,8 @@
           "label": "Cirrus (Ci)"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Altostratus is a middle-level layered cloud that can produce continuous light precipitation. A corona is an optical ring caused by diffraction through small cloud droplets or ice particles; the question's combined wording is simplified, as corona is not exclusive to Altostratus."
     },
     {
       "id": 99,
@@ -2513,7 +2531,8 @@
           "label": "Virga"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Virga is precipitation that falls from a cloud but evaporates or sublimates before reaching the ground. It can create local downdrafts and turbulence as the precipitation evaporates into the surrounding air."
     },
     {
       "id": 100,
@@ -2537,7 +2556,8 @@
           "label": "Cumulonimbus (Cb)"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Nimbostratus is a thick, widespread precipitation cloud associated with prolonged, steady rain or snow. It can create icing in suitable sub-zero conditions, often with less vigorous convective turbulence than Cumulonimbus, though icing and turbulence severity depend on the actual conditions."
     },
     {
       "id": 101,
