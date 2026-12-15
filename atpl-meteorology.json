@@ -82,15 +82,15 @@
         },
         {
           "value": "B",
-          "label": "Approximately 1°C per 1,000 m"
-        },
-        {
-          "value": "C",
           "label": "Approximately 9.8°C per 1,000 m in all conditions"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Temperature increases by 6.5°C per 1,000 m"
+        },
+        {
+          "value": "D",
+          "label": "Approximately 1°C per 1,000 m"
         }
       ],
       "answer": "A",
@@ -103,11 +103,11 @@
       "options": [
         {
           "value": "A",
-          "label": "1013.25 hPa, 15°C, 1.225 kg/m³"
+          "label": "1000 hPa, 0°C, 1.000 kg/m³"
         },
         {
           "value": "B",
-          "label": "1025 hPa, 15°C, 1.000 kg/m³"
+          "label": "1013.25 hPa, 15°C, 1.225 kg/m³"
         },
         {
           "value": "C",
@@ -115,7 +115,7 @@
         },
         {
           "value": "D",
-          "label": "1000 hPa, 0°C, 1.000 kg/m³"
+          "label": "1025 hPa, 15°C, 1.000 kg/m³"
         }
       ],
       "answer": "C",
@@ -153,15 +153,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Warmer air"
-        },
-        {
-          "value": "B",
           "label": "Air with higher relative humidity in every case"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Air with a higher temperature-dew-point spread"
+        },
+        {
+          "value": "C",
+          "label": "Warmer air"
         },
         {
           "value": "D",
@@ -178,7 +178,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A rapid decrease of temperature with height"
+          "label": "Strong convective overturning through the inversion"
         },
         {
           "value": "B",
@@ -186,11 +186,11 @@
         },
         {
           "value": "C",
-          "label": "Guaranteed severe turbulence throughout the layer"
+          "label": "A rapid decrease of temperature with height"
         },
         {
           "value": "D",
-          "label": "Strong convective overturning through the inversion"
+          "label": "Guaranteed severe turbulence throughout the layer"
         }
       ],
       "answer": "B",
@@ -232,15 +232,15 @@
         },
         {
           "value": "B",
-          "label": "Clockwise and outward"
-        },
-        {
-          "value": "C",
           "label": "Clockwise and inward"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Anticlockwise and outward"
+        },
+        {
+          "value": "D",
+          "label": "Clockwise and outward"
         }
       ],
       "answer": "A",
@@ -253,11 +253,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Pressure altitude decreases"
+          "label": "Density altitude decreases"
         },
         {
           "value": "B",
-          "label": "True altitude becomes equal to indicated altitude"
+          "label": "Pressure altitude decreases"
         },
         {
           "value": "C",
@@ -265,7 +265,7 @@
         },
         {
           "value": "D",
-          "label": "Density altitude decreases"
+          "label": "True altitude becomes equal to indicated altitude"
         }
       ],
       "answer": "C",
@@ -308,15 +308,15 @@
         },
         {
           "value": "B",
-          "label": "A long-duration winter drizzle from a warm front"
-        },
-        {
-          "value": "C",
           "label": "A dry katabatic wind descending from the Himalaya"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "A local name for a tropical cyclone eye"
+        },
+        {
+          "value": "D",
+          "label": "A long-duration winter drizzle from a warm front"
         }
       ],
       "answer": "A",
@@ -330,15 +330,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A runway transmissometer"
+          "label": "A surface rain gauge alone"
         },
         {
           "value": "B",
-          "label": "A sea-level pressure chart alone"
+          "label": "A runway transmissometer"
         },
         {
           "value": "C",
-          "label": "A surface rain gauge alone"
+          "label": "A sea-level pressure chart alone"
         },
         {
           "value": "D",
@@ -382,15 +382,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The troposphere"
-        },
-        {
-          "value": "B",
           "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
+        },
+        {
+          "value": "C",
+          "label": "The troposphere"
         },
         {
           "value": "D",
@@ -408,7 +408,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The weight of the overlying air column decreases"
+          "label": "Approximately 6.5°C per 1,000 m"
         },
         {
           "value": "B",
@@ -416,11 +416,11 @@
         },
         {
           "value": "C",
-          "label": "Points of equal geopotential height"
+          "label": "The weight of the overlying air column decreases"
         },
         {
           "value": "D",
-          "label": "Approximately 6.5°C per 1,000 m"
+          "label": "Points of equal geopotential height"
         }
       ],
       "answer": "B",
@@ -464,15 +464,15 @@
         },
         {
           "value": "B",
-          "label": "Roughly 8 to 12 km, with significant variation"
-        },
-        {
-          "value": "C",
           "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
+        },
+        {
+          "value": "D",
+          "label": "Roughly 8 to 12 km, with significant variation"
         }
       ],
       "answer": "A",
@@ -490,15 +490,15 @@
         },
         {
           "value": "B",
-          "label": "Points of equal geopotential height"
+          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
         },
         {
           "value": "C",
-          "label": "Approximately 6.5°C per 1,000 m"
+          "label": "Points of equal geopotential height"
         },
         {
           "value": "D",
-          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
+          "label": "Approximately 6.5°C per 1,000 m"
         }
       ],
       "answer": "A",
@@ -538,15 +538,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The tropical troposphere is deeper due to stronger heating and convection"
-        },
-        {
-          "value": "B",
           "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Density altitude is pressure altitude corrected for non-standard air density, especially temperature"
+        },
+        {
+          "value": "C",
+          "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
           "value": "D",
@@ -564,11 +564,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Approximately 6.5°C per 1,000 m"
+          "label": "The aerodrome elevation above mean sea level"
         },
         {
           "value": "B",
-          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
+          "label": "Approximately 6.5°C per 1,000 m"
         },
         {
           "value": "C",
@@ -576,7 +576,7 @@
         },
         {
           "value": "D",
-          "label": "The aerodrome elevation above mean sea level"
+          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
         }
       ],
       "answer": "C",
@@ -615,11 +615,11 @@
       "options": [
         {
           "value": "A",
-          "label": "To the left of its direction of motion"
+          "label": "To the right of its direction of motion"
         },
         {
           "value": "B",
-          "label": "To the right of its direction of motion"
+          "label": "Always towards the nearest low-pressure centre"
         },
         {
           "value": "C",
@@ -627,7 +627,7 @@
         },
         {
           "value": "D",
-          "label": "Always towards the nearest low-pressure centre"
+          "label": "To the left of its direction of motion"
         }
       ],
       "answer": "C",
@@ -644,15 +644,15 @@
         },
         {
           "value": "B",
-          "label": "Across the isobars at 45 degrees"
+          "label": "Directly from high pressure to low pressure"
         },
         {
           "value": "C",
-          "label": "In the direction of the pressure-gradient force"
+          "label": "Across the isobars at 45 degrees"
         },
         {
           "value": "D",
-          "label": "Directly from high pressure to low pressure"
+          "label": "In the direction of the pressure-gradient force"
         }
       ],
       "answer": "A",
@@ -690,7 +690,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Only directly beneath the jet core and nowhere else"
+          "label": "Only in cumulonimbus clouds"
         },
         {
           "value": "B",
@@ -698,11 +698,11 @@
         },
         {
           "value": "C",
-          "label": "Only in cumulonimbus clouds"
+          "label": "Only at the surface beneath the jet"
         },
         {
           "value": "D",
-          "label": "Only at the surface beneath the jet"
+          "label": "Only directly beneath the jet core and nowhere else"
         }
       ],
       "answer": "B",
@@ -716,11 +716,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Balance between temperature and humidity"
+          "label": "Balance between gravity and friction only"
         },
         {
           "value": "B",
-          "label": "Balance between centrifugal force and engine thrust"
+          "label": "Balance between temperature and humidity"
         },
         {
           "value": "C",
@@ -728,7 +728,7 @@
         },
         {
           "value": "D",
-          "label": "Balance between gravity and friction only"
+          "label": "Balance between centrifugal force and engine thrust"
         }
       ],
       "answer": "C",
@@ -772,15 +772,15 @@
         },
         {
           "value": "B",
-          "label": "Only heavy precipitation beneath cumulonimbus"
-        },
-        {
-          "value": "C",
           "label": "Only surface heating over deserts"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "The absence of any horizontal wind"
+        },
+        {
+          "value": "D",
+          "label": "Only heavy precipitation beneath cumulonimbus"
         }
       ],
       "answer": "A",
@@ -798,15 +798,15 @@
         },
         {
           "value": "B",
-          "label": "It affects only the aircraft's compass"
+          "label": "It always improves lift"
         },
         {
           "value": "C",
-          "label": "It can be corrected by changing QNH"
+          "label": "It affects only the aircraft's compass"
         },
         {
           "value": "D",
-          "label": "It always improves lift"
+          "label": "It can be corrected by changing QNH"
         }
       ],
       "answer": "A",
@@ -845,11 +845,11 @@
       "options": [
         {
           "value": "A",
-          "label": "It eliminates all turbulence"
+          "label": "It guarantees clear air below the inversion"
         },
         {
           "value": "B",
-          "label": "It guarantees clear air below the inversion"
+          "label": "It prevents wind shear"
         },
         {
           "value": "C",
@@ -857,7 +857,7 @@
         },
         {
           "value": "D",
-          "label": "It prevents wind shear"
+          "label": "It eliminates all turbulence"
         }
       ],
       "answer": "C",
@@ -871,7 +871,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The Andaman Sea during winter"
+          "label": "Coastal Kerala during the South-West monsoon"
         },
         {
           "value": "B",
@@ -879,11 +879,11 @@
         },
         {
           "value": "C",
-          "label": "The eastern Himalaya during the retreating monsoon"
+          "label": "The Andaman Sea during winter"
         },
         {
           "value": "D",
-          "label": "Coastal Kerala during the South-West monsoon"
+          "label": "The eastern Himalaya during the retreating monsoon"
         }
       ],
       "answer": "B",
@@ -923,7 +923,7 @@
       "options": [
         {
           "value": "A",
-          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
           "value": "B",
@@ -931,11 +931,11 @@
         },
         {
           "value": "C",
-          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
+          "label": "It can create significant low-level wind shear across the inversion"
         },
         {
           "value": "D",
-          "label": "It can create significant low-level wind shear across the inversion"
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         }
       ],
       "answer": "B",
@@ -953,15 +953,15 @@
         },
         {
           "value": "B",
-          "label": "A stronger pressure gradient and generally stronger wind"
+          "label": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects"
         },
         {
           "value": "C",
-          "label": "Friction weakens the Coriolis balance and allows an inward component"
+          "label": "A stronger pressure gradient and generally stronger wind"
         },
         {
           "value": "D",
-          "label": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects"
+          "label": "Friction weakens the Coriolis balance and allows an inward component"
         }
       ],
       "answer": "A",
@@ -1001,15 +1001,15 @@
       "options": [
         {
           "value": "A",
-          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
-        },
-        {
-          "value": "B",
           "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "It can create significant low-level wind shear across the inversion"
+        },
+        {
+          "value": "C",
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         },
         {
           "value": "D",
@@ -1031,15 +1031,15 @@
         },
         {
           "value": "B",
-          "label": "Wind resulting from balance between pressure-gradient and Coriolis forces"
+          "label": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects"
         },
         {
           "value": "C",
-          "label": "A stronger pressure gradient and generally stronger wind"
+          "label": "Wind resulting from balance between pressure-gradient and Coriolis forces"
         },
         {
           "value": "D",
-          "label": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects"
+          "label": "A stronger pressure gradient and generally stronger wind"
         }
       ],
       "answer": "A",
@@ -1079,11 +1079,11 @@
       "options": [
         {
           "value": "A",
-          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
           "value": "B",
-          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
+          "label": "It can create significant low-level wind shear across the inversion"
         },
         {
           "value": "C",
@@ -1091,7 +1091,7 @@
         },
         {
           "value": "D",
-          "label": "It can create significant low-level wind shear across the inversion"
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         }
       ],
       "answer": "C",
@@ -1105,7 +1105,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Wind resulting from balance between pressure-gradient and Coriolis forces"
+          "label": "Friction weakens the Coriolis balance and allows an inward component"
         },
         {
           "value": "B",
@@ -1113,11 +1113,11 @@
         },
         {
           "value": "C",
-          "label": "A stronger pressure gradient and generally stronger wind"
+          "label": "Wind resulting from balance between pressure-gradient and Coriolis forces"
         },
         {
           "value": "D",
-          "label": "Friction weakens the Coriolis balance and allows an inward component"
+          "label": "A stronger pressure gradient and generally stronger wind"
         }
       ],
       "answer": "B",
@@ -1157,15 +1157,15 @@
       "options": [
         {
           "value": "A",
-          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
-        },
-        {
-          "value": "B",
           "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "It can create significant low-level wind shear across the inversion"
+        },
+        {
+          "value": "C",
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         },
         {
           "value": "D",
@@ -1182,11 +1182,11 @@
       "options": [
         {
           "value": "A",
-          "label": "It remains unchanged because water content is constant"
+          "label": "It decreases towards zero"
         },
         {
           "value": "B",
-          "label": "It becomes equal to the mixing ratio"
+          "label": "It remains unchanged because water content is constant"
         },
         {
           "value": "C",
@@ -1194,7 +1194,7 @@
         },
         {
           "value": "D",
-          "label": "It decreases towards zero"
+          "label": "It becomes equal to the mixing ratio"
         }
       ],
       "answer": "C",
@@ -1232,15 +1232,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Latent heat release during freezing"
-        },
-        {
-          "value": "B",
           "label": "Compression as ambient pressure decreases"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Radiative heating from the mountain surface"
+        },
+        {
+          "value": "C",
+          "label": "Latent heat release during freezing"
         },
         {
           "value": "D",
@@ -1262,15 +1262,15 @@
         },
         {
           "value": "B",
-          "label": "The surface visibility alone"
+          "label": "The aircraft's magnetic heading"
         },
         {
           "value": "C",
-          "label": "The cloud base reported by ATC"
+          "label": "The surface visibility alone"
         },
         {
           "value": "D",
-          "label": "The aircraft's magnetic heading"
+          "label": "The cloud base reported by ATC"
         }
       ],
       "answer": "A",
@@ -1310,15 +1310,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The atmosphere is stable for every parcel"
-        },
-        {
-          "value": "B",
           "label": "The atmosphere is unstable only when surface pressure is high"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "The atmosphere has zero lapse rate"
+        },
+        {
+          "value": "C",
+          "label": "The atmosphere is stable for every parcel"
         },
         {
           "value": "D",
@@ -1340,15 +1340,15 @@
         },
         {
           "value": "B",
-          "label": "Radiative heating"
+          "label": "Compressional warming"
         },
         {
           "value": "C",
-          "label": "Frictional heating"
+          "label": "Radiative heating"
         },
         {
           "value": "D",
-          "label": "Compressional warming"
+          "label": "Frictional heating"
         }
       ],
       "answer": "A",
@@ -1387,7 +1387,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Condensation of water vapour into liquid water"
+          "label": "About 9.8°C per kilometre"
         },
         {
           "value": "B",
@@ -1395,11 +1395,11 @@
         },
         {
           "value": "C",
-          "label": "About 9.8°C per kilometre"
+          "label": "Latent heat released during condensation offsets some cooling"
         },
         {
           "value": "D",
-          "label": "Latent heat released during condensation offsets some cooling"
+          "label": "Condensation of water vapour into liquid water"
         }
       ],
       "answer": "B",
@@ -1417,15 +1417,15 @@
         },
         {
           "value": "B",
-          "label": "The level where surface-heated air rising freely becomes saturated"
+          "label": "A stable layer formed when sinking air warms by compression above cooler air"
         },
         {
           "value": "C",
-          "label": "Relative humidity generally decreases while dew point stays nearly constant"
+          "label": "The level where surface-heated air rising freely becomes saturated"
         },
         {
           "value": "D",
-          "label": "A stable layer formed when sinking air warms by compression above cooler air"
+          "label": "Relative humidity generally decreases while dew point stays nearly constant"
         }
       ],
       "answer": "A",
@@ -1465,11 +1465,11 @@
       "options": [
         {
           "value": "A",
-          "label": "An environmental lapse rate greater than the dry adiabatic lapse rate"
+          "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
         },
         {
           "value": "B",
-          "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
+          "label": "The level where a rising unsaturated parcel first becomes saturated"
         },
         {
           "value": "C",
@@ -1477,7 +1477,7 @@
         },
         {
           "value": "D",
-          "label": "The level where a rising unsaturated parcel first becomes saturated"
+          "label": "An environmental lapse rate greater than the dry adiabatic lapse rate"
         }
       ],
       "answer": "C",
@@ -1491,15 +1491,15 @@
       "options": [
         {
           "value": "A",
-          "label": "It is released to the surrounding air"
+          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
         },
         {
           "value": "B",
-          "label": "Adiabatic expansion and cooling as pressure decreases"
+          "label": "It is released to the surrounding air"
         },
         {
           "value": "C",
-          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
+          "label": "Adiabatic expansion and cooling as pressure decreases"
         },
         {
           "value": "D",
@@ -1543,15 +1543,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Relative humidity generally decreases while dew point stays nearly constant"
-        },
-        {
-          "value": "B",
           "label": "A stable layer formed when sinking air warms by compression above cooler air"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "It increases as the saturation vapour pressure falls"
+        },
+        {
+          "value": "C",
+          "label": "Relative humidity generally decreases while dew point stays nearly constant"
         },
         {
           "value": "D",
@@ -1569,7 +1569,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The atmosphere is unstable for saturated parcels but stable for unsaturated parcels"
+          "label": "Condensation of water vapour into liquid water"
         },
         {
           "value": "B",
@@ -1577,11 +1577,11 @@
         },
         {
           "value": "C",
-          "label": "Adiabatic cooling"
+          "label": "The atmosphere is unstable for saturated parcels but stable for unsaturated parcels"
         },
         {
           "value": "D",
-          "label": "Condensation of water vapour into liquid water"
+          "label": "Adiabatic cooling"
         }
       ],
       "answer": "B",
@@ -1621,7 +1621,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Adiabatic expansion and cooling as pressure decreases"
+          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
         },
         {
           "value": "B",
@@ -1629,11 +1629,11 @@
         },
         {
           "value": "C",
-          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
+          "label": "The atmosphere is absolutely stable"
         },
         {
           "value": "D",
-          "label": "The atmosphere is absolutely stable"
+          "label": "Adiabatic expansion and cooling as pressure decreases"
         }
       ],
       "answer": "B",
@@ -1650,15 +1650,15 @@
         },
         {
           "value": "B",
-          "label": "Stratus immediately changing to towering cumulus in every case"
+          "label": "Cumulonimbus only, followed by clear skies"
         },
         {
           "value": "C",
-          "label": "No cloud development until the front has passed"
+          "label": "Stratus immediately changing to towering cumulus in every case"
         },
         {
           "value": "D",
-          "label": "Cumulonimbus only, followed by clear skies"
+          "label": "No cloud development until the front has passed"
         }
       ],
       "answer": "A",
@@ -1698,11 +1698,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A cloud that always produces hail"
+          "label": "A type of freezing fog"
         },
         {
           "value": "B",
-          "label": "A type of freezing fog"
+          "label": "A rotating column of air extending from a cloud"
         },
         {
           "value": "C",
@@ -1710,7 +1710,7 @@
         },
         {
           "value": "D",
-          "label": "A rotating column of air extending from a cloud"
+          "label": "A cloud that always produces hail"
         }
       ],
       "answer": "C",
@@ -1728,15 +1728,15 @@
         },
         {
           "value": "B",
-          "label": "Ordinary rain occurs only below zero degrees Celsius"
+          "label": "Freezing rain is always solid ice before leaving the cloud"
         },
         {
           "value": "C",
-          "label": "Freezing rain cannot occur near an airfield"
+          "label": "Ordinary rain occurs only below zero degrees Celsius"
         },
         {
           "value": "D",
-          "label": "Freezing rain is always solid ice before leaving the cloud"
+          "label": "Freezing rain cannot occur near an airfield"
         }
       ],
       "answer": "A",
@@ -1776,7 +1776,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Cold dry air moves over a hot desert"
+          "label": "Air descends and warms rapidly"
         },
         {
           "value": "B",
@@ -1784,11 +1784,11 @@
         },
         {
           "value": "C",
-          "label": "Air descends and warms rapidly"
+          "label": "A thunderstorm produces a gust front"
         },
         {
           "value": "D",
-          "label": "A thunderstorm produces a gust front"
+          "label": "Cold dry air moves over a hot desert"
         }
       ],
       "answer": "B",
@@ -1802,11 +1802,11 @@
       "options": [
         {
           "value": "A",
-          "label": "It prevents ice from adhering to the aircraft"
+          "label": "It always produces only light frost"
         },
         {
           "value": "B",
-          "label": "It occurs only when the surface temperature is above freezing"
+          "label": "It prevents ice from adhering to the aircraft"
         },
         {
           "value": "C",
@@ -1814,7 +1814,7 @@
         },
         {
           "value": "D",
-          "label": "It always produces only light frost"
+          "label": "It occurs only when the surface temperature is above freezing"
         }
       ],
       "answer": "C",
@@ -1854,7 +1854,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Fog formed only by nocturnal radiation cooling over flat land"
+          "label": "Fog produced by volcanic ash"
         },
         {
           "value": "B",
@@ -1862,11 +1862,11 @@
         },
         {
           "value": "C",
-          "label": "Fog produced by volcanic ash"
+          "label": "A cloud layer that forms above the tropopause"
         },
         {
           "value": "D",
-          "label": "A cloud layer that forms above the tropopause"
+          "label": "Fog formed only by nocturnal radiation cooling over flat land"
         }
       ],
       "answer": "B",
@@ -1880,15 +1880,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Fog occurs only at night"
+          "label": "Mist always contains ice crystals while fog contains water droplets"
         },
         {
           "value": "B",
-          "label": "Mist is reported only above 10,000 ft"
+          "label": "Fog occurs only at night"
         },
         {
           "value": "C",
-          "label": "Mist always contains ice crystals while fog contains water droplets"
+          "label": "Mist is reported only above 10,000 ft"
         },
         {
           "value": "D",
@@ -1930,15 +1930,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Cold dry air moving over a warm land surface"
-        },
-        {
-          "value": "B",
           "label": "Rapid nocturnal radiational cooling under clear skies"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Subsiding dry air warming beneath a high-pressure system"
+        },
+        {
+          "value": "C",
+          "label": "Cold dry air moving over a warm land surface"
         },
         {
           "value": "D",
@@ -1955,11 +1955,11 @@
       "options": [
         {
           "value": "A",
-          "label": "It occurs only when the aircraft is above the tropopause"
+          "label": "It consists only of dry snow crystals"
         },
         {
           "value": "B",
-          "label": "It cannot adhere to aircraft surfaces"
+          "label": "It occurs only when the aircraft is above the tropopause"
         },
         {
           "value": "C",
@@ -1967,7 +1967,7 @@
         },
         {
           "value": "D",
-          "label": "It consists only of dry snow crystals"
+          "label": "It cannot adhere to aircraft surfaces"
         }
       ],
       "answer": "C",
@@ -2011,15 +2011,15 @@
         },
         {
           "value": "B",
-          "label": "It fixes the tropopause at one altitude across the country"
-        },
-        {
-          "value": "C",
           "label": "It prevents depressions from forming over the Bay of Bengal"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "It eliminates the influence of topography on rainfall"
+        },
+        {
+          "value": "D",
+          "label": "It fixes the tropopause at one altitude across the country"
         }
       ],
       "answer": "A",
@@ -2033,7 +2033,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Scattered cloud, 3 to 4 oktas"
+          "label": "A few clouds, 1 to 2 oktas"
         },
         {
           "value": "B",
@@ -2041,11 +2041,11 @@
         },
         {
           "value": "C",
-          "label": "Overcast, 8 oktas"
+          "label": "Scattered cloud, 3 to 4 oktas"
         },
         {
           "value": "D",
-          "label": "A few clouds, 1 to 2 oktas"
+          "label": "Overcast, 8 oktas"
         }
       ],
       "answer": "B",
@@ -2089,15 +2089,15 @@
         },
         {
           "value": "B",
-          "label": "Cirrostratus"
-        },
-        {
-          "value": "C",
           "label": "Precipitation that evaporates or sublimates before reaching the ground"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Freezing rain consists of supercooled liquid drops that freeze on contact with surfaces"
+        },
+        {
+          "value": "D",
+          "label": "Cirrostratus"
         }
       ],
       "answer": "A",
@@ -2111,15 +2111,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Fog is associated with lower visibility than mist under the standard reporting convention"
+          "label": "Moist air moving horizontally over a colder surface"
         },
         {
           "value": "B",
-          "label": "Clear skies, light wind and a moist surface layer cooling overnight"
+          "label": "Fog is associated with lower visibility than mist under the standard reporting convention"
         },
         {
           "value": "C",
-          "label": "Moist air moving horizontally over a colder surface"
+          "label": "Clear skies, light wind and a moist surface layer cooling overnight"
         },
         {
           "value": "D",
@@ -2167,15 +2167,15 @@
         },
         {
           "value": "B",
-          "label": "Precipitation that evaporates or sublimates before reaching the surface"
-        },
-        {
-          "value": "C",
           "label": "They provide surfaces on which water vapour can condense into droplets"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "High cloud thickening and lowering through cirrostratus and altostratus towards nimbostratus"
+        },
+        {
+          "value": "D",
+          "label": "Precipitation that evaporates or sublimates before reaching the surface"
         }
       ],
       "answer": "A",
@@ -2189,7 +2189,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Warm moist air moves over a colder surface and is cooled to saturation"
+          "label": "Strong updrafts can keep ice particles aloft long enough for them to grow through repeated collection of supercooled water"
         },
         {
           "value": "B",
@@ -2197,11 +2197,11 @@
         },
         {
           "value": "C",
-          "label": "It can produce rapid ice accretion from supercooled liquid water"
+          "label": "Warm moist air moves over a colder surface and is cooled to saturation"
         },
         {
           "value": "D",
-          "label": "Strong updrafts can keep ice particles aloft long enough for them to grow through repeated collection of supercooled water"
+          "label": "It can produce rapid ice accretion from supercooled liquid water"
         }
       ],
       "answer": "B",
@@ -2241,15 +2241,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Rain evaporating into cooler air below a frontal cloud layer"
-        },
-        {
-          "value": "B",
           "label": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets"
+        },
+        {
+          "value": "C",
+          "label": "Rain evaporating into cooler air below a frontal cloud layer"
         },
         {
           "value": "D",
@@ -2267,7 +2267,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Precipitation that evaporates or sublimates before reaching the ground"
+          "label": "Clear skies, light winds and nocturnal cooling of a moist surface layer"
         },
         {
           "value": "B",
@@ -2275,11 +2275,11 @@
         },
         {
           "value": "C",
-          "label": "Freezing rain consists of supercooled liquid drops that freeze on contact with surfaces"
+          "label": "Precipitation that evaporates or sublimates before reaching the ground"
         },
         {
           "value": "D",
-          "label": "Clear skies, light winds and nocturnal cooling of a moist surface layer"
+          "label": "Freezing rain consists of supercooled liquid drops that freeze on contact with surfaces"
         }
       ],
       "answer": "B",
@@ -2318,11 +2318,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A shallower slope and a wider band of gentle ascent"
+          "label": "No associated wind shift or pressure change"
         },
         {
           "value": "B",
-          "label": "No associated wind shift or pressure change"
+          "label": "Only high layered cloud and no convective cloud"
         },
         {
           "value": "C",
@@ -2330,7 +2330,7 @@
         },
         {
           "value": "D",
-          "label": "Only high layered cloud and no convective cloud"
+          "label": "A shallower slope and a wider band of gentle ascent"
         }
       ],
       "answer": "C",
@@ -2347,15 +2347,15 @@
         },
         {
           "value": "B",
-          "label": "Two air masses of identical properties merge"
+          "label": "A warm front overtakes a stationary high-pressure centre"
         },
         {
           "value": "C",
-          "label": "A sea breeze meets a land breeze"
+          "label": "Two air masses of identical properties merge"
         },
         {
           "value": "D",
-          "label": "A warm front overtakes a stationary high-pressure centre"
+          "label": "A sea breeze meets a land breeze"
         }
       ],
       "answer": "A",
@@ -2395,15 +2395,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A narrow line of dry air with no cloud"
-        },
-        {
-          "value": "B",
           "label": "A sudden temperature decrease before the front"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A guaranteed clear-air corridor"
+        },
+        {
+          "value": "C",
+          "label": "A narrow line of dry air with no cloud"
         },
         {
           "value": "D",
@@ -2421,7 +2421,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The jet flows only from east to west"
+          "label": "The jet is always located at the surface"
         },
         {
           "value": "B",
@@ -2429,11 +2429,11 @@
         },
         {
           "value": "C",
-          "label": "The jet is unrelated to temperature contrasts"
+          "label": "The jet flows only from east to west"
         },
         {
           "value": "D",
-          "label": "The jet is always located at the surface"
+          "label": "The jet is unrelated to temperature contrasts"
         }
       ],
       "answer": "B",
@@ -2472,15 +2472,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A guaranteed reduction in cloud cover"
-        },
-        {
-          "value": "B",
           "label": "A permanent increase in visibility"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A uniform decrease in surface wind"
+        },
+        {
+          "value": "C",
+          "label": "A guaranteed reduction in cloud cover"
         },
         {
           "value": "D",
@@ -2497,11 +2497,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Wind remains unchanged and cloud disappears before the front arrives"
+          "label": "Pressure rises steadily throughout the approach and temperature rises sharply after passage"
         },
         {
           "value": "B",
-          "label": "Dew point always rises substantially after passage"
+          "label": "Wind remains unchanged and cloud disappears before the front arrives"
         },
         {
           "value": "C",
@@ -2509,7 +2509,7 @@
         },
         {
           "value": "D",
-          "label": "Pressure rises steadily throughout the approach and temperature rises sharply after passage"
+          "label": "Dew point always rises substantially after passage"
         }
       ],
       "answer": "C",
@@ -2549,11 +2549,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Subsidence and warming aloft, often producing a stable layer"
+          "label": "A steeper frontal surface and a narrower zone of more concentrated ascent"
         },
         {
           "value": "B",
-          "label": "A steeper frontal surface and a narrower zone of more concentrated ascent"
+          "label": "A cold front overtakes a warm front and lifts the warm air from the surface"
         },
         {
           "value": "C",
@@ -2561,7 +2561,7 @@
         },
         {
           "value": "D",
-          "label": "A cold front overtakes a warm front and lifts the warm air from the surface"
+          "label": "Subsidence and warming aloft, often producing a stable layer"
         }
       ],
       "answer": "C",
@@ -2575,15 +2575,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A line of convergence that may trigger cumulus or thunderstorm development"
+          "label": "A boundary where advancing warm air replaces colder air"
         },
         {
           "value": "B",
-          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
+          "label": "A line of convergence that may trigger cumulus or thunderstorm development"
         },
         {
           "value": "C",
-          "label": "A boundary where advancing warm air replaces colder air"
+          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
         },
         {
           "value": "D",
@@ -2627,7 +2627,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A broad area of layered cloud and precipitation ahead of the surface front"
+          "label": "The jet is commonly found near the strong horizontal temperature gradient associated with the polar front"
         },
         {
           "value": "B",
@@ -2635,11 +2635,11 @@
         },
         {
           "value": "C",
-          "label": "The jet is commonly found near the strong horizontal temperature gradient associated with the polar front"
+          "label": "The leading edge of cool outflow air spreading from a thunderstorm downdraft"
         },
         {
           "value": "D",
-          "label": "The leading edge of cool outflow air spreading from a thunderstorm downdraft"
+          "label": "A broad area of layered cloud and precipitation ahead of the surface front"
         }
       ],
       "answer": "B",
@@ -2657,15 +2657,15 @@
         },
         {
           "value": "B",
-          "label": "The relatively warm air between the warm and cold fronts of a depression"
+          "label": "A boundary between air masses with little net movement"
         },
         {
           "value": "C",
-          "label": "The cold front catches the warm front and lifts the warm sector from the surface"
+          "label": "The relatively warm air between the warm and cold fronts of a depression"
         },
         {
           "value": "D",
-          "label": "A boundary between air masses with little net movement"
+          "label": "The cold front catches the warm front and lifts the warm sector from the surface"
         }
       ],
       "answer": "A",
@@ -2705,7 +2705,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
+          "label": "A boundary where advancing warm air replaces colder air"
         },
         {
           "value": "B",
@@ -2713,11 +2713,11 @@
         },
         {
           "value": "C",
-          "label": "A boundary where advancing warm air replaces colder air"
+          "label": "A boundary where advancing cold air undercuts warmer air"
         },
         {
           "value": "D",
-          "label": "A boundary where advancing cold air undercuts warmer air"
+          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
         }
       ],
       "answer": "B",
@@ -2731,15 +2731,15 @@
       "options": [
         {
           "value": "A",
-          "label": "An elongated area of relatively low pressure"
+          "label": "Subsidence and warming aloft, often producing a stable layer"
         },
         {
           "value": "B",
-          "label": "A surface low associated with strong heating of the underlying land"
+          "label": "An elongated area of relatively low pressure"
         },
         {
           "value": "C",
-          "label": "Subsidence and warming aloft, often producing a stable layer"
+          "label": "A surface low associated with strong heating of the underlying land"
         },
         {
           "value": "D",
@@ -2782,15 +2782,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Cold, dry air over a narrow sea area"
-        },
-        {
-          "value": "B",
           "label": "Strong vertical wind shear through the depth of the troposphere"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A strong surface inversion with no deep convection"
+        },
+        {
+          "value": "C",
+          "label": "Cold, dry air over a narrow sea area"
         },
         {
           "value": "D",
@@ -2812,15 +2812,15 @@
         },
         {
           "value": "B",
-          "label": "A stationary anticyclone with clear skies"
+          "label": "A cold-core high-pressure system with no convection"
         },
         {
           "value": "C",
-          "label": "A polar low confined to high latitudes"
+          "label": "A stationary anticyclone with clear skies"
         },
         {
           "value": "D",
-          "label": "A cold-core high-pressure system with no convection"
+          "label": "A polar low confined to high latitudes"
         }
       ],
       "answer": "A",
@@ -2859,11 +2859,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A cold core throughout the troposphere"
+          "label": "A frontal boundary separating polar and tropical air"
         },
         {
           "value": "B",
-          "label": "A frontal boundary separating polar and tropical air"
+          "label": "A permanent surface anticyclone"
         },
         {
           "value": "C",
@@ -2871,7 +2871,7 @@
         },
         {
           "value": "D",
-          "label": "A permanent surface anticyclone"
+          "label": "A cold core throughout the troposphere"
         }
       ],
       "answer": "C",
@@ -2888,15 +2888,15 @@
         },
         {
           "value": "B",
-          "label": "It is fixed at the geographic equator throughout the year"
+          "label": "It is a permanent high-pressure belt with descending air"
         },
         {
           "value": "C",
-          "label": "It is the boundary between the polar easterlies and westerlies"
+          "label": "It is fixed at the geographic equator throughout the year"
         },
         {
           "value": "D",
-          "label": "It is a permanent high-pressure belt with descending air"
+          "label": "It is the boundary between the polar easterlies and westerlies"
         }
       ],
       "answer": "A",
@@ -2936,7 +2936,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A tropical cyclone originating over the Arabian Sea"
+          "label": "A local afternoon thunderstorm caused by sea-breeze convergence"
         },
         {
           "value": "B",
@@ -2944,11 +2944,11 @@
         },
         {
           "value": "C",
-          "label": "A local afternoon thunderstorm caused by sea-breeze convergence"
+          "label": "A permanent high-pressure cell over the Bay of Bengal"
         },
         {
           "value": "D",
-          "label": "A permanent high-pressure cell over the Bay of Bengal"
+          "label": "A tropical cyclone originating over the Arabian Sea"
         }
       ],
       "answer": "B",
@@ -2962,15 +2962,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A permanent boundary between polar easterlies and westerlies"
+          "label": "A narrow zone of descending air at the subtropical highs"
         },
         {
           "value": "B",
-          "label": "A region with no horizontal pressure gradient"
+          "label": "A permanent boundary between polar easterlies and westerlies"
         },
         {
           "value": "C",
-          "label": "A narrow zone of descending air at the subtropical highs"
+          "label": "A region with no horizontal pressure gradient"
         },
         {
           "value": "D",
@@ -3014,11 +3014,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The permanent end of the monsoon over all of India"
+          "label": "A sudden reversal of the upper-level jet to easterly flow at every latitude"
         },
         {
           "value": "B",
-          "label": "A sudden reversal of the upper-level jet to easterly flow at every latitude"
+          "label": "A period when all tropical convection ceases"
         },
         {
           "value": "C",
@@ -3026,7 +3026,7 @@
         },
         {
           "value": "D",
-          "label": "A period when all tropical convection ceases"
+          "label": "The permanent end of the monsoon over all of India"
         }
       ],
       "answer": "C",
@@ -3044,15 +3044,15 @@
         },
         {
           "value": "B",
-          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
+          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
         },
         {
           "value": "C",
-          "label": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh"
+          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
         },
         {
           "value": "D",
-          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
+          "label": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh"
         }
       ],
       "answer": "A",
@@ -3092,7 +3092,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A period of substantially reduced rainfall over broad parts of the monsoon region, often linked to a shift in the monsoon trough"
+          "label": "The Coriolis parameter is too small to provide sufficient initial rotation"
         },
         {
           "value": "B",
@@ -3100,11 +3100,11 @@
         },
         {
           "value": "C",
-          "label": "The Coriolis parameter is too small to provide sufficient initial rotation"
+          "label": "Strong vertical wind shear"
         },
         {
           "value": "D",
-          "label": "Strong vertical wind shear"
+          "label": "A period of substantially reduced rainfall over broad parts of the monsoon region, often linked to a shift in the monsoon trough"
         }
       ],
       "answer": "B",
@@ -3118,15 +3118,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
+          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
         },
         {
           "value": "B",
-          "label": "A dry, dusty north-easterly trade wind affecting West Africa"
+          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
         },
         {
           "value": "C",
-          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
+          "label": "A dry, dusty north-easterly trade wind affecting West Africa"
         },
         {
           "value": "D",
@@ -3170,15 +3170,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Strong vertical wind shear"
-        },
-        {
-          "value": "B",
           "label": "The ring of intense convection surrounding the eye, usually containing the strongest winds"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
+        },
+        {
+          "value": "C",
+          "label": "Strong vertical wind shear"
         },
         {
           "value": "D",
@@ -3196,11 +3196,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
+          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
         },
         {
           "value": "B",
-          "label": "A sufficiently warm ocean, abundant moisture and relatively weak vertical wind shear"
+          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
         },
         {
           "value": "C",
@@ -3208,7 +3208,7 @@
         },
         {
           "value": "D",
-          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
+          "label": "A sufficiently warm ocean, abundant moisture and relatively weak vertical wind shear"
         }
       ],
       "answer": "C",
@@ -3248,7 +3248,7 @@
       "options": [
         {
           "value": "A",
-          "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
+          "label": "June to September"
         },
         {
           "value": "B",
@@ -3256,11 +3256,11 @@
         },
         {
           "value": "C",
-          "label": "June to September"
+          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
         },
         {
           "value": "D",
-          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
+          "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
         }
       ],
       "answer": "B",
@@ -3274,7 +3274,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
+          "label": "A warm-core low with organised deep convection around a relatively calm eye"
         },
         {
           "value": "B",
@@ -3282,11 +3282,11 @@
         },
         {
           "value": "C",
-          "label": "Relatively lighter winds and often less cloud than the surrounding eyewall"
+          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
         },
         {
           "value": "D",
-          "label": "A warm-core low with organised deep convection around a relatively calm eye"
+          "label": "Relatively lighter winds and often less cloud than the surrounding eyewall"
         }
       ],
       "answer": "B",
@@ -3325,15 +3325,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A weak steady tailwind at cruise altitude"
-        },
-        {
-          "value": "B",
           "label": "A type of high-level ice cloud"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A slow change in barometric pressure"
+        },
+        {
+          "value": "C",
+          "label": "A weak steady tailwind at cruise altitude"
         },
         {
           "value": "D",
@@ -3355,15 +3355,15 @@
         },
         {
           "value": "B",
-          "label": "A guaranteed loss of radio communication"
+          "label": "Only a small change in outside air temperature"
         },
         {
           "value": "C",
-          "label": "Only reduced visibility with no other hazards"
+          "label": "A guaranteed loss of radio communication"
         },
         {
           "value": "D",
-          "label": "Only a small change in outside air temperature"
+          "label": "Only reduced visibility with no other hazards"
         }
       ],
       "answer": "A",
@@ -3403,15 +3403,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Only dry snow crystals at very low temperatures"
-        },
-        {
-          "value": "B",
           "label": "A complete absence of visible moisture"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Hot, dry air above the tropopause"
+        },
+        {
+          "value": "C",
+          "label": "Only dry snow crystals at very low temperatures"
         },
         {
           "value": "D",
@@ -3428,11 +3428,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A rotating column of air extending from a cloud to the ground"
+          "label": "A broad, long-lasting upper-level jet stream"
         },
         {
           "value": "B",
-          "label": "A gradual increase in wind speed with height over several hundred kilometres"
+          "label": "A rotating column of air extending from a cloud to the ground"
         },
         {
           "value": "C",
@@ -3440,7 +3440,7 @@
         },
         {
           "value": "D",
-          "label": "A broad, long-lasting upper-level jet stream"
+          "label": "A gradual increase in wind speed with height over several hundred kilometres"
         }
       ],
       "answer": "C",
@@ -3480,11 +3480,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
+          "label": "A combination of severe turbulence, icing, hail, lightning, heavy precipitation and wind shear"
         },
         {
           "value": "B",
-          "label": "A combination of severe turbulence, icing, hail, lightning, heavy precipitation and wind shear"
+          "label": "They may spread beyond protected leading-edge areas and freeze aft of the normal ice-protection zones"
         },
         {
           "value": "C",
@@ -3492,7 +3492,7 @@
         },
         {
           "value": "D",
-          "label": "They may spread beyond protected leading-edge areas and freeze aft of the normal ice-protection zones"
+          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
         }
       ],
       "answer": "C",
@@ -3506,7 +3506,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A change in wind speed and/or direction over a short distance"
+          "label": "A gust front"
         },
         {
           "value": "B",
@@ -3514,11 +3514,11 @@
         },
         {
           "value": "C",
-          "label": "A concentrated downdraught that spreads outward on reaching the surface"
+          "label": "A change in wind speed and/or direction over a short distance"
         },
         {
           "value": "D",
-          "label": "A gust front"
+          "label": "A concentrated downdraught that spreads outward on reaching the surface"
         }
       ],
       "answer": "B",
@@ -3558,15 +3558,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Larger supercooled droplets spreading before freezing"
-        },
-        {
-          "value": "B",
           "label": "Supercooled droplets can accrete rapidly and may extend beyond protected areas"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A change in wind speed and/or direction over a short distance"
+        },
+        {
+          "value": "C",
+          "label": "Larger supercooled droplets spreading before freezing"
         },
         {
           "value": "D",
@@ -3584,15 +3584,15 @@
       "options": [
         {
           "value": "A",
-          "label": "It can disrupt airflow, increase drag and reduce maximum lift"
+          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
         },
         {
           "value": "B",
-          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
+          "label": "It can disrupt airflow, increase drag and reduce maximum lift"
         },
         {
           "value": "C",
-          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
+          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
         },
         {
           "value": "D",
@@ -3636,7 +3636,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Potential structural, windshield, radome and engine damage"
+          "label": "It can disrupt airflow, increase drag and reduce maximum lift"
         },
         {
           "value": "B",
@@ -3644,11 +3644,11 @@
         },
         {
           "value": "C",
-          "label": "It can disrupt airflow, increase drag and reduce maximum lift"
+          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
         },
         {
           "value": "D",
-          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
+          "label": "Potential structural, windshield, radome and engine damage"
         }
       ],
       "answer": "B",
@@ -3662,11 +3662,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A localised, intense downdraft that spreads out on reaching the surface and can create severe wind shear"
+          "label": "Larger supercooled droplets spreading before freezing"
         },
         {
           "value": "B",
-          "label": "Small supercooled droplets freezing rapidly on impact and trapping air"
+          "label": "A localised, intense downdraft that spreads out on reaching the surface and can create severe wind shear"
         },
         {
           "value": "C",
@@ -3674,7 +3674,7 @@
         },
         {
           "value": "D",
-          "label": "Larger supercooled droplets spreading before freezing"
+          "label": "Small supercooled droplets freezing rapidly on impact and trapping air"
         }
       ],
       "answer": "C",
@@ -3718,15 +3718,15 @@
         },
         {
           "value": "B",
-          "label": "Unstable air rising only over flat terrain"
-        },
-        {
-          "value": "C",
           "label": "A local change in magnetic variation"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Radiation fog moving uphill"
+        },
+        {
+          "value": "D",
+          "label": "Unstable air rising only over flat terrain"
         }
       ],
       "answer": "A",
@@ -3739,15 +3739,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Strongly convective with no stable layer"
+          "label": "Weak, unstable and parallel to the ridge"
         },
         {
           "value": "B",
-          "label": "Light and variable at all levels"
+          "label": "Strongly convective with no stable layer"
         },
         {
           "value": "C",
-          "label": "Weak, unstable and parallel to the ridge"
+          "label": "Light and variable at all levels"
         },
         {
           "value": "D",
@@ -3791,11 +3791,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A warm, dry downslope wind on the lee side of a mountain range"
+          "label": "A lens-shaped cloud that may mark standing mountain waves"
         },
         {
           "value": "B",
-          "label": "A lens-shaped cloud that may mark standing mountain waves"
+          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
         },
         {
           "value": "C",
@@ -3803,7 +3803,7 @@
         },
         {
           "value": "D",
-          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
+          "label": "A warm, dry downslope wind on the lee side of a mountain range"
         }
       ],
       "answer": "C",
@@ -3817,15 +3817,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
+          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
         },
         {
           "value": "B",
-          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
+          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
         },
         {
           "value": "C",
-          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
+          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
         },
         {
           "value": "D",
@@ -3869,7 +3869,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A daytime upslope wind caused by heating of the slope"
+          "label": "A downslope flow of relatively cold, dense air under gravity"
         },
         {
           "value": "B",
@@ -3877,11 +3877,11 @@
         },
         {
           "value": "C",
-          "label": "A downslope flow of relatively cold, dense air under gravity"
+          "label": "A warm, dry downslope wind on the lee side of a mountain range"
         },
         {
           "value": "D",
-          "label": "A warm, dry downslope wind on the lee side of a mountain range"
+          "label": "A daytime upslope wind caused by heating of the slope"
         }
       ],
       "answer": "B",
@@ -3895,15 +3895,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Stable air crossing a mountain range with a suitable cross-barrier wind"
+          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
         },
         {
           "value": "B",
-          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
+          "label": "Stable air crossing a mountain range with a suitable cross-barrier wind"
         },
         {
           "value": "C",
-          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
+          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
         },
         {
           "value": "D",
@@ -3947,11 +3947,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
+          "label": "A daytime upslope wind caused by heating of the slope"
         },
         {
           "value": "B",
-          "label": "A daytime upslope wind caused by heating of the slope"
+          "label": "A downslope flow of relatively cold, dense air under gravity"
         },
         {
           "value": "C",
@@ -3959,7 +3959,7 @@
         },
         {
           "value": "D",
-          "label": "A downslope flow of relatively cold, dense air under gravity"
+          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
         }
       ],
       "answer": "C",
@@ -3973,7 +3973,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain"
+          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
         },
         {
           "value": "B",
@@ -3981,11 +3981,11 @@
         },
         {
           "value": "C",
-          "label": "Cold dense air pooling in a valley beneath warmer air"
+          "label": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain"
         },
         {
           "value": "D",
-          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
+          "label": "Cold dense air pooling in a valley beneath warmer air"
         }
       ],
       "answer": "B",
@@ -4025,7 +4025,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Replacing all official forecasts"
+          "label": "Reporting only aircraft maintenance defects"
         },
         {
           "value": "B",
@@ -4033,11 +4033,11 @@
         },
         {
           "value": "C",
-          "label": "Reporting only aircraft maintenance defects"
+          "label": "Determining the aircraft's certified maximum mass"
         },
         {
           "value": "D",
-          "label": "Determining the aircraft's certified maximum mass"
+          "label": "Replacing all official forecasts"
         }
       ],
       "answer": "B",
@@ -4051,11 +4051,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Visibility is less than 100 metres"
+          "label": "Visibility is exactly 9,999 metres"
         },
         {
           "value": "B",
-          "label": "Runway visual range is unavailable"
+          "label": "Visibility is less than 100 metres"
         },
         {
           "value": "C",
@@ -4063,7 +4063,7 @@
         },
         {
           "value": "D",
-          "label": "Visibility is exactly 9,999 metres"
+          "label": "Runway visual range is unavailable"
         }
       ],
       "answer": "C",
@@ -4103,11 +4103,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A long-range seasonal climate outlook"
+          "label": "A replacement for all routine METAR reports during daylight"
         },
         {
           "value": "B",
-          "label": "A replacement for all routine METAR reports during daylight"
+          "label": "A forecast of upper winds along an airway"
         },
         {
           "value": "C",
@@ -4115,7 +4115,7 @@
         },
         {
           "value": "D",
-          "label": "A forecast of upper winds along an airway"
+          "label": "A long-range seasonal climate outlook"
         }
       ],
       "answer": "C",
@@ -4129,15 +4129,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Validity period refers only to the time of the next observation"
+          "label": "They are always identical"
         },
         {
           "value": "B",
-          "label": "Issue time is the time the aircraft is expected to land"
+          "label": "Validity period refers only to the time of the next observation"
         },
         {
           "value": "C",
-          "label": "They are always identical"
+          "label": "Issue time is the time the aircraft is expected to land"
         },
         {
           "value": "D",
@@ -4185,15 +4185,15 @@
         },
         {
           "value": "B",
-          "label": "Visibility is unknown and cloud amount is omitted"
-        },
-        {
-          "value": "C",
           "label": "The aerodrome is closed because of fog"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Visibility is exactly 5 km with no precipitation"
+        },
+        {
+          "value": "D",
+          "label": "Visibility is unknown and cloud amount is omitted"
         }
       ],
       "answer": "A",
@@ -4207,7 +4207,7 @@
       "options": [
         {
           "value": "A",
-          "label": "To provide runway lighting control"
+          "label": "To transmit aircraft position reports to ATC"
         },
         {
           "value": "B",
@@ -4215,11 +4215,11 @@
         },
         {
           "value": "C",
-          "label": "To issue airworthiness directives"
+          "label": "To provide runway lighting control"
         },
         {
           "value": "D",
-          "label": "To transmit aircraft position reports to ATC"
+          "label": "To issue airworthiness directives"
         }
       ],
       "answer": "B",
@@ -4259,15 +4259,15 @@
       "options": [
         {
           "value": "A",
-          "label": "To broadcast selected meteorological information for aircraft in flight"
-        },
-        {
-          "value": "B",
           "label": "It shows precipitation-related reflectivity, but may not depict clear-air turbulence and can be affected by attenuation and display settings"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "The transmission of light through the atmosphere along a fixed path"
+        },
+        {
+          "value": "C",
+          "label": "To broadcast selected meteorological information for aircraft in flight"
         },
         {
           "value": "D",
@@ -4285,11 +4285,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Reflectivity depends on particle size and concentration and does not identify every hail hazard"
+          "label": "Each source provides different information, improving the overall weather analysis"
         },
         {
           "value": "B",
-          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
+          "label": "Reflectivity depends on particle size and concentration and does not identify every hail hazard"
         },
         {
           "value": "C",
@@ -4297,7 +4297,7 @@
         },
         {
           "value": "D",
-          "label": "Each source provides different information, improving the overall weather analysis"
+          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
         }
       ],
       "answer": "C",
@@ -4337,15 +4337,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The transmission of light through the atmosphere along a fixed path"
-        },
-        {
-          "value": "B",
           "label": "Estimating cloud-top temperature and identifying broad cloud-system patterns"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking"
+        },
+        {
+          "value": "C",
+          "label": "The transmission of light through the atmosphere along a fixed path"
         },
         {
           "value": "D",
@@ -4363,7 +4363,7 @@
       "options": [
         {
           "value": "A",
-          "label": "It samples conditions near one location and may not represent weather aloft or along the route"
+          "label": "Visibility is 10 kilometres or more"
         },
         {
           "value": "B",
@@ -4371,11 +4371,11 @@
         },
         {
           "value": "C",
-          "label": "Providing in-flight observations of actual weather and atmospheric conditions"
+          "label": "It samples conditions near one location and may not represent weather aloft or along the route"
         },
         {
           "value": "D",
-          "label": "Visibility is 10 kilometres or more"
+          "label": "Providing in-flight observations of actual weather and atmospheric conditions"
         }
       ],
       "answer": "B",
@@ -4415,11 +4415,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking"
+          "label": "The strength of returned radar energy from precipitation particles"
         },
         {
           "value": "B",
-          "label": "The strength of returned radar energy from precipitation particles"
+          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
         },
         {
           "value": "C",
@@ -4427,7 +4427,7 @@
         },
         {
           "value": "D",
-          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
+          "label": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking"
         }
       ],
       "answer": "C",
@@ -4441,7 +4441,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Light rain"
+          "label": "Issue time is when the forecast is prepared or issued; validity period is the interval for which it applies"
         },
         {
           "value": "B",
@@ -4449,11 +4449,11 @@
         },
         {
           "value": "C",
-          "label": "A special aerodrome weather report issued when specified significant changes occur between routine reports"
+          "label": "Light rain"
         },
         {
           "value": "D",
-          "label": "Issue time is when the forecast is prepared or issued; validity period is the interval for which it applies"
+          "label": "A special aerodrome weather report issued when specified significant changes occur between routine reports"
         }
       ],
       "answer": "B",
@@ -4497,15 +4497,15 @@
         },
         {
           "value": "B",
-          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
-        },
-        {
-          "value": "C",
           "label": "Each source provides different information, improving the overall weather analysis"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Providing in-flight observations of actual weather and atmospheric conditions"
+        },
+        {
+          "value": "D",
+          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
         }
       ],
       "answer": "A",
@@ -4518,15 +4518,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A strong pressure gradient and stronger geostrophic wind, all else being equal"
+          "label": "A weak pressure gradient and light wind"
         },
         {
           "value": "B",
-          "label": "A region with no Coriolis force"
+          "label": "A strong pressure gradient and stronger geostrophic wind, all else being equal"
         },
         {
           "value": "C",
-          "label": "A weak pressure gradient and light wind"
+          "label": "A region with no Coriolis force"
         },
         {
           "value": "D",
@@ -4568,7 +4568,7 @@
       "options": [
         {
           "value": "A",
-          "label": "To provide a routine hourly aerodrome observation"
+          "label": "To publish an aircraft's filed route and fuel plan"
         },
         {
           "value": "B",
@@ -4576,11 +4576,11 @@
         },
         {
           "value": "C",
-          "label": "To publish an aircraft's filed route and fuel plan"
+          "label": "To report only light precipitation at an aerodrome"
         },
         {
           "value": "D",
-          "label": "To report only light precipitation at an aerodrome"
+          "label": "To provide a routine hourly aerodrome observation"
         }
       ],
       "answer": "B",
@@ -4598,15 +4598,15 @@
         },
         {
           "value": "B",
-          "label": "To report runway braking action only"
+          "label": "To provide a routine airport passenger forecast"
         },
         {
           "value": "C",
-          "label": "To replace all METAR observations"
+          "label": "To report runway braking action only"
         },
         {
           "value": "D",
-          "label": "To provide a routine airport passenger forecast"
+          "label": "To replace all METAR observations"
         }
       ],
       "answer": "A",
@@ -4646,11 +4646,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A surface inversion caused by nocturnal cooling"
+          "label": "A cloud layer that forms only over oceans"
         },
         {
           "value": "B",
-          "label": "A cloud layer that forms only over oceans"
+          "label": "A local sea-breeze circulation"
         },
         {
           "value": "C",
@@ -4658,7 +4658,7 @@
         },
         {
           "value": "D",
-          "label": "A local sea-breeze circulation"
+          "label": "A surface inversion caused by nocturnal cooling"
         }
       ],
       "answer": "C",
@@ -4676,15 +4676,15 @@
         },
         {
           "value": "B",
-          "label": "A line of thunderstorms extending to the ground in every case"
+          "label": "A region of calm air at the surface"
         },
         {
           "value": "C",
-          "label": "A stationary area of high pressure"
+          "label": "A line of thunderstorms extending to the ground in every case"
         },
         {
           "value": "D",
-          "label": "A region of calm air at the surface"
+          "label": "A stationary area of high pressure"
         }
       ],
       "answer": "A",
@@ -4724,11 +4724,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Only strong horizontal wind shear at tropopause level"
+          "label": "Magnetic dip near the poles"
         },
         {
           "value": "B",
-          "label": "Magnetic dip near the poles"
+          "label": "The passage of radio waves through rain"
         },
         {
           "value": "C",
@@ -4736,7 +4736,7 @@
         },
         {
           "value": "D",
-          "label": "The passage of radio waves through rain"
+          "label": "Only strong horizontal wind shear at tropopause level"
         }
       ],
       "answer": "C",
@@ -4754,15 +4754,15 @@
         },
         {
           "value": "B",
-          "label": "It causes air parcels to accelerate upward indefinitely"
+          "label": "It guarantees severe convective turbulence"
         },
         {
           "value": "C",
-          "label": "It eliminates horizontal wind"
+          "label": "It causes air parcels to accelerate upward indefinitely"
         },
         {
           "value": "D",
-          "label": "It guarantees severe convective turbulence"
+          "label": "It eliminates horizontal wind"
         }
       ],
       "answer": "A",
@@ -4802,15 +4802,15 @@
       "options": [
         {
           "value": "A",
-          "label": "To show only airport runway lengths"
-        },
-        {
-          "value": "B",
           "label": "To provide the aircraft's mass and balance data"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "To replace all aerodrome observations"
+        },
+        {
+          "value": "C",
+          "label": "To show only airport runway lengths"
         },
         {
           "value": "D",
@@ -4828,15 +4828,15 @@
       "options": [
         {
           "value": "A",
-          "label": "All weather products remain valid indefinitely"
+          "label": "Validity time is only a formatting detail"
         },
         {
           "value": "B",
-          "label": "Only the aircraft's flight time determines whether a forecast is valid"
+          "label": "All weather products remain valid indefinitely"
         },
         {
           "value": "C",
-          "label": "Validity time is only a formatting detail"
+          "label": "Only the aircraft's flight time determines whether a forecast is valid"
         },
         {
           "value": "D",
@@ -4882,15 +4882,15 @@
         },
         {
           "value": "B",
-          "label": "The tropics have a stronger Coriolis force"
-        },
-        {
-          "value": "C",
           "label": "Polar regions receive more solar heating"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "The stratosphere is absent over the tropics"
+        },
+        {
+          "value": "D",
+          "label": "The tropics have a stronger Coriolis force"
         }
       ],
       "answer": "A",
@@ -4903,11 +4903,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A well-mixed boundary layer with strong surface heating"
+          "label": "Deep daytime convective mixing"
         },
         {
           "value": "B",
-          "label": "A uniform wind profile with no vertical shear"
+          "label": "A well-mixed boundary layer with strong surface heating"
         },
         {
           "value": "C",
@@ -4915,7 +4915,7 @@
         },
         {
           "value": "D",
-          "label": "Deep daytime convective mixing"
+          "label": "A uniform wind profile with no vertical shear"
         }
       ],
       "answer": "C",
@@ -4953,11 +4953,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A warm, dry lower troposphere"
+          "label": "A strong surface inversion with no upper-level moisture"
         },
         {
           "value": "B",
-          "label": "A strong surface inversion with no upper-level moisture"
+          "label": "A cloud-free atmosphere with very low relative humidity at cruise level"
         },
         {
           "value": "C",
@@ -4965,7 +4965,7 @@
         },
         {
           "value": "D",
-          "label": "A cloud-free atmosphere with very low relative humidity at cruise level"
+          "label": "A warm, dry lower troposphere"
         }
       ],
       "answer": "C",
@@ -4979,15 +4979,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The tropical troposphere is generally warmer and deeper"
+          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
         },
         {
           "value": "B",
-          "label": "A stable nocturnal boundary layer with an elevated wind-speed maximum"
+          "label": "The tropical troposphere is generally warmer and deeper"
         },
         {
           "value": "C",
-          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
+          "label": "A stable nocturnal boundary layer with an elevated wind-speed maximum"
         },
         {
           "value": "D",
@@ -5031,7 +5031,7 @@
       "options": [
         {
           "value": "A",
-          "label": "METAR is a routine aerodrome weather report; TAF is an aerodrome forecast"
+          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
         },
         {
           "value": "B",
@@ -5039,11 +5039,11 @@
         },
         {
           "value": "C",
-          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
+          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
         },
         {
           "value": "D",
-          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
+          "label": "METAR is a routine aerodrome weather report; TAF is an aerodrome forecast"
         }
       ],
       "answer": "B",
@@ -5057,15 +5057,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Vertical air currents caused by differential heating and buoyancy"
+          "label": "A strong downdraft that produces an outward burst of damaging winds near the surface"
         },
         {
           "value": "B",
-          "label": "It tends to suppress vertical displacement and mixing"
+          "label": "Vertical air currents caused by differential heating and buoyancy"
         },
         {
           "value": "C",
-          "label": "A strong downdraft that produces an outward burst of damaging winds near the surface"
+          "label": "It tends to suppress vertical displacement and mixing"
         },
         {
           "value": "D",
@@ -5113,15 +5113,15 @@
         },
         {
           "value": "B",
-          "label": "Forecast significant en-route weather phenomena over a specified area and validity period"
-        },
-        {
-          "value": "C",
           "label": "Relevant observations, forecasts, charts and warnings for the planned route and time"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "An amended forecast may change expected conditions and destination or alternate suitability"
+        },
+        {
+          "value": "D",
+          "label": "Forecast significant en-route weather phenomena over a specified area and validity period"
         }
       ],
       "answer": "A",
@@ -5135,11 +5135,11 @@
       "options": [
         {
           "value": "A",
-          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
+          "label": "METAR is an aerodrome routine observation, while TAF is an aerodrome forecast"
         },
         {
           "value": "B",
-          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
+          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
         },
         {
           "value": "C",
@@ -5147,7 +5147,7 @@
         },
         {
           "value": "D",
-          "label": "METAR is an aerodrome routine observation, while TAF is an aerodrome forecast"
+          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
         }
       ],
       "answer": "C",
@@ -5191,15 +5191,15 @@
         },
         {
           "value": "B",
-          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
-        },
-        {
-          "value": "C",
           "label": "A cold, moist upper-tropospheric environment near or above ice saturation"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Information about specified en-route weather phenomena that may affect aircraft safety"
+        },
+        {
+          "value": "D",
+          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
         }
       ],
       "answer": "A",
@@ -5213,7 +5213,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Mid-tropospheric flow and geopotential-height patterns"
+          "label": "An amended forecast may change expected conditions and destination or alternate suitability"
         },
         {
           "value": "B",
@@ -5221,11 +5221,11 @@
         },
         {
           "value": "C",
-          "label": "Relevant observations, forecasts, charts and warnings for the planned route and time"
+          "label": "Mid-tropospheric flow and geopotential-height patterns"
         },
         {
           "value": "D",
-          "label": "An amended forecast may change expected conditions and destination or alternate suitability"
+          "label": "Relevant observations, forecasts, charts and warnings for the planned route and time"
         }
       ],
       "answer": "B",
