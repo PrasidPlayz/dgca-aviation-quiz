@@ -1379,11 +1379,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Latent heat released during condensation offsets some cooling"
+          "label": "Condensation removes all heat from the parcel"
         },
         {
           "value": "B",
-          "label": "Condensation removes all heat from the parcel"
+          "label": "Latent heat released during condensation offsets some cooling"
         },
         {
           "value": "C",
@@ -1395,7 +1395,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "When saturated air rises and water vapour condenses, latent heat is released. This partly offsets adiabatic cooling, so the saturated adiabatic lapse rate is generally smaller and varies with temperature and moisture content."
+      "explanation": "When saturated air rises, some water vapour condenses and releases latent heat. This energy offsets part of the cooling caused by expansion, so the saturated adiabatic lapse rate is generally lower than the dry adiabatic rate and varies with temperature and moisture content."
     },
     {
       "id": 52,
