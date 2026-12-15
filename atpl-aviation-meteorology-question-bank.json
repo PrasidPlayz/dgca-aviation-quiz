@@ -75,7 +75,7 @@
       "question": "Within the ISA troposphere, what is the standard temperature lapse rate used up to the tropopause?",
       "options": [
         {
-          "value": "A",
+          "value": "C",
           "label": "Approximately 6.5°C per 1,000 m"
         },
         {
@@ -83,7 +83,7 @@
           "label": "Approximately 9.8°C per 1,000 m in all conditions"
         },
         {
-          "value": "C",
+          "value": "A",
           "label": "Temperature increases by 6.5°C per 1,000 m"
         },
         {
@@ -91,7 +91,7 @@
           "label": "Approximately 1°C per 1,000 m"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The ISA standard temperature lapse rate in the troposphere is 6.5°C per kilometre, equivalent to 1.98°C per 1,000 ft. This is a standard reference profile, not a guarantee of the actual environmental lapse rate on a particular day.",
       "topic": "Atmosphere, ISA & Altimetry"
     },
@@ -500,15 +500,15 @@
           "label": "-15°C"
         },
         {
-          "value": "C",
+          "value": "D",
           "label": "-25°C"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "+15°C"
         }
       ],
-      "answer": "D",
+      "answer": "C",
       "explanation": "ISA sea-level temperature is +15°C. Actual temperature normally differs, and the difference from ISA is relevant to density and aircraft performance."
     },
     {
