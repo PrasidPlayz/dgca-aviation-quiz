@@ -206,7 +206,8 @@
           "label": "15% to 20%"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Warm air can contain substantially more water vapour than cold air. In very warm, humid tropical conditions, the water-vapour fraction may approach roughly 3–4% by volume. This is a high-end approximate value, not a fixed concentration; actual moisture content changes with temperature and weather."
     },
     {
       "id": 7,
@@ -230,7 +231,8 @@
           "label": "It is a bad conductor of heat and electricity"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The atmosphere is a poor conductor of both heat and electricity. Much of the heating and cooling of the lower atmosphere occurs through radiation, convection and advection rather than direct molecular conduction through the air. That is why the atmosphere is often described as an insulating medium."
     },
     {
       "id": 8,
@@ -254,7 +256,8 @@
           "label": "Freezing"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The Greek word tropos means turning or mixing. The troposphere is the lowest atmospheric layer and is characterised by vigorous vertical mixing, convection and most of the weather that affects aviation."
     },
     {
       "id": 9,
@@ -278,7 +281,8 @@
           "label": "+20°C, 1013.25 hPa, 1.250 kg/m3"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "ISA mean sea-level reference values are +15°C temperature, 1013.25 hPa pressure and 1.225 kg/m³ density. These standardised values provide a common reference for altimetry, aircraft performance and atmospheric calculations."
     },
     {
       "id": 10,
@@ -302,7 +306,8 @@
           "label": "1.5°C / 1000 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The ISA temperature lapse rate in the troposphere is 6.5°C per kilometre, approximately 1.98°C per 1,000 ft. This is the standard rate used when calculating ISA temperature with height in the troposphere."
     },
     {
       "id": 11,
@@ -326,7 +331,8 @@
           "label": "11 km (36,090 ft); −56.5°C"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "In the ISA, the tropopause is defined at about 11 km (36,090 ft), where the standard temperature has fallen to approximately −56.5°C. These are ISA reference values; the actual tropopause height and temperature vary with latitude, season and weather."
     },
     {
       "id": 12,
@@ -350,7 +356,8 @@
           "label": "Decreases at 6.5°C/km"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "In the ISA lower stratosphere, from about 11 km to 20 km, temperature remains constant at approximately −56.5°C. This is an isothermal layer, so the tropospheric temperature decrease of 6.5°C/km no longer applies there."
     },
     {
       "id": 13,
@@ -374,7 +381,8 @@
           "label": "−25.4°C"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Apply the tropospheric lapse rate to the stated surface temperature: 1.98°C × 29 (thousand feet) ≈ 57.4°C of cooling. Therefore, +22°C − 57.4°C ≈ −35.4°C. This assumes the stated ISA lapse rate continues through the altitude in question."
     },
     {
       "id": 14,
@@ -398,7 +406,8 @@
           "label": "ISA +10°C"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "ISA deviation is actual temperature minus ISA temperature. Here, −25°C − (−32.5°C) = +7.5°C. The actual air is 7.5°C warmer than standard, so the condition is ISA +7.5°C."
     },
     {
       "id": 15,
@@ -422,7 +431,8 @@
           "label": "Highest at 45° latitude"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The tropopause is generally highest over the Equator, around 16–18 km, and lowest over the poles, around 8–10 km. Strong tropical heating and deep convection produce a higher tropopause, while colder polar air is associated with a lower one."
     },
     {
       "id": 16,
@@ -446,7 +456,8 @@
           "label": "Both have the exact same temperature"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The equatorial tropopause is much colder than the polar tropopause. Deep tropical convection carries air to greater heights, producing a high, very cold tropopause, often near −80°C. The polar tropopause is lower and generally warmer, around −45°C as a broad climatological approximation."
     },
     {
       "id": 17,
@@ -470,7 +481,8 @@
           "label": "Decreases; increases"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "In mid-latitudes, the tropopause is generally higher in summer than in winter. Its temperature tends to be lower at the higher summer tropopause. These are broad seasonal tendencies; actual values vary with latitude, weather systems and jet-stream structure."
     },
     {
       "id": 18,
@@ -494,7 +506,8 @@
           "label": "Anticyclones"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Tropopause breaks or discontinuities near the mid-latitudes are associated with jet streams. Strong horizontal temperature gradients and changes in tropopause height occur near the polar and subtropical jet regions, which are important to aviation because of associated wind shear and possible clear-air turbulence."
     },
     {
       "id": 19,
@@ -518,7 +531,8 @@
           "label": "Absorption of solar UV radiation by the Ozone layer (20–35 km)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The stratospheric temperature inversion is mainly caused by ozone absorbing incoming solar ultraviolet radiation. This absorption warms the stratosphere with height, producing the temperature increase that contrasts with the usual decrease through the troposphere."
     },
     {
       "id": 20,
@@ -542,7 +556,8 @@
           "label": "Thermosphere"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Nacreous, or mother-of-pearl, clouds are rare polar stratospheric clouds. They form in the very cold stratosphere, typically around 20–30 km, and are especially associated with winter at high latitudes."
     },
     {
       "id": 21,
