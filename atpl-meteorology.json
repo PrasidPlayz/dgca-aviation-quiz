@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 40,
+  "questionsCompleted": 60,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix B: Aviation Meteorology"
   ],
@@ -80,6 +80,48 @@
       "title": "Meteorological Information",
       "start": 39,
       "end": 40
+    },
+    {
+      "id": 13,
+      "title": "Upper-Air Meteorology",
+      "start": 41,
+      "end": 43
+    },
+    {
+      "id": 14,
+      "title": "Turbulence",
+      "start": 44,
+      "end": 46
+    },
+    {
+      "id": 15,
+      "title": "Icing",
+      "start": 47,
+      "end": 49
+    },
+    {
+      "id": 16,
+      "title": "Convective Weather",
+      "start": 50,
+      "end": 52
+    },
+    {
+      "id": 17,
+      "title": "Tropical Meteorology",
+      "start": 53,
+      "end": 54
+    },
+    {
+      "id": 18,
+      "title": "Visibility & Fog",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "id": 19,
+      "title": "Meteorological Products",
+      "start": 57,
+      "end": 60
     }
   ],
   "questions": [
@@ -1102,6 +1144,526 @@
       ],
       "answer": "D",
       "explanation": "A METAR reports observed meteorological conditions at an aerodrome at a specified time. A TAF is a forecast of expected meteorological conditions for an aerodrome over a stated validity period. Both use standard coded formats and amendments may be issued when conditions warrant."
+    },
+    {
+      "id": 41,
+      "section": 13,
+      "topic": "Upper-Air Meteorology",
+      "question": "What is a tropopause fold?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A downward intrusion of stratospheric air into the upper troposphere, often near a jet stream"
+        },
+        {
+          "value": "B",
+          "label": "A surface inversion caused by nocturnal cooling"
+        },
+        {
+          "value": "C",
+          "label": "A cloud layer that forms only over oceans"
+        },
+        {
+          "value": "D",
+          "label": "A local sea-breeze circulation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A tropopause fold is a deformation of the tropopause in which stratospheric air descends into the upper troposphere. It is often associated with strong jet-stream dynamics, upper-level fronts and enhanced wind shear, and may contribute to clear-air turbulence."
+    },
+    {
+      "id": 42,
+      "section": 13,
+      "topic": "Upper-Air Meteorology",
+      "question": "What is the general relationship between the polar-front jet and the polar front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The jet is always located at the surface"
+        },
+        {
+          "value": "B",
+          "label": "The jet is commonly found near the strong horizontal temperature gradient associated with the polar front"
+        },
+        {
+          "value": "C",
+          "label": "The jet flows only from east to west"
+        },
+        {
+          "value": "D",
+          "label": "The jet is unrelated to temperature contrasts"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The polar-front jet is associated with the strong horizontal temperature gradient between polar and warmer air masses. Thermal-wind balance links this temperature gradient to vertical wind shear and strong upper-level westerly flow."
+    },
+    {
+      "id": 43,
+      "section": 13,
+      "topic": "Upper-Air Meteorology",
+      "question": "What is a typical feature of a jet-stream core?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A region of calm air at the surface"
+        },
+        {
+          "value": "B",
+          "label": "A line of thunderstorms extending to the ground in every case"
+        },
+        {
+          "value": "C",
+          "label": "A narrow region of particularly strong winds embedded in the upper-level flow"
+        },
+        {
+          "value": "D",
+          "label": "A stationary area of high pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A jet-stream core is a relatively narrow region of maximum wind speed within the upper-level jet. Strong horizontal and vertical wind gradients can occur near its boundaries, making wind-shear and clear-air turbulence considerations important."
+    },
+    {
+      "id": 44,
+      "section": 14,
+      "topic": "Turbulence",
+      "question": "What is mechanical turbulence primarily caused by?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Latent heat release in a thunderstorm only"
+        },
+        {
+          "value": "B",
+          "label": "The Earth's magnetic field"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's own navigation database"
+        },
+        {
+          "value": "D",
+          "label": "Friction and disruption of airflow by terrain, buildings or other obstacles"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mechanical turbulence results when airflow is disturbed by surface roughness and obstacles such as hills, buildings or trees. Its intensity depends on wind speed, stability, terrain shape and obstacle characteristics, and it is generally strongest near the surface."
+    },
+    {
+      "id": 45,
+      "section": 14,
+      "topic": "Turbulence",
+      "question": "What is convective turbulence primarily associated with?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only strong horizontal wind shear at tropopause level"
+        },
+        {
+          "value": "B",
+          "label": "Vertical air currents caused by differential heating and buoyancy"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic dip near the poles"
+        },
+        {
+          "value": "D",
+          "label": "The passage of radio waves through rain"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Convective turbulence is associated with rising and sinking air in an unstable atmosphere, often driven by surface heating. It can be strongest in and around cumulus and cumulonimbus clouds, with significant vertical gusts and rapid changes in aircraft loading."
+    },
+    {
+      "id": 46,
+      "section": 14,
+      "topic": "Turbulence",
+      "question": "What is the main effect of a stable layer on vertical air movement?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It tends to suppress vertical displacement and mixing"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees severe convective turbulence"
+        },
+        {
+          "value": "C",
+          "label": "It causes air parcels to accelerate upward indefinitely"
+        },
+        {
+          "value": "D",
+          "label": "It eliminates horizontal wind"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A stable layer resists vertical displacement because a lifted parcel tends to become cooler and denser than its environment, while a descending parcel tends to become warmer and less dense. This suppresses convection and vertical mixing, although shear turbulence may still occur."
+    },
+    {
+      "id": 47,
+      "section": 15,
+      "topic": "Icing",
+      "question": "What is the main reason supercooled large droplets can be particularly hazardous?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They always evaporate before reaching the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "They produce no aerodynamic effects"
+        },
+        {
+          "value": "C",
+          "label": "They occur only in clear air above the tropopause"
+        },
+        {
+          "value": "D",
+          "label": "They may spread beyond protected leading-edge areas and freeze aft of the normal ice-protection zones"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Supercooled large droplets can remain liquid below freezing and may splash or run back after impact, freezing beyond the areas protected by conventional ice-protection systems. This can alter aerodynamic surfaces in ways not fully addressed by normal protection assumptions."
+    },
+    {
+      "id": 48,
+      "section": 15,
+      "topic": "Icing",
+      "question": "What is clear-ice formation commonly associated with?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only dry snow crystals at very low temperatures"
+        },
+        {
+          "value": "B",
+          "label": "A complete absence of visible moisture"
+        },
+        {
+          "value": "C",
+          "label": "Larger supercooled droplets that spread before freezing"
+        },
+        {
+          "value": "D",
+          "label": "Hot, dry air above the tropopause"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Clear ice often forms when relatively large supercooled droplets strike a surface and spread before freezing. It can be dense, difficult to detect and may extend beyond protected areas. Actual accretion depends on droplet size, liquid water content, temperature and aircraft speed."
+    },
+    {
+      "id": 49,
+      "section": 15,
+      "topic": "Icing",
+      "question": "Why is freezing drizzle or freezing rain a serious aviation hazard?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It can produce rapid ice accretion from supercooled liquid water"
+        },
+        {
+          "value": "B",
+          "label": "It always produces only light frost"
+        },
+        {
+          "value": "C",
+          "label": "It prevents ice from adhering to the aircraft"
+        },
+        {
+          "value": "D",
+          "label": "It occurs only when the surface temperature is above freezing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Freezing drizzle and freezing rain contain supercooled liquid droplets that freeze on contact with aircraft surfaces. They can create rapid and extensive icing, sometimes beyond the capability of the aircraft's approved ice-protection systems, requiring avoidance and appropriate procedures."
+    },
+    {
+      "id": 50,
+      "section": 16,
+      "topic": "Convective Weather",
+      "question": "What is a gust front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The centre of a tropical cyclone"
+        },
+        {
+          "value": "B",
+          "label": "The leading edge of cool outflow air spreading from a thunderstorm downdraft"
+        },
+        {
+          "value": "C",
+          "label": "The upper boundary of the stratosphere"
+        },
+        {
+          "value": "D",
+          "label": "A stationary high-pressure ridge"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A gust front is the leading edge of cool, dense outflow spreading away from a thunderstorm downdraft. It can produce abrupt wind shifts, gusts, turbulence and wind shear, sometimes well ahead of the visible storm cloud."
+    },
+    {
+      "id": 51,
+      "section": 16,
+      "topic": "Convective Weather",
+      "question": "What is a downburst?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A narrow band of high-level cirrus"
+        },
+        {
+          "value": "B",
+          "label": "A weak upslope breeze"
+        },
+        {
+          "value": "C",
+          "label": "A strong downdraft that produces an outward burst of damaging winds near the surface"
+        },
+        {
+          "value": "D",
+          "label": "A slow-moving warm front"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A downburst is a strong downdraft that reaches the surface and spreads outward, producing potentially damaging straight-line winds. Microbursts are smaller-scale downbursts and can create severe wind shear during take-off and landing."
+    },
+    {
+      "id": 52,
+      "section": 16,
+      "topic": "Convective Weather",
+      "question": "Why can hail occur in a cumulonimbus cloud?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hail forms only by freezing fog at the surface"
+        },
+        {
+          "value": "B",
+          "label": "Hail is created by aircraft propellers"
+        },
+        {
+          "value": "C",
+          "label": "Hail requires a cloud with no vertical development"
+        },
+        {
+          "value": "D",
+          "label": "Strong updrafts can keep ice particles aloft long enough for them to grow through repeated collection of supercooled water"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hail grows in strong convective clouds when ice particles are carried through regions containing supercooled liquid water. Repeated collection and freezing can enlarge the hailstones. Strong updrafts help keep them suspended long enough to grow before falling."
+    },
+    {
+      "id": 53,
+      "section": 17,
+      "topic": "Tropical Meteorology",
+      "question": "What is the general structure of a mature tropical cyclone?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
+        },
+        {
+          "value": "B",
+          "label": "A cold-core high-pressure system with no convection"
+        },
+        {
+          "value": "C",
+          "label": "A stationary anticyclone with clear skies"
+        },
+        {
+          "value": "D",
+          "label": "A polar low confined to high latitudes"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A mature tropical cyclone is a warm-core low-pressure system with a relatively calm eye surrounded by an intense eyewall and spiral rainbands. It can produce extreme winds, heavy rainfall, turbulence, severe convection and major operational hazards over a wide area."
+    },
+    {
+      "id": 54,
+      "section": 17,
+      "topic": "Tropical Meteorology",
+      "question": "What is the eye of a mature tropical cyclone generally characterised by?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The strongest sustained winds in the entire cyclone"
+        },
+        {
+          "value": "B",
+          "label": "Relatively lighter winds and often less cloud than the surrounding eyewall"
+        },
+        {
+          "value": "C",
+          "label": "A region of permanently sub-zero temperature"
+        },
+        {
+          "value": "D",
+          "label": "The complete absence of pressure gradients around the storm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The eye is the central region of a mature tropical cyclone and is often characterised by relatively lighter winds and reduced cloud compared with the eyewall. The surrounding eyewall contains the strongest winds and intense convection. Conditions in the eye are not necessarily safe for aircraft."
+    },
+    {
+      "id": 55,
+      "section": 18,
+      "topic": "Visibility & Fog",
+      "question": "What is upslope fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fog formed only by nocturnal radiation cooling over flat land"
+        },
+        {
+          "value": "B",
+          "label": "Fog produced by volcanic ash"
+        },
+        {
+          "value": "C",
+          "label": "A cloud layer that forms above the tropopause"
+        },
+        {
+          "value": "D",
+          "label": "Fog formed when moist air is forced to ascend sloping terrain and cools adiabatically to saturation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Upslope fog develops when moist air is forced up rising terrain. As the air ascends, it expands and cools adiabatically, potentially reaching saturation and forming cloud or fog along the slope. It can reduce visibility over elevated terrain and aerodromes."
+    },
+    {
+      "id": 56,
+      "section": 18,
+      "topic": "Visibility & Fog",
+      "question": "What is the main difference between mist and fog in meteorological reporting?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mist always contains ice crystals while fog contains water droplets"
+        },
+        {
+          "value": "B",
+          "label": "Fog occurs only at night"
+        },
+        {
+          "value": "C",
+          "label": "Fog is associated with lower visibility than mist under the standard reporting convention"
+        },
+        {
+          "value": "D",
+          "label": "Mist is reported only above 10,000 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In standard meteorological usage, fog is reported when visibility is reduced below the specified fog threshold, while mist is used for a less severe visibility reduction. Exact reporting conventions should be taken from the applicable meteorological code and national procedures."
+    },
+    {
+      "id": 57,
+      "section": 19,
+      "topic": "Meteorological Products",
+      "question": "What is a significant weather chart used for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To show only airport runway lengths"
+        },
+        {
+          "value": "B",
+          "label": "To depict forecast significant weather features over a specified area and time"
+        },
+        {
+          "value": "C",
+          "label": "To provide the aircraft's mass and balance data"
+        },
+        {
+          "value": "D",
+          "label": "To replace all aerodrome observations"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Significant weather charts depict forecast weather phenomena relevant to flight operations over a defined area and validity time. Depending on chart type, they may include fronts, jet streams, turbulence, icing, cumulonimbus and tropopause information. Pilots must check the chart's issue and validity times."
+    },
+    {
+      "id": 58,
+      "section": 19,
+      "topic": "Meteorological Products",
+      "question": "What is the purpose of an upper wind and temperature chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
+        },
+        {
+          "value": "B",
+          "label": "To show only surface visibility at airports"
+        },
+        {
+          "value": "C",
+          "label": "To provide runway friction coefficients"
+        },
+        {
+          "value": "D",
+          "label": "To display aircraft transponder replies"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Upper wind and temperature charts provide wind and temperature information at specified pressure levels or flight levels. They support route, altitude, fuel and turbulence planning. The chart's valid time, level, units and source must be checked before use."
+    },
+    {
+      "id": 59,
+      "section": 19,
+      "topic": "Meteorological Products",
+      "question": "What is a pilot report (PIREP/AIREP) useful for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Replacing all official forecasts"
+        },
+        {
+          "value": "B",
+          "label": "Reporting only aircraft maintenance defects"
+        },
+        {
+          "value": "C",
+          "label": "Providing in-flight observations of actual weather and atmospheric conditions"
+        },
+        {
+          "value": "D",
+          "label": "Determining the aircraft's certified maximum mass"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pilot reports provide observations of actual conditions encountered in flight, such as turbulence, icing, cloud, wind or other significant phenomena. They supplement forecasts and observations and can provide valuable real-time information to other crews and meteorological services."
+    },
+    {
+      "id": 60,
+      "section": 19,
+      "topic": "Meteorological Products",
+      "question": "Why should crews check the validity time of a weather product before using it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Validity time is only a formatting detail"
+        },
+        {
+          "value": "B",
+          "label": "All weather products remain valid indefinitely"
+        },
+        {
+          "value": "C",
+          "label": "Only the aircraft's flight time determines whether a forecast is valid"
+        },
+        {
+          "value": "D",
+          "label": "Weather conditions evolve, so a product may no longer represent the expected conditions at the time of flight"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Weather products describe conditions observed or forecast for specific times and areas. Since atmospheric conditions evolve, crews must check issue and validity times and obtain updates when necessary. Using stale information can lead to incorrect route, alternate or fuel decisions."
     }
   ]
 }
