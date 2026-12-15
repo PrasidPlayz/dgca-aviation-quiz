@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 140,
+  "questionsCompleted": 160,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
     "General aircraft systems and principles; type-specific limitations excluded"
@@ -33,6 +33,12 @@
       "title": "Aircraft Systems & Structures",
       "start": 121,
       "end": 140
+    },
+    {
+      "id": 5,
+      "title": "Fuel, Piston Engine, Propeller & Lubrication Systems",
+      "start": 141,
+      "end": 160
     }
   ],
   "questions": [
@@ -3675,6 +3681,526 @@
       ],
       "answer": "D",
       "explanation": "Emergency oxygen supports occupants if cabin pressure is lost or another condition requires supplemental oxygen. The system type, duration and deployment logic are aircraft-specific."
+    },
+    {
+      "id": 141,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "Why is a fuel tank sump drain fitted at a low point?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To collect and remove water or sediment"
+        },
+        {
+          "value": "B",
+          "label": "To increase fuel octane"
+        },
+        {
+          "value": "C",
+          "label": "To pressurise the cabin"
+        },
+        {
+          "value": "D",
+          "label": "To measure engine RPM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Water and sediment settle at low points. Sampling and draining under approved procedures helps prevent contamination reaching the engine."
+    },
+    {
+      "id": 142,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What condition does a fuel tank vent system primarily prevent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Excessive pressure or vacuum within the tank"
+        },
+        {
+          "value": "B",
+          "label": "To keep the tank completely sealed"
+        },
+        {
+          "value": "C",
+          "label": "To increase fuel density"
+        },
+        {
+          "value": "D",
+          "label": "To prevent fuel quantity indication"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Venting allows air to enter or leave as fuel is consumed or changes volume, limiting pressure differentials."
+    },
+    {
+      "id": 143,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What information is provided by a fuel quantity indicating system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel shutoff valve position"
+        },
+        {
+          "value": "B",
+          "label": "An indication of usable fuel remaining"
+        },
+        {
+          "value": "C",
+          "label": "Fuel pressure at the injector only"
+        },
+        {
+          "value": "D",
+          "label": "Engine oil quantity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel quantity indication supports fuel management. Sensor principles and unusable-fuel treatment vary by installation."
+    },
+    {
+      "id": 144,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What is the intended effect of a fuel heater in an installation designed with one?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reducing compression ratio"
+        },
+        {
+          "value": "B",
+          "label": "Raising tank pressure"
+        },
+        {
+          "value": "C",
+          "label": "Reducing the risk of fuel icing by adding heat"
+        },
+        {
+          "value": "D",
+          "label": "Increasing fuel volatility"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel heaters may use engine oil, recirculated fuel or electrical energy. Procedures and limitations are aircraft-specific."
+    },
+    {
+      "id": 145,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What is the function of a fuel shutoff valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To isolate fuel flow to a designated part of the system"
+        },
+        {
+          "value": "B",
+          "label": "To increase fuel flow automatically"
+        },
+        {
+          "value": "C",
+          "label": "To transfer fuel between all tanks"
+        },
+        {
+          "value": "D",
+          "label": "To regulate fuel temperature only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A shutoff valve isolates fuel supply for defined purposes such as fire protection or maintenance."
+    },
+    {
+      "id": 146,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "How does a magneto supply ignition energy in a conventional piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generates electrical energy through engine-driven rotation"
+        },
+        {
+          "value": "B",
+          "label": "It stores battery energy"
+        },
+        {
+          "value": "C",
+          "label": "It operates the starter continuously"
+        },
+        {
+          "value": "D",
+          "label": "It measures ignition timing only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A magneto is a self-contained engine-driven ignition source, independent of the aircraft battery or alternator."
+    },
+    {
+      "id": 147,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What is the principal safety benefit of dual ignition in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases tank capacity"
+        },
+        {
+          "value": "B",
+          "label": "It provides redundancy if one ignition system fails"
+        },
+        {
+          "value": "C",
+          "label": "It reduces the number of spark plugs"
+        },
+        {
+          "value": "D",
+          "label": "It supplies hydraulic pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Two independent ignition systems improve reliability and combustion. Failure of one does not normally remove all ignition."
+    },
+    {
+      "id": 148,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What starting benefit can an impulse coupling provide on a magneto?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It prevents magneto rotation"
+        },
+        {
+          "value": "B",
+          "label": "It operates the propeller governor"
+        },
+        {
+          "value": "C",
+          "label": "A stronger spark at low cranking speed with retarded ignition timing"
+        },
+        {
+          "value": "D",
+          "label": "It advances ignition at all speeds"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An impulse coupling temporarily stores and releases energy to increase magneto speed at low cranking RPM and retard ignition for starting."
+    },
+    {
+      "id": 149,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What is a likely effect of operating a piston engine with an excessively rich mixture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reduced combustion efficiency and possible rough running"
+        },
+        {
+          "value": "B",
+          "label": "Guaranteed complete combustion"
+        },
+        {
+          "value": "C",
+          "label": "Elimination of ignition timing"
+        },
+        {
+          "value": "D",
+          "label": "Always increased maximum power"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An excessively rich mixture can cause incomplete combustion, roughness and increased fuel consumption."
+    },
+    {
+      "id": 150,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What does the float mechanism in a carburettor regulate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fuel level in the float chamber"
+        },
+        {
+          "value": "B",
+          "label": "It cools the fuel"
+        },
+        {
+          "value": "C",
+          "label": "It separates oil from fuel"
+        },
+        {
+          "value": "D",
+          "label": "It measures fuel octane"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The float and needle valve maintain a relatively constant fuel level for metering."
+    },
+    {
+      "id": 151,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "Why can carburettor icing occur when outside air temperature is above 0°C?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Excessive oil temperature"
+        },
+        {
+          "value": "B",
+          "label": "Fuel vaporisation and pressure reduction can cool the venturi below freezing"
+        },
+        {
+          "value": "C",
+          "label": "High ambient pressure alone"
+        },
+        {
+          "value": "D",
+          "label": "Electrical arcing in the cockpit"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel vaporisation absorbs heat and pressure falls through the venturi, potentially lowering temperature enough for ice to form."
+    },
+    {
+      "id": 152,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "When propeller RPM tends to rise above its selected value, what does a constant-speed governor generally command?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No change in blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Reverse propeller rotation"
+        },
+        {
+          "value": "C",
+          "label": "An increase in blade pitch to bring RPM down"
+        },
+        {
+          "value": "D",
+          "label": "A reduction in blade pitch"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The governor senses RPM and adjusts blade angle. When RPM rises above the selected value, it generally coarsens blade pitch."
+    },
+    {
+      "id": 153,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "What is the aerodynamic meaning of selecting a coarser propeller pitch?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increasing the blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Decreasing blade angle"
+        },
+        {
+          "value": "C",
+          "label": "Keeping blade angle fixed"
+        },
+        {
+          "value": "D",
+          "label": "Reversing direction of rotation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A coarser pitch has a greater blade angle. Its effect on thrust and RPM depends on airspeed and engine power."
+    },
+    {
+      "id": 154,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "Why is a failed engine's propeller feathered on aircraft equipped with a feathering system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce drag by aligning the blades more nearly with the airflow"
+        },
+        {
+          "value": "B",
+          "label": "To increase drag"
+        },
+        {
+          "value": "C",
+          "label": "To increase RPM after shutdown"
+        },
+        {
+          "value": "D",
+          "label": "To drive the starter"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Feathering reduces drag from a windmilling propeller. The system and approved procedure are aircraft-specific."
+    },
+    {
+      "id": 155,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "What is checked during propeller blade tracking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Propeller diameter only"
+        },
+        {
+          "value": "B",
+          "label": "Whether blade tips follow a common plane of rotation"
+        },
+        {
+          "value": "C",
+          "label": "Blade material composition"
+        },
+        {
+          "value": "D",
+          "label": "Spinner paint finish"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Blade tracking checks whether blades follow a common rotational plane. Incorrect tracking can contribute to vibration."
+    },
+    {
+      "id": 156,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "What is the primary aerodynamic purpose of a propeller spinner?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool engine oil"
+        },
+        {
+          "value": "B",
+          "label": "To measure propeller RPM"
+        },
+        {
+          "value": "C",
+          "label": "To streamline the propeller hub area"
+        },
+        {
+          "value": "D",
+          "label": "To increase blade mass"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A spinner provides a smooth aerodynamic transition around the hub and can reduce drag."
+    },
+    {
+      "id": 157,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "Why does an aircraft engine use an oil cooler?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove heat from the lubricating oil"
+        },
+        {
+          "value": "B",
+          "label": "To increase oil viscosity without limit"
+        },
+        {
+          "value": "C",
+          "label": "To remove every wear particle"
+        },
+        {
+          "value": "D",
+          "label": "To raise fuel pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Oil absorbs heat from engine components. The cooler transfers some heat to air or another medium."
+    },
+    {
+      "id": 158,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "What is the purpose of an oil pressure regulating valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control lubrication-system pressure within its designed range"
+        },
+        {
+          "value": "B",
+          "label": "To measure oil temperature only"
+        },
+        {
+          "value": "C",
+          "label": "To increase oil temperature"
+        },
+        {
+          "value": "D",
+          "label": "To direct oil into fuel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The regulating valve controls pressure by diverting or bypassing oil as designed, protecting components."
+    },
+    {
+      "id": 159,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "Under what condition may an oil filter bypass valve open?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase filter restriction"
+        },
+        {
+          "value": "B",
+          "label": "When restriction across the filter becomes excessive"
+        },
+        {
+          "value": "C",
+          "label": "To prevent oil from entering the engine"
+        },
+        {
+          "value": "D",
+          "label": "To reduce oil quantity indication"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A bypass valve can preserve oil flow if filter differential pressure becomes too high, although unfiltered oil may circulate."
+    },
+    {
+      "id": 160,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "What can trend monitoring of engine oil samples help identify?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It replaces borescope inspection"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees remaining engine life"
+        },
+        {
+          "value": "C",
+          "label": "Abnormal wear metals or contamination"
+        },
+        {
+          "value": "D",
+          "label": "Cylinder compression directly"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Oil analysis can reveal trends in wear metals, contaminants or oil condition, but does not replace inspections."
     }
   ],
   "notes": [
