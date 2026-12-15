@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 22,
+  "questionsCompleted": 23,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix C: Radio Aids and Instruments (Avionics)"
   ],
@@ -37,7 +37,7 @@
       "id": 5,
       "title": "Flight Instruments & Systems",
       "start": 20,
-      "end": 22
+      "end": 23
     }
   ],
   "questions": [
@@ -50,18 +50,6 @@
         {
           "value": "A",
           "label": "To provide bearing information based on the aircraft's magnetic bearing from the station"
-        },
-        {
-          "value": "B",
-          "label": "To provide slant-range distance only"
-        },
-        {
-          "value": "C",
-          "label": "To provide precise vertical guidance on final approach"
-        },
-        {
-          "value": "D",
-          "label": "To measure aircraft groundspeed directly"
         }
       ],
       "answer": "A",
@@ -74,23 +62,25 @@
       "question": "A VOR radial is defined as:",
       "options": [
         {
-          "value": "A",
+          "value": "D",
           "label": "The magnetic bearing from the aircraft to the station"
         },
         {
-          "value": "B",
-          "label": "The magnetic bearing from the VOR station to the aircraft"
-        },
-        {
-          "value": "C",
           "label": "The true track flown by the aircraft"
         },
         {
+          "value": "C",
+          "label": "The magnetic bearing from the VOR station to the aircraft"
+        },
+        {
           "value": "D",
-          "label": "The reciprocal of the aircraft's heading"
+          "label": "The magnetic bearing from the aircraft to the station"
+        },
+        {
+          "label": "The true track flown by the aircraft"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "A VOR radial is the magnetic bearing extending outward from the station. An aircraft located on the 090 radial is east of the station, regardless of the direction in which it is heading. The bearing to the station is the reciprocal, subject to the station's published magnetic reference."
     },
     {
@@ -100,7 +90,7 @@
       "question": "What does a DME system measure directly?",
       "options": [
         {
-          "value": "A",
+          "value": "C",
           "label": "Ground distance along the route"
         },
         {
@@ -109,11 +99,7 @@
         },
         {
           "value": "C",
-          "label": "True altitude above mean sea level"
-        },
-        {
-          "value": "D",
-          "label": "Bearing to the DME station"
+          "label": "Ground distance along the route"
         }
       ],
       "answer": "B",
@@ -126,23 +112,29 @@
       "question": "Why can DME distance differ from the aircraft's horizontal distance to the station?",
       "options": [
         {
-          "value": "A",
-          "label": "DME reports slant range, including the vertical component"
-        },
-        {
-          "value": "B",
           "label": "DME always uses true rather than magnetic north"
         },
         {
-          "value": "C",
           "label": "DME measures distance over the ground track flown"
         },
         {
+          "label": "DME corrects for wind automatically"
+        },
+        {
           "value": "D",
+          "label": "DME reports slant range, including the vertical component"
+        },
+        {
+          "label": "DME always uses true rather than magnetic north"
+        },
+        {
+          "label": "DME measures distance over the ground track flown"
+        },
+        {
           "label": "DME corrects for wind automatically"
         }
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "DME measures the direct line-of-sight distance between the airborne interrogator and the ground transponder. This is the hypotenuse of a triangle formed by horizontal distance and height above the station. The slant-range effect is most noticeable when the aircraft is high and close to the facility."
     },
     {
@@ -152,23 +144,19 @@
       "question": "An ADF receiver tuned to an NDB indicates the relative bearing of the station. To obtain the magnetic bearing to the station, the pilot should:",
       "options": [
         {
-          "value": "A",
-          "label": "Add the relative bearing to the magnetic heading, normalising to 360 degrees"
-        },
-        {
-          "value": "B",
+          "value": "C",
           "label": "Subtract the relative bearing from the true heading"
         },
         {
-          "value": "C",
-          "label": "Add variation to the relative bearing only"
+          "value": "B",
+          "label": "Add the relative bearing to the magnetic heading, normalising to 360 degrees"
         },
         {
-          "value": "D",
-          "label": "Use the reciprocal of the relative bearing"
+          "value": "C",
+          "label": "Subtract the relative bearing from the true heading"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Magnetic bearing to the station equals magnetic heading plus relative bearing, adjusted into the 000° to 360° range. This relationship assumes the indicated relative bearing is referenced to the aircraft nose and the heading input is magnetic. A fixed-card or manually computed presentation may require additional interpretation."
     },
     {
@@ -179,22 +167,10 @@
       "options": [
         {
           "value": "A",
-          "label": "Glide path"
-        },
-        {
-          "value": "B",
           "label": "Localizer"
-        },
-        {
-          "value": "C",
-          "label": "Marker beacon"
-        },
-        {
-          "value": "D",
-          "label": "DME"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "The localizer provides lateral guidance and defines the extended runway centreline. The glide path provides vertical guidance. Marker beacons or DME may provide distance or position information, depending on the installation."
     },
     {
@@ -204,23 +180,29 @@
       "question": "Which ILS component provides vertical guidance along the nominal approach path?",
       "options": [
         {
-          "value": "A",
           "label": "Localizer"
         },
         {
-          "value": "B",
           "label": "Outer marker"
         },
         {
-          "value": "C",
-          "label": "Glide path"
+          "label": "Approach lighting system"
         },
         {
           "value": "D",
+          "label": "Glide path"
+        },
+        {
+          "label": "Localizer"
+        },
+        {
+          "label": "Outer marker"
+        },
+        {
           "label": "Approach lighting system"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The glide path, also called glide slope in common operational usage, provides vertical guidance. It is normally arranged to define an approach path of approximately three degrees, although the published procedure and installation data must be followed rather than assuming a universal angle."
     },
     {
@@ -230,23 +212,25 @@
       "question": "What is the main purpose of ILS marker beacons, where installed?",
       "options": [
         {
-          "value": "A",
+          "value": "D",
           "label": "To provide aircraft heading"
         },
         {
-          "value": "B",
-          "label": "To identify specific positions along the approach path by coded audio and visual indications"
-        },
-        {
-          "value": "C",
           "label": "To transmit the runway weather report"
         },
         {
+          "value": "C",
+          "label": "To identify specific positions along the approach path by coded audio and visual indications"
+        },
+        {
           "value": "D",
-          "label": "To provide continuous slant-range distance"
+          "label": "To provide aircraft heading"
+        },
+        {
+          "label": "To transmit the runway weather report"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "Marker beacons identify defined points along an instrument approach by transmitting signals detected by the aircraft receiver. The cockpit indication and audio tone differ by marker type. Many modern procedures use DME or other fixes instead, so pilots must use the published approach chart."
     },
     {
@@ -258,18 +242,6 @@
         {
           "value": "A",
           "label": "It confirms that the receiver is tuned to the intended facility"
-        },
-        {
-          "value": "B",
-          "label": "It proves that the runway is clear"
-        },
-        {
-          "value": "C",
-          "label": "It confirms that the glide path angle is exactly three degrees"
-        },
-        {
-          "value": "D",
-          "label": "It replaces the need to check the approach chart"
         }
       ],
       "answer": "A",
@@ -282,23 +254,19 @@
       "question": "What is the purpose of a back-course localizer indication, where a back-course procedure is published?",
       "options": [
         {
-          "value": "A",
-          "label": "To provide a reciprocal localizer course that may require reverse-sensing awareness"
-        },
-        {
-          "value": "B",
+          "value": "C",
           "label": "To provide glide path guidance from the runway threshold"
         },
         {
-          "value": "C",
-          "label": "To provide DME distance"
+          "value": "B",
+          "label": "To provide a reciprocal localizer course that may require reverse-sensing awareness"
         },
         {
-          "value": "D",
-          "label": "To replace the front-course approach"
+          "value": "C",
+          "label": "To provide glide path guidance from the runway threshold"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "A back-course localizer procedure uses the reciprocal direction of a localizer facility where authorised and published. Depending on receiver presentation and avionics settings, reverse sensing can occur if the pilot does not select or interpret the course correctly. A back-course procedure should only be flown when published and equipped."
     },
     {
@@ -308,23 +276,25 @@
       "question": "What is the primary purpose of secondary surveillance radar (SSR) in cooperative surveillance?",
       "options": [
         {
-          "value": "A",
+          "value": "D",
           "label": "To detect aircraft solely from reflected primary radar energy"
         },
         {
-          "value": "B",
-          "label": "To interrogate aircraft transponders and receive coded replies"
-        },
-        {
-          "value": "C",
           "label": "To measure runway friction"
         },
         {
+          "value": "C",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        },
+        {
           "value": "D",
-          "label": "To provide terrain clearance warnings"
+          "label": "To detect aircraft solely from reflected primary radar energy"
+        },
+        {
+          "label": "To measure runway friction"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "Secondary surveillance radar interrogates airborne transponders and receives coded replies. Depending on the system and transponder capability, replies can include identity, altitude and other data. This differs from primary radar, which detects reflected radio energy without requiring an aircraft transponder."
     },
     {
@@ -334,20 +304,26 @@
       "question": "Which transponder code is internationally recognised as the general emergency code?",
       "options": [
         {
-          "value": "A",
           "label": "7000"
         },
         {
-          "value": "B",
           "label": "7500"
         },
         {
-          "value": "C",
           "label": "7600"
         },
         {
           "value": "D",
           "label": "7700"
+        },
+        {
+          "label": "7000"
+        },
+        {
+          "label": "7500"
+        },
+        {
+          "label": "7600"
         }
       ],
       "answer": "D",
@@ -360,7 +336,7 @@
       "question": "Which transponder code is associated with radio communication failure?",
       "options": [
         {
-          "value": "A",
+          "value": "C",
           "label": "7500"
         },
         {
@@ -369,11 +345,7 @@
         },
         {
           "value": "C",
-          "label": "7700"
-        },
-        {
-          "value": "D",
-          "label": "2000"
+          "label": "7500"
         }
       ],
       "answer": "B",
@@ -386,23 +358,25 @@
       "question": "What is the principal purpose of ACAS/TCAS?",
       "options": [
         {
-          "value": "A",
+          "value": "D",
           "label": "To provide weather radar imagery"
         },
         {
-          "value": "B",
-          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
-        },
-        {
-          "value": "C",
           "label": "To replace all ATC separation services"
         },
         {
+          "value": "C",
+          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+        },
+        {
           "value": "D",
-          "label": "To detect terrain directly below the aircraft"
+          "label": "To provide weather radar imagery"
+        },
+        {
+          "label": "To replace all ATC separation services"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "ACAS, commonly implemented as TCAS, provides airborne collision avoidance information using transponder replies from nearby aircraft. Depending on the system generation and encounter, it can issue traffic advisories and resolution advisories. It is not a substitute for normal see-and-avoid responsibilities or ATC services."
     },
     {
@@ -414,18 +388,6 @@
         {
           "value": "A",
           "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
-        },
-        {
-          "value": "B",
-          "label": "Wait for ATC approval before responding"
-        },
-        {
-          "value": "C",
-          "label": "Follow the traffic advisory symbol but ignore vertical guidance"
-        },
-        {
-          "value": "D",
-          "label": "Disconnect all transponders"
         }
       ],
       "answer": "A",
@@ -438,23 +400,29 @@
       "question": "What is the basic principle used by GNSS receivers to determine position?",
       "options": [
         {
-          "value": "A",
           "label": "Triangulation using only two satellites"
         },
         {
-          "value": "B",
-          "label": "Trilateration using measured signal travel times from multiple satellites"
-        },
-        {
-          "value": "C",
           "label": "Dead reckoning using heading and airspeed only"
         },
         {
+          "label": "Comparing localizer and glide path signals"
+        },
+        {
           "value": "D",
+          "label": "Trilateration using measured signal travel times from multiple satellites"
+        },
+        {
+          "label": "Triangulation using only two satellites"
+        },
+        {
+          "label": "Dead reckoning using heading and airspeed only"
+        },
+        {
           "label": "Comparing localizer and glide path signals"
         }
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "A GNSS receiver estimates its position by measuring signal travel times from multiple satellites and solving for its three-dimensional position and receiver clock offset. A minimum of four satellites is normally required for a full three-dimensional solution with clock correction. Geometry and signal integrity affect accuracy."
     },
     {
@@ -464,23 +432,25 @@
       "question": "What does RAIM provide in a GNSS navigation context?",
       "options": [
         {
-          "value": "A",
-          "label": "An independent check on the integrity of satellite navigation measurements using redundant satellite information"
-        },
-        {
-          "value": "B",
+          "value": "D",
           "label": "A direct measurement of radio altitude"
         },
         {
-          "value": "C",
           "label": "A method of increasing engine thrust"
         },
         {
+          "value": "C",
+          "label": "An independent check on the integrity of satellite navigation measurements using redundant satellite information"
+        },
+        {
           "value": "D",
-          "label": "A replacement for all navigation databases"
+          "label": "A direct measurement of radio altitude"
+        },
+        {
+          "label": "A method of increasing engine thrust"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Receiver Autonomous Integrity Monitoring uses redundant satellite measurements to assess whether the navigation solution is consistent and to detect certain satellite faults. Availability depends on satellite geometry and receiver capability. RAIM is an integrity-monitoring function, not a guarantee against every GNSS failure or interference event."
     },
     {
@@ -490,7 +460,7 @@
       "question": "What is a key characteristic of an inertial navigation system (INS)?",
       "options": [
         {
-          "value": "A",
+          "value": "C",
           "label": "It requires continuous reception of ground radio signals to calculate position"
         },
         {
@@ -499,11 +469,7 @@
         },
         {
           "value": "C",
-          "label": "It measures only magnetic heading"
-        },
-        {
-          "value": "D",
-          "label": "It provides position only when stationary"
+          "label": "It requires continuous reception of ground radio signals to calculate position"
         }
       ],
       "answer": "B",
@@ -518,18 +484,6 @@
         {
           "value": "A",
           "label": "To manage navigation and performance functions using aircraft and route data"
-        },
-        {
-          "value": "B",
-          "label": "To control cabin pressurisation only"
-        },
-        {
-          "value": "C",
-          "label": "To replace all flight crew monitoring"
-        },
-        {
-          "value": "D",
-          "label": "To act as the air traffic control authority"
         }
       ],
       "answer": "A",
@@ -542,23 +496,29 @@
       "question": "What does a radio altimeter measure?",
       "options": [
         {
-          "value": "A",
           "label": "Altitude above mean sea level"
         },
         {
-          "value": "B",
-          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
-        },
-        {
-          "value": "C",
           "label": "Pressure altitude above the standard datum"
         },
         {
+          "label": "Flight level relative to 1013.25 hPa"
+        },
+        {
           "value": "D",
+          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
+        },
+        {
+          "label": "Altitude above mean sea level"
+        },
+        {
+          "label": "Pressure altitude above the standard datum"
+        },
+        {
           "label": "Flight level relative to 1013.25 hPa"
         }
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "A radio altimeter measures the aircraft's height above the surface directly below it by using radio signals. It is especially useful during approach, landing and low-level operations. It is not a barometric altimeter and does not provide altitude above mean sea level."
     },
     {
@@ -568,23 +528,19 @@
       "question": "What is the purpose of an attitude indicator?",
       "options": [
         {
-          "value": "A",
-          "label": "To display aircraft pitch and bank attitude relative to a reference"
-        },
-        {
-          "value": "B",
+          "value": "C",
           "label": "To display magnetic variation"
         },
         {
-          "value": "C",
-          "label": "To measure engine exhaust gas temperature"
+          "value": "B",
+          "label": "To display aircraft pitch and bank attitude relative to a reference"
         },
         {
-          "value": "D",
-          "label": "To indicate distance to the next waypoint"
+          "value": "C",
+          "label": "To display magnetic variation"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The attitude indicator presents pitch and bank attitude relative to a stabilised reference. Traditional instruments use a gyroscope, while modern electronic displays derive attitude from an attitude and heading reference system or related sensors. The instrument is a key reference for instrument flight."
     },
     {
@@ -594,23 +550,25 @@
       "question": "What is the main purpose of an aircraft weather radar?",
       "options": [
         {
-          "value": "A",
-          "label": "To detect precipitation-related returns ahead of the aircraft"
-        },
-        {
-          "value": "B",
+          "value": "D",
           "label": "To identify all other aircraft regardless of transponder"
         },
         {
-          "value": "C",
           "label": "To measure true airspeed directly"
         },
         {
+          "value": "C",
+          "label": "To detect precipitation-related returns ahead of the aircraft"
+        },
+        {
           "value": "D",
-          "label": "To provide precision vertical approach guidance"
+          "label": "To identify all other aircraft regardless of transponder"
+        },
+        {
+          "label": "To measure true airspeed directly"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Airborne weather radar detects reflected energy from precipitation particles and displays areas of returns to help crews assess convective weather. It does not directly show turbulence in all conditions, and attenuation, tilt, gain and operating technique can affect interpretation. It should be used with other weather information."
     },
     {
@@ -622,18 +580,6 @@
         {
           "value": "A",
           "label": "To provide terrain and obstacle awareness and alert the crew to potentially hazardous proximity"
-        },
-        {
-          "value": "B",
-          "label": "To provide lateral navigation to a VOR"
-        },
-        {
-          "value": "C",
-          "label": "To control the aircraft's pressurisation schedule"
-        },
-        {
-          "value": "D",
-          "label": "To replace the radio altimeter"
         }
       ],
       "answer": "A",
