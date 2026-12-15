@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 20,
+  "questionsCompleted": 40,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix B: Aviation Meteorology"
   ],
@@ -38,6 +38,48 @@
       "title": "Meteorological Information",
       "start": 19,
       "end": 20
+    },
+    {
+      "id": 6,
+      "title": "Atmospheric Stability",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "id": 7,
+      "title": "Clouds & Precipitation",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "id": 8,
+      "title": "Fog & Visibility",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "id": 9,
+      "title": "Wind & Jet Streams",
+      "start": 30,
+      "end": 32
+    },
+    {
+      "id": 10,
+      "title": "Flight Hazards",
+      "start": 33,
+      "end": 36
+    },
+    {
+      "id": 11,
+      "title": "Air Masses & Fronts",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "id": 12,
+      "title": "Meteorological Information",
+      "start": 39,
+      "end": 40
     }
   ],
   "questions": [
@@ -540,6 +582,526 @@
       ],
       "answer": "D",
       "explanation": "A SIGMET advises flight crews and operators of specified significant meteorological phenomena that may be hazardous to the safety of aircraft operations en route. The phenomena covered, validity, area and message format are defined by the applicable ICAO and national procedures."
+    },
+    {
+      "id": 21,
+      "section": 6,
+      "topic": "Atmospheric Stability",
+      "question": "An unsaturated air parcel is lifted and cools at the dry adiabatic lapse rate. What determines whether it remains warmer or colder than the environment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's magnetic heading"
+        },
+        {
+          "value": "C",
+          "label": "The surface visibility alone"
+        },
+        {
+          "value": "D",
+          "label": "The cloud base reported by ATC"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For an unsaturated parcel, its temperature changes approximately at the dry adiabatic lapse rate as it rises. Comparing this rate with the environmental lapse rate indicates the parcel's relative buoyancy. Stability depends on the temperature structure of the environment, not on heading or visibility."
+    },
+    {
+      "id": 22,
+      "section": 6,
+      "topic": "Atmospheric Stability",
+      "question": "What is the general condition when the environmental lapse rate is greater than the dry adiabatic lapse rate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The atmosphere is absolutely unstable for unsaturated parcels"
+        },
+        {
+          "value": "B",
+          "label": "The atmosphere is absolutely stable"
+        },
+        {
+          "value": "C",
+          "label": "The atmosphere is necessarily isothermal"
+        },
+        {
+          "value": "D",
+          "label": "The atmosphere has no vertical motion"
+        }
+      ],
+      "answer": "B",
+      "explanation": "If the environmental temperature decreases with height faster than the dry adiabatic rate, a lifted unsaturated parcel cools more slowly than its environment and becomes warmer and more buoyant. This is an absolutely unstable lapse-rate condition for unsaturated parcels."
+    },
+    {
+      "id": 23,
+      "section": 6,
+      "topic": "Atmospheric Stability",
+      "question": "What is conditional instability?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The atmosphere is stable for every parcel"
+        },
+        {
+          "value": "B",
+          "label": "The atmosphere is unstable only when surface pressure is high"
+        },
+        {
+          "value": "C",
+          "label": "The atmosphere is unstable for saturated parcels but stable for unsaturated parcels"
+        },
+        {
+          "value": "D",
+          "label": "The atmosphere has zero lapse rate"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Conditional instability occurs when the environmental lapse rate lies between the saturated and dry adiabatic lapse rates. An unsaturated parcel may be stable, but after becoming saturated and cooling at the lower saturated adiabatic rate, it may become warmer than the environment and continue rising."
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "topic": "Atmospheric Stability",
+      "question": "Which process most directly causes air to reach saturation when it is lifted without adding moisture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compressional warming"
+        },
+        {
+          "value": "B",
+          "label": "Radiative heating"
+        },
+        {
+          "value": "C",
+          "label": "Frictional heating"
+        },
+        {
+          "value": "D",
+          "label": "Adiabatic cooling"
+        }
+      ],
+      "answer": "D",
+      "explanation": "As unsaturated air rises, pressure decreases and the parcel expands and cools adiabatically. Its relative humidity increases as temperature falls toward the dew point. If lifting continues, saturation and cloud formation may occur."
+    },
+    {
+      "id": 25,
+      "section": 7,
+      "topic": "Clouds & Precipitation",
+      "question": "Which cloud type is most commonly associated with strong convective development and thunderstorms?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altostratus"
+        },
+        {
+          "value": "B",
+          "label": "Cirrostratus"
+        },
+        {
+          "value": "C",
+          "label": "Cumulonimbus"
+        },
+        {
+          "value": "D",
+          "label": "Stratus"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cumulonimbus clouds develop through deep convection and are associated with thunderstorms, heavy showers, lightning, hail, turbulence and potentially severe icing. Their vertical extent and hazards can be substantial, so pilots should use current weather information and avoid hazardous cells."
+    },
+    {
+      "id": 26,
+      "section": 7,
+      "topic": "Clouds & Precipitation",
+      "question": "What is virga?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Precipitation that evaporates or sublimates before reaching the ground"
+        },
+        {
+          "value": "B",
+          "label": "A cloud that always produces hail"
+        },
+        {
+          "value": "C",
+          "label": "A type of freezing fog"
+        },
+        {
+          "value": "D",
+          "label": "A rotating column of air extending from a cloud"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Virga is precipitation that falls from a cloud but evaporates or sublimates before reaching the surface. Evaporation can cool the air and contribute to downdrafts, and virga may be associated with dry microburst potential in convective environments."
+    },
+    {
+      "id": 27,
+      "section": 7,
+      "topic": "Clouds & Precipitation",
+      "question": "What is the main distinction between freezing rain and ordinary rain?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Freezing rain is always solid ice before leaving the cloud"
+        },
+        {
+          "value": "B",
+          "label": "Ordinary rain occurs only below zero degrees Celsius"
+        },
+        {
+          "value": "C",
+          "label": "Freezing rain cannot occur near an airfield"
+        },
+        {
+          "value": "D",
+          "label": "Freezing rain consists of supercooled liquid drops that freeze on contact with surfaces"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Freezing rain consists of liquid water drops that remain supercooled below 0°C and freeze when they strike an aircraft or other surface. It can produce rapid and severe airframe icing, often associated with warm air overrunning a shallow subfreezing layer."
+    },
+    {
+      "id": 28,
+      "section": 8,
+      "topic": "Fog & Visibility",
+      "question": "Which condition is most conducive to radiation fog formation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Strong daytime heating and gusty winds"
+        },
+        {
+          "value": "B",
+          "label": "A rapidly moving cold front with deep convection"
+        },
+        {
+          "value": "C",
+          "label": "Clear skies, light winds and nocturnal cooling of a moist surface layer"
+        },
+        {
+          "value": "D",
+          "label": "Very dry air and strong solar radiation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Radiation fog commonly forms overnight when the ground loses heat by radiation and cools the air near the surface to its dew point. Clear skies, light winds and sufficient moisture favour formation. Strong winds may mix the layer and prevent a shallow radiation fog from developing."
+    },
+    {
+      "id": 29,
+      "section": 8,
+      "topic": "Fog & Visibility",
+      "question": "Advection fog most commonly forms when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm moist air moves over a colder surface and is cooled to saturation"
+        },
+        {
+          "value": "B",
+          "label": "Cold dry air moves over a hot desert"
+        },
+        {
+          "value": "C",
+          "label": "Air descends and warms rapidly"
+        },
+        {
+          "value": "D",
+          "label": "A thunderstorm produces a gust front"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Advection fog forms when moist air moves horizontally over a colder surface and is cooled to its dew point. It can persist with moderate wind because continued advection supplies moist air. It is common in coastal regions where warm moist air moves over colder water or land."
+    },
+    {
+      "id": 30,
+      "section": 9,
+      "topic": "Wind & Jet Streams",
+      "question": "What is the geostrophic wind balance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Balance between gravity and friction only"
+        },
+        {
+          "value": "B",
+          "label": "Balance between pressure-gradient force and Coriolis force"
+        },
+        {
+          "value": "C",
+          "label": "Balance between temperature and humidity"
+        },
+        {
+          "value": "D",
+          "label": "Balance between centrifugal force and engine thrust"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Geostrophic wind results when the pressure-gradient force is balanced by the Coriolis force, with friction negligible. It flows approximately parallel to straight isobars. This idealisation is most applicable above the friction layer and away from strong curvature."
+    },
+    {
+      "id": 31,
+      "section": 9,
+      "topic": "Wind & Jet Streams",
+      "question": "What is the general relationship between jet streams and strong horizontal temperature gradients?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Jet streams form only over the equator"
+        },
+        {
+          "value": "B",
+          "label": "Jet streams require calm upper winds"
+        },
+        {
+          "value": "C",
+          "label": "Jet streams are often found near strong horizontal temperature gradients"
+        },
+        {
+          "value": "D",
+          "label": "Jet streams are unrelated to thermal structure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Strong horizontal temperature gradients are associated with vertical wind shear through the thermal-wind relationship. This supports strong upper-level westerly winds and jet-stream formation, particularly near frontal zones and tropopause-level temperature contrasts."
+    },
+    {
+      "id": 32,
+      "section": 9,
+      "topic": "Wind & Jet Streams",
+      "question": "What is clear-air turbulence (CAT) most commonly associated with?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only heavy precipitation beneath cumulonimbus"
+        },
+        {
+          "value": "B",
+          "label": "Only surface heating over deserts"
+        },
+        {
+          "value": "C",
+          "label": "The absence of any horizontal wind"
+        },
+        {
+          "value": "D",
+          "label": "Strong wind shear, often near jet streams and upper-level fronts"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Clear-air turbulence can occur without visible cloud, often in regions of strong vertical or horizontal wind shear near jet streams, upper-level fronts and tropopause folds. It can be difficult to detect visually and may occur outside convective cloud."
+    },
+    {
+      "id": 33,
+      "section": 10,
+      "topic": "Flight Hazards",
+      "question": "What is a microburst?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
+        },
+        {
+          "value": "B",
+          "label": "A weak steady tailwind at cruise altitude"
+        },
+        {
+          "value": "C",
+          "label": "A type of high-level ice cloud"
+        },
+        {
+          "value": "D",
+          "label": "A slow change in barometric pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A microburst is an intense, localised downdraft that descends and spreads outward near the surface. An aircraft encountering it during take-off or landing may experience rapid headwind, downdraft and tailwind changes, producing a severe performance hazard."
+    },
+    {
+      "id": 34,
+      "section": 10,
+      "topic": "Flight Hazards",
+      "question": "Why is wind shear particularly hazardous during approach and landing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always improves lift"
+        },
+        {
+          "value": "B",
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
+        },
+        {
+          "value": "C",
+          "label": "It affects only the aircraft's compass"
+        },
+        {
+          "value": "D",
+          "label": "It can be corrected by changing QNH"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wind shear is a rapid change in wind speed or direction over a short distance. During approach and landing, a sudden loss of headwind or change to tailwind can reduce indicated airspeed and lift when the aircraft is close to the ground, leaving limited time and height for recovery."
+    },
+    {
+      "id": 35,
+      "section": 10,
+      "topic": "Flight Hazards",
+      "question": "What is the primary hazard from flying through a severe thunderstorm?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only a small change in outside air temperature"
+        },
+        {
+          "value": "B",
+          "label": "A guaranteed loss of radio communication"
+        },
+        {
+          "value": "C",
+          "label": "Only reduced visibility with no other hazards"
+        },
+        {
+          "value": "D",
+          "label": "A combination of severe turbulence, icing, hail, lightning, heavy precipitation and wind shear"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Severe thunderstorms can contain multiple simultaneous hazards, including extreme turbulence, hail, lightning, icing, heavy precipitation, strong updrafts and downdrafts, and wind shear. They should be avoided using appropriate separation and current weather information rather than penetrated."
+    },
+    {
+      "id": 36,
+      "section": 10,
+      "topic": "Flight Hazards",
+      "question": "What is the principal mechanism behind mountain-wave turbulence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Unstable air rising only over flat terrain"
+        },
+        {
+          "value": "B",
+          "label": "A local change in magnetic variation"
+        },
+        {
+          "value": "C",
+          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
+        },
+        {
+          "value": "D",
+          "label": "Radiation fog moving uphill"
+        }
+      ],
+      "answer": "C",
+      "explanation": "When stable air flows across a mountain barrier, it can be displaced vertically and oscillate downstream, producing mountain waves. Strong waves may create severe turbulence and rotor activity, particularly when wind speed and stability are favourable."
+    },
+    {
+      "id": 37,
+      "section": 11,
+      "topic": "Air Masses & Fronts",
+      "question": "What weather is commonly associated with a fast-moving cold front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Uniform calm conditions over a wide area"
+        },
+        {
+          "value": "B",
+          "label": "A relatively narrow band of showers or thunderstorms with a marked wind shift and temperature change"
+        },
+        {
+          "value": "C",
+          "label": "Only widespread radiation fog"
+        },
+        {
+          "value": "D",
+          "label": "No cloud development under any circumstances"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A fast-moving cold front often has a relatively steep frontal surface and a narrow band of active weather. Showers or thunderstorms, gusty winds, wind shifts and a temperature decrease may occur near passage, though the exact weather depends on moisture and stability."
+    },
+    {
+      "id": 38,
+      "section": 11,
+      "topic": "Air Masses & Fronts",
+      "question": "What is a typical feature of a warm front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A broad area of layered cloud and precipitation ahead of the surface front"
+        },
+        {
+          "value": "B",
+          "label": "A narrow line of dry air with no cloud"
+        },
+        {
+          "value": "C",
+          "label": "A sudden temperature decrease before the front"
+        },
+        {
+          "value": "D",
+          "label": "A guaranteed clear-air corridor"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Warm air commonly ascends gradually over retreating colder air along a warm frontal surface. This favours widespread layered cloud and precipitation ahead of the surface front, with visibility and icing hazards depending on the vertical temperature profile."
+    },
+    {
+      "id": 39,
+      "section": 12,
+      "topic": "Meteorological Information",
+      "question": "What is the main purpose of a SIGMET?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a routine airport passenger forecast"
+        },
+        {
+          "value": "B",
+          "label": "To report runway braking action only"
+        },
+        {
+          "value": "C",
+          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
+        },
+        {
+          "value": "D",
+          "label": "To replace all METAR observations"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A SIGMET provides information concerning specified significant meteorological phenomena that may affect the safety of aircraft operations. It is an en-route hazard advisory and should be considered with other current meteorological and operational information."
+    },
+    {
+      "id": 40,
+      "section": 12,
+      "topic": "Meteorological Information",
+      "question": "What is the main difference between a METAR and a TAF?",
+      "options": [
+        {
+          "value": "A",
+          "label": "METAR is a route forecast, while TAF is a pilot report"
+        },
+        {
+          "value": "B",
+          "label": "Both are forecasts but for different aircraft types"
+        },
+        {
+          "value": "C",
+          "label": "TAF reports only wind direction"
+        },
+        {
+          "value": "D",
+          "label": "METAR is an aerodrome routine observation, while TAF is an aerodrome forecast"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A METAR reports observed meteorological conditions at an aerodrome at a specified time. A TAF is a forecast of expected meteorological conditions for an aerodrome over a stated validity period. Both use standard coded formats and amendments may be issued when conditions warrant."
     }
   ]
 }
