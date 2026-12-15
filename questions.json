@@ -1087,7 +1087,8 @@
           "label": "The entire aircraft reaches Mach 1.0"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Critical Mach number is the lowest free-stream Mach number at which airflow over any part of the aircraft first reaches Mach 1. Local acceleration over the wing can make the airflow sonic before the aircraft itself reaches Mach 1. Shock waves and compressibility effects can then develop."
     },
     {
       "id": 42,
@@ -1111,7 +1112,8 @@
           "label": "Atmospheric pressure"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "For dry air, the local speed of sound is determined by the absolute temperature of the air. Pressure and density do not independently determine it when temperature is specified. Use Kelvin, not Celsius, in the square-root relationship."
     },
     {
       "id": 43,
@@ -1135,7 +1137,8 @@
           "label": "LSS = 661 / √T"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The approximate relationship is LSS = 38.95 × √T(K), giving speed in knots. The square root is essential because the speed of sound is proportional to the square root of absolute temperature. Never substitute Celsius directly."
     },
     {
       "id": 44,
@@ -1159,7 +1162,8 @@
           "label": "600 kts"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "At ISA sea-level temperature of 288.15 K (+15°C), the local speed of sound is approximately 661 kt. This is the familiar standard sea-level value; it changes with temperature at altitude."
     },
     {
       "id": 45,
@@ -1183,7 +1187,8 @@
           "label": "661 kts"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "At the ISA tropopause temperature of about −56.5°C, absolute temperature is about 216.65 K. Since speed of sound varies with √T, the value falls to approximately 573 kt."
     },
     {
       "id": 46,
@@ -1207,7 +1212,8 @@
           "label": "591 kts"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Mach number is TAS divided by local speed of sound. LSS ≈ 38.95 × √230 ≈ 591 kt; TAS = 0.80 × 591 ≈ 473 kt. The temperature must be converted to Kelvin before using the formula."
     },
     {
       "id": 47,
@@ -1231,7 +1237,8 @@
           "label": "ASI and Pressure Altimeter"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A conventional Machmeter combines an airspeed-sensing system with a pressure-altitude/static-pressure sensing element. The ASI-related part responds to pitot-static pressure difference, while the altimeter capsule responds to static pressure, allowing the instrument to indicate the ratio of TAS to local speed of sound."
     },
     {
       "id": 48,
@@ -1255,7 +1262,8 @@
           "label": "(Pitot − Static) / Static"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Mach number can be expressed using pitot (total) pressure and static pressure. The pitot-static difference represents impact pressure; comparing that difference with static pressure gives the pressure ratio from which Mach is determined. The simplified expression in the option is (Pitot − Static) / Static."
     },
     {
       "id": 49,
@@ -1279,7 +1287,8 @@
           "label": "Airspeed Indicator"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A Machmeter is designed to indicate Mach using pressure relationships rather than an ISA-calibrated airspeed scale. It therefore does not have the same density, temperature and compressibility interpretation errors as a conventional ASI; instrument errors can still exist."
     },
     {
       "id": 50,
@@ -1303,7 +1312,8 @@
           "label": "Decrease"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "In the troposphere, temperature normally decreases with height, so local speed of sound decreases. Since Mach = TAS / LSS, if TAS remains constant while LSS falls, the Mach number increases."
     },
     {
       "id": 51,
@@ -1327,7 +1337,8 @@
           "label": "Decrease"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "At constant Mach, TAS equals Mach multiplied by local speed of sound. As temperature and therefore speed of sound decrease through the troposphere, TAS decreases while Mach remains unchanged."
     },
     {
       "id": 52,
@@ -1351,7 +1362,8 @@
           "label": "Remain constant"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "In the ISA isothermal lower stratosphere, temperature remains approximately constant. Since local speed of sound depends on temperature, it also remains constant; at constant Mach, TAS therefore remains constant."
     },
     {
       "id": 53,
@@ -1375,7 +1387,8 @@
           "label": "Over-read"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A Machmeter uses static pressure as part of its pressure ratio. If the static source is blocked during a climb, the instrument's static-pressure input is trapped while actual static pressure falls. The resulting pressure ratio error causes the Machmeter to under-read in the standard blockage model used by this question bank."
     },
     {
       "id": 54,
@@ -1399,7 +1412,8 @@
           "label": "Under-read"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "If the static source is blocked during a descent, actual outside static pressure rises while the instrument retains the earlier, lower static pressure. This distorts the pressure ratio and causes an over-read in the standard blockage model used by this question bank."
     },
     {
       "id": 55,
@@ -1423,7 +1437,8 @@
           "label": "Under-read"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "With the pitot source blocked during a climb, the trapped total pressure remains while outside static pressure decreases. The pressure difference relative to static pressure becomes too large, so the Machmeter over-reads, following the same basic pitot-static blockage behaviour as an ASI."
     },
     {
       "id": 56,
@@ -1447,7 +1462,8 @@
           "label": "Remain constant"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "With the pitot source blocked during a descent, outside static pressure increases toward the trapped total pressure. The effective pitot-static pressure difference becomes too small, so the Machmeter under-reads."
     },
     {
       "id": 57,
@@ -1471,7 +1487,8 @@
           "label": "Directional Gyro"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The Machmeter uses pitot and static pressure inputs, so blockage effects are based on the same pressure-source principles as an airspeed indicator. The exact magnitude differs because the Machmeter also accounts for static pressure in its Mach computation."
     },
     {
       "id": 58,
@@ -1495,7 +1512,8 @@
           "label": "Static pressure inside the case"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The sealed aneroid capsule in the Machmeter senses static pressure changes within the instrument case. It provides the pressure-altitude component needed to relate impact pressure to the local speed of sound."
     },
     {
       "id": 59,
@@ -1519,7 +1537,8 @@
           "label": "373 K"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Absolute temperature is measured from absolute zero. Kelvin = Celsius + 273.15, so 0°C is 273.15 K, conventionally rounded to 273 K for this question."
     },
     {
       "id": 60,
@@ -1543,7 +1562,8 @@
           "label": "0.65"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Mach number = TAS ÷ local speed of sound = 450 ÷ 600 = 0.75. A Mach number below 1 means the aircraft is flying at a subsonic fraction of the local speed of sound."
     },
     {
       "id": 61,
