@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 160,
+  "questionsCompleted": 180,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
     "General aircraft systems and principles; type-specific limitations excluded"
@@ -39,6 +39,12 @@
       "title": "Fuel, Piston Engine, Propeller & Lubrication Systems",
       "start": 141,
       "end": 160
+    },
+    {
+      "id": 6,
+      "title": "Gas Turbine Engine Operation, Indications & Fire Protection",
+      "start": 161,
+      "end": 180
     }
   ],
   "questions": [
@@ -4201,6 +4207,526 @@
       ],
       "answer": "D",
       "explanation": "Oil analysis can reveal trends in wear metals, contaminants or oil condition, but does not replace inspections."
+    },
+    {
+      "id": 161,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the primary function of the compressor in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To raise the pressure of the incoming air before combustion"
+        },
+        {
+          "value": "B",
+          "label": "To extract all energy from the exhaust"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the mass flow to zero"
+        },
+        {
+          "value": "D",
+          "label": "To cool the fuel tank"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The compressor raises the pressure of incoming air so combustion can occur efficiently. It is driven by the turbine through a shaft."
+    },
+    {
+      "id": 162,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is compressor stall or surge potentially damaging to a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases thrust smoothly"
+        },
+        {
+          "value": "B",
+          "label": "It can cause unstable airflow, pressure fluctuations and abnormal mechanical loads"
+        },
+        {
+          "value": "C",
+          "label": "It prevents all turbine temperature rise"
+        },
+        {
+          "value": "D",
+          "label": "It only affects cabin pressurisation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Compressor instability can produce severe pressure fluctuations, vibration, loss of thrust and high mechanical or thermal loads."
+    },
+    {
+      "id": 163,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal function of the turbine section?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To atomise fuel in the tanks"
+        },
+        {
+          "value": "B",
+          "label": "To provide cabin oxygen"
+        },
+        {
+          "value": "C",
+          "label": "To extract energy from hot gas to drive the compressor and accessories"
+        },
+        {
+          "value": "D",
+          "label": "To measure exhaust gas temperature only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The turbine extracts energy from the hot gas stream to drive the compressor and, depending on design, accessories or a propeller/fan."
+    },
+    {
+      "id": 164,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of the combustion chamber in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce compressor pressure to ambient"
+        },
+        {
+          "value": "B",
+          "label": "To cool the lubricating oil"
+        },
+        {
+          "value": "C",
+          "label": "To store fuel for starting"
+        },
+        {
+          "value": "D",
+          "label": "To mix fuel with compressed air and release heat through controlled combustion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The combustion chamber mixes fuel with compressed air and burns it in a controlled, continuous process, raising gas temperature and energy."
+    },
+    {
+      "id": 165,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is meant by a spool in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A mechanically connected compressor and turbine assembly rotating on a common shaft"
+        },
+        {
+          "value": "B",
+          "label": "A fuel tank compartment"
+        },
+        {
+          "value": "C",
+          "label": "A separate cabin air duct"
+        },
+        {
+          "value": "D",
+          "label": "A fixed exhaust nozzle only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A spool is a rotating assembly of compressor stages and their driving turbine stages on a common shaft. Multi-spool engines have more than one."
+    },
+    {
+      "id": 166,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is a two-spool engine able to operate its compressor sections at different speeds?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The compressor sections are driven by the aircraft wheels"
+        },
+        {
+          "value": "B",
+          "label": "Each spool has its own mechanically independent shaft and turbine drive"
+        },
+        {
+          "value": "C",
+          "label": "Both spools are locked to the same fixed speed"
+        },
+        {
+          "value": "D",
+          "label": "The fuel pump controls each compressor blade directly"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Separate shafts allow the low- and high-pressure compressor/turbine assemblies to rotate at different speeds suited to their aerodynamic operating conditions."
+    },
+    {
+      "id": 167,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of variable stator vanes in an axial compressor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel tank pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control the landing gear"
+        },
+        {
+          "value": "C",
+          "label": "To adjust airflow direction and incidence to improve compressor operation over a range of speeds"
+        },
+        {
+          "value": "D",
+          "label": "To measure turbine blade temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Variable stator vanes alter airflow angle entering downstream rotor stages, helping maintain suitable incidence and compressor stability across operating conditions."
+    },
+    {
+      "id": 168,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal purpose of an engine fuel control unit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate cabin oxygen"
+        },
+        {
+          "value": "B",
+          "label": "To control hydraulic brake pressure"
+        },
+        {
+          "value": "C",
+          "label": "To determine runway friction"
+        },
+        {
+          "value": "D",
+          "label": "To meter fuel to the engine in response to operating demands and limits"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel control schedules fuel flow in response to relevant engine and control inputs while respecting operating limits. The architecture varies by engine."
+    },
+    {
+      "id": 169,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What does the term EGT refer to in gas turbine engine monitoring?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Exhaust gas temperature"
+        },
+        {
+          "value": "B",
+          "label": "Engine gearbox torque"
+        },
+        {
+          "value": "C",
+          "label": "Electrical generator transfer"
+        },
+        {
+          "value": "D",
+          "label": "Emergency ground thrust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "EGT is a measured exhaust gas temperature used as an important indication of engine thermal condition. Probe location and limits are engine-specific."
+    },
+    {
+      "id": 170,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is turbine blade cooling used in many gas turbine engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel viscosity"
+        },
+        {
+          "value": "B",
+          "label": "To keep blade material temperatures within acceptable limits despite very hot gas"
+        },
+        {
+          "value": "C",
+          "label": "To prevent compressor rotation"
+        },
+        {
+          "value": "D",
+          "label": "To reduce the engine bypass ratio to zero"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cooling air, often taken from compressor stages, protects turbine components from high gas temperatures. Cooling design is engine-specific."
+    },
+    {
+      "id": 171,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of an engine accessory gearbox?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase wing lift"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin outflow valves only"
+        },
+        {
+          "value": "C",
+          "label": "To drive engine accessories from the engine shaft"
+        },
+        {
+          "value": "D",
+          "label": "To provide propeller feathering on every aircraft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The accessory gearbox transmits mechanical power to equipment such as pumps and generators. The driven accessories depend on the engine design."
+    },
+    {
+      "id": 172,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of an engine starter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain cruise thrust"
+        },
+        {
+          "value": "B",
+          "label": "To regulate turbine blade clearance in flight"
+        },
+        {
+          "value": "C",
+          "label": "To measure fuel density"
+        },
+        {
+          "value": "D",
+          "label": "To rotate the engine to a speed at which it can become self-sustaining"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The starter accelerates the engine during start so that airflow and rotation are sufficient for ignition and acceleration to self-sustaining operation."
+    },
+    {
+      "id": 173,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What does an engine oil pressure indication primarily show?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure of lubricating oil in the monitored system"
+        },
+        {
+          "value": "B",
+          "label": "The quantity of oil remaining in the tank"
+        },
+        {
+          "value": "C",
+          "label": "The temperature of the turbine blades"
+        },
+        {
+          "value": "D",
+          "label": "The amount of fuel in the collector tank"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Oil pressure indication monitors pressure in the lubrication system. It is distinct from oil quantity and temperature indications."
+    },
+    {
+      "id": 174,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What is the purpose of a tachometer on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate cylinder head temperature"
+        },
+        {
+          "value": "B",
+          "label": "To indicate engine rotational speed"
+        },
+        {
+          "value": "C",
+          "label": "To measure manifold pressure"
+        },
+        {
+          "value": "D",
+          "label": "To measure fuel tank pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A tachometer indicates rotational speed, commonly in revolutions per minute. It does not directly indicate engine power."
+    },
+    {
+      "id": 175,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What does manifold pressure indicate in a normally aspirated piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure in the engine oil gallery"
+        },
+        {
+          "value": "B",
+          "label": "The pressure inside the fuel tank"
+        },
+        {
+          "value": "C",
+          "label": "The absolute pressure in the induction manifold"
+        },
+        {
+          "value": "D",
+          "label": "The exhaust gas temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Manifold pressure indicates induction-system pressure. In a normally aspirated engine it is influenced by throttle setting, engine speed and ambient pressure."
+    },
+    {
+      "id": 176,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What is the purpose of a cylinder head temperature (CHT) indication?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure exhaust thrust"
+        },
+        {
+          "value": "B",
+          "label": "To show fuel pressure at the carburettor"
+        },
+        {
+          "value": "C",
+          "label": "To indicate propeller blade angle"
+        },
+        {
+          "value": "D",
+          "label": "To monitor the temperature of the cylinder head at the sensor location"
+        }
+      ],
+      "answer": "D",
+      "explanation": "CHT monitoring helps detect excessive cylinder thermal loading. The allowable range and sensor location are engine-specific."
+    },
+    {
+      "id": 177,
+      "section": 6,
+      "topic": "Engine Starting",
+      "question": "Why is adequate starter duty-cycle control important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent overheating or damage to the starter and associated components"
+        },
+        {
+          "value": "B",
+          "label": "To increase the engine's maximum continuous thrust"
+        },
+        {
+          "value": "C",
+          "label": "To keep the fuel tanks pressurised"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for ignition"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Starter motors are designed for limited engagement periods and cooling intervals. Exceeding approved duty cycles can cause overheating or damage."
+    },
+    {
+      "id": 178,
+      "section": 6,
+      "topic": "Engine Starting",
+      "question": "Why is an engine motored without fuel or ignition during certain maintenance or abnormal procedures?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To achieve maximum take-off thrust"
+        },
+        {
+          "value": "B",
+          "label": "To rotate the engine and move air or clear residual fuel without normal combustion"
+        },
+        {
+          "value": "C",
+          "label": "To increase turbine inlet temperature"
+        },
+        {
+          "value": "D",
+          "label": "To pressurise the passenger cabin"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Motoring can ventilate the engine, clear residual fuel or assist specific procedures without normal combustion. It must follow approved instructions."
+    },
+    {
+      "id": 179,
+      "section": 6,
+      "topic": "Engine Fire Protection",
+      "question": "What is the purpose of an engine fire handle or fire switch on installations equipped with one?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine thrust automatically"
+        },
+        {
+          "value": "B",
+          "label": "To open all fuel crossfeed valves"
+        },
+        {
+          "value": "C",
+          "label": "To initiate specified fire actions such as isolating selected services and enabling extinguishing"
+        },
+        {
+          "value": "D",
+          "label": "To reset the flight data recorder"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A fire handle or switch may command fuel, hydraulic, pneumatic or electrical isolation and enable extinguisher discharge. Exact actions vary by aircraft."
+    },
+    {
+      "id": 180,
+      "section": 6,
+      "topic": "Engine Fire Protection",
+      "question": "Why must an extinguishing agent bottle have its pressure and condition monitored?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine oil pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin altitude"
+        },
+        {
+          "value": "C",
+          "label": "To measure engine vibration"
+        },
+        {
+          "value": "D",
+          "label": "To help ensure the agent is available for discharge when required"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bottle pressure and condition monitoring helps confirm readiness and identify leakage or faults. Servicing and limits follow approved maintenance data."
     }
   ],
   "notes": [
