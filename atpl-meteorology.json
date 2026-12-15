@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 60,
+  "questionsCompleted": 80,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix B: Aviation Meteorology"
   ],
@@ -122,6 +122,36 @@
       "title": "Meteorological Products",
       "start": 57,
       "end": 60
+    },
+    {
+      "id": 20,
+      "title": "Stability, Inversions & Boundary-Layer Winds",
+      "start": 61,
+      "end": 64
+    },
+    {
+      "id": 21,
+      "title": "Mountain Waves, Turbulence & Jet Streams",
+      "start": 65,
+      "end": 68
+    },
+    {
+      "id": 22,
+      "title": "Tropical Meteorology & Global Circulation",
+      "start": 69,
+      "end": 72
+    },
+    {
+      "id": 23,
+      "title": "Fog, Icing & Convective Hazards",
+      "start": 73,
+      "end": 76
+    },
+    {
+      "id": 24,
+      "title": "Weather Reports, Forecasts & Operational Hazards",
+      "start": 77,
+      "end": 80
     }
   ],
   "questions": [
@@ -1664,6 +1694,506 @@
       ],
       "answer": "D",
       "explanation": "Weather products describe conditions observed or forecast for specific times and areas. Since atmospheric conditions evolve, crews must check issue and validity times and obtain updates when necessary. Using stale information can lead to incorrect route, alternate or fuel decisions."
+    },
+    {
+      "id": 61,
+      "section": 20,
+      "question": "A temperature inversion is present in the lower atmosphere. Which effect is most likely under otherwise calm conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Enhanced vertical mixing"
+        },
+        {
+          "value": "B",
+          "label": "Suppression of vertical motion and trapping of pollutants or haze"
+        },
+        {
+          "value": "C",
+          "label": "Rapid development of deep convection"
+        },
+        {
+          "value": "D",
+          "label": "A guaranteed increase in surface wind"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inversion is a layer in which temperature increases with height. It is statically stable and resists vertical displacement, often suppressing mixing and allowing pollutants, smoke or haze to accumulate beneath it."
+    },
+    {
+      "id": 62,
+      "section": 20,
+      "question": "Which condition is most conducive to the formation of radiation fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Strong wind and extensive cloud"
+        },
+        {
+          "value": "B",
+          "label": "Dry air with a large dew-point depression"
+        },
+        {
+          "value": "C",
+          "label": "Warm air moving rapidly over a cold sea"
+        },
+        {
+          "value": "D",
+          "label": "Clear skies, light wind and a moist surface layer cooling overnight"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Radiation fog commonly forms overnight when the ground loses heat by long-wave radiation, cooling the air near the surface to its dew point. Clear skies favour cooling, while light wind provides limited mixing. Strong wind usually prevents a shallow surface inversion from becoming established."
+    },
+    {
+      "id": 63,
+      "section": 20,
+      "question": "A mountain wave is most likely to be well developed when the airflow is",
+      "options": [
+        {
+          "value": "A",
+          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
+        },
+        {
+          "value": "B",
+          "label": "Weak, unstable and parallel to the ridge"
+        },
+        {
+          "value": "C",
+          "label": "Strongly convective with no stable layer"
+        },
+        {
+          "value": "D",
+          "label": "Light and variable at all levels"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mountain waves are favoured by stable air and a sufficiently strong cross-ridge wind. The resulting oscillations can extend well downstream and produce severe turbulence, rotor activity and strong vertical currents."
+    },
+    {
+      "id": 64,
+      "section": 20,
+      "question": "Which feature is commonly associated with a mature tropical cyclone?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A cold core throughout the troposphere"
+        },
+        {
+          "value": "B",
+          "label": "A frontal boundary separating polar and tropical air"
+        },
+        {
+          "value": "C",
+          "label": "A warm-core low with organised deep convection around a relatively calm eye"
+        },
+        {
+          "value": "D",
+          "label": "A permanent surface anticyclone"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A mature tropical cyclone is generally a warm-core, non-frontal system. Deep convection and strong winds surround a comparatively calm eye, with the strongest winds often found in the eyewall. Its structure and intensity depend on oceanic and atmospheric conditions."
+    },
+    {
+      "id": 65,
+      "section": 21,
+      "question": "What is the primary aviation significance of a low-level temperature inversion accompanied by strong wind above it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It eliminates all turbulence"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees clear air below the inversion"
+        },
+        {
+          "value": "C",
+          "label": "It prevents wind shear"
+        },
+        {
+          "value": "D",
+          "label": "It can create significant low-level wind shear across the inversion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A marked change in wind speed or direction across a stable inversion can produce wind shear. Aircraft operating near the surface may experience rapid airspeed and flight-path changes, especially during take-off and landing."
+    },
+    {
+      "id": 66,
+      "section": 21,
+      "question": "Which statement best describes clear-air turbulence (CAT)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It can occur without visible cloud, often near jet streams or strong wind-shear zones"
+        },
+        {
+          "value": "B",
+          "label": "It occurs only inside cumulonimbus clouds"
+        },
+        {
+          "value": "C",
+          "label": "It is always indicated by precipitation on weather radar"
+        },
+        {
+          "value": "D",
+          "label": "It is confined to the planetary boundary layer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "CAT is turbulence in cloud-free air and is often associated with strong vertical or horizontal wind shear, particularly near jet streams and tropopause-level fronts. It may not be detected by conventional airborne weather radar because there may be no precipitation to reflect the radar energy."
+    },
+    {
+      "id": 67,
+      "section": 21,
+      "question": "In the Northern Hemisphere, the surface wind around a well-developed low-pressure system generally circulates",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clockwise and outward"
+        },
+        {
+          "value": "B",
+          "label": "Clockwise and inward"
+        },
+        {
+          "value": "C",
+          "label": "Anticlockwise and inward"
+        },
+        {
+          "value": "D",
+          "label": "Anticlockwise and outward"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Near the surface in the Northern Hemisphere, friction causes wind to cross isobars towards lower pressure while the Coriolis force deflects it to the right. Around a low, this produces an anticlockwise, inward spiral. Local terrain and system structure can modify the flow."
+    },
+    {
+      "id": 68,
+      "section": 21,
+      "question": "What is the main reason the tropopause is generally higher over the tropics than over polar regions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The tropics have a stronger Coriolis force"
+        },
+        {
+          "value": "B",
+          "label": "The tropical troposphere is generally warmer and deeper"
+        },
+        {
+          "value": "C",
+          "label": "Polar regions receive more solar heating"
+        },
+        {
+          "value": "D",
+          "label": "The stratosphere is absent over the tropics"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The warmer tropical atmosphere has a greater vertical extent, so the tropopause is typically higher and colder than at high latitudes. The tropopause is not a fixed altitude; its height varies with latitude, season and synoptic conditions."
+    },
+    {
+      "id": 69,
+      "section": 22,
+      "question": "Which combination is most likely to produce advection fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold dry air moving over a warm land surface"
+        },
+        {
+          "value": "B",
+          "label": "Rapid nocturnal radiational cooling under clear skies"
+        },
+        {
+          "value": "C",
+          "label": "Moist air moving horizontally over a colder surface"
+        },
+        {
+          "value": "D",
+          "label": "Subsiding dry air warming beneath a high-pressure system"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Advection fog forms when moist air moves over a sufficiently colder surface and is cooled to its dew point. Unlike radiation fog, it depends on horizontal transport of the air mass and can occur with moderate wind."
+    },
+    {
+      "id": 70,
+      "section": 22,
+      "question": "What is the expected effect of increasing air temperature on the density altitude, with pressure and humidity otherwise unchanged?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Density altitude increases"
+        },
+        {
+          "value": "B",
+          "label": "Density altitude decreases"
+        },
+        {
+          "value": "C",
+          "label": "Pressure altitude decreases"
+        },
+        {
+          "value": "D",
+          "label": "True altitude becomes equal to indicated altitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "As temperature increases, air density decreases for a given pressure. Density altitude therefore increases, reducing engine, propeller and aerodynamic performance. The effect is especially important during take-off and climb at high-elevation aerodromes."
+    },
+    {
+      "id": 71,
+      "section": 22,
+      "question": "Which atmospheric condition is most closely associated with a strong low-level nocturnal jet?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Deep daytime convective mixing"
+        },
+        {
+          "value": "B",
+          "label": "A well-mixed boundary layer with strong surface heating"
+        },
+        {
+          "value": "C",
+          "label": "A uniform wind profile with no vertical shear"
+        },
+        {
+          "value": "D",
+          "label": "A stable nocturnal boundary layer with an elevated wind-speed maximum"
+        }
+      ],
+      "answer": "D",
+      "explanation": "After sunset, surface cooling stabilises the boundary layer and reduces frictional coupling near the ground. Wind above the shallow stable layer can accelerate, producing a low-level jet and significant vertical wind shear."
+    },
+    {
+      "id": 72,
+      "section": 22,
+      "question": "A pilot receives a SIGMET for severe turbulence affecting the planned route and flight level. What is the correct operational interpretation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is routine information that can be disregarded if the sky is clear"
+        },
+        {
+          "value": "B",
+          "label": "It is a warning of significant en-route weather requiring assessment and appropriate avoidance or mitigation"
+        },
+        {
+          "value": "C",
+          "label": "It applies only to aircraft flying below 5,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "It confirms that turbulence will occur continuously throughout the entire FIR"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A SIGMET warns of specified significant en-route weather phenomena, including severe turbulence. The pilot and operator should assess the affected area, levels, validity and movement, then plan avoidance or other appropriate operational measures. A SIGMET does not mean the phenomenon is continuous at every point in the stated area."
+    },
+    {
+      "id": 73,
+      "section": 23,
+      "question": "Which process is most directly responsible for the release of latent heat during cloud formation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sublimation of liquid water into vapour"
+        },
+        {
+          "value": "B",
+          "label": "Evaporation of precipitation below cloud"
+        },
+        {
+          "value": "C",
+          "label": "Condensation of water vapour into liquid water"
+        },
+        {
+          "value": "D",
+          "label": "Mechanical mixing of two dry air masses"
+        }
+      ],
+      "answer": "C",
+      "explanation": "When water vapour condenses into liquid droplets, latent heat is released to the surrounding air. Deposition of vapour directly to ice also releases latent heat. This energy affects buoyancy and the development of clouds and storms."
+    },
+    {
+      "id": 74,
+      "section": 23,
+      "question": "What is the principal meteorological hazard associated with a strong sea-breeze front on a hot day?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A guaranteed reduction in cloud cover"
+        },
+        {
+          "value": "B",
+          "label": "A permanent increase in visibility"
+        },
+        {
+          "value": "C",
+          "label": "A uniform decrease in surface wind"
+        },
+        {
+          "value": "D",
+          "label": "A line of convergence that may trigger cumulus or thunderstorm development"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The advancing sea-breeze front creates low-level convergence between marine and inland flows. In a sufficiently moist and unstable atmosphere, this lifting can initiate cumulus development or thunderstorms, sometimes well inland."
+    },
+    {
+      "id": 75,
+      "section": 23,
+      "question": "Which statement about the Intertropical Convergence Zone (ITCZ) is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is a belt of low-level convergence and rising motion near the meeting of the trade winds"
+        },
+        {
+          "value": "B",
+          "label": "It is a permanent high-pressure belt with descending air"
+        },
+        {
+          "value": "C",
+          "label": "It is fixed at the geographic equator throughout the year"
+        },
+        {
+          "value": "D",
+          "label": "It is the boundary between the polar easterlies and westerlies"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The ITCZ is a region where the trade winds converge, promoting rising motion, cloudiness and frequent showers or thunderstorms. Its mean position migrates seasonally with the zone of maximum solar heating and is not fixed on the geographic equator."
+    },
+    {
+      "id": 76,
+      "section": 23,
+      "question": "Why can freezing rain create particularly hazardous icing conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It consists only of dry snow crystals"
+        },
+        {
+          "value": "B",
+          "label": "Supercooled liquid drops freeze on contact and may produce rapid ice accretion"
+        },
+        {
+          "value": "C",
+          "label": "It occurs only when the aircraft is above the tropopause"
+        },
+        {
+          "value": "D",
+          "label": "It cannot adhere to aircraft surfaces"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Freezing rain consists of supercooled liquid drops that freeze on contact with a surface below 0°C. The large droplets can spread over surfaces before freezing, creating rapid and potentially severe clear or mixed ice accretion."
+    },
+    {
+      "id": 77,
+      "section": 24,
+      "question": "Which change is most likely as a cold front passes a location in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressure rises steadily throughout the approach and temperature rises sharply after passage"
+        },
+        {
+          "value": "B",
+          "label": "Wind remains unchanged and cloud disappears before the front arrives"
+        },
+        {
+          "value": "C",
+          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
+        },
+        {
+          "value": "D",
+          "label": "Dew point always rises substantially after passage"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A typical cold-front passage is associated with a wind shift, a fall in temperature and often a marked change in pressure tendency. The exact sequence varies with frontal structure, movement and local conditions; showers or thunderstorms may occur along or ahead of the front."
+    },
+    {
+      "id": 78,
+      "section": 24,
+      "question": "What does a 'PROB30' group in a TAF indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A 30-knot wind"
+        },
+        {
+          "value": "B",
+          "label": "A probability of 30 oktas cloud cover"
+        },
+        {
+          "value": "C",
+          "label": "A forecast condition lasting exactly 30 minutes"
+        },
+        {
+          "value": "D",
+          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
+        }
+      ],
+      "answer": "D",
+      "explanation": "PROB30 indicates a 30 percent probability of the conditions that follow occurring during the specified period. It is a probability group, not a wind speed, cloud amount or duration by itself. Interpret it with the applicable TAF coding rules."
+    },
+    {
+      "id": 79,
+      "section": 24,
+      "question": "Which situation is most likely to favour the formation of an aircraft contrail that persists and spreads?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A cold, moist upper-tropospheric environment near or above ice saturation"
+        },
+        {
+          "value": "B",
+          "label": "A warm, dry lower troposphere"
+        },
+        {
+          "value": "C",
+          "label": "A strong surface inversion with no upper-level moisture"
+        },
+        {
+          "value": "D",
+          "label": "A cloud-free atmosphere with very low relative humidity at cruise level"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Contrails form when water vapour from engine exhaust mixes with cold ambient air and condenses or deposits into ice crystals. Persistence and spreading are favoured when the surrounding air is sufficiently moist with respect to ice; in dry air, contrails dissipate quickly."
+    },
+    {
+      "id": 80,
+      "section": 24,
+      "question": "Which statement best describes a microburst?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A broad, long-lasting upper-level jet stream"
+        },
+        {
+          "value": "B",
+          "label": "A localised, intense downdraft that spreads out on reaching the surface and can create severe wind shear"
+        },
+        {
+          "value": "C",
+          "label": "A rotating column of air extending from a cloud to the ground"
+        },
+        {
+          "value": "D",
+          "label": "A gradual increase in wind speed with height over several hundred kilometres"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A microburst is a concentrated downdraft that descends from a convective cloud and spreads radially after reaching the surface. The resulting rapid changes in headwind, tailwind and vertical airflow can be extremely hazardous during take-off and landing."
     }
   ]
 }
