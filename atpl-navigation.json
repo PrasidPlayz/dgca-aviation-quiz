@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 60,
+  "questionsCompleted": 80,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix A: Air Navigation"
   ],
@@ -104,6 +104,36 @@
       "title": "Chart Use & In-flight Navigation",
       "start": 57,
       "end": 60
+    },
+    {
+      "id": 17,
+      "title": "Chart Scales, Projections & Geodetic Datums",
+      "start": 61,
+      "end": 64
+    },
+    {
+      "id": 18,
+      "title": "Chart Interpretation & Distance Measurement",
+      "start": 65,
+      "end": 68
+    },
+    {
+      "id": 19,
+      "title": "Track, Time & Flight Planning Calculations",
+      "start": 69,
+      "end": 72
+    },
+    {
+      "id": 20,
+      "title": "Geographical References & Chart Features",
+      "start": 73,
+      "end": 76
+    },
+    {
+      "id": 21,
+      "title": "Navigation Planning & Coordinate Integrity",
+      "start": 77,
+      "end": 80
     }
   ],
   "questions": [
@@ -1646,6 +1676,506 @@
       ],
       "answer": "D",
       "explanation": "When position uncertainty becomes significant, the pilot should prioritise terrain and traffic safety, follow the applicable lost-position procedure, use available navigation aids and request assistance from ATS when appropriate. Random manoeuvres or unsafe descent can increase the hazard."
+    },
+    {
+      "id": 61,
+      "section": 17,
+      "question": "A chart is drawn at a scale of 1:500,000. What ground distance is represented by 4 cm on the chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "20 km"
+        },
+        {
+          "value": "B",
+          "label": "2 km"
+        },
+        {
+          "value": "C",
+          "label": "200 km"
+        },
+        {
+          "value": "D",
+          "label": "8 km"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At a scale of 1:500,000, one centimetre represents 500,000 cm, or 5 km. Therefore 4 cm represents 20 km. Always convert the chart and ground units consistently before measuring."
+    },
+    {
+      "id": 62,
+      "section": 17,
+      "question": "On a Mercator chart, why does the scale increase with latitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Earth becomes wider towards the poles"
+        },
+        {
+          "value": "B",
+          "label": "Meridians become parallel on the Earth"
+        },
+        {
+          "value": "C",
+          "label": "The projection stretches east-west distances increasingly towards the poles"
+        },
+        {
+          "value": "D",
+          "label": "The chart uses a different datum at high latitudes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Mercator projection is conformal, but its linear scale increases with latitude. The east-west and north-south scale factors increase together, preserving local angles while greatly exaggerating area and distance near the poles."
+    },
+    {
+      "id": 63,
+      "section": 17,
+      "question": "What is the principal effect of meridian convergence when comparing true directions at two separated positions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "True north is identical in direction at every point"
+        },
+        {
+          "value": "B",
+          "label": "The local true meridians are not parallel, so their directions differ"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic variation changes by the same amount"
+        },
+        {
+          "value": "D",
+          "label": "A rhumb line becomes a great circle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Meridians converge towards the poles. Consequently, local true north directions at two different positions are not parallel. This matters when transferring bearings or tracks between positions, particularly over long east-west distances."
+    },
+    {
+      "id": 64,
+      "section": 17,
+      "question": "A pilot measures 7.2 cm between two points on a chart with a scale of 1:250,000. What is the corresponding ground distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.8 NM"
+        },
+        {
+          "value": "B",
+          "label": "7.2 NM"
+        },
+        {
+          "value": "C",
+          "label": "18 NM"
+        },
+        {
+          "value": "D",
+          "label": "18 km"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At 1:250,000, one centimetre represents 2.5 km. Thus 7.2 cm represents 18 km. Converting to nautical miles gives approximately 9.7 NM, so check the options carefully: the correct metric distance is 18 km."
+    },
+    {
+      "id": 65,
+      "section": 18,
+      "question": "Which statement best describes a conformal chart projection?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It preserves the area of all represented regions"
+        },
+        {
+          "value": "B",
+          "label": "It preserves local angles and shapes of sufficiently small features"
+        },
+        {
+          "value": "C",
+          "label": "It preserves every great-circle route as a straight line"
+        },
+        {
+          "value": "D",
+          "label": "It preserves all distances in every direction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A conformal projection preserves local angles and therefore the shape of sufficiently small features. It does not generally preserve area or distance, and conformality alone does not make great circles straight."
+    },
+    {
+      "id": 66,
+      "section": 18,
+      "question": "A route is 240 NM long and the planned groundspeed is 160 kt. What is the planned en-route time, excluding climb and descent allowances?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour 30 minutes"
+        },
+        {
+          "value": "B",
+          "label": "1 hour 20 minutes"
+        },
+        {
+          "value": "C",
+          "label": "1 hour 40 minutes"
+        },
+        {
+          "value": "D",
+          "label": "2 hours"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Time equals distance divided by groundspeed: 240 NM ÷ 160 kt = 1.5 hours, or 1 hour 30 minutes. This is a simple cruise planning calculation and assumes the stated groundspeed applies throughout."
+    },
+    {
+      "id": 67,
+      "section": 18,
+      "question": "Which error is most likely if a pilot reads a chart distance using a scale intended for a different chart projection or scale?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A change in magnetic dip"
+        },
+        {
+          "value": "B",
+          "label": "A change in compass deviation"
+        },
+        {
+          "value": "C",
+          "label": "A change in magnetic variation"
+        },
+        {
+          "value": "D",
+          "label": "A systematic distance measurement error"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A chart scale is valid only for the chart and scale for which it is provided. Using an unrelated scale produces a systematic distance error, which can then affect groundspeed, ETA and fuel calculations."
+    },
+    {
+      "id": 68,
+      "section": 18,
+      "question": "What does the term 'datum' identify in the context of charted geographical coordinates?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's pressure reference"
+        },
+        {
+          "value": "B",
+          "label": "The magnetic reference direction"
+        },
+        {
+          "value": "C",
+          "label": "The reference ellipsoid and origin used to define positions"
+        },
+        {
+          "value": "D",
+          "label": "The chart's contour interval"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A geodetic datum defines the reference framework used to express geographic coordinates, including an ellipsoid and its relationship to the Earth. Coordinates from different datums can differ, so the datum must be understood when plotting or transferring positions."
+    },
+    {
+      "id": 69,
+      "section": 19,
+      "question": "A pilot wishes to convert a true track to a magnetic track. Which relationship is used?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic track equals true track plus deviation only"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic track equals true track plus compass error"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic track is obtained by applying local magnetic variation to true track"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic track is always the reciprocal of true track"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Magnetic variation is the angular difference between true north and magnetic north. Apply the local variation with the correct east/west sign convention to convert between true and magnetic directions. Compass deviation is a separate correction between magnetic and compass directions."
+    },
+    {
+      "id": 70,
+      "section": 19,
+      "question": "Which statement about a Lambert conformal conic chart is generally correct for mid-latitude route planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is primarily designed to make all meridians parallel"
+        },
+        {
+          "value": "B",
+          "label": "Meridians are straight lines converging towards a common point, and parallels are arcs of circles"
+        },
+        {
+          "value": "C",
+          "label": "All great circles are represented as straight lines"
+        },
+        {
+          "value": "D",
+          "label": "Its scale is constant everywhere"
+        }
+      ],
+      "answer": "B",
+      "explanation": "On a Lambert conformal conic projection, meridians are straight lines that converge and parallels are arcs of concentric circles. It is widely useful for mid-latitude aeronautical charts because it combines conformality with relatively moderate distortion over its intended region."
+    },
+    {
+      "id": 71,
+      "section": 19,
+      "question": "An aircraft departs at 0935 UTC and the planned flight time is 2 hours 48 minutes. What is the ETA in UTC, ignoring any time-zone conversion?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1223 UTC"
+        },
+        {
+          "value": "B",
+          "label": "1213 UTC"
+        },
+        {
+          "value": "C",
+          "label": "1233 UTC"
+        },
+        {
+          "value": "D",
+          "label": "1243 UTC"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Adding 2 hours gives 1135 UTC, and adding a further 48 minutes gives 1223 UTC. For flight planning, retain UTC consistently unless a local-time conversion is specifically required."
+    },
+    {
+      "id": 72,
+      "section": 19,
+      "question": "What is the main reason for using a common geodetic reference system such as WGS 84 in global navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It eliminates all navigation errors"
+        },
+        {
+          "value": "B",
+          "label": "It makes magnetic variation zero"
+        },
+        {
+          "value": "C",
+          "label": "It ensures every chart projection has identical scale"
+        },
+        {
+          "value": "D",
+          "label": "It provides a consistent global reference for positions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A common geodetic reference system allows positions from different navigation databases, charts and satellite navigation systems to be compared consistently. It does not remove measurement, charting or navigation errors, but it reduces discrepancies caused by incompatible reference frames."
+    },
+    {
+      "id": 73,
+      "section": 20,
+      "question": "Which statement best describes a small circle on a spherical Earth?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Its plane always passes through the Earth's centre"
+        },
+        {
+          "value": "B",
+          "label": "It is necessarily a line of constant longitude"
+        },
+        {
+          "value": "C",
+          "label": "It is the shortest path between any two points on the Earth"
+        },
+        {
+          "value": "D",
+          "label": "Its plane does not pass through the Earth's centre"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A small circle is formed by the intersection of a sphere with a plane that does not pass through the sphere's centre. Most parallels of latitude are small circles; the equator is the special parallel that is also a great circle."
+    },
+    {
+      "id": 74,
+      "section": 20,
+      "question": "A pilot uses the 1-in-60 rule to estimate track error. The aircraft is 3 NM off track after flying 90 NM. Approximately how many degrees is the track error?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 degrees"
+        },
+        {
+          "value": "B",
+          "label": "3 degrees"
+        },
+        {
+          "value": "C",
+          "label": "1 degree"
+        },
+        {
+          "value": "D",
+          "label": "6 degrees"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 1-in-60 rule estimates angular error in degrees as (off-track distance ÷ distance flown) × 60. Here, (3 ÷ 90) × 60 = 2 degrees. It is an approximation and is most useful for relatively small angles."
+    },
+    {
+      "id": 75,
+      "section": 20,
+      "question": "Which factor most directly determines the amount of magnetic variation at a particular location?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's heading"
+        },
+        {
+          "value": "B",
+          "label": "The compass installation"
+        },
+        {
+          "value": "C",
+          "label": "The angular difference between geographic and magnetic north at that location"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's latitude alone"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Magnetic variation is the angle between true north and magnetic north at a given place and date. It varies geographically and over time as the Earth's magnetic field changes; it is not determined by the aircraft's heading or installation."
+    },
+    {
+      "id": 76,
+      "section": 20,
+      "question": "A pilot plans 360 NM at 180 kt groundspeed. If the actual groundspeed is 20 kt lower and all else remains constant, what is the actual flight time?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour 48 minutes"
+        },
+        {
+          "value": "B",
+          "label": "2 hours 15 minutes"
+        },
+        {
+          "value": "C",
+          "label": "2 hours"
+        },
+        {
+          "value": "D",
+          "label": "2 hours 30 minutes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The actual groundspeed is 160 kt. Time = 360 ÷ 160 = 2.25 hours, which is 2 hours 15 minutes. The example illustrates why groundspeed updates matter to ETA and fuel monitoring."
+    },
+    {
+      "id": 77,
+      "section": 21,
+      "question": "Which chart feature is most useful for identifying terrain elevation at a specific point between labelled spot heights?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Contour lines"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic isogonic lines"
+        },
+        {
+          "value": "C",
+          "label": "Rhumb lines"
+        },
+        {
+          "value": "D",
+          "label": "Grid convergence lines"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Contour lines join points of equal elevation and allow a pilot to interpret the shape and relative height of terrain. The contour interval and chart datum must be considered; contours do not by themselves provide obstacle clearance assurance."
+    },
+    {
+      "id": 78,
+      "section": 21,
+      "question": "A pilot is converting a distance measured in statute miles to nautical miles. Which approximate conversion is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 NM = 1.5 statute miles"
+        },
+        {
+          "value": "B",
+          "label": "1 statute mile = 1.5 NM"
+        },
+        {
+          "value": "C",
+          "label": "1 NM = 2 statute miles"
+        },
+        {
+          "value": "D",
+          "label": "1 NM = 1.15 statute miles"
+        }
+      ],
+      "answer": "D",
+      "explanation": "One nautical mile is approximately 1.1508 statute miles. Conversely, one statute mile is about 0.869 nautical miles. Use the conversion appropriate to the units given and avoid reversing the ratio."
+    },
+    {
+      "id": 79,
+      "section": 21,
+      "question": "What is the purpose of a chart's legend?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To state the aircraft's minimum safe altitude"
+        },
+        {
+          "value": "B",
+          "label": "To explain the symbols, colours and conventions used on the chart"
+        },
+        {
+          "value": "C",
+          "label": "To provide the current magnetic deviation of the aircraft"
+        },
+        {
+          "value": "D",
+          "label": "To replace the chart's scale and datum information"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The legend explains chart symbology, colours, abbreviations and other conventions. Pilots must also check the chart title, edition, effective date, scale, datum and notes because the legend alone does not establish currency or suitability."
+    },
+    {
+      "id": 80,
+      "section": 21,
+      "question": "A position is plotted using latitude and longitude from a source referenced to a different datum than the chart. What is the appropriate action?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Assume the difference is negligible at all locations"
+        },
+        {
+          "value": "B",
+          "label": "Apply magnetic deviation to the plotted position"
+        },
+        {
+          "value": "C",
+          "label": "Verify the datum and use an approved transformation or matching reference data"
+        },
+        {
+          "value": "D",
+          "label": "Change the plotted longitude by one minute"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Coordinates referenced to different datums may not coincide exactly. The pilot or planner should verify the reference systems and use approved transformation or matching chart/database data. An arbitrary coordinate adjustment is unsafe."
     }
   ]
 }
