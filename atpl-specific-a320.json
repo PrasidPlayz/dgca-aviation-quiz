@@ -377,8 +377,8 @@
     },
     {
       "id": 13,
-      "section": 2,
-      "topic": "Flight Controls & Fly-by-Wire",
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
       "question": "What is the principal purpose of the flight augmentation computers (FACs)?",
       "options": [
         {
@@ -533,8 +533,8 @@
     },
     {
       "id": 19,
-      "section": 3,
-      "topic": "Hydraulic & Landing Gear Systems",
+      "section": 4,
+      "topic": "Electrical Power",
       "question": "What is the purpose of the brake and steering control architecture?",
       "options": [
         {
@@ -689,8 +689,8 @@
     },
     {
       "id": 25,
-      "section": 4,
-      "topic": "Electrical Power",
+      "section": 5,
+      "topic": "Fuel & Powerplant",
       "question": "Why are electrical bus-tie and bus-supply arrangements important?",
       "options": [
         {
@@ -845,8 +845,8 @@
     },
     {
       "id": 31,
-      "section": 5,
-      "topic": "Fuel & Powerplant",
+      "section": 6,
+      "topic": "Pneumatic, Air Conditioning & Pressurisation",
       "question": "Which statement about A320 fuel-system details is safest for a study bank?",
       "options": [
         {
@@ -975,8 +975,8 @@
     },
     {
       "id": 36,
-      "section": 6,
-      "topic": "Pneumatic, Air Conditioning & Pressurisation",
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
       "question": "Why is the outflow valve important in a pressurised aircraft?",
       "options": [
         {
