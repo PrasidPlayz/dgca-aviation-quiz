@@ -11,7 +11,7 @@
       "label": "Air Navigation",
       "file": "atpl-navigation.json",
       "target": 200,
-      "completed": 20,
+      "completed": 40,
       "status": "in_progress",
       "syllabus": "Appendix A"
     },
@@ -20,7 +20,7 @@
       "label": "Aviation Meteorology",
       "file": "atpl-meteorology.json",
       "target": 200,
-      "completed": 20,
+      "completed": 40,
       "status": "in_progress",
       "syllabus": "Appendix B"
     },
