@@ -5109,5 +5109,6 @@
       "answer": "B",
       "explanation": "Integrated displays depend on sensor integrity, database currency and crew entries. Pilots must monitor and cross-check rather than treat displayed guidance as infallible."
     }
-  ]
+  ],
+  "contentReviewStatus": "structural_checks_passed; independent instructor/SME factual sign-off outstanding"
 }
