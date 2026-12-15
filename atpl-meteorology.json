@@ -356,7 +356,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A measure of wind speed at the surface"
+          "label": "A stable layer that suppresses vertical mixing"
         },
         {
           "value": "B",
@@ -364,15 +364,15 @@
         },
         {
           "value": "C",
-          "label": "A line joining equal sea-level temperatures"
+          "label": "Suppression of vertical motion and trapping of pollutants or haze"
         },
         {
           "value": "D",
-          "label": "A pressure datum used only for runway elevation"
+          "label": "Anticlockwise and inward"
         }
       ],
       "answer": "B",
-      "explanation": "The troposphere. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The troposphere. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 13,
@@ -382,15 +382,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A line of equal rainfall accumulation"
+          "label": "The troposphere"
         },
         {
           "value": "B",
-          "label": "The mass of water vapour per unit volume"
+          "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
           "value": "C",
-          "label": "A forecast of cloud-base height"
+          "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
         },
         {
           "value": "D",
@@ -398,7 +398,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Roughly 8 to 12 km, with significant variation. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Roughly 8 to 12 km, with significant variation. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 14,
@@ -408,7 +408,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A measure of wind speed at the surface"
+          "label": "The weight of the overlying air column decreases"
         },
         {
           "value": "B",
@@ -416,15 +416,15 @@
         },
         {
           "value": "C",
-          "label": "A line joining equal sea-level temperatures"
+          "label": "Points of equal geopotential height"
         },
         {
           "value": "D",
-          "label": "A pressure datum used only for runway elevation"
+          "label": "Approximately 6.5°C per 1,000 m"
         }
       ],
       "answer": "B",
-      "explanation": "The tropical troposphere is deeper due to stronger heating and convection. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The tropical troposphere is deeper due to stronger heating and convection. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 15,
@@ -434,11 +434,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A line of equal rainfall accumulation"
+          "label": "Suppression of vertical motion and trapping of pollutants or haze"
         },
         {
           "value": "B",
-          "label": "The mass of water vapour per unit volume"
+          "label": "Anticlockwise and inward"
         },
         {
           "value": "C",
@@ -446,11 +446,11 @@
         },
         {
           "value": "D",
-          "label": "A forecast of cloud-base height"
+          "label": "Density altitude increases"
         }
       ],
       "answer": "C",
-      "explanation": "Solar radiation, redistributed by the atmosphere and Earth's surface. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Solar radiation, redistributed by the atmosphere and Earth's surface. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 16,
@@ -464,19 +464,19 @@
         },
         {
           "value": "B",
-          "label": "A measure of wind speed at the surface"
+          "label": "Roughly 8 to 12 km, with significant variation"
         },
         {
           "value": "C",
-          "label": "A line joining equal sea-level temperatures"
+          "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
           "value": "D",
-          "label": "A pressure datum used only for runway elevation"
+          "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
         }
       ],
       "answer": "A",
-      "explanation": "Density altitude is pressure altitude corrected for non-standard air density, especially temperature. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Density altitude is pressure altitude corrected for non-standard air density, especially temperature. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 17,
@@ -490,19 +490,19 @@
         },
         {
           "value": "B",
-          "label": "A line of equal rainfall accumulation"
+          "label": "Points of equal geopotential height"
         },
         {
           "value": "C",
-          "label": "The mass of water vapour per unit volume"
+          "label": "Approximately 6.5°C per 1,000 m"
         },
         {
           "value": "D",
-          "label": "A forecast of cloud-base height"
+          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
         }
       ],
       "answer": "A",
-      "explanation": "Lower than indicated altitude. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Lower than indicated altitude. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 18,
@@ -512,7 +512,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A measure of wind speed at the surface"
+          "label": "Anticlockwise and inward"
         },
         {
           "value": "B",
@@ -520,15 +520,15 @@
         },
         {
           "value": "C",
-          "label": "A line joining equal sea-level temperatures"
+          "label": "Density altitude increases"
         },
         {
           "value": "D",
-          "label": "A pressure datum used only for runway elevation"
+          "label": "It is a warning of significant en-route weather requiring assessment and appropriate avoidance or mitigation"
         }
       ],
       "answer": "B",
-      "explanation": "1013.25 hPa. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "1013.25 hPa. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 19,
@@ -538,15 +538,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A line of equal rainfall accumulation"
+          "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
           "value": "B",
-          "label": "The mass of water vapour per unit volume"
+          "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
         },
         {
           "value": "C",
-          "label": "A forecast of cloud-base height"
+          "label": "Density altitude is pressure altitude corrected for non-standard air density, especially temperature"
         },
         {
           "value": "D",
@@ -554,7 +554,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "+15°C. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "+15°C. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 20,
@@ -564,11 +564,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A measure of wind speed at the surface"
+          "label": "Approximately 6.5°C per 1,000 m"
         },
         {
           "value": "B",
-          "label": "A line joining equal sea-level temperatures"
+          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
         },
         {
           "value": "C",
@@ -576,11 +576,11 @@
         },
         {
           "value": "D",
-          "label": "A pressure datum used only for runway elevation"
+          "label": "The aerodrome elevation above mean sea level"
         }
       ],
       "answer": "C",
-      "explanation": "The weight of the overlying air column decreases. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The weight of the overlying air column decreases. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 21,
@@ -590,15 +590,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A line of equal rainfall accumulation"
+          "label": "Density altitude increases"
         },
         {
           "value": "B",
-          "label": "The mass of water vapour per unit volume"
+          "label": "It is a warning of significant en-route weather requiring assessment and appropriate avoidance or mitigation"
         },
         {
           "value": "C",
-          "label": "A forecast of cloud-base height"
+          "label": "A squally pre-monsoon thunderstorm, often with gusty winds and heavy rain"
         },
         {
           "value": "D",
@@ -606,7 +606,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Points of equal geopotential height. Atmosphere, ISA & Altimetry is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Points of equal geopotential height. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
     },
     {
       "id": 22,
@@ -923,7 +923,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A calm zone that occurs only over oceans"
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         },
         {
           "value": "B",
@@ -931,15 +931,15 @@
         },
         {
           "value": "C",
-          "label": "A force acting from low pressure towards high pressure"
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
           "value": "D",
-          "label": "A process that removes the Coriolis force at the equator"
+          "label": "It can create significant low-level wind shear across the inversion"
         }
       ],
       "answer": "B",
-      "explanation": "Unequal solar heating between latitudes, modified by Earth's rotation. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Unequal solar heating between latitudes, modified by Earth's rotation. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 35,
@@ -953,19 +953,19 @@
         },
         {
           "value": "B",
-          "label": "A wind that always flows perpendicular to isobars"
+          "label": "A stronger pressure gradient and generally stronger wind"
         },
         {
           "value": "C",
-          "label": "A vertical temperature change caused by radiation"
+          "label": "Friction weakens the Coriolis balance and allows an inward component"
         },
         {
           "value": "D",
-          "label": "A flow driven only by magnetic variation"
+          "label": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects"
         }
       ],
       "answer": "A",
-      "explanation": "To the left of the direction of motion. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "To the left of the direction of motion. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 36,
@@ -975,15 +975,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A calm zone that occurs only over oceans"
+          "label": "Directly towards the equator"
         },
         {
           "value": "B",
-          "label": "A force acting from low pressure towards high pressure"
+          "label": "Approximately parallel to straight isobars, with pressure-gradient and Coriolis forces balanced"
         },
         {
           "value": "C",
-          "label": "A process that removes the Coriolis force at the equator"
+          "label": "It slows the wind and causes it to cross the isobars towards lower pressure"
         },
         {
           "value": "D",
@@ -991,7 +991,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Wind resulting from balance between pressure-gradient and Coriolis forces. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Wind resulting from balance between pressure-gradient and Coriolis forces. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 37,
@@ -1001,15 +1001,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that always flows perpendicular to isobars"
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         },
         {
           "value": "B",
-          "label": "A vertical temperature change caused by radiation"
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
           "value": "C",
-          "label": "A flow driven only by magnetic variation"
+          "label": "It can create significant low-level wind shear across the inversion"
         },
         {
           "value": "D",
@@ -1017,7 +1017,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A stronger pressure gradient and generally stronger wind. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A stronger pressure gradient and generally stronger wind. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 38,
@@ -1031,19 +1031,19 @@
         },
         {
           "value": "B",
-          "label": "A calm zone that occurs only over oceans"
+          "label": "Wind resulting from balance between pressure-gradient and Coriolis forces"
         },
         {
           "value": "C",
-          "label": "A force acting from low pressure towards high pressure"
+          "label": "A stronger pressure gradient and generally stronger wind"
         },
         {
           "value": "D",
-          "label": "A process that removes the Coriolis force at the equator"
+          "label": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects"
         }
       ],
       "answer": "A",
-      "explanation": "Friction weakens the Coriolis balance and allows an inward component. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Friction weakens the Coriolis balance and allows an inward component. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 39,
@@ -1053,7 +1053,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that always flows perpendicular to isobars"
+          "label": "Directly towards the equator"
         },
         {
           "value": "B",
@@ -1061,15 +1061,15 @@
         },
         {
           "value": "C",
-          "label": "A vertical temperature change caused by radiation"
+          "label": "Approximately parallel to straight isobars, with pressure-gradient and Coriolis forces balanced"
         },
         {
           "value": "D",
-          "label": "A flow driven only by magnetic variation"
+          "label": "It slows the wind and causes it to cross the isobars towards lower pressure"
         }
       ],
       "answer": "B",
-      "explanation": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Curved-flow wind balanced by pressure-gradient, Coriolis and centrifugal effects. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 40,
@@ -1079,11 +1079,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A calm zone that occurs only over oceans"
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         },
         {
           "value": "B",
-          "label": "A force acting from low pressure towards high pressure"
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
           "value": "C",
@@ -1091,11 +1091,11 @@
         },
         {
           "value": "D",
-          "label": "A process that removes the Coriolis force at the equator"
+          "label": "It can create significant low-level wind shear across the inversion"
         }
       ],
       "answer": "C",
-      "explanation": "Counter-clockwise and inward. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Counter-clockwise and inward. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 41,
@@ -1105,7 +1105,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that always flows perpendicular to isobars"
+          "label": "Wind resulting from balance between pressure-gradient and Coriolis forces"
         },
         {
           "value": "B",
@@ -1113,15 +1113,15 @@
         },
         {
           "value": "C",
-          "label": "A vertical temperature change caused by radiation"
+          "label": "A stronger pressure gradient and generally stronger wind"
         },
         {
           "value": "D",
-          "label": "A flow driven only by magnetic variation"
+          "label": "Friction weakens the Coriolis balance and allows an inward component"
         }
       ],
       "answer": "B",
-      "explanation": "Counter-clockwise and outward. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Counter-clockwise and outward. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 42,
@@ -1135,19 +1135,19 @@
         },
         {
           "value": "B",
-          "label": "A calm zone that occurs only over oceans"
+          "label": "Directly towards the equator"
         },
         {
           "value": "C",
-          "label": "A force acting from low pressure towards high pressure"
+          "label": "Approximately parallel to straight isobars, with pressure-gradient and Coriolis forces balanced"
         },
         {
           "value": "D",
-          "label": "A process that removes the Coriolis force at the equator"
+          "label": "It slows the wind and causes it to cross the isobars towards lower pressure"
         }
       ],
       "answer": "A",
-      "explanation": "Low-level flow towards the equatorial low, deflected by Earth's rotation. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Low-level flow towards the equatorial low, deflected by Earth's rotation. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 43,
@@ -1157,15 +1157,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that always flows perpendicular to isobars"
+          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
         },
         {
           "value": "B",
-          "label": "A vertical temperature change caused by radiation"
+          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
         },
         {
           "value": "C",
-          "label": "A flow driven only by magnetic variation"
+          "label": "It can create significant low-level wind shear across the inversion"
         },
         {
           "value": "D",
@@ -1173,7 +1173,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A local wind-speed maximum in the lower troposphere. Wind & General Circulation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A local wind-speed maximum in the lower troposphere. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
     },
     {
       "id": 44,
@@ -1387,7 +1387,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The temperature at the tropopause in all seasons"
+          "label": "Condensation of water vapour into liquid water"
         },
         {
           "value": "B",
@@ -1395,15 +1395,15 @@
         },
         {
           "value": "C",
-          "label": "A measure of horizontal wind speed"
+          "label": "About 9.8°C per kilometre"
         },
         {
           "value": "D",
-          "label": "The rate of temperature change with longitude"
+          "label": "Latent heat released during condensation offsets some cooling"
         }
       ],
       "answer": "B",
-      "explanation": "The actual temperature change with height in the surrounding atmosphere. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The actual temperature change with height in the surrounding atmosphere. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 53,
@@ -1417,19 +1417,19 @@
         },
         {
           "value": "B",
-          "label": "A condition in which all air parcels are saturated"
+          "label": "The level where surface-heated air rising freely becomes saturated"
         },
         {
           "value": "C",
-          "label": "A force that acts only on saturated air"
+          "label": "Relative humidity generally decreases while dew point stays nearly constant"
         },
         {
           "value": "D",
-          "label": "A process that increases pressure during ascent"
+          "label": "A stable layer formed when sinking air warms by compression above cooler air"
         }
       ],
       "answer": "A",
-      "explanation": "About 9.8°C per kilometre. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "About 9.8°C per kilometre. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 54,
@@ -1439,7 +1439,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The temperature at the tropopause in all seasons"
+          "label": "The atmosphere is absolutely stable"
         },
         {
           "value": "B",
@@ -1447,15 +1447,15 @@
         },
         {
           "value": "C",
-          "label": "A measure of horizontal wind speed"
+          "label": "The atmosphere is unstable for saturated parcels but stable for unsaturated parcels"
         },
         {
           "value": "D",
-          "label": "The rate of temperature change with longitude"
+          "label": "Adiabatic cooling"
         }
       ],
       "answer": "B",
-      "explanation": "Latent heat released during condensation offsets some cooling. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Latent heat released during condensation offsets some cooling. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 55,
@@ -1465,11 +1465,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A condition in which all air parcels are saturated"
+          "label": "An environmental lapse rate greater than the dry adiabatic lapse rate"
         },
         {
           "value": "B",
-          "label": "A force that acts only on saturated air"
+          "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
         },
         {
           "value": "C",
@@ -1477,11 +1477,11 @@
         },
         {
           "value": "D",
-          "label": "A process that increases pressure during ascent"
+          "label": "The level where a rising unsaturated parcel first becomes saturated"
         }
       ],
       "answer": "C",
-      "explanation": "A layer stable when unsaturated but unstable when saturated. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A layer stable when unsaturated but unstable when saturated. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 56,
@@ -1491,15 +1491,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The temperature at the tropopause in all seasons"
+          "label": "It is released to the surrounding air"
         },
         {
           "value": "B",
-          "label": "A measure of horizontal wind speed"
+          "label": "Adiabatic expansion and cooling as pressure decreases"
         },
         {
           "value": "C",
-          "label": "The rate of temperature change with longitude"
+          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
         },
         {
           "value": "D",
@@ -1507,7 +1507,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An environmental lapse rate greater than the dry adiabatic lapse rate. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An environmental lapse rate greater than the dry adiabatic lapse rate. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 57,
@@ -1517,11 +1517,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A condition in which all air parcels are saturated"
+          "label": "The actual temperature change with height in the surrounding atmosphere"
         },
         {
           "value": "B",
-          "label": "A force that acts only on saturated air"
+          "label": "About 9.8°C per kilometre"
         },
         {
           "value": "C",
@@ -1529,11 +1529,11 @@
         },
         {
           "value": "D",
-          "label": "A process that increases pressure during ascent"
+          "label": "Latent heat released during condensation offsets some cooling"
         }
       ],
       "answer": "C",
-      "explanation": "An environmental lapse rate less than the saturated adiabatic lapse rate. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An environmental lapse rate less than the saturated adiabatic lapse rate. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 58,
@@ -1543,15 +1543,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The temperature at the tropopause in all seasons"
+          "label": "Relative humidity generally decreases while dew point stays nearly constant"
         },
         {
           "value": "B",
-          "label": "A measure of horizontal wind speed"
+          "label": "A stable layer formed when sinking air warms by compression above cooler air"
         },
         {
           "value": "C",
-          "label": "The rate of temperature change with longitude"
+          "label": "It increases as the saturation vapour pressure falls"
         },
         {
           "value": "D",
@@ -1559,7 +1559,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "The level where a rising unsaturated parcel first becomes saturated. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The level where a rising unsaturated parcel first becomes saturated. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 59,
@@ -1569,7 +1569,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A condition in which all air parcels are saturated"
+          "label": "The atmosphere is unstable for saturated parcels but stable for unsaturated parcels"
         },
         {
           "value": "B",
@@ -1577,15 +1577,15 @@
         },
         {
           "value": "C",
-          "label": "A force that acts only on saturated air"
+          "label": "Adiabatic cooling"
         },
         {
           "value": "D",
-          "label": "A process that increases pressure during ascent"
+          "label": "Condensation of water vapour into liquid water"
         }
       ],
       "answer": "B",
-      "explanation": "The level where surface-heated air rising freely becomes saturated. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The level where surface-heated air rising freely becomes saturated. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 60,
@@ -1599,19 +1599,19 @@
         },
         {
           "value": "B",
-          "label": "The temperature at the tropopause in all seasons"
+          "label": "An environmental lapse rate greater than the dry adiabatic lapse rate"
         },
         {
           "value": "C",
-          "label": "A measure of horizontal wind speed"
+          "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
         },
         {
           "value": "D",
-          "label": "The rate of temperature change with longitude"
+          "label": "The level where a rising unsaturated parcel first becomes saturated"
         }
       ],
       "answer": "A",
-      "explanation": "Relative humidity generally decreases while dew point stays nearly constant. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Relative humidity generally decreases while dew point stays nearly constant. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 61,
@@ -1621,7 +1621,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A condition in which all air parcels are saturated"
+          "label": "Adiabatic expansion and cooling as pressure decreases"
         },
         {
           "value": "B",
@@ -1629,15 +1629,15 @@
         },
         {
           "value": "C",
-          "label": "A force that acts only on saturated air"
+          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
         },
         {
           "value": "D",
-          "label": "A process that increases pressure during ascent"
+          "label": "The atmosphere is absolutely stable"
         }
       ],
       "answer": "B",
-      "explanation": "A stable layer formed when sinking air warms by compression above cooler air. Thermodynamics & Stability is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A stable layer formed when sinking air warms by compression above cooler air. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
     },
     {
       "id": 62,
@@ -2059,11 +2059,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A boundary between two air masses"
+          "label": "Rain evaporating into cooler air below a frontal cloud layer"
         },
         {
           "value": "B",
-          "label": "A high-level wind maximum"
+          "label": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation"
         },
         {
           "value": "C",
@@ -2071,11 +2071,11 @@
         },
         {
           "value": "D",
-          "label": "A type of upper-air observation"
+          "label": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets"
         }
       ],
       "answer": "C",
-      "explanation": "Stratiform cloud forms broad layers; cumuliform cloud has greater vertical development. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Stratiform cloud forms broad layers; cumuliform cloud has greater vertical development. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 79,
@@ -2089,19 +2089,19 @@
         },
         {
           "value": "B",
-          "label": "A surface pressure contour"
+          "label": "Cirrostratus"
         },
         {
           "value": "C",
-          "label": "A measure of runway friction"
+          "label": "Precipitation that evaporates or sublimates before reaching the ground"
         },
         {
           "value": "D",
-          "label": "A cloud-free layer caused by subsidence"
+          "label": "Freezing rain consists of supercooled liquid drops that freeze on contact with surfaces"
         }
       ],
       "answer": "A",
-      "explanation": "Nimbostratus. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Nimbostratus. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 80,
@@ -2111,15 +2111,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A boundary between two air masses"
+          "label": "Fog is associated with lower visibility than mist under the standard reporting convention"
         },
         {
           "value": "B",
-          "label": "A high-level wind maximum"
+          "label": "Clear skies, light wind and a moist surface layer cooling overnight"
         },
         {
           "value": "C",
-          "label": "A type of upper-air observation"
+          "label": "Moist air moving horizontally over a colder surface"
         },
         {
           "value": "D",
@@ -2127,7 +2127,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Cirrostratus. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Cirrostratus. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 81,
@@ -2137,11 +2137,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A surface pressure contour"
+          "label": "Broken cloud, 5 to 7 oktas"
         },
         {
           "value": "B",
-          "label": "A measure of runway friction"
+          "label": "Stratiform cloud forms broad layers; cumuliform cloud has greater vertical development"
         },
         {
           "value": "C",
@@ -2149,11 +2149,11 @@
         },
         {
           "value": "D",
-          "label": "A cloud-free layer caused by subsidence"
+          "label": "Nimbostratus"
         }
       ],
       "answer": "C",
-      "explanation": "A low, uniform layer that may produce mist or drizzle. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A low, uniform layer that may produce mist or drizzle. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 82,
@@ -2167,19 +2167,19 @@
         },
         {
           "value": "B",
-          "label": "A boundary between two air masses"
+          "label": "Precipitation that evaporates or sublimates before reaching the surface"
         },
         {
           "value": "C",
-          "label": "A high-level wind maximum"
+          "label": "They provide surfaces on which water vapour can condense into droplets"
         },
         {
           "value": "D",
-          "label": "A type of upper-air observation"
+          "label": "High cloud thickening and lowering through cirrostratus and altostratus towards nimbostratus"
         }
       ],
       "answer": "A",
-      "explanation": "Rain evaporating into cooler air below a frontal cloud layer. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Rain evaporating into cooler air below a frontal cloud layer. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 83,
@@ -2189,7 +2189,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A surface pressure contour"
+          "label": "Warm moist air moves over a colder surface and is cooled to saturation"
         },
         {
           "value": "B",
@@ -2197,15 +2197,15 @@
         },
         {
           "value": "C",
-          "label": "A measure of runway friction"
+          "label": "It can produce rapid ice accretion from supercooled liquid water"
         },
         {
           "value": "D",
-          "label": "A cloud-free layer caused by subsidence"
+          "label": "Strong updrafts can keep ice particles aloft long enough for them to grow through repeated collection of supercooled water"
         }
       ],
       "answer": "B",
-      "explanation": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 84,
@@ -2215,15 +2215,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A boundary between two air masses"
+          "label": "Supercooled liquid drops freeze on contact and may produce rapid ice accretion"
         },
         {
           "value": "B",
-          "label": "A high-level wind maximum"
+          "label": "The Tamil Nadu and south-east coastal region"
         },
         {
           "value": "C",
-          "label": "A type of upper-air observation"
+          "label": "Its position influences where low-level convergence, ascent and monsoon rainfall are concentrated"
         },
         {
           "value": "D",
@@ -2231,7 +2231,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 85,
@@ -2241,15 +2241,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A surface pressure contour"
+          "label": "Rain evaporating into cooler air below a frontal cloud layer"
         },
         {
           "value": "B",
-          "label": "A measure of runway friction"
+          "label": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation"
         },
         {
           "value": "C",
-          "label": "A cloud-free layer caused by subsidence"
+          "label": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets"
         },
         {
           "value": "D",
@@ -2257,7 +2257,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A soft, rimed ice particle formed when supercooled droplets freeze onto a snow crystal. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A soft, rimed ice particle formed when supercooled droplets freeze onto a snow crystal. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 86,
@@ -2267,7 +2267,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A boundary between two air masses"
+          "label": "Precipitation that evaporates or sublimates before reaching the ground"
         },
         {
           "value": "B",
@@ -2275,15 +2275,15 @@
         },
         {
           "value": "C",
-          "label": "A high-level wind maximum"
+          "label": "Freezing rain consists of supercooled liquid drops that freeze on contact with surfaces"
         },
         {
           "value": "D",
-          "label": "A type of upper-air observation"
+          "label": "Clear skies, light winds and nocturnal cooling of a moist surface layer"
         }
       ],
       "answer": "B",
-      "explanation": "Precipitation that evaporates or sublimates before reaching the surface. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Precipitation that evaporates or sublimates before reaching the surface. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 87,
@@ -2297,19 +2297,19 @@
         },
         {
           "value": "B",
-          "label": "A surface pressure contour"
+          "label": "Fog is associated with lower visibility than mist under the standard reporting convention"
         },
         {
           "value": "C",
-          "label": "A measure of runway friction"
+          "label": "Clear skies, light wind and a moist surface layer cooling overnight"
         },
         {
           "value": "D",
-          "label": "A cloud-free layer caused by subsidence"
+          "label": "Moist air moving horizontally over a colder surface"
         }
       ],
       "answer": "A",
-      "explanation": "They provide surfaces on which water vapour can condense into droplets. Clouds, Fog & Precipitation is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "They provide surfaces on which water vapour can condense into droplets. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
     },
     {
       "id": 88,
@@ -2527,19 +2527,19 @@
         },
         {
           "value": "B",
-          "label": "A pressure setting for flight levels"
+          "label": "The relatively warm air between the warm and cold fronts of a depression"
         },
         {
           "value": "C",
-          "label": "A line of equal geopotential height"
+          "label": "The cold front catches the warm front and lifts the warm sector from the surface"
         },
         {
           "value": "D",
-          "label": "A cloud made entirely of ice crystals at high level"
+          "label": "A boundary between air masses with little net movement"
         }
       ],
       "answer": "A",
-      "explanation": "A boundary where advancing warm air replaces colder air. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A boundary where advancing warm air replaces colder air. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 97,
@@ -2549,11 +2549,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A type of precipitation that never reaches the ground"
+          "label": "Subsidence and warming aloft, often producing a stable layer"
         },
         {
           "value": "B",
-          "label": "A local wind caused by terrain channelling"
+          "label": "A steeper frontal surface and a narrower zone of more concentrated ascent"
         },
         {
           "value": "C",
@@ -2561,11 +2561,11 @@
         },
         {
           "value": "D",
-          "label": "A weather report from an aircraft"
+          "label": "A cold front overtakes a warm front and lifts the warm air from the surface"
         }
       ],
       "answer": "C",
-      "explanation": "A boundary where advancing cold air undercuts warmer air. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A boundary where advancing cold air undercuts warmer air. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 98,
@@ -2575,15 +2575,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A pressure setting for flight levels"
+          "label": "A line of convergence that may trigger cumulus or thunderstorm development"
         },
         {
           "value": "B",
-          "label": "A line of equal geopotential height"
+          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
         },
         {
           "value": "C",
-          "label": "A cloud made entirely of ice crystals at high level"
+          "label": "A boundary where advancing warm air replaces colder air"
         },
         {
           "value": "D",
@@ -2591,7 +2591,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "The relatively warm air between the warm and cold fronts of a depression. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The relatively warm air between the warm and cold fronts of a depression. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 99,
@@ -2605,19 +2605,19 @@
         },
         {
           "value": "B",
-          "label": "A type of precipitation that never reaches the ground"
+          "label": "An elongated area of relatively low pressure"
         },
         {
           "value": "C",
-          "label": "A local wind caused by terrain channelling"
+          "label": "A surface low associated with strong heating of the underlying land"
         },
         {
           "value": "D",
-          "label": "A weather report from an aircraft"
+          "label": "A smaller low-pressure centre developing in association with a larger depression"
         }
       ],
       "answer": "A",
-      "explanation": "The cold front catches the warm front and lifts the warm sector from the surface. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The cold front catches the warm front and lifts the warm sector from the surface. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 100,
@@ -2627,7 +2627,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A pressure setting for flight levels"
+          "label": "A broad area of layered cloud and precipitation ahead of the surface front"
         },
         {
           "value": "B",
@@ -2635,15 +2635,15 @@
         },
         {
           "value": "C",
-          "label": "A line of equal geopotential height"
+          "label": "The jet is commonly found near the strong horizontal temperature gradient associated with the polar front"
         },
         {
           "value": "D",
-          "label": "A cloud made entirely of ice crystals at high level"
+          "label": "The leading edge of cool outflow air spreading from a thunderstorm downdraft"
         }
       ],
       "answer": "B",
-      "explanation": "A boundary between air masses with little net movement. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A boundary between air masses with little net movement. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 101,
@@ -2657,19 +2657,19 @@
         },
         {
           "value": "B",
-          "label": "A type of precipitation that never reaches the ground"
+          "label": "The relatively warm air between the warm and cold fronts of a depression"
         },
         {
           "value": "C",
-          "label": "A local wind caused by terrain channelling"
+          "label": "The cold front catches the warm front and lifts the warm sector from the surface"
         },
         {
           "value": "D",
-          "label": "A weather report from an aircraft"
+          "label": "A boundary between air masses with little net movement"
         }
       ],
       "answer": "A",
-      "explanation": "An elongated area of relatively high pressure. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An elongated area of relatively high pressure. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 102,
@@ -2679,11 +2679,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A pressure setting for flight levels"
+          "label": "A steeper frontal surface and a narrower zone of more concentrated ascent"
         },
         {
           "value": "B",
-          "label": "A line of equal geopotential height"
+          "label": "A cold front overtakes a warm front and lifts the warm air from the surface"
         },
         {
           "value": "C",
@@ -2691,11 +2691,11 @@
         },
         {
           "value": "D",
-          "label": "A cloud made entirely of ice crystals at high level"
+          "label": "A relatively narrow band of showers or thunderstorms with a marked wind shift and temperature change"
         }
       ],
       "answer": "C",
-      "explanation": "An elongated area of relatively low pressure. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An elongated area of relatively low pressure. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 103,
@@ -2705,7 +2705,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A type of precipitation that never reaches the ground"
+          "label": "A wind shift, temperature decrease and pressure tendency change are commonly observed"
         },
         {
           "value": "B",
@@ -2713,15 +2713,15 @@
         },
         {
           "value": "C",
-          "label": "A local wind caused by terrain channelling"
+          "label": "A boundary where advancing warm air replaces colder air"
         },
         {
           "value": "D",
-          "label": "A weather report from an aircraft"
+          "label": "A boundary where advancing cold air undercuts warmer air"
         }
       ],
       "answer": "B",
-      "explanation": "A surface low associated with strong heating of the underlying land. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A surface low associated with strong heating of the underlying land. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 104,
@@ -2731,15 +2731,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A pressure setting for flight levels"
+          "label": "An elongated area of relatively low pressure"
         },
         {
           "value": "B",
-          "label": "A line of equal geopotential height"
+          "label": "A surface low associated with strong heating of the underlying land"
         },
         {
           "value": "C",
-          "label": "A cloud made entirely of ice crystals at high level"
+          "label": "Subsidence and warming aloft, often producing a stable layer"
         },
         {
           "value": "D",
@@ -2747,7 +2747,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A smaller low-pressure centre developing in association with a larger depression. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A smaller low-pressure centre developing in association with a larger depression. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 105,
@@ -2757,7 +2757,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A type of precipitation that never reaches the ground"
+          "label": "The jet is commonly found near the strong horizontal temperature gradient associated with the polar front"
         },
         {
           "value": "B",
@@ -2765,15 +2765,15 @@
         },
         {
           "value": "C",
-          "label": "A local wind caused by terrain channelling"
+          "label": "The leading edge of cool outflow air spreading from a thunderstorm downdraft"
         },
         {
           "value": "D",
-          "label": "A weather report from an aircraft"
+          "label": "A line of convergence that may trigger cumulus or thunderstorm development"
         }
       ],
       "answer": "B",
-      "explanation": "Subsidence and warming aloft, often producing a stable layer. Air Masses, Fronts & Pressure Systems is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Subsidence and warming aloft, often producing a stable layer. Air-mass and frontal weather depends on temperature and moisture contrasts and the movement of boundaries. Associated cloud and precipitation patterns are typical models, not guarantees at every location."
     },
     {
       "id": 106,
@@ -3044,19 +3044,19 @@
         },
         {
           "value": "B",
-          "label": "A fixed date that applies to monsoon onset every year"
+          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
         },
         {
           "value": "C",
-          "label": "A surface inversion caused only by night-time cooling"
+          "label": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh"
         },
         {
           "value": "D",
-          "label": "A cold downslope wind from the Alps"
+          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
         }
       ],
       "answer": "A",
-      "explanation": "The Coriolis parameter is too small to provide sufficient initial rotation. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The Coriolis parameter is too small to provide sufficient initial rotation. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 117,
@@ -3070,19 +3070,19 @@
         },
         {
           "value": "B",
-          "label": "A wind that blows from sea to land at night"
+          "label": "Relatively lighter winds and often less cloud than the surrounding eyewall"
         },
         {
           "value": "C",
-          "label": "A local thunderstorm that occurs only in winter"
+          "label": "A warm-core low with organised deep convection around a relatively calm eye"
         },
         {
           "value": "D",
-          "label": "A cloud type found only in polar regions"
+          "label": "It is a belt of low-level convergence and rising motion near the meeting of the trade winds"
         }
       ],
       "answer": "A",
-      "explanation": "Strong vertical wind shear. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Strong vertical wind shear. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 118,
@@ -3092,7 +3092,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A fixed date that applies to monsoon onset every year"
+          "label": "A period of substantially reduced rainfall over broad parts of the monsoon region, often linked to a shift in the monsoon trough"
         },
         {
           "value": "B",
@@ -3100,15 +3100,15 @@
         },
         {
           "value": "C",
-          "label": "A surface inversion caused only by night-time cooling"
+          "label": "The Coriolis parameter is too small to provide sufficient initial rotation"
         },
         {
           "value": "D",
-          "label": "A cold downslope wind from the Alps"
+          "label": "Strong vertical wind shear"
         }
       ],
       "answer": "B",
-      "explanation": "The ring of intense convection surrounding the eye, usually containing the strongest winds. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The ring of intense convection surrounding the eye, usually containing the strongest winds. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 119,
@@ -3118,15 +3118,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that blows from sea to land at night"
+          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
         },
         {
           "value": "B",
-          "label": "A local thunderstorm that occurs only in winter"
+          "label": "A dry, dusty north-easterly trade wind affecting West Africa"
         },
         {
           "value": "C",
-          "label": "A cloud type found only in polar regions"
+          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
         },
         {
           "value": "D",
@@ -3134,7 +3134,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 120,
@@ -3144,11 +3144,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A fixed date that applies to monsoon onset every year"
+          "label": "It is a belt of low-level convergence and rising motion near the meeting of the trade winds"
         },
         {
           "value": "B",
-          "label": "A surface inversion caused only by night-time cooling"
+          "label": "A seasonal reversal of low-level winds associated with land-sea thermal contrast and large-scale pressure patterns"
         },
         {
           "value": "C",
@@ -3156,11 +3156,11 @@
         },
         {
           "value": "D",
-          "label": "A cold downslope wind from the Alps"
+          "label": "An eastward-moving extra-tropical weather system that can bring winter precipitation to north-western India"
         }
       ],
       "answer": "C",
-      "explanation": "June to September. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "June to September. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 121,
@@ -3170,15 +3170,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that blows from sea to land at night"
+          "label": "Strong vertical wind shear"
         },
         {
           "value": "B",
-          "label": "A local thunderstorm that occurs only in winter"
+          "label": "The ring of intense convection surrounding the eye, usually containing the strongest winds"
         },
         {
           "value": "C",
-          "label": "A cloud type found only in polar regions"
+          "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
         },
         {
           "value": "D",
@@ -3186,7 +3186,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 122,
@@ -3196,11 +3196,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A fixed date that applies to monsoon onset every year"
+          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
         },
         {
           "value": "B",
-          "label": "A surface inversion caused only by night-time cooling"
+          "label": "A sufficiently warm ocean, abundant moisture and relatively weak vertical wind shear"
         },
         {
           "value": "C",
@@ -3208,11 +3208,11 @@
         },
         {
           "value": "D",
-          "label": "A cold downslope wind from the Alps"
+          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
         }
       ],
       "answer": "C",
-      "explanation": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 123,
@@ -3226,19 +3226,19 @@
         },
         {
           "value": "B",
-          "label": "A wind that blows from sea to land at night"
+          "label": "An eastward-moving extra-tropical weather system that can bring winter precipitation to north-western India"
         },
         {
           "value": "C",
-          "label": "A local thunderstorm that occurs only in winter"
+          "label": "A belt where trade-wind flows converge, favouring rising motion and convective cloud"
         },
         {
           "value": "D",
-          "label": "A cloud type found only in polar regions"
+          "label": "A westward-moving disturbance embedded in tropical easterly flow, sometimes enhancing showers and thunderstorms"
         }
       ],
       "answer": "A",
-      "explanation": "A hot, dry pre-monsoon wind affecting parts of northern India. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A hot, dry pre-monsoon wind affecting parts of northern India. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 124,
@@ -3248,7 +3248,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A fixed date that applies to monsoon onset every year"
+          "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
         },
         {
           "value": "B",
@@ -3256,15 +3256,15 @@
         },
         {
           "value": "C",
-          "label": "A surface inversion caused only by night-time cooling"
+          "label": "June to September"
         },
         {
           "value": "D",
-          "label": "A cold downslope wind from the Alps"
+          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
         }
       ],
       "answer": "B",
-      "explanation": "A dry, dusty north-easterly trade wind affecting West Africa. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A dry, dusty north-easterly trade wind affecting West Africa. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 125,
@@ -3274,7 +3274,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A wind that blows from sea to land at night"
+          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
         },
         {
           "value": "B",
@@ -3282,15 +3282,15 @@
         },
         {
           "value": "C",
-          "label": "A local thunderstorm that occurs only in winter"
+          "label": "Relatively lighter winds and often less cloud than the surrounding eyewall"
         },
         {
           "value": "D",
-          "label": "A cloud type found only in polar regions"
+          "label": "A warm-core low with organised deep convection around a relatively calm eye"
         }
       ],
       "answer": "B",
-      "explanation": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean. Tropical & Indian Climatology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
     },
     {
       "id": 126,
@@ -3454,7 +3454,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A force that prevents aircraft from entering cloud"
+          "label": "A concentrated downdraught that spreads outward on reaching the surface"
         },
         {
           "value": "B",
@@ -3462,15 +3462,15 @@
         },
         {
           "value": "C",
-          "label": "A reduction in drag and increase in maximum lift"
+          "label": "A gust front"
         },
         {
           "value": "D",
-          "label": "A condition that can be ignored above the transition altitude"
+          "label": "An organised line or band of active thunderstorms"
         }
       ],
       "answer": "B",
-      "explanation": "Small supercooled droplets freezing rapidly on impact and trapping air. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Small supercooled droplets freezing rapidly on impact and trapping air. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 133,
@@ -3480,11 +3480,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A phenomenon restricted to parked aircraft"
+          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
         },
         {
           "value": "B",
-          "label": "A weather product used only for runway lighting"
+          "label": "A combination of severe turbulence, icing, hail, lightning, heavy precipitation and wind shear"
         },
         {
           "value": "C",
@@ -3492,11 +3492,11 @@
         },
         {
           "value": "D",
-          "label": "A hazard limited to the stratosphere"
+          "label": "They may spread beyond protected leading-edge areas and freeze aft of the normal ice-protection zones"
         }
       ],
       "answer": "C",
-      "explanation": "Larger supercooled droplets spreading before freezing. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Larger supercooled droplets spreading before freezing. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 134,
@@ -3506,7 +3506,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A force that prevents aircraft from entering cloud"
+          "label": "A change in wind speed and/or direction over a short distance"
         },
         {
           "value": "B",
@@ -3514,15 +3514,15 @@
         },
         {
           "value": "C",
-          "label": "A reduction in drag and increase in maximum lift"
+          "label": "A concentrated downdraught that spreads outward on reaching the surface"
         },
         {
           "value": "D",
-          "label": "A condition that can be ignored above the transition altitude"
+          "label": "A gust front"
         }
       ],
       "answer": "B",
-      "explanation": "Supercooled droplets can accrete rapidly and may extend beyond protected areas. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Supercooled droplets can accrete rapidly and may extend beyond protected areas. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 135,
@@ -3536,19 +3536,19 @@
         },
         {
           "value": "B",
-          "label": "A phenomenon restricted to parked aircraft"
+          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
         },
         {
           "value": "C",
-          "label": "A weather product used only for runway lighting"
+          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
         },
         {
           "value": "D",
-          "label": "A hazard limited to the stratosphere"
+          "label": "A combination of severe turbulence, icing, hail, lightning, heavy precipitation and wind shear"
         }
       ],
       "answer": "A",
-      "explanation": "A change in wind speed and/or direction over a short distance. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A change in wind speed and/or direction over a short distance. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 136,
@@ -3558,15 +3558,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A force that prevents aircraft from entering cloud"
+          "label": "Larger supercooled droplets spreading before freezing"
         },
         {
           "value": "B",
-          "label": "A reduction in drag and increase in maximum lift"
+          "label": "Supercooled droplets can accrete rapidly and may extend beyond protected areas"
         },
         {
           "value": "C",
-          "label": "A condition that can be ignored above the transition altitude"
+          "label": "A change in wind speed and/or direction over a short distance"
         },
         {
           "value": "D",
@@ -3574,7 +3574,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A concentrated downdraught that spreads outward on reaching the surface. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A concentrated downdraught that spreads outward on reaching the surface. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 137,
@@ -3584,15 +3584,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A phenomenon restricted to parked aircraft"
+          "label": "It can disrupt airflow, increase drag and reduce maximum lift"
         },
         {
           "value": "B",
-          "label": "A weather product used only for runway lighting"
+          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
         },
         {
           "value": "C",
-          "label": "A hazard limited to the stratosphere"
+          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
         },
         {
           "value": "D",
@@ -3600,7 +3600,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A gust front. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A gust front. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 138,
@@ -3614,19 +3614,19 @@
         },
         {
           "value": "B",
-          "label": "A force that prevents aircraft from entering cloud"
+          "label": "Small supercooled droplets freezing rapidly on impact and trapping air"
         },
         {
           "value": "C",
-          "label": "A reduction in drag and increase in maximum lift"
+          "label": "Larger supercooled droplets spreading before freezing"
         },
         {
           "value": "D",
-          "label": "A condition that can be ignored above the transition altitude"
+          "label": "Supercooled droplets can accrete rapidly and may extend beyond protected areas"
         }
       ],
       "answer": "A",
-      "explanation": "An organised line or band of active thunderstorms. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An organised line or band of active thunderstorms. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 139,
@@ -3636,7 +3636,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A phenomenon restricted to parked aircraft"
+          "label": "Potential structural, windshield, radome and engine damage"
         },
         {
           "value": "B",
@@ -3644,15 +3644,15 @@
         },
         {
           "value": "C",
-          "label": "A weather product used only for runway lighting"
+          "label": "It can disrupt airflow, increase drag and reduce maximum lift"
         },
         {
           "value": "D",
-          "label": "A hazard limited to the stratosphere"
+          "label": "Both strong updrafts and downdrafts, with precipitation and possible lightning"
         }
       ],
       "answer": "B",
-      "explanation": "Charge separation within the cloud creates an electric field that can discharge. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Charge separation within the cloud creates an electric field that can discharge. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 140,
@@ -3662,11 +3662,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A force that prevents aircraft from entering cloud"
+          "label": "A localised, intense downdraft that spreads out on reaching the surface and can create severe wind shear"
         },
         {
           "value": "B",
-          "label": "A reduction in drag and increase in maximum lift"
+          "label": "Small supercooled droplets freezing rapidly on impact and trapping air"
         },
         {
           "value": "C",
@@ -3674,11 +3674,11 @@
         },
         {
           "value": "D",
-          "label": "A condition that can be ignored above the transition altitude"
+          "label": "Larger supercooled droplets spreading before freezing"
         }
       ],
       "answer": "C",
-      "explanation": "Potential structural, windshield, radome and engine damage. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Potential structural, windshield, radome and engine damage. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 141,
@@ -3688,7 +3688,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A phenomenon restricted to parked aircraft"
+          "label": "An organised line or band of active thunderstorms"
         },
         {
           "value": "B",
@@ -3696,15 +3696,15 @@
         },
         {
           "value": "C",
-          "label": "A weather product used only for runway lighting"
+          "label": "Charge separation within the cloud creates an electric field that can discharge"
         },
         {
           "value": "D",
-          "label": "A hazard limited to the stratosphere"
+          "label": "Potential structural, windshield, radome and engine damage"
         }
       ],
       "answer": "B",
-      "explanation": "It can disrupt airflow, increase drag and reduce maximum lift. Flight Hazards is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "It can disrupt airflow, increase drag and reduce maximum lift. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
     },
     {
       "id": 142,
@@ -3765,11 +3765,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A cloud layer caused by radiation fog"
+          "label": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain"
         },
         {
           "value": "B",
-          "label": "A type of satellite image"
+          "label": "Cold dense air pooling in a valley beneath warmer air"
         },
         {
           "value": "C",
@@ -3777,11 +3777,11 @@
         },
         {
           "value": "D",
-          "label": "A tropical cyclone eyewall"
+          "label": "Stable air crossing a mountain range with a suitable cross-barrier wind"
         }
       ],
       "answer": "C",
-      "explanation": "A daytime upslope wind caused by heating of the slope. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A daytime upslope wind caused by heating of the slope. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 145,
@@ -3791,11 +3791,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A process that removes all terrain-induced turbulence"
+          "label": "A warm, dry downslope wind on the lee side of a mountain range"
         },
         {
           "value": "B",
-          "label": "A surface high-pressure ridge"
+          "label": "A lens-shaped cloud that may mark standing mountain waves"
         },
         {
           "value": "C",
@@ -3803,11 +3803,11 @@
         },
         {
           "value": "D",
-          "label": "A weather code for freezing rain"
+          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
         }
       ],
       "answer": "C",
-      "explanation": "A downslope flow of relatively cold, dense air under gravity. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A downslope flow of relatively cold, dense air under gravity. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 146,
@@ -3817,15 +3817,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A cloud layer caused by radiation fog"
+          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
         },
         {
           "value": "B",
-          "label": "A type of satellite image"
+          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
         },
         {
           "value": "C",
-          "label": "A tropical cyclone eyewall"
+          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
         },
         {
           "value": "D",
@@ -3833,7 +3833,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A warm, dry downslope wind on the lee side of a mountain range. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A warm, dry downslope wind on the lee side of a mountain range. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 147,
@@ -3847,19 +3847,19 @@
         },
         {
           "value": "B",
-          "label": "A process that removes all terrain-induced turbulence"
+          "label": "Wind flowing over rough surfaces, buildings, trees or irregular terrain"
         },
         {
           "value": "C",
-          "label": "A surface high-pressure ridge"
+          "label": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain"
         },
         {
           "value": "D",
-          "label": "A weather code for freezing rain"
+          "label": "Cold dense air pooling in a valley beneath warmer air"
         }
       ],
       "answer": "A",
-      "explanation": "A lens-shaped cloud that may mark standing mountain waves. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A lens-shaped cloud that may mark standing mountain waves. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 148,
@@ -3869,7 +3869,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A cloud layer caused by radiation fog"
+          "label": "A daytime upslope wind caused by heating of the slope"
         },
         {
           "value": "B",
@@ -3877,15 +3877,15 @@
         },
         {
           "value": "C",
-          "label": "A type of satellite image"
+          "label": "A downslope flow of relatively cold, dense air under gravity"
         },
         {
           "value": "D",
-          "label": "A tropical cyclone eyewall"
+          "label": "A warm, dry downslope wind on the lee side of a mountain range"
         }
       ],
       "answer": "B",
-      "explanation": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 149,
@@ -3895,15 +3895,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A process that removes all terrain-induced turbulence"
+          "label": "Stable air crossing a mountain range with a suitable cross-barrier wind"
         },
         {
           "value": "B",
-          "label": "A surface high-pressure ridge"
+          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
         },
         {
           "value": "C",
-          "label": "A weather code for freezing rain"
+          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
         },
         {
           "value": "D",
@@ -3911,7 +3911,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Wind flowing over rough surfaces, buildings, trees or irregular terrain. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Wind flowing over rough surfaces, buildings, trees or irregular terrain. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 150,
@@ -3925,19 +3925,19 @@
         },
         {
           "value": "B",
-          "label": "A cloud layer caused by radiation fog"
+          "label": "A lens-shaped cloud that may mark standing mountain waves"
         },
         {
           "value": "C",
-          "label": "A type of satellite image"
+          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
         },
         {
           "value": "D",
-          "label": "A tropical cyclone eyewall"
+          "label": "Wind flowing over rough surfaces, buildings, trees or irregular terrain"
         }
       ],
       "answer": "A",
-      "explanation": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 151,
@@ -3947,11 +3947,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A process that removes all terrain-induced turbulence"
+          "label": "Strong, stable and approximately perpendicular to the mountain ridge"
         },
         {
           "value": "B",
-          "label": "A surface high-pressure ridge"
+          "label": "A daytime upslope wind caused by heating of the slope"
         },
         {
           "value": "C",
@@ -3959,11 +3959,11 @@
         },
         {
           "value": "D",
-          "label": "A weather code for freezing rain"
+          "label": "A downslope flow of relatively cold, dense air under gravity"
         }
       ],
       "answer": "C",
-      "explanation": "Cold dense air pooling in a valley beneath warmer air. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Cold dense air pooling in a valley beneath warmer air. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 152,
@@ -3973,7 +3973,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A cloud layer caused by radiation fog"
+          "label": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain"
         },
         {
           "value": "B",
@@ -3981,15 +3981,15 @@
         },
         {
           "value": "C",
-          "label": "A type of satellite image"
+          "label": "Cold dense air pooling in a valley beneath warmer air"
         },
         {
           "value": "D",
-          "label": "A tropical cyclone eyewall"
+          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
         }
       ],
       "answer": "B",
-      "explanation": "Stable air crossing a mountain range with a suitable cross-barrier wind. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Stable air crossing a mountain range with a suitable cross-barrier wind. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 153,
@@ -4003,19 +4003,19 @@
         },
         {
           "value": "B",
-          "label": "A process that removes all terrain-induced turbulence"
+          "label": "A warm, dry downslope wind on the lee side of a mountain range"
         },
         {
           "value": "C",
-          "label": "A surface high-pressure ridge"
+          "label": "A lens-shaped cloud that may mark standing mountain waves"
         },
         {
           "value": "D",
-          "label": "A weather code for freezing rain"
+          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
         }
       ],
       "answer": "A",
-      "explanation": "Air forced to rise by terrain, cooling adiabatically as it ascends. Mountain Meteorology is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Air forced to rise by terrain, cooling adiabatically as it ascends. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
     },
     {
       "id": 154,
@@ -4259,15 +4259,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A radio navigation aid identifier"
+          "label": "To broadcast selected meteorological information for aircraft in flight"
         },
         {
           "value": "B",
-          "label": "A measure of engine exhaust temperature"
+          "label": "It shows precipitation-related reflectivity, but may not depict clear-air turbulence and can be affected by attenuation and display settings"
         },
         {
           "value": "C",
-          "label": "An aircraft's mass and balance record"
+          "label": "The transmission of light through the atmosphere along a fixed path"
         },
         {
           "value": "D",
@@ -4275,7 +4275,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Cloud-base height above the observing site. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Cloud-base height above the observing site. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 164,
@@ -4285,11 +4285,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A magnetic compass correction"
+          "label": "Reflectivity depends on particle size and concentration and does not identify every hail hazard"
         },
         {
           "value": "B",
-          "label": "A forecast of seasonal rainfall"
+          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
         },
         {
           "value": "C",
@@ -4297,11 +4297,11 @@
         },
         {
           "value": "D",
-          "label": "A runway slope measurement"
+          "label": "Each source provides different information, improving the overall weather analysis"
         }
       ],
       "answer": "C",
-      "explanation": "The transmission of light through the atmosphere along a fixed path. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The transmission of light through the atmosphere along a fixed path. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 165,
@@ -4315,19 +4315,19 @@
         },
         {
           "value": "B",
-          "label": "A radio navigation aid identifier"
+          "label": "A special aerodrome weather report issued when specified significant changes occur between routine reports"
         },
         {
           "value": "C",
-          "label": "A measure of engine exhaust temperature"
+          "label": "Issue time is when the forecast is prepared or issued; validity period is the interval for which it applies"
         },
         {
           "value": "D",
-          "label": "An aircraft's mass and balance record"
+          "label": "Temporary fluctuations expected during the stated period, with specified duration and frequency criteria"
         }
       ],
       "answer": "A",
-      "explanation": "Estimating cloud-top temperature and identifying broad cloud-system patterns. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Estimating cloud-top temperature and identifying broad cloud-system patterns. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 166,
@@ -4337,15 +4337,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A magnetic compass correction"
+          "label": "The transmission of light through the atmosphere along a fixed path"
         },
         {
           "value": "B",
-          "label": "A forecast of seasonal rainfall"
+          "label": "Estimating cloud-top temperature and identifying broad cloud-system patterns"
         },
         {
           "value": "C",
-          "label": "A runway slope measurement"
+          "label": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking"
         },
         {
           "value": "D",
@@ -4353,7 +4353,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "It generally cannot use reflected sunlight in the same way as daytime imagery. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "It generally cannot use reflected sunlight in the same way as daytime imagery. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 167,
@@ -4363,7 +4363,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A radio navigation aid identifier"
+          "label": "It samples conditions near one location and may not represent weather aloft or along the route"
         },
         {
           "value": "B",
@@ -4371,15 +4371,15 @@
         },
         {
           "value": "C",
-          "label": "A measure of engine exhaust temperature"
+          "label": "Providing in-flight observations of actual weather and atmospheric conditions"
         },
         {
           "value": "D",
-          "label": "An aircraft's mass and balance record"
+          "label": "Visibility is 10 kilometres or more"
         }
       ],
       "answer": "B",
-      "explanation": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 168,
@@ -4389,11 +4389,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A magnetic compass correction"
+          "label": "Visibility 10 km or more, no significant weather, and no cloud below the prescribed height or relevant cumulonimbus/towering cumulus"
         },
         {
           "value": "B",
-          "label": "A forecast of seasonal rainfall"
+          "label": "To broadcast selected meteorological information for aircraft in flight"
         },
         {
           "value": "C",
@@ -4401,11 +4401,11 @@
         },
         {
           "value": "D",
-          "label": "A runway slope measurement"
+          "label": "It shows precipitation-related reflectivity, but may not depict clear-air turbulence and can be affected by attenuation and display settings"
         }
       ],
       "answer": "C",
-      "explanation": "The strength of returned radar energy from precipitation particles. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "The strength of returned radar energy from precipitation particles. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 169,
@@ -4415,11 +4415,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A radio navigation aid identifier"
+          "label": "A vertical profile of pressure, temperature and humidity, with wind derived by tracking"
         },
         {
           "value": "B",
-          "label": "A measure of engine exhaust temperature"
+          "label": "The strength of returned radar energy from precipitation particles"
         },
         {
           "value": "C",
@@ -4427,11 +4427,11 @@
         },
         {
           "value": "D",
-          "label": "An aircraft's mass and balance record"
+          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
         }
       ],
       "answer": "C",
-      "explanation": "Reflectivity depends on particle size and concentration and does not identify every hail hazard. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Reflectivity depends on particle size and concentration and does not identify every hail hazard. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 170,
@@ -4441,7 +4441,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A magnetic compass correction"
+          "label": "Light rain"
         },
         {
           "value": "B",
@@ -4449,15 +4449,15 @@
         },
         {
           "value": "C",
-          "label": "A forecast of seasonal rainfall"
+          "label": "A special aerodrome weather report issued when specified significant changes occur between routine reports"
         },
         {
           "value": "D",
-          "label": "A runway slope measurement"
+          "label": "Issue time is when the forecast is prepared or issued; validity period is the interval for which it applies"
         }
       ],
       "answer": "B",
-      "explanation": "To report meteorological conditions observed by an aircraft, such as turbulence or icing. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "To report meteorological conditions observed by an aircraft, such as turbulence or icing. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 171,
@@ -4467,15 +4467,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A radio navigation aid identifier"
+          "label": "Cloud-base height above the observing site"
         },
         {
           "value": "B",
-          "label": "A measure of engine exhaust temperature"
+          "label": "The transmission of light through the atmosphere along a fixed path"
         },
         {
           "value": "C",
-          "label": "An aircraft's mass and balance record"
+          "label": "Estimating cloud-top temperature and identifying broad cloud-system patterns"
         },
         {
           "value": "D",
@@ -4483,7 +4483,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Each source provides different information, improving the overall weather analysis. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Each source provides different information, improving the overall weather analysis. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 172,
@@ -4497,19 +4497,19 @@
         },
         {
           "value": "B",
-          "label": "A magnetic compass correction"
+          "label": "To report meteorological conditions observed by an aircraft, such as turbulence or icing"
         },
         {
           "value": "C",
-          "label": "A forecast of seasonal rainfall"
+          "label": "Each source provides different information, improving the overall weather analysis"
         },
         {
           "value": "D",
-          "label": "A runway slope measurement"
+          "label": "Providing in-flight observations of actual weather and atmospheric conditions"
         }
       ],
       "answer": "A",
-      "explanation": "It samples conditions near one location and may not represent weather aloft or along the route. Meteorological Observations is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "It samples conditions near one location and may not represent weather aloft or along the route. Surface sensors, upper-air profiles, satellite, radar and aircraft reports provide complementary information. Each system has limitations and should be interpreted with other observations and forecast products."
     },
     {
       "id": 173,
@@ -4979,15 +4979,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A report of aircraft maintenance status"
+          "label": "The tropical troposphere is generally warmer and deeper"
         },
         {
           "value": "B",
-          "label": "A chart that shows cloud-base height at every point"
+          "label": "A stable nocturnal boundary layer with an elevated wind-speed maximum"
         },
         {
           "value": "C",
-          "label": "A chart of aircraft structural limits"
+          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
         },
         {
           "value": "D",
@@ -4995,7 +4995,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Information about specified en-route weather phenomena that may affect aircraft safety. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Information about specified en-route weather phenomena that may affect aircraft safety. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 192,
@@ -5005,7 +5005,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A document that replaces all in-flight weather updates"
+          "label": "Forecast significant en-route weather phenomena over a specified area and validity period"
         },
         {
           "value": "B",
@@ -5013,15 +5013,15 @@
         },
         {
           "value": "C",
-          "label": "A forecast of runway friction only"
+          "label": "Mid-tropospheric flow and geopotential-height patterns"
         },
         {
           "value": "D",
-          "label": "A map of magnetic variation only"
+          "label": "Relevant observations, forecasts, charts and warnings for the planned route and time"
         }
       ],
       "answer": "B",
-      "explanation": "Information about snow, ice, slush or associated runway surface conditions. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Information about snow, ice, slush or associated runway surface conditions. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 193,
@@ -5031,7 +5031,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A report of aircraft maintenance status"
+          "label": "METAR is a routine aerodrome weather report; TAF is an aerodrome forecast"
         },
         {
           "value": "B",
@@ -5039,15 +5039,15 @@
         },
         {
           "value": "C",
-          "label": "A chart that shows cloud-base height at every point"
+          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
         },
         {
           "value": "D",
-          "label": "A chart of aircraft structural limits"
+          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
         }
       ],
       "answer": "B",
-      "explanation": "ATIS provides aerodrome-specific information; VOLMET broadcasts selected meteorological information to aircraft in flight. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "ATIS provides aerodrome-specific information; VOLMET broadcasts selected meteorological information to aircraft in flight. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 194,
@@ -5057,15 +5057,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A document that replaces all in-flight weather updates"
+          "label": "Vertical air currents caused by differential heating and buoyancy"
         },
         {
           "value": "B",
-          "label": "A forecast of runway friction only"
+          "label": "It tends to suppress vertical displacement and mixing"
         },
         {
           "value": "C",
-          "label": "A map of magnetic variation only"
+          "label": "A strong downdraft that produces an outward burst of damaging winds near the surface"
         },
         {
           "value": "D",
@@ -5073,7 +5073,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "It can transmit meteorological reports and operational data between aircraft and ground systems. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "It can transmit meteorological reports and operational data between aircraft and ground systems. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 195,
@@ -5083,11 +5083,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A report of aircraft maintenance status"
+          "label": "A stable nocturnal boundary layer with an elevated wind-speed maximum"
         },
         {
           "value": "B",
-          "label": "A chart that shows cloud-base height at every point"
+          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
         },
         {
           "value": "C",
@@ -5095,11 +5095,11 @@
         },
         {
           "value": "D",
-          "label": "A chart of aircraft structural limits"
+          "label": "A cold, moist upper-tropospheric environment near or above ice saturation"
         }
       ],
       "answer": "C",
-      "explanation": "Forecast significant en-route weather phenomena over a specified area and validity period. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Forecast significant en-route weather phenomena over a specified area and validity period. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 196,
@@ -5113,19 +5113,19 @@
         },
         {
           "value": "B",
-          "label": "A document that replaces all in-flight weather updates"
+          "label": "Forecast significant en-route weather phenomena over a specified area and validity period"
         },
         {
           "value": "C",
-          "label": "A forecast of runway friction only"
+          "label": "Relevant observations, forecasts, charts and warnings for the planned route and time"
         },
         {
           "value": "D",
-          "label": "A map of magnetic variation only"
+          "label": "An amended forecast may change expected conditions and destination or alternate suitability"
         }
       ],
       "answer": "A",
-      "explanation": "Mid-tropospheric flow and geopotential-height patterns. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Mid-tropospheric flow and geopotential-height patterns. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 197,
@@ -5135,11 +5135,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A report of aircraft maintenance status"
+          "label": "To advise of specified significant en-route weather phenomena hazardous to aircraft operations"
         },
         {
           "value": "B",
-          "label": "A chart that shows cloud-base height at every point"
+          "label": "To advise flight crews of specified significant en-route weather phenomena hazardous to aircraft"
         },
         {
           "value": "C",
@@ -5147,11 +5147,11 @@
         },
         {
           "value": "D",
-          "label": "A chart of aircraft structural limits"
+          "label": "METAR is an aerodrome routine observation, while TAF is an aerodrome forecast"
         }
       ],
       "answer": "C",
-      "explanation": "Relevant observations, forecasts, charts and warnings for the planned route and time. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "Relevant observations, forecasts, charts and warnings for the planned route and time. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 198,
@@ -5161,15 +5161,15 @@
       "options": [
         {
           "value": "A",
-          "label": "A document that replaces all in-flight weather updates"
+          "label": "It tends to suppress vertical displacement and mixing"
         },
         {
           "value": "B",
-          "label": "A forecast of runway friction only"
+          "label": "A strong downdraft that produces an outward burst of damaging winds near the surface"
         },
         {
           "value": "C",
-          "label": "A map of magnetic variation only"
+          "label": "To depict forecast significant weather features over a specified area and time"
         },
         {
           "value": "D",
@@ -5177,7 +5177,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An amended forecast may change expected conditions and destination or alternate suitability. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "An amended forecast may change expected conditions and destination or alternate suitability. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 199,
@@ -5191,19 +5191,19 @@
         },
         {
           "value": "B",
-          "label": "A report of aircraft maintenance status"
+          "label": "A 30 percent probability of the specified forecast conditions occurring during the stated period"
         },
         {
           "value": "C",
-          "label": "A chart that shows cloud-base height at every point"
+          "label": "A cold, moist upper-tropospheric environment near or above ice saturation"
         },
         {
           "value": "D",
-          "label": "A chart of aircraft structural limits"
+          "label": "Information about specified en-route weather phenomena that may affect aircraft safety"
         }
       ],
       "answer": "A",
-      "explanation": "To revise groundspeed, ETA and fuel predictions when conditions differ from the plan. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "To revise groundspeed, ETA and fuel predictions when conditions differ from the plan. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     },
     {
       "id": 200,
@@ -5213,7 +5213,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A document that replaces all in-flight weather updates"
+          "label": "Mid-tropospheric flow and geopotential-height patterns"
         },
         {
           "value": "B",
@@ -5221,15 +5221,15 @@
         },
         {
           "value": "C",
-          "label": "A forecast of runway friction only"
+          "label": "Relevant observations, forecasts, charts and warnings for the planned route and time"
         },
         {
           "value": "D",
-          "label": "A map of magnetic variation only"
+          "label": "An amended forecast may change expected conditions and destination or alternate suitability"
         }
       ],
       "answer": "B",
-      "explanation": "It is guidance with uncertainty and must be interpreted with observations and updates. Weather Reports & Flight Planning is tested here as an aviation-weather principle. Apply the concept with current observations, official forecasts and the applicable operating procedures."
+      "explanation": "It is guidance with uncertainty and must be interpreted with observations and updates. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
     }
   ]
 }
