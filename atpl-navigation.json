@@ -43,30 +43,30 @@
       "id": 6,
       "title": "Spherical Trigonometry",
       "start": 21,
-      "end": 22
+      "end": 24
     },
     {
       "id": 7,
       "title": "Charts & Projections",
-      "start": 23,
-      "end": 24
-    },
-    {
-      "id": 8,
-      "title": "Dead Reckoning & Wind",
       "start": 25,
       "end": 30
     },
     {
-      "id": 9,
-      "title": "Flight Planning & Fuel",
+      "id": 8,
+      "title": "Dead Reckoning & Wind",
       "start": 31,
       "end": 34
     },
     {
+      "id": 9,
+      "title": "Flight Planning & Fuel",
+      "start": 35,
+      "end": 38
+    },
+    {
       "id": 10,
       "title": "Altimetry, Instruments & Navigation Systems",
-      "start": 35,
+      "start": 39,
       "end": 40
     },
     {
