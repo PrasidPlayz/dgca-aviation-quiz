@@ -196,11 +196,11 @@
       "question": "What is the approximate time difference corresponding to 15 degrees of longitude?",
       "options": [
         {
-          "value": "A",
+          "value": "B",
           "label": "30 minutes"
         },
         {
-          "value": "B",
+          "value": "A",
           "label": "15 minutes"
         },
         {
@@ -212,7 +212,7 @@
           "label": "2 hours"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "The Earth rotates approximately 15 degrees of longitude per hour. Therefore, 15 degrees corresponds to about one hour of local mean time difference. This is a basic conversion used when relating UTC and local time."
     },
     {
@@ -352,11 +352,11 @@
           "label": "1 hour 48 minutes"
         },
         {
-          "value": "B",
+          "value": "C",
           "label": "2 hours 15 minutes"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "2 hours"
         },
         {
@@ -364,7 +364,7 @@
           "label": "2 hours 30 minutes"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "The actual groundspeed is 160 kt. Time = 360 ÷ 160 = 2.25 hours, which is 2 hours 15 minutes. The example illustrates why groundspeed updates matter to ETA and fuel monitoring."
     },
     {
@@ -377,11 +377,11 @@
           "label": "Magnetic dip decreases and horizontal force increases"
         },
         {
-          "value": "B",
+          "value": "C",
           "label": "Magnetic dip increases and horizontal force decreases"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Both magnetic dip and horizontal force increase"
         },
         {
@@ -389,7 +389,7 @@
           "label": "Both magnetic dip and horizontal force remain constant"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "The Earth's magnetic field becomes increasingly vertical towards a magnetic pole. Magnetic dip therefore increases, while the horizontal component that provides directive force to a magnetic compass decreases. Near a magnetic pole, a direct-reading compass becomes unreliable because its horizontal directive force is very small."
     },
     {
@@ -744,8 +744,8 @@
           "label": "It is independent of the triangle"
         }
       ],
-      "answer": "A",
-      "explanation": "Unlike a plane triangle, a spherical triangle on a curved surface has an angle sum greater than 180 degrees. The excess depends on the spherical area of the triangle and is relevant to spherical trigonometry used in long-distance navigation."
+      "answer": "B",
+      "explanation": "A spherical triangle has an angle sum greater than 180°. The spherical excess is related to the triangle's area on the sphere; a plane triangle's angle sum is 180°."
     },
     {
       "id": 28,
@@ -796,8 +796,8 @@
           "label": "Meridians are curved and converge on the chart"
         }
       ],
-      "answer": "C",
-      "explanation": "A Mercator projection is conformal and represents rhumb lines as straight lines, making constant-course plotting convenient. Scale increases with latitude, so area and distance distortion become substantial toward the poles. Great circles generally appear curved except for the equator and meridians."
+      "answer": "A",
+      "explanation": "A Mercator projection is conformal and represents rhumb lines as straight lines, which supports constant-course plotting. Great circles generally appear curved except for the equator and meridians. Scale distortion increases towards the poles."
     },
     {
       "id": 30,
@@ -1277,8 +1277,8 @@
           "label": "It cannot be determined without magnetic variation"
         }
       ],
-      "answer": "B",
-      "explanation": "In still air, there is no wind vector to add to or subtract from the aircraft's air-relative velocity. Therefore, groundspeed equals true airspeed, assuming the same direction and no other effects."
+      "answer": "A",
+      "explanation": "In still air, the wind vector is zero, so groundspeed equals true airspeed when direction is unchanged. GS = TAS = 240 kt."
     },
     {
       "id": 49,
@@ -1381,8 +1381,8 @@
           "label": "It changes only indicated airspeed"
         }
       ],
-      "answer": "A",
-      "explanation": "A tailwind component acts in the direction of travel and increases groundspeed for a given true airspeed and track. A headwind reduces groundspeed. Crosswind components affect the wind correction angle and may also alter the resulting groundspeed."
+      "answer": "B",
+      "explanation": "A tailwind component acts in the direction of travel and increases groundspeed for a given true airspeed and track. A headwind reduces groundspeed."
     },
     {
       "id": 53,
@@ -2092,8 +2092,8 @@
           "label": "Time en route becomes equal to fuel endurance"
         }
       ],
-      "answer": "A",
-      "explanation": "For a fixed distance, time equals distance divided by groundspeed. An increase in groundspeed therefore reduces time en route, assuming the route distance remains unchanged."
+      "answer": "B",
+      "explanation": "For a fixed distance, time = distance ÷ groundspeed. Increasing groundspeed therefore reduces time en route, assuming the route distance is unchanged."
     },
     {
       "id": 81,
@@ -2300,8 +2300,8 @@
           "label": "0.75"
         }
       ],
-      "answer": "C",
-      "explanation": "For a route with constant groundspeeds, the PET distance from departure is total distance multiplied by outbound groundspeed divided by the sum of outbound and return groundspeeds. Here 240 divided by 240 plus 160 equals 0.60, so PET is 60 percent of the route distance from departure."
+      "answer": "B",
+      "explanation": "At PET, x/GSout = (D−x)/GSreturn, so x/D = GSout/(GSout+GSreturn) = 240/(240+160) = 0.60. PET is 60% of the route distance from departure."
     },
     {
       "id": 89,
