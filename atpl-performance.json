@@ -66,7 +66,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "A heavier aircraft requires more lift and generally accelerates less readily for a given thrust and configuration. This usually increases take-off distance and reduces climb performance. The actual change depends on aircraft-specific performance data, atmosphere, runway and operating technique."
     },
     {
       "id": 2,
@@ -92,7 +92,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "B"
+      "explanation": "Higher pressure altitude corresponds to lower ambient pressure and generally lower air density. Engine thrust or power and aerodynamic performance are affected, so take-off distance typically increases and climb capability decreases. Approved performance data must be used for the actual conditions."
     },
     {
       "id": 3,
@@ -118,7 +118,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "A headwind increases the airflow over the wing for a given groundspeed, allowing the aircraft to achieve the required airspeed at a lower groundspeed. This generally reduces ground roll and distance over the obstacle, subject to approved wind corrections and limits."
     },
     {
       "id": 4,
@@ -144,7 +144,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "B"
+      "explanation": "A tailwind means the aircraft must attain a higher groundspeed to reach the same airspeed relative to the surrounding air. This generally increases ground roll and take-off distance. Tailwind corrections and maximum permitted components are aircraft and operator specific."
     },
     {
       "id": 5,
@@ -170,7 +170,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Accelerate-stop distance is the distance required to accelerate under the defined assumptions to the decision point and bring the aircraft to a stop using the prescribed rejected take-off procedure. Its calculation depends on aircraft certification basis, configuration, runway condition and performance assumptions."
     },
     {
       "id": 6,
@@ -196,7 +196,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "V1 is a defined take-off decision speed within the certified performance framework. It is associated with the latest point at which the pilot must initiate the first action to reject the take-off and still be able to stop within the applicable accelerate-stop distance, under the assumptions used for the calculation."
     },
     {
       "id": 7,
@@ -222,7 +222,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "A balanced field is a performance planning concept in which accelerate-stop distance and accelerate-go distance are equal for the defined conditions. It is used in determining take-off performance limits. The concept does not mean that all runway or engine-failure scenarios have identical outcomes."
     },
     {
       "id": 8,
@@ -248,7 +248,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "Increasing mass raises the lift and thrust requirements for a given flight condition and generally reduces excess thrust or power available for climb. As a result, climb rate and climb gradient usually decrease. Actual performance depends on engine, configuration, altitude and atmospheric conditions."
     },
     {
       "id": 9,
@@ -274,7 +274,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "Climb gradient expresses vertical distance gained relative to horizontal distance travelled, often as a percentage. It is distinct from rate of climb, which is vertical speed per unit time. Groundspeed therefore affects the relationship between rate of climb and climb gradient."
     },
     {
       "id": 10,
@@ -300,7 +300,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Higher temperature reduces air density for a given pressure. This can reduce engine thrust and aerodynamic performance, increasing take-off distance and reducing climb capability. The magnitude and any engine-specific temperature effects must be taken from the approved performance material."
     },
     {
       "id": 11,
@@ -326,7 +326,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "A heavier aircraft has greater kinetic energy at a given speed and generally requires more energy to dissipate during landing. It also typically approaches at a higher speed. Landing distance therefore generally increases, subject to aircraft-specific procedures and performance data."
     },
     {
       "id": 12,
@@ -352,7 +352,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "Water, slush, snow or other contaminants can reduce tyre-runway friction and impair braking effectiveness. Contamination may also affect directional control and spray ingestion. Crews must use the applicable runway condition information and approved performance method."
     },
     {
       "id": 13,
@@ -378,7 +378,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "A landing distance assessment compares the distance required under the expected landing conditions with the landing distance available. It should account for mass, configuration, wind, runway condition, slope and the applicable regulatory or operator safety factors."
     },
     {
       "id": 14,
@@ -404,7 +404,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "The net flight path is a conservatively adjusted performance path used in assessing obstacle clearance following the defined engine failure case. It incorporates prescribed margins or reductions from gross performance. The applicable definitions and corrections depend on the aircraft certification and operating rules."
     },
     {
       "id": 15,
@@ -430,7 +430,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "Drift-down analysis determines how an aircraft is expected to descend after an engine failure at altitude and the level at which it can continue under the defined conditions. It supports route and terrain clearance planning. Aircraft-specific engine-out data and procedures are essential."
     },
     {
       "id": 16,
@@ -456,7 +456,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "An uphill runway slope opposes acceleration and generally increases take-off distance. A downhill slope tends to assist acceleration, subject to approved corrections and limits. The actual performance effect must be taken from the aircraft's approved data and the runway information."
     },
     {
       "id": 17,
@@ -482,7 +482,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Specific range is distance travelled per unit of fuel. It improves when the aircraft operates at a more fuel-efficient combination of speed, altitude, mass and engine setting. Higher fuel flow without a proportionate increase in distance, headwind or additional drag reduces specific range."
     },
     {
       "id": 18,
@@ -508,7 +508,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "During a high-speed rejected take-off, the brakes must absorb substantial kinetic energy. Brake energy limits protect against excessive temperatures, damage and fire risk. The aircraft's performance material specifies the applicable limits, cooling requirements and any subsequent restrictions."
     },
     {
       "id": 19,
@@ -534,7 +534,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "A cost index is used by an FMS to balance time-related costs against fuel costs when selecting an economic speed profile. A higher or lower value changes the relative importance of time and fuel. The cost index is an operator input and does not override aircraft limitations."
     },
     {
       "id": 20,
@@ -560,7 +560,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "Aircraft performance is sensitive to mass, configuration, pressure altitude, temperature, wind, runway slope and surface condition. Using stale or assumed values can invalidate the result. Crews must use current information and the approved performance method for the aircraft and operation."
     }
   ],
   "notes": [
