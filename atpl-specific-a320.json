@@ -3,13 +3,14 @@
   "aircraftConfiguration": "A320-214 baseline with CFM56-5B engine family. Engine sub-rating, aircraft modification status and operator-specific fit are not assumed.",
   "durationMinutes": 60,
   "passPercent": 70,
-  "status": "in_progress",
-  "plannedQuestions": 200,
-  "questionsCompleted": 41,
+  "status": "complete",
+  "plannedQuestions": 50,
+  "questionsCompleted": 50,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6 (Technical Specific, particular aircraft and its systems).",
     "Airbus official A320 Family public information for family-level context; this is not a substitute for approved aircraft manuals.",
-    "Original student practice questions. Proprietary FCOM, QRH, AFM and other controlled manuals have not been reproduced."
+    "Original student practice questions. Proprietary FCOM, QRH, AFM and other controlled manuals have not been reproduced.",
+    "Question set limited to general system architecture and principles; configuration-dependent limitations, memory actions, switch positions and operator procedures are intentionally excluded pending approved aircraft documentation and instructor validation."
   ],
   "sections": [
     {
@@ -53,6 +54,12 @@
       "title": "Avionics, Autoflight & Indications",
       "start": 36,
       "end": 41
+    },
+    {
+      "id": 8,
+      "title": "Integrated Technical Scenarios",
+      "start": 42,
+      "end": 50
     }
   ],
   "questions": [
@@ -1121,6 +1128,249 @@
       ],
       "answer": "A",
       "explanation": "The MCDU is a flight-deck interface used to enter and review flight-management information. The FMGC performs the associated flight-management and guidance computations."
+    },
+    {
+      "id": 42,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "A320 electrical power",
+      "question": "During normal operation, why can the APU generator be useful when the aircraft is on the ground?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It can supply electrical power to the aircraft electrical network when appropriately configured"
+        },
+        {
+          "value": "B",
+          "label": "It pressurises the hydraulic reservoirs directly"
+        },
+        {
+          "value": "C",
+          "label": "It replaces the aircraft batteries as the sole emergency source"
+        },
+        {
+          "value": "D",
+          "label": "It drives the engine-driven fuel pumps while the engines are shut down"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The APU is an auxiliary power source. Its generator can supply aircraft electrical loads on the ground, subject to the aircraft's configuration and operating procedures."
+    },
+    {
+      "id": 43,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Hydraulic and flight controls",
+      "question": "Why does the A320 use more than one hydraulic system for aircraft services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To make all services dependent on one common pump"
+        },
+        {
+          "value": "B",
+          "label": "To provide system redundancy and distribute power to different aircraft services"
+        },
+        {
+          "value": "C",
+          "label": "To allow hydraulic fluid to be used as engine fuel"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for electrical power"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Separate hydraulic systems provide redundancy and distribute power to aircraft services. The exact consumers and alternate supply arrangements depend on the approved aircraft configuration."
+    },
+    {
+      "id": 44,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Air conditioning and pneumatic systems",
+      "question": "What is the relationship between engine bleed air and the air-conditioning packs on the baseline A320?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bleed air is used only to inflate the escape slides"
+        },
+        {
+          "value": "B",
+          "label": "The packs generate bleed air for the engines"
+        },
+        {
+          "value": "C",
+          "label": "Conditioned air is supplied to the cabin after pack processing of the pneumatic air supply"
+        },
+        {
+          "value": "D",
+          "label": "The packs provide hydraulic pressure to the flight controls"
+        }
+      ],
+      "answer": "C",
+      "explanation": "On the baseline CFM56-powered A320, pneumatic air from the engine bleed system can supply the air-conditioning packs. The packs condition the air before distribution. Exact operation varies with configuration and operating phase."
+    },
+    {
+      "id": 45,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Fuel and engine systems",
+      "question": "Why is fuel temperature monitored during flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel temperature has no operational significance once airborne"
+        },
+        {
+          "value": "B",
+          "label": "It determines cabin pressure automatically"
+        },
+        {
+          "value": "C",
+          "label": "It is used only to calculate passenger payload"
+        },
+        {
+          "value": "D",
+          "label": "Fuel temperature must remain within applicable limits to protect fuel-system operation and ensure fuel remains suitable for use"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel temperature is monitored because excessively cold fuel can affect fuel-system operation and fuel suitability. Applicable limits and crew actions must come from the aircraft's current approved documentation."
+    },
+    {
+      "id": 46,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Flight deck indications",
+      "question": "An ECAM alert appears during flight. What is the soundest general crew response?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify the alert, maintain aircraft control, and apply the applicable approved procedure with appropriate cross-checking"
+        },
+        {
+          "value": "B",
+          "label": "Immediately reset every affected system"
+        },
+        {
+          "value": "C",
+          "label": "Ignore the alert if the aircraft remains controllable"
+        },
+        {
+          "value": "D",
+          "label": "Use an unrelated QRH procedure to clear the display"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ECAM supports alert recognition and procedure management, but it does not replace aircraft control, crew coordination or the approved procedure. The current FCOM/QRH and operator SOP govern the response."
+    },
+    {
+      "id": 47,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Autoflight and navigation",
+      "question": "The aircraft is following a managed lateral route. Which source is principally responsible for computing the programmed route guidance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The landing-gear control interface"
+        },
+        {
+          "value": "B",
+          "label": "The flight management and guidance computers using available navigation data"
+        },
+        {
+          "value": "C",
+          "label": "The brake and steering control unit"
+        },
+        {
+          "value": "D",
+          "label": "The cabin pressure controller"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The FMGCs perform flight-management and guidance computations using the programmed route and available navigation inputs. The crew must monitor navigation accuracy and mode annunciations."
+    },
+    {
+      "id": 48,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Flight controls and high-lift devices",
+      "question": "Why should a crew consider both slat/flap configuration and aircraft speed during approach?",
+      "options": [
+        {
+          "value": "A",
+          "label": "High-lift devices are used only to improve cruise speed"
+        },
+        {
+          "value": "B",
+          "label": "The configuration changes cabin differential pressure"
+        },
+        {
+          "value": "C",
+          "label": "High-lift configuration affects lift and drag, while speed must remain appropriate for the selected configuration"
+        },
+        {
+          "value": "D",
+          "label": "Slats and flaps control yaw in place of the rudder"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Slats and flaps alter wing lift and drag. The selected configuration and associated speed schedule must remain within the approved aircraft limitations and the operator's procedures."
+    },
+    {
+      "id": 49,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Landing gear and braking",
+      "question": "What is the principal reason for monitoring brake temperature after a high-energy landing or rejected take-off?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Brake temperature determines the aircraft's radio range"
+        },
+        {
+          "value": "B",
+          "label": "It is used to set the cabin altitude"
+        },
+        {
+          "value": "C",
+          "label": "It confirms the correct engine thrust rating"
+        },
+        {
+          "value": "D",
+          "label": "Excessive brake heat can affect brake capability and may create inspection, cooling or dispatch implications"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Brake energy produces heat. Elevated brake temperatures can affect braking capability and may require specific cooling, inspection or operational restrictions under the approved procedures."
+    },
+    {
+      "id": 50,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Aircraft systems integration",
+      "question": "Why should an A320 technical question always identify the aircraft and engine configuration where relevant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Systems, equipment, limitations and procedures can differ by variant, engine fit, modification status and operator configuration"
+        },
+        {
+          "value": "B",
+          "label": "All aircraft carrying the A320 name have identical systems"
+        },
+        {
+          "value": "C",
+          "label": "Configuration details matter only for cabin crew"
+        },
+        {
+          "value": "D",
+          "label": "A type rating guarantees every aircraft modification is identical"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The A320 family includes different variants, engine installations and modification standards. Technical knowledge must be matched to the aircraft's approved configuration and current documentation."
     }
   ],
   "notes": [
