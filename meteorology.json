@@ -1081,7 +1081,8 @@
           "label": "Colder days and colder nights"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Strong wind mixes the air vertically and reduces near-surface temperature extremes. During the day, mixing can bring cooler air down and limit surface heating; at night, it can bring relatively warmer air from above toward the surface, limiting radiational cooling. The effect depends on stability and wind strength."
     },
     {
       "id": 42,
@@ -1105,7 +1106,8 @@
           "label": "FL 100"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The 500 hPa pressure surface is near 18,000 ft, approximately FL180 in the standard atmosphere. Pressure surfaces are not fixed geometric heights, but this is the useful standard-atmosphere correspondence used in upper-air charts."
     },
     {
       "id": 43,
@@ -1129,7 +1131,8 @@
           "label": "300 hPa"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The 300 hPa surface is approximately around FL300. Pressure-to-flight-level relationships are approximate because actual heights of pressure surfaces vary with atmospheric temperature and density."
     },
     {
       "id": 44,
@@ -1153,7 +1156,8 @@
           "label": "FL 340 and FL 380"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The 850 hPa level is roughly FL050 and the 700 hPa level roughly FL100 in the standard atmosphere. These are approximate chart-reading correspondences, not exact heights in every weather situation."
     },
     {
       "id": 45,
@@ -1177,7 +1181,8 @@
           "label": "FL 340"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The 200 hPa pressure surface is found around 38,000–39,000 ft, approximately FL380/390. Actual geopotential height varies with the temperature structure of the atmosphere."
     },
     {
       "id": 46,
@@ -1201,7 +1206,8 @@
           "label": "Remains unchanged"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "At approximately constant pressure, warming an air parcel makes it expand. Its mass stays the same while its volume increases, so density (mass per unit volume) decreases. This is one reason warm air is generally less dense than cold air at the same pressure."
     },
     {
       "id": 47,
@@ -1225,7 +1231,8 @@
           "label": "At 1 hPa per 100 ft everywhere"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Atmospheric pressure decreases approximately exponentially with altitude because each higher layer supports less overlying air and air density itself decreases with height. It does not fall by a fixed number of hectopascals per fixed altitude interval."
     },
     {
       "id": 48,
@@ -1249,7 +1256,8 @@
           "label": "27 ft, 37 ft, 64 ft"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The vertical distance represented by a 1 hPa pressure change increases with altitude because air density becomes lower. The approximate values in this question are 27 ft near MSL, 37 ft around 10,000 ft and 64 ft around 30,000 ft. These are rule-of-thumb values."
     },
     {
       "id": 49,
@@ -1273,7 +1281,8 @@
           "label": "Sunrise & Sunset; Noon & Midnight"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The atmospheric tide produces two pressure maxima and two minima each day. The approximate maxima occur around 10:00 and 22:00 local solar time, and minima around 04:00 and 16:00. The timing is a broad climatological pattern, not a precise operational forecast."
     },
     {
       "id": 50,
@@ -1297,7 +1306,8 @@
           "label": "The Stratosphere"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The semi-diurnal pressure tide is most pronounced in tropical latitudes. Solar heating of the atmosphere drives the atmospheric oscillation, which is especially evident in the tropics."
     },
     {
       "id": 51,
@@ -1321,7 +1331,8 @@
           "label": "QFF (MSL pressure under actual conditions)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Surface isobars join locations having equal pressure reduced to mean sea level under actual atmospheric conditions, commonly represented as QFF on synoptic charts. QNH is an altimeter setting reduced using the standard atmosphere assumption."
     },
     {
       "id": 52,
@@ -1345,7 +1356,8 @@
           "label": "1,000 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Pressure gradient is the horizontal change in pressure over a given distance. In synoptic meteorology it is commonly expressed as a pressure change per 100 nautical miles, allowing comparison of gradient strength between chart locations."
     },
     {
       "id": 53,
@@ -1369,7 +1381,8 @@
           "label": "A weak pressure gradient and generally light winds"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Closely spaced isobars mean pressure changes rapidly over a short horizontal distance, indicating a steep pressure gradient. This generally supports stronger winds, although friction, stability and terrain also influence the actual wind."
     },
     {
       "id": 54,
@@ -1393,7 +1406,8 @@
           "label": "A thunderstorm boundary"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Widely spaced isobars indicate a small pressure change over distance, hence a weak pressure gradient. Winds are generally lighter than in areas with tightly packed isobars, all else being equal."
     },
     {
       "id": 55,
@@ -1417,7 +1431,8 @@
           "label": "6 hours; 6 hours"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The question bank states a 24-hour pressure-tendency period for tropical countries such as India and 3 hours for mid-latitude reporting practice. Reporting conventions depend on the meteorological product and national procedures, so use the period specified by the relevant chart or observation format."
     },
     {
       "id": 56,
@@ -1441,7 +1456,8 @@
           "label": "Straight outward"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "At the surface, friction causes winds around a low to cross the isobars toward lower pressure. The resulting circulation is anticlockwise and inward in the Northern Hemisphere, and clockwise and inward in the Southern Hemisphere."
     },
     {
       "id": 57,
@@ -1465,7 +1481,8 @@
           "label": "Surface convergence, rising air (updrafts), and divergence aloft"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A surface low is associated with convergence near the ground and rising air. As air ascends, it generally spreads out aloft (diverges). Rising motion favours cloud formation and precipitation when sufficient moisture is present."
     },
     {
       "id": 58,
@@ -1489,7 +1506,8 @@
           "label": "Right"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Buys Ballot's Law: in the Northern Hemisphere, with your back to the wind, low pressure lies to your left (and high pressure to your right), approximately. This is a broad rule for the large-scale flow, with local effects and friction modifying it near the surface."
     },
     {
       "id": 59,
@@ -1513,7 +1531,8 @@
           "label": "Unaffected by the pressure change"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "When moving from high pressure to low pressure without resetting the altimeter, the indicated altitude is greater than the true altitude. In other words, true altitude is lower than indicated: 'high to low, look out below.'"
     },
     {
       "id": 60,
@@ -1537,7 +1556,8 @@
           "label": "Trough of Low"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A trough is an elongated region of relatively low pressure, extending away from a low-pressure centre. Pressure is lowest along its axis and increases away from it. A ridge is the corresponding elongated area of higher pressure."
     },
     {
       "id": 61,
