@@ -1732,7 +1732,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "For an elevated aerodrome in colder-than-ISA conditions, the actual pressure reduction to MSL (QFF) is lower than the ISA-based QNH reduction. Thus QNH is greater than QFF, meaning QNH < QFF is the relationship stated in this question's convention? The bank's marked answer is A; verify the sign convention carefully against the source definition before relying on this item."
+      "explanation": "For an aerodrome above MSL on a colder-than-ISA day, the actual air column between the aerodrome and sea level is colder and denser than the ISA column. Reducing the aerodrome pressure to MSL using the actual temperature therefore gives a larger pressure correction and a higher QFF than the ISA-based QNH. Hence QNH < QFF."
     },
     {
       "id": 68,
