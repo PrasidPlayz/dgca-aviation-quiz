@@ -143,15 +143,14 @@
         },
         {
           "value": "B",
-          "label": "Retaining distance from a selected station while retuning navigation frequency"
+          "label": "The airborne unit acquires valid station replies"
         },
         {
           "value": "C",
-          "label": "The unit maintains continuous range measurement"
+          "label": "Retaining distance from a selected station while retuning navigation frequency"
         },
         {
-          "value": "D",
-          "label": "The airborne unit acquires valid station replies"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -169,15 +168,14 @@
         },
         {
           "value": "B",
-          "label": "Greater antenna height"
+          "label": "Different propagation over land and sea"
         },
         {
           "value": "C",
           "label": "Direct radio path within the radio horizon"
         },
         {
-          "value": "D",
-          "label": "Different propagation over land and sea"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -191,7 +189,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Slant-range distance between the aircraft and the ground transponder"
+          "label": "Selected course leads towards the station"
         },
         {
           "value": "B",
@@ -199,11 +197,11 @@
         },
         {
           "value": "C",
-          "label": "Selected course leads towards the station"
+          "label": "Magnetic bearing from station to aircraft"
         },
         {
           "value": "D",
-          "label": "Magnetic bearing from station to aircraft"
+          "label": "Slant-range distance between the aircraft and the ground transponder"
         }
       ],
       "answer": "D",
@@ -217,19 +215,18 @@
       "options": [
         {
           "value": "A",
-          "label": "DME reports slant range, including the vertical component"
+          "label": "High altitude and close to the station"
         },
         {
           "value": "B",
-          "label": "The airborne unit acquires valid station replies"
+          "label": "DME reports slant range, including the vertical component"
         },
         {
           "value": "C",
-          "label": "The unit maintains continuous range measurement"
+          "label": "The airborne unit acquires valid station replies"
         },
         {
-          "value": "D",
-          "label": "High altitude and close to the station"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -243,7 +240,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Add the relative bearing to the magnetic heading, normalising to 360 degrees"
+          "label": "Sky wave"
         },
         {
           "value": "B",
@@ -255,7 +252,7 @@
         },
         {
           "value": "D",
-          "label": "Sky wave"
+          "label": "Add the relative bearing to the magnetic heading, normalising to 360 degrees"
         }
       ],
       "answer": "D",
@@ -269,19 +266,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Localizer"
-        },
-        {
-          "value": "B",
           "label": "Lateral guidance is unreliable"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "To avoid capturing an unintended false lobe"
         },
         {
-          "value": "D",
-          "label": "The intended facility is tuned"
+          "value": "C",
+          "label": "Localizer"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -295,19 +291,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Glide path"
-        },
-        {
-          "value": "B",
-          "label": "Visual cues during transition to landing"
-        },
-        {
-          "value": "C",
           "label": "Objects can reflect signals and distort course guidance"
         },
         {
-          "value": "D",
-          "label": "Detect unacceptable signal performance"
+          "value": "B",
+          "label": "Glide path"
+        },
+        {
+          "value": "C",
+          "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -321,19 +316,18 @@
       "options": [
         {
           "value": "A",
-          "label": "To identify specific positions along the approach path by coded audio and visual indications"
+          "label": "A signal defining the extended runway centreline"
         },
         {
           "value": "B",
-          "label": "A signal defining the extended runway centreline"
+          "label": "To identify specific positions along the approach path by coded audio and visual indications"
         },
         {
           "value": "C",
           "label": "Published DME distances or fixes"
         },
         {
-          "value": "D",
-          "label": "Localizer"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -347,7 +341,7 @@
       "options": [
         {
           "value": "A",
-          "label": "It confirms that the receiver is tuned to the intended facility"
+          "label": "A signal defining the extended runway centreline"
         },
         {
           "value": "B",
@@ -355,11 +349,10 @@
         },
         {
           "value": "C",
-          "label": "A signal defining the extended runway centreline"
+          "label": "It confirms that the receiver is tuned to the intended facility"
         },
         {
-          "value": "D",
-          "label": "Published DME distances or fixes"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -373,19 +366,18 @@
       "options": [
         {
           "value": "A",
-          "label": "To provide a reciprocal localizer course that may require reverse-sensing awareness"
+          "label": "Aircraft is on the localizer course"
         },
         {
           "value": "B",
-          "label": "Vertical displacement from the nominal path"
+          "label": "To provide a reciprocal localizer course that may require reverse-sensing awareness"
         },
         {
           "value": "C",
-          "label": "To avoid capturing an unintended false lobe"
+          "label": "Vertical displacement from the nominal path"
         },
         {
-          "value": "D",
-          "label": "Aircraft is on the localizer course"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -399,19 +391,18 @@
       "options": [
         {
           "value": "A",
-          "label": "To interrogate aircraft transponders and receive coded replies"
+          "label": "Antenna azimuth at echo reception"
         },
         {
           "value": "B",
-          "label": "By interrogating an airborne transponder"
+          "label": "To interrogate aircraft transponders and receive coded replies"
         },
         {
           "value": "C",
           "label": "Time between transmission and echo reception"
         },
         {
-          "value": "D",
-          "label": "Antenna azimuth at echo reception"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -429,15 +420,14 @@
         },
         {
           "value": "B",
-          "label": "No, it primarily detects precipitation reflectivity"
-        },
-        {
-          "value": "C",
           "label": "Precipitation reflectivity ahead of the aircraft"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Radar attenuation weakens the beam and return"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -451,19 +441,19 @@
       "options": [
         {
           "value": "A",
-          "label": "7600"
-        },
-        {
-          "value": "B",
-          "label": "By interrogating an airborne transponder"
-        },
-        {
-          "value": "C",
           "label": "By receiving radio energy reflected from it"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "C",
+          "label": "By interrogating an airborne transponder"
+        },
+        {
+          "value": "D",
+          "label": "7600"
         }
       ],
       "answer": "D",
@@ -481,15 +471,14 @@
         },
         {
           "value": "B",
-          "label": "Selective aircraft addressing and expanded data exchange"
+          "label": "Precipitation reflectivity ahead of the aircraft"
         },
         {
           "value": "C",
           "label": "A pressure-altitude reply"
         },
         {
-          "value": "D",
-          "label": "Precipitation reflectivity ahead of the aircraft"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -503,19 +492,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
-        },
-        {
-          "value": "B",
-          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
-        },
-        {
-          "value": "C",
           "label": "Providing vertical manoeuvre guidance to increase separation"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "C",
           "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -529,19 +517,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Trilateration using measured signal travel times from multiple satellites"
+          "label": "Bearing data is invalid or signal is inadequate"
         },
         {
           "value": "B",
-          "label": "To confirm the intended beacon"
-        },
-        {
-          "value": "C",
           "label": "Greater susceptibility to propagation and electrical errors"
         },
         {
-          "value": "D",
-          "label": "Bearing data is invalid or signal is inadequate"
+          "value": "C",
+          "label": "Trilateration using measured signal travel times from multiple satellites"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -566,8 +553,7 @@
           "label": "Receiver Autonomous Integrity Monitoring"
         },
         {
-          "value": "D",
-          "label": "Required navigation integrity cannot be assured"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -581,19 +567,18 @@
       "options": [
         {
           "value": "A",
-          "label": "It estimates motion and position from onboard sensors without relying on external radio navigation signals"
-        },
-        {
-          "value": "B",
           "label": "Navigation, performance and guidance functions"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Flight along a desired path using suitable navigation sensors"
         },
         {
-          "value": "D",
-          "label": "Ground radio aids, GNSS and inertial sensors"
+          "value": "C",
+          "label": "It estimates motion and position from onboard sensors without relying on external radio navigation signals"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -607,19 +592,18 @@
       "options": [
         {
           "value": "A",
-          "label": "To manage navigation and performance functions using aircraft and route data"
-        },
-        {
-          "value": "B",
-          "label": "Establish initial attitude and reference orientation"
-        },
-        {
-          "value": "C",
           "label": "Accumulated inertial sensor errors"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "C",
+          "label": "To manage navigation and performance functions using aircraft and route data"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -633,19 +617,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
+          "label": "It remains near the altitude at blockage"
         },
         {
           "value": "B",
-          "label": "It remains near the altitude at blockage"
+          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
         },
         {
           "value": "C",
           "label": "ASI behaves similarly to an altimeter"
         },
         {
-          "value": "D",
-          "label": "Approximately zero vertical speed"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -667,11 +650,10 @@
         },
         {
           "value": "C",
-          "label": "Approximately 4.2 to 4.4 GHz"
+          "label": "Height above the surface directly beneath the aircraft"
         },
         {
-          "value": "D",
-          "label": "Height above the surface directly beneath the aircraft"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -685,19 +667,18 @@
       "options": [
         {
           "value": "A",
-          "label": "To detect precipitation-related returns ahead of the aircraft"
+          "label": "Reduction of signal strength through a medium"
         },
         {
           "value": "B",
-          "label": "To interrogate aircraft transponders and receive coded replies"
-        },
-        {
-          "value": "C",
           "label": "7700"
         },
         {
-          "value": "D",
-          "label": "Reduction of signal strength through a medium"
+          "value": "C",
+          "label": "To detect precipitation-related returns ahead of the aircraft"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -722,8 +703,7 @@
           "label": "Engine thrust towards a selected speed or thrust target"
         },
         {
-          "value": "D",
-          "label": "Warns when approaching or deviating from a selected altitude"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -741,15 +721,14 @@
         },
         {
           "value": "B",
-          "label": "Retaining distance from a selected station while retuning navigation frequency"
-        },
-        {
-          "value": "C",
           "label": "The airborne unit acquires valid station replies"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "The unit maintains continuous range measurement"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -763,19 +742,19 @@
       "options": [
         {
           "value": "A",
-          "label": "A rapid change or reversal in the TO/FROM indication and movement of the CDI through the centre"
-        },
-        {
-          "value": "B",
-          "label": "Reduced site-reflection bearing errors"
-        },
-        {
-          "value": "C",
           "label": "Reflections from terrain or structures"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Aircraft is on or near the selected course"
+        },
+        {
+          "value": "C",
+          "label": "Reduced site-reflection bearing errors"
+        },
+        {
+          "value": "D",
+          "label": "A rapid change or reversal in the TO/FROM indication and movement of the CDI through the centre"
         }
       ],
       "answer": "D",
@@ -789,19 +768,18 @@
       "options": [
         {
           "value": "A",
-          "label": "ADF bearings can be affected by propagation and atmospheric effects such as coastal refraction and thunderstorms"
-        },
-        {
-          "value": "B",
           "label": "The aircraft longitudinal axis"
         },
         {
-          "value": "C",
-          "label": "Greater susceptibility to propagation and electrical errors"
+          "value": "B",
+          "label": "Relative bearing of the beacon"
         },
         {
-          "value": "D",
-          "label": "Relative bearing of the beacon"
+          "value": "C",
+          "label": "ADF bearings can be affected by propagation and atmospheric effects such as coastal refraction and thunderstorms"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -823,11 +801,10 @@
         },
         {
           "value": "C",
-          "label": "Lightning-generated radio static"
+          "label": "Sky-wave interference with ground-wave reception"
         },
         {
-          "value": "D",
-          "label": "Sky-wave interference with ground-wave reception"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -841,19 +818,18 @@
       "options": [
         {
           "value": "A",
-          "label": "The vertical component becomes a larger fraction of the short horizontal distance"
+          "label": "Selected course leads away from the station"
         },
         {
           "value": "B",
-          "label": "A fixed phase reference for comparison"
-        },
-        {
-          "value": "C",
           "label": "Aircraft azimuth around the station"
         },
         {
-          "value": "D",
-          "label": "Selected course leads away from the station"
+          "value": "C",
+          "label": "The vertical component becomes a larger fraction of the short horizontal distance"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -867,19 +843,18 @@
       "options": [
         {
           "value": "A",
-          "label": "The DME receiver can retain the selected station while the navigation frequency is changed, subject to system design"
+          "label": "Round-trip propagation time for range calculation"
         },
         {
           "value": "B",
-          "label": "The unit maintains continuous range measurement"
+          "label": "The DME receiver can retain the selected station while the navigation frequency is changed, subject to system design"
         },
         {
           "value": "C",
           "label": "Retaining distance from a selected station while retuning navigation frequency"
         },
         {
-          "value": "D",
-          "label": "Round-trip propagation time for range calculation"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -897,15 +872,14 @@
         },
         {
           "value": "B",
-          "label": "Identify a point near the decision region"
-        },
-        {
-          "value": "C",
           "label": "Lateral guidance is unreliable"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Identify a defined point on final approach"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -919,19 +893,18 @@
       "options": [
         {
           "value": "A",
-          "label": "The angular width of the localizer course sector defined by the signal characteristics"
-        },
-        {
-          "value": "B",
-          "label": "Glide path"
-        },
-        {
-          "value": "C",
           "label": "Localizer"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "A signal defining the extended runway centreline"
+        },
+        {
+          "value": "C",
+          "label": "The angular width of the localizer course sector defined by the signal characteristics"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -949,15 +922,14 @@
         },
         {
           "value": "B",
-          "label": "Objects can reflect signals and distort course guidance"
+          "label": "Visual cues during transition to landing"
         },
         {
           "value": "C",
           "label": "Detect unacceptable signal performance"
         },
         {
-          "value": "D",
-          "label": "Visual cues during transition to landing"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -971,19 +943,18 @@
       "options": [
         {
           "value": "A",
-          "label": "To provide visual cues that help pilots transition from instrument guidance to visual alignment and landing"
-        },
-        {
-          "value": "B",
-          "label": "Sky wave"
-        },
-        {
-          "value": "C",
           "label": "Magnetic bearing to the transmitting station"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "To provide visual cues that help pilots transition from instrument guidance to visual alignment and landing"
+        },
+        {
+          "value": "C",
           "label": "Bearing of a received transmission"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1001,15 +972,14 @@
         },
         {
           "value": "B",
-          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
-        },
-        {
-          "value": "C",
           "label": "Specific force along its sensitive axis"
         },
         {
-          "value": "D",
-          "label": "Using Earth-rate sensing to establish true north"
+          "value": "C",
+          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1023,7 +993,7 @@
       "options": [
         {
           "value": "A",
-          "label": "To provide local GNSS augmentation for precision approach guidance and related operations"
+          "label": "Receiver Autonomous Integrity Monitoring"
         },
         {
           "value": "B",
@@ -1031,11 +1001,10 @@
         },
         {
           "value": "C",
-          "label": "Required navigation integrity cannot be assured"
+          "label": "To provide local GNSS augmentation for precision approach guidance and related operations"
         },
         {
-          "value": "D",
-          "label": "Receiver Autonomous Integrity Monitoring"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1049,19 +1018,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Navigate on a desired flight path within the coverage of suitable navigation aids or within the capability of self-contained systems"
-        },
-        {
-          "value": "B",
           "label": "Ground radio aids, GNSS and inertial sensors"
         },
         {
-          "value": "C",
-          "label": "Navigation, performance and guidance functions"
+          "value": "B",
+          "label": "Navigate on a desired flight path within the coverage of suitable navigation aids or within the capability of self-contained systems"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Flight along a desired path using suitable navigation sensors"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1075,19 +1043,18 @@
       "options": [
         {
           "value": "A",
-          "label": "RNP includes an onboard performance monitoring and alerting requirement"
-        },
-        {
-          "value": "B",
-          "label": "Self-contained navigation without external radio signals"
-        },
-        {
-          "value": "C",
           "label": "Accumulated inertial sensor errors"
         },
         {
-          "value": "D",
-          "label": "Establish initial attitude and reference orientation"
+          "value": "B",
+          "label": "RNP includes an onboard performance monitoring and alerting requirement"
+        },
+        {
+          "value": "C",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1101,19 +1068,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Primary radar detects reflected energy, while secondary radar relies on aircraft transponder replies"
-        },
-        {
-          "value": "B",
           "label": "7600"
         },
         {
-          "value": "C",
-          "label": "To interrogate aircraft transponders and receive coded replies"
+          "value": "B",
+          "label": "7700"
         },
         {
-          "value": "D",
-          "label": "7700"
+          "value": "C",
+          "label": "Primary radar detects reflected energy, while secondary radar relies on aircraft transponder replies"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1127,19 +1093,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Selective addressing and aircraft-specific data exchange, depending on equipment"
-        },
-        {
-          "value": "B",
-          "label": "Providing vertical manoeuvre guidance to increase separation"
-        },
-        {
-          "value": "C",
           "label": "Alerting crew to nearby transponder-equipped traffic"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Selective addressing and aircraft-specific data exchange, depending on equipment"
+        },
+        {
+          "value": "C",
           "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1157,15 +1122,14 @@
         },
         {
           "value": "B",
-          "label": "Greater antenna height"
-        },
-        {
-          "value": "C",
           "label": "Direct radio path within the radio horizon"
         },
         {
-          "value": "D",
-          "label": "Different propagation over land and sea"
+          "value": "C",
+          "label": "Greater antenna height"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1190,8 +1154,7 @@
           "label": "Sensor imperfections and noise"
         },
         {
-          "value": "D",
-          "label": "Earth rotation and changes in local reference frame"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1205,19 +1168,19 @@
       "options": [
         {
           "value": "A",
-          "label": "A pressure altimeter derives altitude from static pressure; a radio altimeter measures height above the surface below"
-        },
-        {
-          "value": "B",
           "label": "Airspeed indicator reading before specified corrections"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "IAS corrected for instrument and position errors"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Reducing response lag"
+        },
+        {
+          "value": "D",
+          "label": "A pressure altimeter derives altitude from static pressure; a radio altimeter measures height above the surface below"
         }
       ],
       "answer": "D",
@@ -1231,19 +1194,19 @@
       "options": [
         {
           "value": "A",
-          "label": "To process pitot-static and other sensor inputs to calculate air data parameters for aircraft systems and displays"
-        },
-        {
-          "value": "B",
-          "label": "IAS corrected for instrument and position errors"
-        },
-        {
-          "value": "C",
           "label": "CAS corrected for compressibility effects"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "TAS divided by local speed of sound"
+        },
+        {
+          "value": "C",
+          "label": "IAS corrected for instrument and position errors"
+        },
+        {
+          "value": "D",
+          "label": "To process pitot-static and other sensor inputs to calculate air data parameters for aircraft systems and displays"
         }
       ],
       "answer": "D",
@@ -1261,15 +1224,14 @@
         },
         {
           "value": "B",
-          "label": "Sky-wave interference with the ground wave"
+          "label": "Different propagation over land and sea"
         },
         {
           "value": "C",
           "label": "Greater antenna height"
         },
         {
-          "value": "D",
-          "label": "Different propagation over land and sea"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1283,7 +1245,7 @@
       "options": [
         {
           "value": "A",
-          "label": "They are inversely proportional"
+          "label": "Bearing of a received transmission"
         },
         {
           "value": "B",
@@ -1291,11 +1253,10 @@
         },
         {
           "value": "C",
-          "label": "Bearing of a received transmission"
+          "label": "They are inversely proportional"
         },
         {
-          "value": "D",
-          "label": "Sky wave"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1309,19 +1270,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Ground wave"
+          "label": "Obstruct or distort the line-of-sight signal"
         },
         {
           "value": "B",
-          "label": "Reception of direct and reflected signal paths"
+          "label": "Ground wave"
         },
         {
           "value": "C",
-          "label": "Introduce atmospheric static noise"
+          "label": "Reception of direct and reflected signal paths"
         },
         {
-          "value": "D",
-          "label": "Obstruct or distort the line-of-sight signal"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1335,19 +1295,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Sky wave"
+          "label": "Direct radio path within the radio horizon"
         },
         {
           "value": "B",
-          "label": "Magnetic bearing from the transmitting station"
+          "label": "Sky wave"
         },
         {
           "value": "C",
           "label": "Greater antenna height"
         },
         {
-          "value": "D",
-          "label": "Direct radio path within the radio horizon"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1361,19 +1320,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Bearing of a received transmission"
-        },
-        {
-          "value": "B",
           "label": "Ground wave"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Sky wave"
         },
         {
-          "value": "D",
-          "label": "They are inversely proportional"
+          "value": "C",
+          "label": "Bearing of a received transmission"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1391,15 +1349,14 @@
         },
         {
           "value": "B",
-          "label": "The radio horizon"
+          "label": "They are inversely proportional"
         },
         {
           "value": "C",
-          "label": "Cycles per second"
+          "label": "The radio horizon"
         },
         {
-          "value": "D",
-          "label": "They are inversely proportional"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1413,19 +1370,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Magnetic bearing from the transmitting station"
-        },
-        {
-          "value": "B",
           "label": "To confirm the intended facility"
         },
         {
-          "value": "C",
-          "label": "Reception of direct and reflected signal paths"
+          "value": "B",
+          "label": "Obstruct or distort the line-of-sight signal"
         },
         {
-          "value": "D",
-          "label": "Obstruct or distort the line-of-sight signal"
+          "value": "C",
+          "label": "Magnetic bearing from the transmitting station"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1439,19 +1395,18 @@
       "options": [
         {
           "value": "A",
-          "label": "True bearing from the transmitting station"
-        },
-        {
-          "value": "B",
-          "label": "Sky-wave interference with the ground wave"
-        },
-        {
-          "value": "C",
           "label": "Different propagation over land and sea"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "True bearing from the transmitting station"
+        },
+        {
+          "value": "C",
           "label": "Greater antenna height"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1465,19 +1420,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Direct radio path within the radio horizon"
+          "label": "Obstruct or distort the line-of-sight signal"
         },
         {
           "value": "B",
-          "label": "Reception of direct and reflected signal paths"
-        },
-        {
-          "value": "C",
           "label": "Introduce atmospheric static noise"
         },
         {
-          "value": "D",
-          "label": "Obstruct or distort the line-of-sight signal"
+          "value": "C",
+          "label": "Direct radio path within the radio horizon"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1491,19 +1445,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Greater antenna height"
+          "label": "Direct radio path within the radio horizon"
         },
         {
           "value": "B",
-          "label": "Magnetic bearing to the transmitting station"
+          "label": "Greater antenna height"
         },
         {
           "value": "C",
           "label": "Different propagation over land and sea"
         },
         {
-          "value": "D",
-          "label": "Direct radio path within the radio horizon"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1517,19 +1470,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Different propagation over land and sea"
-        },
-        {
-          "value": "B",
           "label": "Cycles per second"
         },
         {
-          "value": "C",
-          "label": "They are inversely proportional"
+          "value": "B",
+          "label": "Different propagation over land and sea"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "The radio horizon"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1543,19 +1495,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Sky-wave interference with the ground wave"
-        },
-        {
-          "value": "B",
-          "label": "True bearing from the transmitting station"
-        },
-        {
-          "value": "C",
           "label": "Direct radio path within the radio horizon"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Greater antenna height"
+        },
+        {
+          "value": "C",
+          "label": "True bearing from the transmitting station"
+        },
+        {
+          "value": "D",
+          "label": "Sky-wave interference with the ground wave"
         }
       ],
       "answer": "D",
@@ -1573,15 +1525,14 @@
         },
         {
           "value": "B",
-          "label": "Direct radio path within the radio horizon"
+          "label": "Magnetic bearing to the transmitting station"
         },
         {
           "value": "C",
           "label": "Bearing of a received transmission"
         },
         {
-          "value": "D",
-          "label": "Magnetic bearing to the transmitting station"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1603,11 +1554,10 @@
         },
         {
           "value": "C",
-          "label": "The radio horizon"
+          "label": "Uncertainty between reciprocal directions"
         },
         {
-          "value": "D",
-          "label": "Uncertainty between reciprocal directions"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1621,19 +1571,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Obstruct or distort the line-of-sight signal"
+          "label": "Sky-wave interference with the ground wave"
         },
         {
           "value": "B",
-          "label": "Different propagation over land and sea"
+          "label": "Obstruct or distort the line-of-sight signal"
         },
         {
           "value": "C",
-          "label": "Greater antenna height"
+          "label": "Different propagation over land and sea"
         },
         {
-          "value": "D",
-          "label": "Sky-wave interference with the ground wave"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1647,7 +1596,7 @@
       "options": [
         {
           "value": "A",
-          "label": "To confirm the intended facility"
+          "label": "Bearing of a received transmission"
         },
         {
           "value": "B",
@@ -1655,11 +1604,10 @@
         },
         {
           "value": "C",
-          "label": "Magnetic bearing to the transmitting station"
+          "label": "To confirm the intended facility"
         },
         {
-          "value": "D",
-          "label": "Bearing of a received transmission"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1673,19 +1621,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Uncertainty between reciprocal directions"
-        },
-        {
-          "value": "B",
           "label": "To confirm the intended facility"
         },
         {
-          "value": "C",
-          "label": "The radio horizon"
+          "value": "B",
+          "label": "Uncertainty between reciprocal directions"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Obstruct or distort the line-of-sight signal"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1703,15 +1650,14 @@
         },
         {
           "value": "B",
-          "label": "Direct radio path within the radio horizon"
+          "label": "Different propagation over land and sea"
         },
         {
           "value": "C",
-          "label": "Greater antenna height"
+          "label": "Direct radio path within the radio horizon"
         },
         {
-          "value": "D",
-          "label": "Different propagation over land and sea"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1725,19 +1671,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Relative bearing of the beacon"
+          "label": "Magnetic bearing to the station"
         },
         {
           "value": "B",
-          "label": "Magnetic bearing to the station"
+          "label": "Relative bearing of the beacon"
         },
         {
           "value": "C",
           "label": "The loop's 180-degree ambiguity"
         },
         {
-          "value": "D",
-          "label": "The station is directly to the right"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1751,19 +1696,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
-        },
-        {
-          "value": "B",
-          "label": "Greater susceptibility to propagation and electrical errors"
-        },
-        {
-          "value": "C",
           "label": "To confirm the intended beacon"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
+        },
+        {
+          "value": "C",
           "label": "Bearing data is invalid or signal is inadequate"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1777,19 +1721,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Directional response with nulls"
+          "label": "Sky-wave interference with ground-wave reception"
         },
         {
           "value": "B",
-          "label": "Signal bending across land-sea boundaries"
-        },
-        {
-          "value": "C",
           "label": "Airframe-induced ADF error varying with relative bearing"
         },
         {
+          "value": "C",
+          "label": "Signal bending across land-sea boundaries"
+        },
+        {
           "value": "D",
-          "label": "Sky-wave interference with ground-wave reception"
+          "label": "Directional response with nulls"
         }
       ],
       "answer": "D",
@@ -1803,7 +1747,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The loop's 180-degree ambiguity"
+          "label": "Directional response with nulls"
         },
         {
           "value": "B",
@@ -1811,11 +1755,10 @@
         },
         {
           "value": "C",
-          "label": "The station is directly to the right"
+          "label": "The loop's 180-degree ambiguity"
         },
         {
-          "value": "D",
-          "label": "Directional response with nulls"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1829,19 +1772,19 @@
       "options": [
         {
           "value": "A",
-          "label": "The station is directly to the right"
-        },
-        {
-          "value": "B",
           "label": "Bearing data is invalid or signal is inadequate"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "To confirm the intended beacon"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Rapid change and possible instability"
+        },
+        {
+          "value": "D",
+          "label": "The station is directly to the right"
         }
       ],
       "answer": "D",
@@ -1859,15 +1802,14 @@
         },
         {
           "value": "B",
-          "label": "Bearing against a stabilised heading reference"
+          "label": "Signal bending across land-sea boundaries"
         },
         {
           "value": "C",
-          "label": "Airframe-induced ADF error varying with relative bearing"
+          "label": "Bearing against a stabilised heading reference"
         },
         {
-          "value": "D",
-          "label": "Signal bending across land-sea boundaries"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1885,15 +1827,14 @@
         },
         {
           "value": "B",
-          "label": "Directional response with nulls"
+          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
         },
         {
           "value": "C",
           "label": "Relative bearing of the beacon"
         },
         {
-          "value": "D",
-          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -1907,7 +1848,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Bearing against a stabilised heading reference"
+          "label": "Rapid change and possible instability"
         },
         {
           "value": "B",
@@ -1915,11 +1856,10 @@
         },
         {
           "value": "C",
-          "label": "Rapid change and possible instability"
+          "label": "Bearing against a stabilised heading reference"
         },
         {
-          "value": "D",
-          "label": "A region near the beacon with unreliable bearing"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -1933,19 +1873,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Airframe-induced ADF error varying with relative bearing"
+          "label": "Bearing against a stabilised heading reference"
         },
         {
           "value": "B",
-          "label": "Reciprocal bearing from the station"
+          "label": "Airframe-induced ADF error varying with relative bearing"
         },
         {
           "value": "C",
-          "label": "Magnetic bearing to the station"
+          "label": "Reciprocal bearing from the station"
         },
         {
-          "value": "D",
-          "label": "Bearing against a stabilised heading reference"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -1959,7 +1898,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Signal bending across land-sea boundaries"
+          "label": "Relative bearing of the beacon"
         },
         {
           "value": "B",
@@ -1971,7 +1910,7 @@
         },
         {
           "value": "D",
-          "label": "Relative bearing of the beacon"
+          "label": "Signal bending across land-sea boundaries"
         }
       ],
       "answer": "D",
@@ -1985,19 +1924,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Sky-wave interference with ground-wave reception"
-        },
-        {
-          "value": "B",
           "label": "A region near the beacon with unreliable bearing"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Rapid change and possible instability"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Lightning-generated radio static"
+        },
+        {
+          "value": "D",
+          "label": "Sky-wave interference with ground-wave reception"
         }
       ],
       "answer": "D",
@@ -2011,19 +1950,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Lightning-generated radio static"
-        },
-        {
-          "value": "B",
-          "label": "The station is directly to the right"
-        },
-        {
-          "value": "C",
           "label": "Magnetic bearing to the station"
         },
         {
-          "value": "D",
-          "label": "Reciprocal bearing from the station"
+          "value": "B",
+          "label": "Lightning-generated radio static"
+        },
+        {
+          "value": "C",
+          "label": "The station is directly to the right"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -2037,19 +1975,18 @@
       "options": [
         {
           "value": "A",
-          "label": "A region near the beacon with unreliable bearing"
+          "label": "Relative bearing of the beacon"
         },
         {
           "value": "B",
-          "label": "Relative bearing of the beacon"
+          "label": "A region near the beacon with unreliable bearing"
         },
         {
           "value": "C",
           "label": "Greater susceptibility to propagation and electrical errors"
         },
         {
-          "value": "D",
-          "label": "The aircraft longitudinal axis"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -2071,11 +2008,10 @@
         },
         {
           "value": "C",
-          "label": "Sky-wave interference with ground-wave reception"
+          "label": "Signal bending across land-sea boundaries"
         },
         {
-          "value": "D",
-          "label": "Signal bending across land-sea boundaries"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2089,19 +2025,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Bearing data is invalid or signal is inadequate"
+          "label": "Magnetic bearing to the station"
         },
         {
           "value": "B",
-          "label": "The station is directly to the right"
-        },
-        {
-          "value": "C",
           "label": "The loop's 180-degree ambiguity"
         },
         {
-          "value": "D",
-          "label": "Magnetic bearing to the station"
+          "value": "C",
+          "label": "Bearing data is invalid or signal is inadequate"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2115,7 +2050,7 @@
       "options": [
         {
           "value": "A",
-          "label": "To confirm the intended beacon"
+          "label": "Greater susceptibility to propagation and electrical errors"
         },
         {
           "value": "B",
@@ -2123,11 +2058,10 @@
         },
         {
           "value": "C",
-          "label": "The aircraft longitudinal axis"
+          "label": "To confirm the intended beacon"
         },
         {
-          "value": "D",
-          "label": "Greater susceptibility to propagation and electrical errors"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2145,15 +2079,14 @@
         },
         {
           "value": "B",
-          "label": "Signal bending across land-sea boundaries"
-        },
-        {
-          "value": "C",
           "label": "Sky-wave interference with ground-wave reception"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Airframe-induced ADF error varying with relative bearing"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2167,19 +2100,19 @@
       "options": [
         {
           "value": "A",
-          "label": "The aircraft longitudinal axis"
-        },
-        {
-          "value": "B",
-          "label": "Directional response with nulls"
-        },
-        {
-          "value": "C",
           "label": "The loop's 180-degree ambiguity"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "The station is directly to the right"
+        },
+        {
+          "value": "C",
+          "label": "Directional response with nulls"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft longitudinal axis"
         }
       ],
       "answer": "D",
@@ -2193,11 +2126,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Magnetic bearing from station to aircraft"
+          "label": "No, it provides distance"
         },
         {
           "value": "B",
-          "label": "No, it provides distance"
+          "label": "Round-trip propagation time for range calculation"
         },
         {
           "value": "C",
@@ -2205,7 +2138,7 @@
         },
         {
           "value": "D",
-          "label": "Round-trip propagation time for range calculation"
+          "label": "Magnetic bearing from station to aircraft"
         }
       ],
       "answer": "D",
@@ -2219,7 +2152,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Selected course leads towards the station"
+          "label": "Retaining distance from a selected station while retuning navigation frequency"
         },
         {
           "value": "B",
@@ -2227,11 +2160,10 @@
         },
         {
           "value": "C",
-          "label": "Retaining distance from a selected station while retuning navigation frequency"
+          "label": "Selected course leads towards the station"
         },
         {
-          "value": "D",
-          "label": "Round-trip propagation time for range calculation"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2249,15 +2181,14 @@
         },
         {
           "value": "B",
-          "label": "The direct range includes vertical separation"
-        },
-        {
-          "value": "C",
           "label": "To confirm the correct facility"
         },
         {
-          "value": "D",
-          "label": "Slant-range distance to the ground transponder"
+          "value": "C",
+          "label": "The direct range includes vertical separation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2271,7 +2202,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A fixed phase reference for comparison"
+          "label": "The unit maintains continuous range measurement"
         },
         {
           "value": "B",
@@ -2279,11 +2210,10 @@
         },
         {
           "value": "C",
-          "label": "Retaining distance from a selected station while retuning navigation frequency"
+          "label": "A fixed phase reference for comparison"
         },
         {
-          "value": "D",
-          "label": "The unit maintains continuous range measurement"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2297,19 +2227,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Aircraft azimuth around the station"
-        },
-        {
-          "value": "B",
           "label": "To confirm the correct facility"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Reduced site-reflection bearing errors"
         },
         {
-          "value": "D",
-          "label": "Slant-range distance to the ground transponder"
+          "value": "C",
+          "label": "Aircraft azimuth around the station"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2331,11 +2260,10 @@
         },
         {
           "value": "C",
-          "label": "A fixed phase reference for comparison"
+          "label": "Selected course leads towards the station"
         },
         {
-          "value": "D",
-          "label": "Selected course leads towards the station"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2349,19 +2277,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Reflections from terrain or structures"
+          "label": "The airborne unit acquires valid station replies"
         },
         {
           "value": "B",
-          "label": "The unit maintains continuous range measurement"
-        },
-        {
-          "value": "C",
           "label": "Retaining distance from a selected station while retuning navigation frequency"
         },
         {
+          "value": "C",
+          "label": "The unit maintains continuous range measurement"
+        },
+        {
           "value": "D",
-          "label": "The airborne unit acquires valid station replies"
+          "label": "Reflections from terrain or structures"
         }
       ],
       "answer": "D",
@@ -2375,7 +2303,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Reduced site-reflection bearing errors"
+          "label": "To confirm the correct facility"
         },
         {
           "value": "B",
@@ -2383,11 +2311,10 @@
         },
         {
           "value": "C",
-          "label": "Reflections from terrain or structures"
+          "label": "Reduced site-reflection bearing errors"
         },
         {
-          "value": "D",
-          "label": "To confirm the correct facility"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2405,15 +2332,14 @@
         },
         {
           "value": "B",
-          "label": "Selected course leads towards the station"
-        },
-        {
-          "value": "C",
           "label": "The desired course for CDI and TO-FROM display"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Magnetic bearing from station to aircraft"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2431,15 +2357,14 @@
         },
         {
           "value": "B",
-          "label": "The unit maintains continuous range measurement"
+          "label": "High altitude and close to the station"
         },
         {
           "value": "C",
-          "label": "The airborne unit acquires valid station replies"
+          "label": "The unit maintains continuous range measurement"
         },
         {
-          "value": "D",
-          "label": "High altitude and close to the station"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2453,11 +2378,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The direct range includes vertical separation"
+          "label": "Aircraft is on or near the selected course"
         },
         {
           "value": "B",
-          "label": "Aircraft is on or near the selected course"
+          "label": "Reflections from terrain or structures"
         },
         {
           "value": "C",
@@ -2465,7 +2390,7 @@
         },
         {
           "value": "D",
-          "label": "Reflections from terrain or structures"
+          "label": "The direct range includes vertical separation"
         }
       ],
       "answer": "D",
@@ -2479,7 +2404,7 @@
       "options": [
         {
           "value": "A",
-          "label": "High altitude and close to the station"
+          "label": "Magnetic bearing from station to aircraft"
         },
         {
           "value": "B",
@@ -2487,11 +2412,10 @@
         },
         {
           "value": "C",
-          "label": "Magnetic bearing from station to aircraft"
+          "label": "High altitude and close to the station"
         },
         {
-          "value": "D",
-          "label": "The desired course for CDI and TO-FROM display"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2505,19 +2429,19 @@
       "options": [
         {
           "value": "A",
-          "label": "The airborne unit acquires valid station replies"
+          "label": "Slant-range distance to the ground transponder"
         },
         {
           "value": "B",
-          "label": "The direct range includes vertical separation"
-        },
-        {
-          "value": "C",
           "label": "High altitude and close to the station"
         },
         {
+          "value": "C",
+          "label": "The direct range includes vertical separation"
+        },
+        {
           "value": "D",
-          "label": "Slant-range distance to the ground transponder"
+          "label": "The airborne unit acquires valid station replies"
         }
       ],
       "answer": "D",
@@ -2531,7 +2455,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The unit maintains continuous range measurement"
+          "label": "Aircraft is on or near the selected course"
         },
         {
           "value": "B",
@@ -2543,7 +2467,7 @@
         },
         {
           "value": "D",
-          "label": "Aircraft is on or near the selected course"
+          "label": "The unit maintains continuous range measurement"
         }
       ],
       "answer": "D",
@@ -2557,19 +2481,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Retaining distance from a selected station while retuning navigation frequency"
-        },
-        {
-          "value": "B",
           "label": "The desired course for CDI and TO-FROM display"
         },
         {
-          "value": "C",
-          "label": "Round-trip propagation time for range calculation"
+          "value": "B",
+          "label": "Retaining distance from a selected station while retuning navigation frequency"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "No, it provides distance"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -2583,19 +2506,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Round-trip propagation time for range calculation"
-        },
-        {
-          "value": "B",
-          "label": "The direct range includes vertical separation"
-        },
-        {
-          "value": "C",
           "label": "Slant-range distance to the ground transponder"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "To confirm the correct facility"
+        },
+        {
+          "value": "C",
+          "label": "Round-trip propagation time for range calculation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2609,19 +2531,18 @@
       "options": [
         {
           "value": "A",
-          "label": "No, it provides distance"
-        },
-        {
-          "value": "B",
           "label": "A fixed phase reference for comparison"
         },
         {
-          "value": "C",
-          "label": "Selected course leads away from the station"
+          "value": "B",
+          "label": "Aircraft azimuth around the station"
         },
         {
-          "value": "D",
-          "label": "Aircraft azimuth around the station"
+          "value": "C",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2635,19 +2556,18 @@
       "options": [
         {
           "value": "A",
-          "label": "The desired course for CDI and TO-FROM display"
-        },
-        {
-          "value": "B",
-          "label": "The unit maintains continuous range measurement"
-        },
-        {
-          "value": "C",
           "label": "Round-trip propagation time for range calculation"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "The desired course for CDI and TO-FROM display"
+        },
+        {
+          "value": "C",
           "label": "Retaining distance from a selected station while retuning navigation frequency"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -2665,15 +2585,14 @@
         },
         {
           "value": "B",
-          "label": "Identify a point close to the runway threshold"
-        },
-        {
-          "value": "C",
           "label": "Detect unacceptable signal performance"
         },
         {
-          "value": "D",
-          "label": "Identify a point near the decision region"
+          "value": "C",
+          "label": "Identify a point close to the runway threshold"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2687,7 +2606,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Glide path"
+          "label": "To avoid capturing an unintended false lobe"
         },
         {
           "value": "B",
@@ -2699,7 +2618,7 @@
         },
         {
           "value": "D",
-          "label": "To avoid capturing an unintended false lobe"
+          "label": "Glide path"
         }
       ],
       "answer": "D",
@@ -2713,19 +2632,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Aircraft is on the localizer course"
-        },
-        {
-          "value": "B",
           "label": "Published DME distances or fixes"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Scanning microwave beams allow more flexible approach paths"
         },
         {
-          "value": "D",
-          "label": "Approved operational capability and associated minima"
+          "value": "C",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2739,19 +2657,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Vertical displacement from the nominal path"
-        },
-        {
-          "value": "B",
-          "label": "Identify a point close to the runway threshold"
-        },
-        {
-          "value": "C",
           "label": "Identify a point near the decision region"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Identify a defined point on final approach"
+        },
+        {
+          "value": "C",
+          "label": "Vertical displacement from the nominal path"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2765,11 +2682,11 @@
       "options": [
         {
           "value": "A",
-          "label": "To avoid capturing an unintended false lobe"
+          "label": "Glide path"
         },
         {
           "value": "B",
-          "label": "Glide path"
+          "label": "Vertical displacement from the nominal path"
         },
         {
           "value": "C",
@@ -2777,7 +2694,7 @@
         },
         {
           "value": "D",
-          "label": "Vertical displacement from the nominal path"
+          "label": "To avoid capturing an unintended false lobe"
         }
       ],
       "answer": "D",
@@ -2791,7 +2708,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The intended facility is tuned"
+          "label": "Scanning microwave beams allow more flexible approach paths"
         },
         {
           "value": "B",
@@ -2799,11 +2716,11 @@
         },
         {
           "value": "C",
-          "label": "Scanning microwave beams allow more flexible approach paths"
+          "label": "Visual cues during transition to landing"
         },
         {
           "value": "D",
-          "label": "Visual cues during transition to landing"
+          "label": "The intended facility is tuned"
         }
       ],
       "answer": "D",
@@ -2817,19 +2734,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Lateral guidance is unreliable"
+          "label": "The intended facility is tuned"
         },
         {
           "value": "B",
-          "label": "Identify a defined point on final approach"
+          "label": "Lateral guidance is unreliable"
         },
         {
           "value": "C",
-          "label": "Identify a point near the decision region"
+          "label": "Identify a defined point on final approach"
         },
         {
-          "value": "D",
-          "label": "The intended facility is tuned"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -2843,7 +2759,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Identify a defined point on final approach"
+          "label": "Glide path"
         },
         {
           "value": "B",
@@ -2855,7 +2771,7 @@
         },
         {
           "value": "D",
-          "label": "Glide path"
+          "label": "Identify a defined point on final approach"
         }
       ],
       "answer": "D",
@@ -2873,15 +2789,14 @@
         },
         {
           "value": "B",
-          "label": "Scanning microwave beams allow more flexible approach paths"
-        },
-        {
-          "value": "C",
           "label": "Objects can reflect signals and distort course guidance"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2899,15 +2814,14 @@
         },
         {
           "value": "B",
-          "label": "Lateral guidance is unreliable"
+          "label": "To avoid capturing an unintended false lobe"
         },
         {
           "value": "C",
-          "label": "The intended facility is tuned"
+          "label": "Lateral guidance is unreliable"
         },
         {
-          "value": "D",
-          "label": "To avoid capturing an unintended false lobe"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -2921,11 +2835,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Detect unacceptable signal performance"
+          "label": "A signal defining the extended runway centreline"
         },
         {
           "value": "B",
-          "label": "A signal defining the extended runway centreline"
+          "label": "Localizer"
         },
         {
           "value": "C",
@@ -2933,7 +2847,7 @@
         },
         {
           "value": "D",
-          "label": "Localizer"
+          "label": "Detect unacceptable signal performance"
         }
       ],
       "answer": "D",
@@ -2947,7 +2861,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Objects can reflect signals and distort course guidance"
+          "label": "Glide path"
         },
         {
           "value": "B",
@@ -2955,11 +2869,11 @@
         },
         {
           "value": "C",
-          "label": "Glide path"
+          "label": "Localizer"
         },
         {
           "value": "D",
-          "label": "Localizer"
+          "label": "Objects can reflect signals and distort course guidance"
         }
       ],
       "answer": "D",
@@ -2973,19 +2887,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Objects can distort the vertical guidance signal"
+          "label": "Detect unacceptable signal performance"
         },
         {
           "value": "B",
-          "label": "Visual cues during transition to landing"
-        },
-        {
-          "value": "C",
           "label": "Scanning microwave beams allow more flexible approach paths"
         },
         {
-          "value": "D",
-          "label": "Detect unacceptable signal performance"
+          "value": "C",
+          "label": "Objects can distort the vertical guidance signal"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -2999,7 +2912,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Visual cues during transition to landing"
+          "label": "A signal defining the extended runway centreline"
         },
         {
           "value": "B",
@@ -3011,7 +2924,7 @@
         },
         {
           "value": "D",
-          "label": "A signal defining the extended runway centreline"
+          "label": "Visual cues during transition to landing"
         }
       ],
       "answer": "D",
@@ -3025,19 +2938,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Scanning microwave beams allow more flexible approach paths"
-        },
-        {
-          "value": "B",
           "label": "Detect unacceptable signal performance"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Identify a point near the decision region"
         },
         {
-          "value": "D",
-          "label": "Identify a point close to the runway threshold"
+          "value": "C",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3055,15 +2967,14 @@
         },
         {
           "value": "B",
-          "label": "To avoid capturing an unintended false lobe"
+          "label": "Aircraft is on the localizer course"
         },
         {
           "value": "C",
-          "label": "Vertical displacement from the nominal path"
+          "label": "To avoid capturing an unintended false lobe"
         },
         {
-          "value": "D",
-          "label": "Aircraft is on the localizer course"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -3077,11 +2988,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Published DME distances or fixes"
+          "label": "Scanning microwave beams allow more flexible approach paths"
         },
         {
           "value": "B",
-          "label": "Scanning microwave beams allow more flexible approach paths"
+          "label": "Approved operational capability and associated minima"
         },
         {
           "value": "C",
@@ -3089,7 +3000,7 @@
         },
         {
           "value": "D",
-          "label": "Approved operational capability and associated minima"
+          "label": "Published DME distances or fixes"
         }
       ],
       "answer": "D",
@@ -3103,7 +3014,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A signal defining the extended runway centreline"
+          "label": "Identify a point close to the runway threshold"
         },
         {
           "value": "B",
@@ -3111,11 +3022,10 @@
         },
         {
           "value": "C",
-          "label": "Identify a point close to the runway threshold"
+          "label": "A signal defining the extended runway centreline"
         },
         {
-          "value": "D",
-          "label": "Identify a point near the decision region"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3129,19 +3039,19 @@
       "options": [
         {
           "value": "A",
-          "label": "By receiving radio energy reflected from it"
+          "label": "Pulse energy and range resolution"
         },
         {
           "value": "B",
-          "label": "An earlier echo returns after a later pulse is sent"
-        },
-        {
-          "value": "C",
           "label": "An area hidden from radar by an obstruction"
         },
         {
+          "value": "C",
+          "label": "An earlier echo returns after a later pulse is sent"
+        },
+        {
           "value": "D",
-          "label": "Pulse energy and range resolution"
+          "label": "By receiving radio energy reflected from it"
         }
       ],
       "answer": "D",
@@ -3166,8 +3076,7 @@
           "label": "Reduction of signal strength through a medium"
         },
         {
-          "value": "D",
-          "label": "To interrogate aircraft transponders and receive coded replies"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -3181,19 +3090,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Time between transmission and echo reception"
-        },
-        {
-          "value": "B",
           "label": "Pulse energy and range resolution"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Antenna azimuth at echo reception"
         },
         {
-          "value": "D",
-          "label": "Number of transmitted radar pulses per second"
+          "value": "C",
+          "label": "Time between transmission and echo reception"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3207,19 +3115,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Antenna azimuth at echo reception"
-        },
-        {
-          "value": "B",
-          "label": "High reflectivity, often substantial precipitation"
-        },
-        {
-          "value": "C",
           "label": "Vertical position of the radar beam"
         },
         {
-          "value": "D",
-          "label": "No, it primarily detects precipitation reflectivity"
+          "value": "B",
+          "label": "Antenna azimuth at echo reception"
+        },
+        {
+          "value": "C",
+          "label": "High reflectivity, often substantial precipitation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3233,19 +3140,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Number of transmitted radar pulses per second"
+          "label": "By interrogating an airborne transponder"
         },
         {
           "value": "B",
-          "label": "By interrogating an airborne transponder"
+          "label": "Number of transmitted radar pulses per second"
         },
         {
           "value": "C",
           "label": "By receiving radio energy reflected from it"
         },
         {
-          "value": "D",
-          "label": "Time between transmission and echo reception"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3259,7 +3165,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Pulse energy and range resolution"
+          "label": "No, it primarily detects precipitation reflectivity"
         },
         {
           "value": "B",
@@ -3267,11 +3173,11 @@
         },
         {
           "value": "C",
-          "label": "No, it primarily detects precipitation reflectivity"
+          "label": "Radar attenuation weakens the beam and return"
         },
         {
           "value": "D",
-          "label": "Radar attenuation weakens the beam and return"
+          "label": "Pulse energy and range resolution"
         }
       ],
       "answer": "D",
@@ -3285,19 +3191,19 @@
       "options": [
         {
           "value": "A",
-          "label": "An earlier echo returns after a later pulse is sent"
+          "label": "Alerting crew to nearby transponder-equipped traffic"
         },
         {
           "value": "B",
-          "label": "Providing vertical manoeuvre guidance to increase separation"
-        },
-        {
-          "value": "C",
           "label": "By receiving radio energy reflected from it"
         },
         {
+          "value": "C",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
           "value": "D",
-          "label": "Alerting crew to nearby transponder-equipped traffic"
+          "label": "An earlier echo returns after a later pulse is sent"
         }
       ],
       "answer": "D",
@@ -3311,19 +3217,18 @@
       "options": [
         {
           "value": "A",
-          "label": "An area hidden from radar by an obstruction"
+          "label": "Precipitation reflectivity ahead of the aircraft"
         },
         {
           "value": "B",
-          "label": "A pressure-altitude reply"
+          "label": "An area hidden from radar by an obstruction"
         },
         {
           "value": "C",
           "label": "Selective aircraft addressing and expanded data exchange"
         },
         {
-          "value": "D",
-          "label": "Precipitation reflectivity ahead of the aircraft"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3337,19 +3242,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Suppresses stationary clutter"
-        },
-        {
-          "value": "B",
           "label": "Alerting crew to nearby transponder-equipped traffic"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "D",
+          "label": "Suppresses stationary clutter"
         }
       ],
       "answer": "D",
@@ -3363,19 +3268,19 @@
       "options": [
         {
           "value": "A",
-          "label": "A transponder identity-code reply"
-        },
-        {
-          "value": "B",
-          "label": "A pressure-altitude reply"
-        },
-        {
-          "value": "C",
           "label": "Suppresses stationary clutter"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "An area hidden from radar by an obstruction"
+        },
+        {
+          "value": "C",
+          "label": "A pressure-altitude reply"
+        },
+        {
+          "value": "D",
+          "label": "A transponder identity-code reply"
         }
       ],
       "answer": "D",
@@ -3389,19 +3294,18 @@
       "options": [
         {
           "value": "A",
-          "label": "A pressure-altitude reply"
+          "label": "7600"
         },
         {
           "value": "B",
-          "label": "7600"
+          "label": "A pressure-altitude reply"
         },
         {
           "value": "C",
           "label": "7700"
         },
         {
-          "value": "D",
-          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3415,7 +3319,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Selective aircraft addressing and expanded data exchange"
+          "label": "An earlier echo returns after a later pulse is sent"
         },
         {
           "value": "B",
@@ -3423,11 +3327,11 @@
         },
         {
           "value": "C",
-          "label": "An earlier echo returns after a later pulse is sent"
+          "label": "Pulse energy and range resolution"
         },
         {
           "value": "D",
-          "label": "Pulse energy and range resolution"
+          "label": "Selective aircraft addressing and expanded data exchange"
         }
       ],
       "answer": "D",
@@ -3445,15 +3349,14 @@
         },
         {
           "value": "B",
-          "label": "To interrogate aircraft transponders and receive coded replies"
-        },
-        {
-          "value": "C",
           "label": "Reduction of signal strength through a medium"
         },
         {
-          "value": "D",
-          "label": "7700"
+          "value": "C",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -3478,8 +3381,7 @@
           "label": "Pulse energy and range resolution"
         },
         {
-          "value": "D",
-          "label": "Number of transmitted radar pulses per second"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -3493,19 +3395,18 @@
       "options": [
         {
           "value": "A",
-          "label": "No, it primarily detects precipitation reflectivity"
-        },
-        {
-          "value": "B",
           "label": "High reflectivity, often substantial precipitation"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Reduction of signal strength through a medium"
         },
         {
-          "value": "D",
-          "label": "Vertical position of the radar beam"
+          "value": "C",
+          "label": "No, it primarily detects precipitation reflectivity"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3519,19 +3420,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Vertical position of the radar beam"
-        },
-        {
-          "value": "B",
-          "label": "By interrogating an airborne transponder"
-        },
-        {
-          "value": "C",
           "label": "Time between transmission and echo reception"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Antenna azimuth at echo reception"
+        },
+        {
+          "value": "C",
+          "label": "Vertical position of the radar beam"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3545,19 +3445,18 @@
       "options": [
         {
           "value": "A",
-          "label": "High reflectivity, often substantial precipitation"
+          "label": "No, it primarily detects precipitation reflectivity"
         },
         {
           "value": "B",
-          "label": "No, it primarily detects precipitation reflectivity"
+          "label": "High reflectivity, often substantial precipitation"
         },
         {
           "value": "C",
           "label": "Precipitation reflectivity ahead of the aircraft"
         },
         {
-          "value": "D",
-          "label": "Radar attenuation weakens the beam and return"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3571,7 +3470,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Reduction of signal strength through a medium"
+          "label": "By receiving radio energy reflected from it"
         },
         {
           "value": "B",
@@ -3579,11 +3478,11 @@
         },
         {
           "value": "C",
-          "label": "By receiving radio energy reflected from it"
+          "label": "Providing vertical manoeuvre guidance to increase separation"
         },
         {
           "value": "D",
-          "label": "Providing vertical manoeuvre guidance to increase separation"
+          "label": "Reduction of signal strength through a medium"
         }
       ],
       "answer": "D",
@@ -3597,19 +3496,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Flight along a desired path using suitable navigation sensors"
+          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
         },
         {
           "value": "B",
-          "label": "Using Earth-rate sensing to establish true north"
-        },
-        {
-          "value": "C",
           "label": "Establish initial attitude and reference orientation"
         },
         {
+          "value": "C",
+          "label": "Using Earth-rate sensing to establish true north"
+        },
+        {
           "value": "D",
-          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+          "label": "Flight along a desired path using suitable navigation sensors"
         }
       ],
       "answer": "D",
@@ -3623,19 +3522,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Ground radio aids, GNSS and inertial sensors"
+          "label": "Receiver Autonomous Integrity Monitoring"
         },
         {
           "value": "B",
-          "label": "Improved accuracy, integrity, availability or continuity"
+          "label": "Ground radio aids, GNSS and inertial sensors"
         },
         {
           "value": "C",
           "label": "Required navigation integrity cannot be assured"
         },
         {
-          "value": "D",
-          "label": "Receiver Autonomous Integrity Monitoring"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3649,19 +3547,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Navigation, performance and guidance functions"
-        },
-        {
-          "value": "B",
           "label": "Ground radio aids, GNSS and inertial sensors"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Coded routes, waypoints, procedures and facility data"
         },
         {
-          "value": "D",
-          "label": "Flight along a desired path using suitable navigation sensors"
+          "value": "C",
+          "label": "Navigation, performance and guidance functions"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3675,19 +3572,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Coded routes, waypoints, procedures and facility data"
-        },
-        {
-          "value": "B",
-          "label": "Accumulated inertial sensor errors"
-        },
-        {
-          "value": "C",
           "label": "Establish initial attitude and reference orientation"
         },
         {
-          "value": "D",
-          "label": "Using Earth-rate sensing to establish true north"
+          "value": "B",
+          "label": "Coded routes, waypoints, procedures and facility data"
+        },
+        {
+          "value": "C",
+          "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3705,15 +3601,14 @@
         },
         {
           "value": "B",
-          "label": "Receiver Autonomous Integrity Monitoring"
+          "label": "Improved accuracy, integrity, availability or continuity"
         },
         {
           "value": "C",
           "label": "Three position coordinates and receiver clock offset must be solved"
         },
         {
-          "value": "D",
-          "label": "Improved accuracy, integrity, availability or continuity"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -3727,19 +3622,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Trilateration from satellite signal travel times"
-        },
-        {
-          "value": "B",
-          "label": "Ground radio aids, GNSS and inertial sensors"
-        },
-        {
-          "value": "C",
           "label": "Flight along a desired path using suitable navigation sensors"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Trilateration from satellite signal travel times"
+        },
+        {
+          "value": "C",
           "label": "Stabilise local-level reference and control navigation errors"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3753,19 +3647,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Three position coordinates and receiver clock offset must be solved"
+          "label": "Establish initial attitude and reference orientation"
         },
         {
           "value": "B",
-          "label": "Accumulated inertial sensor errors"
+          "label": "Three position coordinates and receiver clock offset must be solved"
         },
         {
           "value": "C",
-          "label": "Self-contained navigation without external radio signals"
+          "label": "Accumulated inertial sensor errors"
         },
         {
-          "value": "D",
-          "label": "Establish initial attitude and reference orientation"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3779,7 +3672,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Improved accuracy, integrity, availability or continuity"
+          "label": "Trilateration from satellite signal travel times"
         },
         {
           "value": "B",
@@ -3787,11 +3680,10 @@
         },
         {
           "value": "C",
-          "label": "Three position coordinates and receiver clock offset must be solved"
+          "label": "Improved accuracy, integrity, availability or continuity"
         },
         {
-          "value": "D",
-          "label": "Trilateration from satellite signal travel times"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3805,19 +3697,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Receiver Autonomous Integrity Monitoring"
-        },
-        {
-          "value": "B",
           "label": "Stabilise local-level reference and control navigation errors"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Flight along a desired path using suitable navigation sensors"
         },
         {
-          "value": "D",
-          "label": "Specific force along its sensitive axis"
+          "value": "C",
+          "label": "Receiver Autonomous Integrity Monitoring"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3831,19 +3722,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Required navigation integrity cannot be assured"
-        },
-        {
-          "value": "B",
-          "label": "Integrating measured acceleration and angular motion"
-        },
-        {
-          "value": "C",
           "label": "Self-contained navigation without external radio signals"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "C",
+          "label": "Integrating measured acceleration and angular motion"
+        },
+        {
+          "value": "D",
+          "label": "Required navigation integrity cannot be assured"
         }
       ],
       "answer": "D",
@@ -3857,19 +3748,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Integrating measured acceleration and angular motion"
-        },
-        {
-          "value": "B",
           "label": "Trilateration from satellite signal travel times"
         },
         {
-          "value": "C",
-          "label": "Coded routes, waypoints, procedures and facility data"
+          "value": "B",
+          "label": "To detect sensor, position or database errors"
         },
         {
-          "value": "D",
-          "label": "To detect sensor, position or database errors"
+          "value": "C",
+          "label": "Integrating measured acceleration and angular motion"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -3883,19 +3773,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Self-contained navigation without external radio signals"
-        },
-        {
-          "value": "B",
-          "label": "Stabilise local-level reference and control navigation errors"
-        },
-        {
-          "value": "C",
           "label": "Specific force along its sensitive axis"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "C",
           "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3913,15 +3802,14 @@
         },
         {
           "value": "B",
-          "label": "Required navigation integrity cannot be assured"
-        },
-        {
-          "value": "C",
           "label": "Receiver Autonomous Integrity Monitoring"
         },
         {
-          "value": "D",
-          "label": "Integrating measured acceleration and angular motion"
+          "value": "C",
+          "label": "Required navigation integrity cannot be assured"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -3935,7 +3823,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Establish initial attitude and reference orientation"
+          "label": "Coded routes, waypoints, procedures and facility data"
         },
         {
           "value": "B",
@@ -3947,7 +3835,7 @@
         },
         {
           "value": "D",
-          "label": "Coded routes, waypoints, procedures and facility data"
+          "label": "Establish initial attitude and reference orientation"
         }
       ],
       "answer": "D",
@@ -3961,19 +3849,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Using Earth-rate sensing to establish true north"
-        },
-        {
-          "value": "B",
           "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
         },
         {
-          "value": "C",
-          "label": "Specific force along its sensitive axis"
+          "value": "B",
+          "label": "Using Earth-rate sensing to establish true north"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Establish initial attitude and reference orientation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -3991,15 +3878,14 @@
         },
         {
           "value": "B",
-          "label": "Improved accuracy, integrity, availability or continuity"
+          "label": "Required navigation integrity cannot be assured"
         },
         {
           "value": "C",
-          "label": "Receiver Autonomous Integrity Monitoring"
+          "label": "Improved accuracy, integrity, availability or continuity"
         },
         {
-          "value": "D",
-          "label": "Required navigation integrity cannot be assured"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4013,11 +3899,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Specific force along its sensitive axis"
+          "label": "Coded routes, waypoints, procedures and facility data"
         },
         {
           "value": "B",
-          "label": "Coded routes, waypoints, procedures and facility data"
+          "label": "Navigation, performance and guidance functions"
         },
         {
           "value": "C",
@@ -4025,7 +3911,7 @@
         },
         {
           "value": "D",
-          "label": "Navigation, performance and guidance functions"
+          "label": "Specific force along its sensitive axis"
         }
       ],
       "answer": "D",
@@ -4039,19 +3925,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Stabilise local-level reference and control navigation errors"
-        },
-        {
-          "value": "B",
-          "label": "Using Earth-rate sensing to establish true north"
-        },
-        {
-          "value": "C",
           "label": "Establish initial attitude and reference orientation"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Stabilise local-level reference and control navigation errors"
+        },
+        {
+          "value": "C",
           "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4065,19 +3950,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Total pressure"
+          "label": "Reducing response lag"
         },
         {
           "value": "B",
-          "label": "Rate of change of static pressure"
+          "label": "Total pressure"
         },
         {
           "value": "C",
-          "label": "The pressure datum for altitude indication"
+          "label": "Rate of change of static pressure"
         },
         {
-          "value": "D",
-          "label": "Reducing response lag"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4102,8 +3986,7 @@
           "label": "Approximately zero vertical speed"
         },
         {
-          "value": "D",
-          "label": "It remains near the altitude at blockage"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4121,15 +4004,14 @@
         },
         {
           "value": "B",
-          "label": "Ambient static pressure"
-        },
-        {
-          "value": "C",
           "label": "Airspeed indication tends towards zero"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Air data parameters from pitot-static and temperature inputs"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4143,19 +4025,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Airspeed indication tends towards zero"
-        },
-        {
-          "value": "B",
-          "label": "Approximately zero vertical speed"
-        },
-        {
-          "value": "C",
           "label": "Providing static pressure if the primary source is blocked"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "To prevent ice blocking the pressure opening"
+        },
+        {
+          "value": "C",
+          "label": "Airspeed indication tends towards zero"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4173,15 +4054,14 @@
         },
         {
           "value": "B",
-          "label": "Ambient static pressure"
+          "label": "Total pressure"
         },
         {
           "value": "C",
           "label": "Air data parameters from pitot-static and temperature inputs"
         },
         {
-          "value": "D",
-          "label": "Total pressure"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4195,19 +4075,18 @@
       "options": [
         {
           "value": "A",
-          "label": "It remains near the altitude at blockage"
-        },
-        {
-          "value": "B",
-          "label": "Airspeed indicator reading before specified corrections"
-        },
-        {
-          "value": "C",
           "label": "Reducing response lag"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "It remains near the altitude at blockage"
+        },
+        {
+          "value": "C",
           "label": "Rate of change of static pressure"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4225,15 +4104,14 @@
         },
         {
           "value": "B",
-          "label": "It remains near the altitude at blockage"
-        },
-        {
-          "value": "C",
           "label": "ASI behaves similarly to an altimeter"
         },
         {
-          "value": "D",
-          "label": "Providing static pressure if the primary source is blocked"
+          "value": "C",
+          "label": "It remains near the altitude at blockage"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4247,19 +4125,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Providing static pressure if the primary source is blocked"
+          "label": "Air data parameters from pitot-static and temperature inputs"
         },
         {
           "value": "B",
-          "label": "TAS divided by local speed of sound"
+          "label": "Providing static pressure if the primary source is blocked"
         },
         {
           "value": "C",
           "label": "Total pressure"
         },
         {
-          "value": "D",
-          "label": "Air data parameters from pitot-static and temperature inputs"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4273,19 +4150,19 @@
       "options": [
         {
           "value": "A",
-          "label": "To prevent ice blocking the pressure opening"
-        },
-        {
-          "value": "B",
           "label": "Rate of change of static pressure"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Reducing response lag"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "D",
+          "label": "To prevent ice blocking the pressure opening"
         }
       ],
       "answer": "D",
@@ -4299,19 +4176,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Static pressure"
-        },
-        {
-          "value": "B",
-          "label": "The pressure datum for altitude indication"
-        },
-        {
-          "value": "C",
           "label": "Reducing response lag"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "C",
+          "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "D",
+          "label": "Static pressure"
         }
       ],
       "answer": "D",
@@ -4329,15 +4206,14 @@
         },
         {
           "value": "B",
-          "label": "Air data parameters from pitot-static and temperature inputs"
+          "label": "TAS divided by local speed of sound"
         },
         {
           "value": "C",
           "label": "CAS corrected for compressibility effects"
         },
         {
-          "value": "D",
-          "label": "TAS divided by local speed of sound"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4351,7 +4227,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Rate of change of static pressure"
+          "label": "Total pressure minus static pressure"
         },
         {
           "value": "B",
@@ -4359,11 +4235,10 @@
         },
         {
           "value": "C",
-          "label": "Total pressure minus static pressure"
+          "label": "Rate of change of static pressure"
         },
         {
-          "value": "D",
-          "label": "Ambient static pressure"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4377,19 +4252,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Reducing response lag"
+          "label": "ASI behaves similarly to an altimeter"
         },
         {
           "value": "B",
-          "label": "Airspeed indication tends towards zero"
-        },
-        {
-          "value": "C",
           "label": "Total pressure minus static pressure"
         },
         {
+          "value": "C",
+          "label": "Airspeed indication tends towards zero"
+        },
+        {
           "value": "D",
-          "label": "ASI behaves similarly to an altimeter"
+          "label": "Reducing response lag"
         }
       ],
       "answer": "D",
@@ -4414,8 +4289,7 @@
           "label": "TAS divided by local speed of sound"
         },
         {
-          "value": "D",
-          "label": "CAS corrected for compressibility effects"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4429,19 +4303,19 @@
       "options": [
         {
           "value": "A",
-          "label": "IAS corrected for instrument and position errors"
-        },
-        {
-          "value": "B",
           "label": "To prevent ice blocking the pressure opening"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Static pressure"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Providing static pressure if the primary source is blocked"
+        },
+        {
+          "value": "D",
+          "label": "IAS corrected for instrument and position errors"
         }
       ],
       "answer": "D",
@@ -4455,19 +4329,18 @@
       "options": [
         {
           "value": "A",
-          "label": "CAS corrected for compressibility effects"
-        },
-        {
-          "value": "B",
-          "label": "Ambient static pressure"
-        },
-        {
-          "value": "C",
           "label": "Total pressure minus static pressure"
         },
         {
-          "value": "D",
-          "label": "Airspeed indication tends towards zero"
+          "value": "B",
+          "label": "CAS corrected for compressibility effects"
+        },
+        {
+          "value": "C",
+          "label": "Ambient static pressure"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4481,11 +4354,11 @@
       "options": [
         {
           "value": "A",
-          "label": "TAS divided by local speed of sound"
+          "label": "IAS corrected for instrument and position errors"
         },
         {
           "value": "B",
-          "label": "IAS corrected for instrument and position errors"
+          "label": "Airspeed indicator reading before specified corrections"
         },
         {
           "value": "C",
@@ -4493,7 +4366,7 @@
         },
         {
           "value": "D",
-          "label": "Airspeed indicator reading before specified corrections"
+          "label": "TAS divided by local speed of sound"
         }
       ],
       "answer": "D",
@@ -4507,7 +4380,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Air data parameters from pitot-static and temperature inputs"
+          "label": "Providing static pressure if the primary source is blocked"
         },
         {
           "value": "B",
@@ -4515,11 +4388,10 @@
         },
         {
           "value": "C",
-          "label": "Providing static pressure if the primary source is blocked"
+          "label": "Air data parameters from pitot-static and temperature inputs"
         },
         {
-          "value": "D",
-          "label": "Approximately zero vertical speed"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4533,19 +4405,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Tendency of a spinning gyro to maintain orientation"
+          "label": "Sensor imperfections and noise"
         },
         {
           "value": "B",
-          "label": "Earth rotation and changes in local reference frame"
-        },
-        {
-          "value": "C",
           "label": "Gyro response to applied torque about a displaced axis"
         },
         {
+          "value": "C",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
           "value": "D",
-          "label": "Sensor imperfections and noise"
+          "label": "Tendency of a spinning gyro to maintain orientation"
         }
       ],
       "answer": "D",
@@ -4570,8 +4442,7 @@
           "label": "Measured height may differ from runway-threshold height"
         },
         {
-          "value": "D",
-          "label": "It gives height above the surface below"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4585,19 +4456,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Earth rotation and changes in local reference frame"
-        },
-        {
-          "value": "B",
           "label": "Magnetic dip acting during a turn"
         },
         {
-          "value": "C",
-          "label": "False indication towards north during acceleration"
+          "value": "B",
+          "label": "Gyro heading stability with magnetic correction"
         },
         {
-          "value": "D",
-          "label": "Gyro heading stability with magnetic correction"
+          "value": "C",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4611,7 +4481,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Sensor imperfections and noise"
+          "label": "Gyro response to applied torque about a displaced axis"
         },
         {
           "value": "B",
@@ -4619,11 +4489,11 @@
         },
         {
           "value": "C",
-          "label": "Gyro response to applied torque about a displaced axis"
+          "label": "Tendency of a spinning gyro to maintain orientation"
         },
         {
           "value": "D",
-          "label": "Tendency of a spinning gyro to maintain orientation"
+          "label": "Sensor imperfections and noise"
         }
       ],
       "answer": "D",
@@ -4641,15 +4511,14 @@
         },
         {
           "value": "B",
-          "label": "Approximately 4.2 to 4.4 GHz"
-        },
-        {
-          "value": "C",
           "label": "Measured height may differ from runway-threshold height"
         },
         {
-          "value": "D",
-          "label": "Height above the surface directly beneath the aircraft"
+          "value": "C",
+          "label": "Approximately 4.2 to 4.4 GHz"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4663,7 +4532,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Frequency difference between counter-propagating laser beams"
+          "label": "Magnetic dip acting during a turn"
         },
         {
           "value": "B",
@@ -4675,7 +4544,7 @@
         },
         {
           "value": "D",
-          "label": "Magnetic dip acting during a turn"
+          "label": "Frequency difference between counter-propagating laser beams"
         }
       ],
       "answer": "D",
@@ -4689,19 +4558,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Gyro heading stability with magnetic correction"
-        },
-        {
-          "value": "B",
           "label": "Tendency of a spinning gyro to maintain orientation"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Turn rate and slip or skid coordination"
         },
         {
-          "value": "D",
-          "label": "Independent magnetic heading reference"
+          "value": "C",
+          "label": "Gyro heading stability with magnetic correction"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4715,19 +4583,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Magnetic dip acting during a turn"
-        },
-        {
-          "value": "B",
-          "label": "Approximately 4.2 to 4.4 GHz"
-        },
-        {
-          "value": "C",
           "label": "Height above the surface directly beneath the aircraft"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "Direction of the Earth's magnetic field"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic dip acting during a turn"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4741,19 +4608,18 @@
       "options": [
         {
           "value": "A",
-          "label": "False indication towards north during acceleration"
+          "label": "Angular rate about its sensitive axis"
         },
         {
           "value": "B",
-          "label": "Angular rate about its sensitive axis"
+          "label": "False indication towards north during acceleration"
         },
         {
           "value": "C",
           "label": "Sensor imperfections and noise"
         },
         {
-          "value": "D",
-          "label": "Frequency difference between counter-propagating laser beams"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4767,7 +4633,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Aircraft-induced magnetic deviation"
+          "label": "Independent magnetic heading reference"
         },
         {
           "value": "B",
@@ -4775,11 +4641,10 @@
         },
         {
           "value": "C",
-          "label": "Independent magnetic heading reference"
+          "label": "Aircraft-induced magnetic deviation"
         },
         {
-          "value": "D",
-          "label": "Turn rate and slip or skid coordination"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -4793,19 +4658,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Direction of the Earth's magnetic field"
+          "label": "False indication towards north during acceleration"
         },
         {
           "value": "B",
-          "label": "Aircraft-induced magnetic deviation"
+          "label": "Direction of the Earth's magnetic field"
         },
         {
           "value": "C",
-          "label": "Height above the surface directly beneath the aircraft"
+          "label": "Aircraft-induced magnetic deviation"
         },
         {
-          "value": "D",
-          "label": "False indication towards north during acceleration"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4819,7 +4683,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Height above the surface directly beneath the aircraft"
+          "label": "Aircraft-induced magnetic deviation"
         },
         {
           "value": "B",
@@ -4831,7 +4695,7 @@
         },
         {
           "value": "D",
-          "label": "Aircraft-induced magnetic deviation"
+          "label": "Height above the surface directly beneath the aircraft"
         }
       ],
       "answer": "D",
@@ -4849,15 +4713,14 @@
         },
         {
           "value": "B",
-          "label": "Turn rate and slip or skid coordination"
-        },
-        {
-          "value": "C",
           "label": "Measured height may differ from runway-threshold height"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Pitch and bank relative to a reference horizon"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4871,19 +4734,18 @@
       "options": [
         {
           "value": "A",
-          "label": "It gives height above the surface below"
-        },
-        {
-          "value": "B",
-          "label": "Independent magnetic heading reference"
-        },
-        {
-          "value": "C",
           "label": "Turn rate and slip or skid coordination"
         },
         {
-          "value": "D",
-          "label": "Pitch and bank relative to a reference horizon"
+          "value": "B",
+          "label": "It gives height above the surface below"
+        },
+        {
+          "value": "C",
+          "label": "Independent magnetic heading reference"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4897,11 +4759,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Measured height may differ from runway-threshold height"
+          "label": "Earth rotation and changes in local reference frame"
         },
         {
           "value": "B",
-          "label": "Earth rotation and changes in local reference frame"
+          "label": "Sensor imperfections and noise"
         },
         {
           "value": "C",
@@ -4909,7 +4771,7 @@
         },
         {
           "value": "D",
-          "label": "Sensor imperfections and noise"
+          "label": "Measured height may differ from runway-threshold height"
         }
       ],
       "answer": "D",
@@ -4923,19 +4785,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Pitch and bank relative to a reference horizon"
-        },
-        {
-          "value": "B",
-          "label": "Approximately 4.2 to 4.4 GHz"
-        },
-        {
-          "value": "C",
           "label": "Measured height may differ from runway-threshold height"
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "Pitch and bank relative to a reference horizon"
+        },
+        {
+          "value": "C",
           "label": "It gives height above the surface below"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -4953,15 +4814,14 @@
         },
         {
           "value": "B",
-          "label": "Magnetic dip acting during a turn"
-        },
-        {
-          "value": "C",
           "label": "False indication towards north during acceleration"
         },
         {
-          "value": "D",
-          "label": "Gyro heading stability with magnetic correction"
+          "value": "C",
+          "label": "Magnetic dip acting during a turn"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -4975,7 +4835,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Independent magnetic heading reference"
+          "label": "Earth rotation and changes in local reference frame"
         },
         {
           "value": "B",
@@ -4983,11 +4843,10 @@
         },
         {
           "value": "C",
-          "label": "Gyro response to applied torque about a displaced axis"
+          "label": "Independent magnetic heading reference"
         },
         {
-          "value": "D",
-          "label": "Earth rotation and changes in local reference frame"
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -5001,19 +4860,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Visual pitch and roll commands"
-        },
-        {
-          "value": "B",
           "label": "Engine thrust towards a selected speed or thrust target"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Unwanted yaw oscillations such as Dutch roll"
         },
         {
-          "value": "D",
-          "label": "Relieves sustained longitudinal control forces"
+          "value": "C",
+          "label": "Visual pitch and roll commands"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -5027,19 +4885,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Automatically controls aircraft attitude or flight path in selected modes"
-        },
-        {
-          "value": "B",
-          "label": "Relieves sustained longitudinal control forces"
-        },
-        {
-          "value": "C",
           "label": "Unwanted yaw oscillations such as Dutch roll"
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "A system that can continue landing after a defined single failure"
+        },
+        {
+          "value": "C",
+          "label": "Relieves sustained longitudinal control forces"
+        },
+        {
+          "value": "D",
+          "label": "Automatically controls aircraft attitude or flight path in selected modes"
         }
       ],
       "answer": "D",
@@ -5053,19 +4911,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Armed and active lateral, vertical and approach modes"
+          "label": "A system that can continue landing after a defined single failure"
         },
         {
           "value": "B",
-          "label": "A system that can continue landing after a defined single failure"
+          "label": "Armed and active lateral, vertical and approach modes"
         },
         {
           "value": "C",
           "label": "A failure does not cause significant deviation but may prevent automatic landing completion"
         },
         {
-          "value": "D",
-          "label": "Unwanted yaw oscillations such as Dutch roll"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -5079,7 +4936,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A failure does not cause significant deviation but may prevent automatic landing completion"
+          "label": "A system that can continue landing after a defined single failure"
         },
         {
           "value": "B",
@@ -5087,11 +4944,11 @@
         },
         {
           "value": "C",
-          "label": "A system that can continue landing after a defined single failure"
+          "label": "Armed and active lateral, vertical and approach modes"
         },
         {
           "value": "D",
-          "label": "Armed and active lateral, vertical and approach modes"
+          "label": "A failure does not cause significant deviation but may prevent automatic landing completion"
         }
       ],
       "answer": "D",
@@ -5105,19 +4962,19 @@
       "options": [
         {
           "value": "A",
-          "label": "A system that can continue landing after a defined single failure"
+          "label": "Visual pitch and roll commands"
         },
         {
           "value": "B",
-          "label": "Automatically controls aircraft attitude or flight path in selected modes"
-        },
-        {
-          "value": "C",
           "label": "Armed and active lateral, vertical and approach modes"
         },
         {
+          "value": "C",
+          "label": "Automatically controls aircraft attitude or flight path in selected modes"
+        },
+        {
           "value": "D",
-          "label": "Visual pitch and roll commands"
+          "label": "A system that can continue landing after a defined single failure"
         }
       ],
       "answer": "D",
@@ -5142,8 +4999,7 @@
           "label": "Visual pitch and roll commands"
         },
         {
-          "value": "D",
-          "label": "Automatically controls aircraft attitude or flight path in selected modes"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -5157,19 +5013,19 @@
       "options": [
         {
           "value": "A",
-          "label": "Relieves sustained longitudinal control forces"
-        },
-        {
-          "value": "B",
           "label": "Visual pitch and roll commands"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Alerting crew to nearby transponder-equipped traffic"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "D",
+          "label": "Relieves sustained longitudinal control forces"
         }
       ],
       "answer": "D",
@@ -5187,15 +5043,14 @@
         },
         {
           "value": "B",
-          "label": "Providing vertical manoeuvre guidance to increase separation"
+          "label": "Predictive terrain awareness using position and terrain database"
         },
         {
           "value": "C",
-          "label": "Alerting crew to nearby transponder-equipped traffic"
+          "label": "Providing vertical manoeuvre guidance to increase separation"
         },
         {
-          "value": "D",
-          "label": "Predictive terrain awareness using position and terrain database"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -5209,19 +5064,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Warns when approaching or deviating from a selected altitude"
-        },
-        {
-          "value": "B",
           "label": "Predictive terrain awareness using position and terrain database"
         },
         {
-          "value": "C",
-          "label": "Hazardous proximity to terrain"
+          "value": "B",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
         },
         {
-          "value": "D",
-          "label": "Alerting crew to nearby transponder-equipped traffic"
+          "value": "C",
+          "label": "Warns when approaching or deviating from a selected altitude"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
@@ -5243,11 +5097,10 @@
         },
         {
           "value": "C",
-          "label": "Predictive terrain awareness using position and terrain database"
+          "label": "Warns when approaching or deviating from a selected altitude"
         },
         {
-          "value": "D",
-          "label": "Warns when approaching or deviating from a selected altitude"
+          "value": "D"
         }
       ],
       "answer": "A",
@@ -5261,19 +5114,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Predictive terrain awareness using position and terrain database"
+          "label": "Relieves sustained longitudinal control forces"
         },
         {
           "value": "B",
-          "label": "Engine thrust towards a selected speed or thrust target"
+          "label": "Predictive terrain awareness using position and terrain database"
         },
         {
           "value": "C",
-          "label": "Warns when approaching or deviating from a selected altitude"
+          "label": "Engine thrust towards a selected speed or thrust target"
         },
         {
-          "value": "D",
-          "label": "Relieves sustained longitudinal control forces"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -5287,19 +5139,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Alerting crew to nearby transponder-equipped traffic"
+          "label": "Engine thrust towards a selected speed or thrust target"
         },
         {
           "value": "B",
-          "label": "Unwanted yaw oscillations such as Dutch roll"
+          "label": "Alerting crew to nearby transponder-equipped traffic"
         },
         {
           "value": "C",
           "label": "Relieves sustained longitudinal control forces"
         },
         {
-          "value": "D",
-          "label": "Engine thrust towards a selected speed or thrust target"
+          "value": "D"
         }
       ],
       "answer": "B",
@@ -5313,19 +5164,18 @@
       "options": [
         {
           "value": "A",
-          "label": "Providing vertical manoeuvre guidance to increase separation"
-        },
-        {
-          "value": "B",
           "label": "Relieves sustained longitudinal control forces"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "A system that can continue landing after a defined single failure"
         },
         {
-          "value": "D",
-          "label": "Unwanted yaw oscillations such as Dutch roll"
+          "value": "C",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "D"
         }
       ],
       "answer": "C",
