@@ -1,0 +1,1379 @@
+{
+  "title": "DGCA ATPL Technical Specific - ATR 72-600 (PW127M)",
+  "aircraftConfiguration": "ATR 72-600 baseline with PW127M engines and Hamilton Standard 568F six-blade propellers. PW127XT-M and modification-dependent differences are not assumed.",
+  "durationMinutes": 60,
+  "passPercent": 70,
+  "status": "complete",
+  "plannedQuestions": 50,
+  "questionsCompleted": 50,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6.",
+    "Original student practice material based on broad aircraft-system architecture and manufacturer family-level descriptions.",
+    "No proprietary manuals or examination papers reproduced. No unverified limitations, memory items, switch positions, performance figures, dispatch rules or operator procedures are included.",
+    "Use current approved aircraft documentation for exact aircraft effectivity and operational procedures; independent type-rated instructor/SME validation remains outstanding."
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Aircraft Architecture & Flight Deck",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Flight Controls",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Hydraulic & Landing Gear Systems",
+      "start": 11,
+      "end": 15
+    },
+    {
+      "id": 4,
+      "title": "Electrical Power",
+      "start": 16,
+      "end": 20
+    },
+    {
+      "id": 5,
+      "title": "Engines & Fuel",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "id": 6,
+      "title": "Pneumatic & Pressurisation",
+      "start": 26,
+      "end": 30
+    },
+    {
+      "id": 7,
+      "title": "Fire & Ice Protection",
+      "start": 31,
+      "end": 35
+    },
+    {
+      "id": 8,
+      "title": "Avionics & Autoflight",
+      "start": 36,
+      "end": 40
+    },
+    {
+      "id": 9,
+      "title": "Instruments & Indications",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "id": 10,
+      "title": "Integrated Technical Scenarios",
+      "start": 46,
+      "end": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which description identifies the ATR 72-600 propulsion arrangement?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A high-wing twin-engine turboprop"
+        },
+        {
+          "value": "B",
+          "label": "A low-wing twin-engine high-bypass jet"
+        },
+        {
+          "value": "C",
+          "label": "A four-engine piston aircraft"
+        },
+        {
+          "value": "D",
+          "label": "A single-engine turbofan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The ATR 72-600 is a high-wing regional turboprop powered by two turboprop engines."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which statement is also correct about this system or design feature? Which description identifies the ATR 72-600 propulsion arrangement?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A low-wing twin-engine high-bypass jet"
+        },
+        {
+          "value": "B",
+          "label": "A high-wing twin-engine turboprop"
+        },
+        {
+          "value": "C",
+          "label": "A four-engine piston aircraft"
+        },
+        {
+          "value": "D",
+          "label": "A single-engine turbofan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ATR 72-600 is a high-wing regional turboprop powered by two turboprop engines."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which engine is the baseline for this ATR 72-600 bank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "CFM56-7B"
+        },
+        {
+          "value": "B",
+          "label": "Trent 700"
+        },
+        {
+          "value": "C",
+          "label": "Pratt & Whitney Canada PW127M"
+        },
+        {
+          "value": "D",
+          "label": "GE90"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The study baseline is the ATR 72-600 with PW127M engines; PW127XT-M is not assumed."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which statement is also correct about this system or design feature? Which engine is the baseline for this ATR 72-600 bank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "CFM56-7B"
+        },
+        {
+          "value": "B",
+          "label": "Trent 700"
+        },
+        {
+          "value": "C",
+          "label": "GE90"
+        },
+        {
+          "value": "D",
+          "label": "Pratt & Whitney Canada PW127M"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The study baseline is the ATR 72-600 with PW127M engines; PW127XT-M is not assumed."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which propeller is associated with the stated ATR 72-600 baseline?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hamilton Standard 568F six-blade propeller"
+        },
+        {
+          "value": "B",
+          "label": "Four-blade fixed-pitch piston propeller"
+        },
+        {
+          "value": "C",
+          "label": "Ducted fan with variable stators"
+        },
+        {
+          "value": "D",
+          "label": "Two-blade wooden propeller"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The stated baseline uses the Hamilton Standard 568F six-blade propeller. Confirm effectivity for a particular aircraft."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Which statement is also correct about this system or design feature? Which propeller is associated with the stated ATR 72-600 baseline?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Four-blade fixed-pitch piston propeller"
+        },
+        {
+          "value": "B",
+          "label": "Hamilton Standard 568F six-blade propeller"
+        },
+        {
+          "value": "C",
+          "label": "Ducted fan with variable stators"
+        },
+        {
+          "value": "D",
+          "label": "Two-blade wooden propeller"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The stated baseline uses the Hamilton Standard 568F six-blade propeller. Confirm effectivity for a particular aircraft."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "What is a defining airframe feature of the ATR 72?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Delta wing"
+        },
+        {
+          "value": "B",
+          "label": "Variable-sweep wing"
+        },
+        {
+          "value": "C",
+          "label": "High-mounted wing"
+        },
+        {
+          "value": "D",
+          "label": "Low-mounted swept wing"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The ATR 72 has a high-wing configuration, characteristic of this regional turboprop."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Which statement is also correct about this system or design feature? What is a defining airframe feature of the ATR 72?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Delta wing"
+        },
+        {
+          "value": "B",
+          "label": "Variable-sweep wing"
+        },
+        {
+          "value": "C",
+          "label": "Low-mounted swept wing"
+        },
+        {
+          "value": "D",
+          "label": "High-mounted wing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The ATR 72 has a high-wing configuration, characteristic of this regional turboprop."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Why identify the -600 series avionics fit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It has a modernised integrated flight deck compared with earlier ATR generations"
+        },
+        {
+          "value": "B",
+          "label": "It has no electronic flight displays"
+        },
+        {
+          "value": "C",
+          "label": "It shares the 737NG cockpit"
+        },
+        {
+          "value": "D",
+          "label": "It replaces all instruments with cables"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The -600 series introduced a modernised glass flight deck; earlier ATR variants should not be assumed identical."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "Which statement is also correct about this system or design feature? Why identify the -600 series avionics fit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It has no electronic flight displays"
+        },
+        {
+          "value": "B",
+          "label": "It has a modernised integrated flight deck compared with earlier ATR generations"
+        },
+        {
+          "value": "C",
+          "label": "It shares the 737NG cockpit"
+        },
+        {
+          "value": "D",
+          "label": "It replaces all instruments with cables"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The -600 series introduced a modernised glass flight deck; earlier ATR variants should not be assumed identical."
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the primary function of ailerons?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control pitch about the lateral axis"
+        },
+        {
+          "value": "B",
+          "label": "Control yaw about the vertical axis"
+        },
+        {
+          "value": "C",
+          "label": "Control roll about the longitudinal axis"
+        },
+        {
+          "value": "D",
+          "label": "Control propeller blade angle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ailerons provide roll control by changing lift on opposite wings."
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "Which statement is also correct about this system or design feature? What is the primary function of ailerons?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control pitch about the lateral axis"
+        },
+        {
+          "value": "B",
+          "label": "Control yaw about the vertical axis"
+        },
+        {
+          "value": "C",
+          "label": "Control propeller blade angle"
+        },
+        {
+          "value": "D",
+          "label": "Control roll about the longitudinal axis"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ailerons provide roll control by changing lift on opposite wings."
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the primary function of the elevator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control pitch"
+        },
+        {
+          "value": "B",
+          "label": "Control yaw"
+        },
+        {
+          "value": "C",
+          "label": "Control cabin pressure"
+        },
+        {
+          "value": "D",
+          "label": "Control propeller torque"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The elevator controls pitch by changing aerodynamic force on the tail."
+    },
+    {
+      "id": 14,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "Which statement is also correct about this system or design feature? What is the primary function of the elevator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control yaw"
+        },
+        {
+          "value": "B",
+          "label": "Control pitch"
+        },
+        {
+          "value": "C",
+          "label": "Control cabin pressure"
+        },
+        {
+          "value": "D",
+          "label": "Control propeller torque"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The elevator controls pitch by changing aerodynamic force on the tail."
+    },
+    {
+      "id": 15,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the primary function of the rudder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control cabin temperature"
+        },
+        {
+          "value": "B",
+          "label": "Set propeller RPM directly"
+        },
+        {
+          "value": "C",
+          "label": "Provide yaw and directional control"
+        },
+        {
+          "value": "D",
+          "label": "Extend landing gear"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The rudder controls yaw and supports directional control, including asymmetric-thrust conditions."
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement is also correct about this system or design feature? What is the primary function of the rudder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control cabin temperature"
+        },
+        {
+          "value": "B",
+          "label": "Set propeller RPM directly"
+        },
+        {
+          "value": "C",
+          "label": "Extend landing gear"
+        },
+        {
+          "value": "D",
+          "label": "Provide yaw and directional control"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The rudder controls yaw and supports directional control, including asymmetric-thrust conditions."
+    },
+    {
+      "id": 17,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What is the purpose of high-lift devices?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase lift capability at lower speeds for take-off and landing"
+        },
+        {
+          "value": "B",
+          "label": "Control engine oil pressure"
+        },
+        {
+          "value": "C",
+          "label": "Reduce propeller blade count"
+        },
+        {
+          "value": "D",
+          "label": "Replace ailerons in normal flight"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Flaps and other high-lift devices alter wing lift and drag for lower-speed phases."
+    },
+    {
+      "id": 18,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of high-lift devices?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control engine oil pressure"
+        },
+        {
+          "value": "B",
+          "label": "Increase lift capability at lower speeds for take-off and landing"
+        },
+        {
+          "value": "C",
+          "label": "Reduce propeller blade count"
+        },
+        {
+          "value": "D",
+          "label": "Replace ailerons in normal flight"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Flaps and other high-lift devices alter wing lift and drag for lower-speed phases."
+    },
+    {
+      "id": 19,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Why are trim systems important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They permanently change engine rated power"
+        },
+        {
+          "value": "B",
+          "label": "They control landing gear doors"
+        },
+        {
+          "value": "C",
+          "label": "They reduce sustained control forces needed to maintain a flight condition"
+        },
+        {
+          "value": "D",
+          "label": "They replace primary controls"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Trim adjusts the aircraft to reduce sustained pilot control force; it does not replace primary controls."
+    },
+    {
+      "id": 20,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement is also correct about this system or design feature? Why are trim systems important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They permanently change engine rated power"
+        },
+        {
+          "value": "B",
+          "label": "They control landing gear doors"
+        },
+        {
+          "value": "C",
+          "label": "They replace primary controls"
+        },
+        {
+          "value": "D",
+          "label": "They reduce sustained control forces needed to maintain a flight condition"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Trim adjusts the aircraft to reduce sustained pilot control force; it does not replace primary controls."
+    },
+    {
+      "id": 21,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "What is the broad purpose of the hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transmit power to selected aircraft services and actuators"
+        },
+        {
+          "value": "B",
+          "label": "Provide cabin oxygen"
+        },
+        {
+          "value": "C",
+          "label": "Store engine fuel"
+        },
+        {
+          "value": "D",
+          "label": "Generate radio signals"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Hydraulic power operates selected aircraft services and actuators. Exact consumers are aircraft-specific."
+    },
+    {
+      "id": 22,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "Which statement is also correct about this system or design feature? What is the broad purpose of the hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide cabin oxygen"
+        },
+        {
+          "value": "B",
+          "label": "Transmit power to selected aircraft services and actuators"
+        },
+        {
+          "value": "C",
+          "label": "Store engine fuel"
+        },
+        {
+          "value": "D",
+          "label": "Generate radio signals"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hydraulic power operates selected aircraft services and actuators. Exact consumers are aircraft-specific."
+    },
+    {
+      "id": 23,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "Why are landing gear position indications provided?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Measure propeller blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Display fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "Inform the crew of sensed gear position and system status"
+        },
+        {
+          "value": "D",
+          "label": "Control flight director bars"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Gear indications provide crew awareness of sensed position and system status."
+    },
+    {
+      "id": 24,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "Which statement is also correct about this system or design feature? Why are landing gear position indications provided?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Measure propeller blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Display fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "Control flight director bars"
+        },
+        {
+          "value": "D",
+          "label": "Inform the crew of sensed gear position and system status"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Gear indications provide crew awareness of sensed position and system status."
+    },
+    {
+      "id": 25,
+      "section": 5,
+      "topic": "Engines & Fuel",
+      "question": "What does the landing gear retraction system do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Moves gear between extended and retracted positions using designed actuation and sequencing"
+        },
+        {
+          "value": "B",
+          "label": "Controls cabin pressurisation"
+        },
+        {
+          "value": "C",
+          "label": "Changes wing sweep"
+        },
+        {
+          "value": "D",
+          "label": "Operates propeller beta range"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The system actuates and sequences gear movement. Normal and alternate operation are manual-specific."
+    },
+    {
+      "id": 26,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Which statement is also correct about this system or design feature? What does the landing gear retraction system do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Controls cabin pressurisation"
+        },
+        {
+          "value": "B",
+          "label": "Moves gear between extended and retracted positions using designed actuation and sequencing"
+        },
+        {
+          "value": "C",
+          "label": "Changes wing sweep"
+        },
+        {
+          "value": "D",
+          "label": "Operates propeller beta range"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The system actuates and sequences gear movement. Normal and alternate operation are manual-specific."
+    },
+    {
+      "id": 27,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "What is the purpose of wheel brakes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control yaw in cruise"
+        },
+        {
+          "value": "B",
+          "label": "Change engine torque"
+        },
+        {
+          "value": "C",
+          "label": "Decelerate the aircraft during ground operations"
+        },
+        {
+          "value": "D",
+          "label": "Operate flaps"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wheel brakes provide ground deceleration and assist stopping after landing or rejected take-off."
+    },
+    {
+      "id": 28,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of wheel brakes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control yaw in cruise"
+        },
+        {
+          "value": "B",
+          "label": "Change engine torque"
+        },
+        {
+          "value": "C",
+          "label": "Operate flaps"
+        },
+        {
+          "value": "D",
+          "label": "Decelerate the aircraft during ground operations"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wheel brakes provide ground deceleration and assist stopping after landing or rejected take-off."
+    },
+    {
+      "id": 29,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Why monitor brake temperature after heavy braking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify elevated brake energy and possible cooling or inspection needs"
+        },
+        {
+          "value": "B",
+          "label": "Determine cabin altitude"
+        },
+        {
+          "value": "C",
+          "label": "Set propeller pitch"
+        },
+        {
+          "value": "D",
+          "label": "Measure hydraulic reservoir quantity"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Brake energy becomes heat. Elevated temperatures can have operational and maintenance implications."
+    },
+    {
+      "id": 30,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Which statement is also correct about this system or design feature? Why monitor brake temperature after heavy braking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Determine cabin altitude"
+        },
+        {
+          "value": "B",
+          "label": "Identify elevated brake energy and possible cooling or inspection needs"
+        },
+        {
+          "value": "C",
+          "label": "Set propeller pitch"
+        },
+        {
+          "value": "D",
+          "label": "Measure hydraulic reservoir quantity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Brake energy becomes heat. Elevated temperatures can have operational and maintenance implications."
+    },
+    {
+      "id": 31,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of engine-driven electrical generation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide pneumatic pressure"
+        },
+        {
+          "value": "B",
+          "label": "Drive propellers mechanically"
+        },
+        {
+          "value": "C",
+          "label": "Supply electrical power to aircraft buses and loads during engine operation"
+        },
+        {
+          "value": "D",
+          "label": "Supply hydraulic fluid"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Engine-driven generators supply aircraft electrical power; exact distribution is configuration-dependent."
+    },
+    {
+      "id": 32,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of engine-driven electrical generation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide pneumatic pressure"
+        },
+        {
+          "value": "B",
+          "label": "Drive propellers mechanically"
+        },
+        {
+          "value": "C",
+          "label": "Supply hydraulic fluid"
+        },
+        {
+          "value": "D",
+          "label": "Supply electrical power to aircraft buses and loads during engine operation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Engine-driven generators supply aircraft electrical power; exact distribution is configuration-dependent."
+    },
+    {
+      "id": 33,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of the aircraft battery?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Supply selected electrical services when normal sources are unavailable or during transitions"
+        },
+        {
+          "value": "B",
+          "label": "Power every aircraft load for an entire flight"
+        },
+        {
+          "value": "C",
+          "label": "Drive the propellers"
+        },
+        {
+          "value": "D",
+          "label": "Pressurise the cabin"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The battery supports selected electrical loads and standby functions, not every system indefinitely."
+    },
+    {
+      "id": 34,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of the aircraft battery?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Power every aircraft load for an entire flight"
+        },
+        {
+          "value": "B",
+          "label": "Supply selected electrical services when normal sources are unavailable or during transitions"
+        },
+        {
+          "value": "C",
+          "label": "Drive the propellers"
+        },
+        {
+          "value": "D",
+          "label": "Pressurise the cabin"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The battery supports selected electrical loads and standby functions, not every system indefinitely."
+    },
+    {
+      "id": 35,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of electrical buses?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Distribute fuel to engines"
+        },
+        {
+          "value": "B",
+          "label": "Regulate cabin airflow"
+        },
+        {
+          "value": "C",
+          "label": "Distribute power to groups of loads and support protection and isolation"
+        },
+        {
+          "value": "D",
+          "label": "Control hinges mechanically"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Electrical buses organise distribution and help isolate faults or manage available sources."
+    },
+    {
+      "id": 36,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of electrical buses?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Distribute fuel to engines"
+        },
+        {
+          "value": "B",
+          "label": "Regulate cabin airflow"
+        },
+        {
+          "value": "C",
+          "label": "Control hinges mechanically"
+        },
+        {
+          "value": "D",
+          "label": "Distribute power to groups of loads and support protection and isolation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Electrical buses organise distribution and help isolate faults or manage available sources."
+    },
+    {
+      "id": 37,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "What is the general purpose of circuit protection?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Protect wiring and equipment from excessive current"
+        },
+        {
+          "value": "B",
+          "label": "Increase engine torque"
+        },
+        {
+          "value": "C",
+          "label": "Prevent all electrical failures"
+        },
+        {
+          "value": "D",
+          "label": "Regulate propeller blade angle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Circuit protection limits overcurrent damage and helps isolate faults."
+    },
+    {
+      "id": 38,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Which statement is also correct about this system or design feature? What is the general purpose of circuit protection?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase engine torque"
+        },
+        {
+          "value": "B",
+          "label": "Protect wiring and equipment from excessive current"
+        },
+        {
+          "value": "C",
+          "label": "Prevent all electrical failures"
+        },
+        {
+          "value": "D",
+          "label": "Regulate propeller blade angle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Circuit protection limits overcurrent damage and helps isolate faults."
+    },
+    {
+      "id": 39,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Why is standby electrical supply valuable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It powers every galley load without limit"
+        },
+        {
+          "value": "B",
+          "label": "It replaces both engines"
+        },
+        {
+          "value": "C",
+          "label": "It can maintain selected essential indications or services after loss of normal generation"
+        },
+        {
+          "value": "D",
+          "label": "It controls fuel transfer"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Standby capability supports selected essential services during certain electrical failures."
+    },
+    {
+      "id": 40,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Which statement is also correct about this system or design feature? Why is standby electrical supply valuable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It powers every galley load without limit"
+        },
+        {
+          "value": "B",
+          "label": "It replaces both engines"
+        },
+        {
+          "value": "C",
+          "label": "It controls fuel transfer"
+        },
+        {
+          "value": "D",
+          "label": "It can maintain selected essential indications or services after loss of normal generation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Standby capability supports selected essential services during certain electrical failures."
+    },
+    {
+      "id": 41,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "What is the basic operating principle of a turboprop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A gas turbine drives a propeller through a reduction gearbox"
+        },
+        {
+          "value": "B",
+          "label": "A piston engine drives a jet nozzle"
+        },
+        {
+          "value": "C",
+          "label": "A ramjet drives a propeller"
+        },
+        {
+          "value": "D",
+          "label": "An electric motor drives a fixed-pitch propeller"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A turboprop uses a gas turbine to produce shaft power, transmitted to the propeller through a reduction gearbox."
+    },
+    {
+      "id": 42,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Which statement is also correct about this system or design feature? What is the basic operating principle of a turboprop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A piston engine drives a jet nozzle"
+        },
+        {
+          "value": "B",
+          "label": "A gas turbine drives a propeller through a reduction gearbox"
+        },
+        {
+          "value": "C",
+          "label": "A ramjet drives a propeller"
+        },
+        {
+          "value": "D",
+          "label": "An electric motor drives a fixed-pitch propeller"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A turboprop uses a gas turbine to produce shaft power, transmitted to the propeller through a reduction gearbox."
+    },
+    {
+      "id": 43,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Why is a reduction gearbox used?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases propeller speed above turbine speed"
+        },
+        {
+          "value": "B",
+          "label": "It converts fuel into hydraulic fluid"
+        },
+        {
+          "value": "C",
+          "label": "It reduces turbine shaft speed to a suitable propeller speed"
+        },
+        {
+          "value": "D",
+          "label": "It controls cabin pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The gearbox matches the turbine output speed to the propeller's efficient operating range."
+    },
+    {
+      "id": 44,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Which statement is also correct about this system or design feature? Why is a reduction gearbox used?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases propeller speed above turbine speed"
+        },
+        {
+          "value": "B",
+          "label": "It converts fuel into hydraulic fluid"
+        },
+        {
+          "value": "C",
+          "label": "It controls cabin pressure"
+        },
+        {
+          "value": "D",
+          "label": "It reduces turbine shaft speed to a suitable propeller speed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The gearbox matches the turbine output speed to the propeller's efficient operating range."
+    },
+    {
+      "id": 45,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "What is the propeller's role in a turboprop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Accelerate a large mass of air to produce thrust"
+        },
+        {
+          "value": "B",
+          "label": "Provide cabin pressurisation"
+        },
+        {
+          "value": "C",
+          "label": "Generate all aircraft electrical power"
+        },
+        {
+          "value": "D",
+          "label": "Control landing gear"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The propeller converts engine shaft power into thrust by accelerating air rearwards."
+    },
+    {
+      "id": 46,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Which statement is also correct about this system or design feature? What is the propeller's role in a turboprop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide cabin pressurisation"
+        },
+        {
+          "value": "B",
+          "label": "Accelerate a large mass of air to produce thrust"
+        },
+        {
+          "value": "C",
+          "label": "Generate all aircraft electrical power"
+        },
+        {
+          "value": "D",
+          "label": "Control landing gear"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The propeller converts engine shaft power into thrust by accelerating air rearwards."
+    },
+    {
+      "id": 47,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "What does a constant-speed propeller system do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Keeps blade angle fixed in all conditions"
+        },
+        {
+          "value": "B",
+          "label": "Controls cabin differential pressure"
+        },
+        {
+          "value": "C",
+          "label": "Varies blade angle to maintain a selected or commanded RPM within system capability"
+        },
+        {
+          "value": "D",
+          "label": "Regulates hydraulic temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A constant-speed system varies blade angle to manage RPM as power and flight conditions change."
+    },
+    {
+      "id": 48,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Which statement is also correct about this system or design feature? What does a constant-speed propeller system do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Keeps blade angle fixed in all conditions"
+        },
+        {
+          "value": "B",
+          "label": "Controls cabin differential pressure"
+        },
+        {
+          "value": "C",
+          "label": "Regulates hydraulic temperature"
+        },
+        {
+          "value": "D",
+          "label": "Varies blade angle to maintain a selected or commanded RPM within system capability"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A constant-speed system varies blade angle to manage RPM as power and flight conditions change."
+    },
+    {
+      "id": 49,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "What is the purpose of the propeller reduction gearbox oil system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lubricate and cool gearbox components"
+        },
+        {
+          "value": "B",
+          "label": "Supply fuel to combustion chamber"
+        },
+        {
+          "value": "C",
+          "label": "Pressurise cabin"
+        },
+        {
+          "value": "D",
+          "label": "Control rudder trim"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The gearbox oil system lubricates and removes heat from gearbox components."
+    },
+    {
+      "id": 50,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Which statement is also correct about this system or design feature? What is the purpose of the propeller reduction gearbox oil system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Supply fuel to combustion chamber"
+        },
+        {
+          "value": "B",
+          "label": "Lubricate and cool gearbox components"
+        },
+        {
+          "value": "C",
+          "label": "Pressurise cabin"
+        },
+        {
+          "value": "D",
+          "label": "Control rudder trim"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The gearbox oil system lubricates and removes heat from gearbox components."
+    }
+  ]
+}
