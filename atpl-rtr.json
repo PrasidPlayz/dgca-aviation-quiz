@@ -619,7 +619,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "The full callsign is used when establishing communication and whenever necessary to ensure clarity. Abbreviated callsigns may be used only after the conditions for abbreviation are met and the ground station has initiated or accepted the abbreviated form in accordance with applicable procedures."
     },
     {
       "id": 22,
@@ -648,7 +649,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Using an unauthorised or premature abbreviated callsign can create ambiguity, particularly when similar callsigns are operating in the same area. Pilots should use the full callsign until abbreviation is permitted under the applicable phraseology."
     },
     {
       "id": 23,
@@ -677,7 +679,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A pilot should ensure that a clearance or instruction is addressed to their aircraft before acting on it. Similar callsigns can cause confusion. If there is doubt, the pilot should query the instruction and confirm the intended callsign."
     },
     {
       "id": 24,
@@ -706,7 +709,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A radio check is used to assess the readability of a transmission and identify whether communication quality is adequate. Standard readability scales and phraseology should be used, and unnecessary radio checks should be avoided to reduce frequency congestion."
     },
     {
       "id": 25,
@@ -735,7 +739,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Concise, relevant transmissions and careful listening reduce frequency congestion and the risk of blocked calls. Pilots should avoid unnecessary transmissions, use standard phraseology and ensure the frequency is clear before transmitting."
     },
     {
       "id": 26,
@@ -764,7 +769,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Listening before transmitting helps ensure that the frequency is not already in use and that the pilot understands the current exchange. It reduces blocked transmissions and supports orderly communication, particularly during high workload or emergency situations."
     },
     {
       "id": 27,
@@ -793,7 +799,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Automatic Terminal Information Service provides routine aerodrome information, such as weather, runway and operational details, in a recorded or data-linked broadcast. It reduces repetitive controller transmissions. Pilots must still obtain current clearances and monitor for updates."
     },
     {
       "id": 28,
@@ -822,7 +829,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The ATIS designator helps ATC know which aerodrome information the pilot has received. This reduces repetition and helps ensure that the crew is using the current broadcast. If a newer information code is issued, the crew should obtain the update."
     },
     {
       "id": 29,
@@ -851,7 +859,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "VOLMET broadcasts provide meteorological information for aircraft in flight, such as aerodrome weather reports and forecasts. They supplement other sources of weather information and should be used with current products and ATC information."
     },
     {
       "id": 30,
@@ -880,7 +889,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Data-linked information services can deliver aerodrome or operational information to equipped aircraft, reducing voice-frequency workload and supporting accurate receipt. The service's availability, content and procedures depend on the aerodrome and aircraft equipment."
     },
     {
       "id": 31,
@@ -909,7 +919,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "A MAYDAY RELAY call is transmitted by a station or aircraft relaying a distress message on behalf of an aircraft in distress. It helps alert ATS and other stations when the aircraft in distress cannot communicate effectively or when a relay is otherwise necessary."
     },
     {
       "id": 32,
@@ -938,7 +949,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "An aircraft hearing an unacknowledged distress call should consider assisting as appropriate, such as relaying the message or providing useful information, while maintaining its own safety. Distress traffic has priority and should not be obstructed by routine transmissions."
     },
     {
       "id": 33,
@@ -967,7 +979,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A station controlling distress traffic may request radio silence to protect the frequency for emergency communications. Other stations should comply with the instruction and avoid transmissions that could interfere, unless they have urgent information relevant to the emergency."
     },
     {
       "id": 34,
@@ -996,7 +1009,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A failed call may be caused by frequency selection, audio panel configuration, radio malfunction or coverage. The crew should check the equipment and use the applicable alternative frequencies or facilities, following published procedures and maintaining safe aircraft control."
     },
     {
       "id": 35,
@@ -1025,7 +1039,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A blind transmission is made when a station believes that its transmission cannot be received by the intended station, or when the station cannot establish two-way communication. The message should follow the applicable procedure and be repeated as prescribed."
     },
     {
       "id": 36,
@@ -1054,7 +1069,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "When communication is restored, the pilot should advise ATC of the failure and the actions taken, as appropriate, and obtain current instructions. The crew should follow the applicable procedures for the airspace and flight rules and complete any required report."
     },
     {
       "id": 37,
@@ -1083,7 +1099,8 @@
           "value": "D"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "TRANSMITTING BLIND indicates that the station is transmitting without assurance that the intended station can receive the message. It may be used as part of a communication-failure procedure, with the message repeated as prescribed."
     },
     {
       "id": 38,
@@ -1112,7 +1129,8 @@
           "value": "D"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "An urgency declaration alerts ATS that the aircraft or persons on board require attention, even though the situation does not meet the distress threshold. Early, accurate communication can help arrange assistance or priority before the condition worsens."
     },
     {
       "id": 39,
@@ -1141,7 +1159,8 @@
           "value": "D"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "ACKNOWLEDGE requests that the receiving station confirm receipt and understanding of a message. The response should be clear and appropriate to the context, using standard phraseology and any required readback."
     },
     {
       "id": 40,
@@ -1170,7 +1189,8 @@
           ]
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "MONITOR instructs the pilot to listen out on a specified frequency. It does not necessarily require an immediate transmission unless the procedure or controller subsequently requests contact. Pilots should maintain a listening watch and respond when required."
     }
   ],
   "notes": [
