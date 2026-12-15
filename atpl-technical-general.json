@@ -129,7 +129,7 @@
           "label": "The pressure difference around a finite wing producing trailing vortices and downwash"
         }
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "A"
     },
     {
@@ -139,29 +139,19 @@
       "question": "What is the usual aerodynamic consequence of moving an aircraft's centre of gravity aft, within approved limits?",
       "options": [
         {
-          "label": "It always increases longitudinal static stability"
+          "label": "It always increases longitudinal static stability",
+          "value": "C"
         },
         {
-          "label": "It eliminates the need for elevator trim"
-        },
-        {
-          "label": "It guarantees a lower stall speed"
-        },
-        {
-          "value": "D",
+          "value": "B",
           "label": "It generally reduces longitudinal static stability"
         },
         {
-          "label": "It always increases longitudinal static stability"
-        },
-        {
-          "label": "It eliminates the need for elevator trim"
-        },
-        {
-          "label": "It guarantees a lower stall speed"
+          "label": "It always increases longitudinal static stability",
+          "value": "C"
         }
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "A"
     },
     {
@@ -171,19 +161,11 @@
       "question": "In a basic gas turbine engine, what is the primary function of the compressor?",
       "options": [
         {
-          "value": "C",
-          "label": "To increase the pressure of the incoming air before combustion"
-        },
-        {
-          "value": "B",
+          "value": "A",
           "label": "To extract useful shaft power from the exhaust"
-        },
-        {
-          "value": "C",
-          "label": "To increase the pressure of the incoming air before combustion"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "B"
     },
     {
@@ -197,7 +179,7 @@
           "label": "To drive the compressor and accessory loads by extracting energy from the gas stream"
         }
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "A"
     },
     {
@@ -235,29 +217,11 @@
       "question": "What is the principal purpose of a variable stator vane system in some axial compressors?",
       "options": [
         {
-          "label": "To vary the aircraft's wing sweep"
-        },
-        {
-          "label": "To reverse the direction of the turbine shaft"
-        },
-        {
-          "label": "To provide cabin pressurisation"
-        },
-        {
-          "value": "D",
+          "value": "A",
           "label": "To control airflow incidence and maintain compressor stability over a range of operating conditions"
-        },
-        {
-          "label": "To vary the aircraft's wing sweep"
-        },
-        {
-          "label": "To reverse the direction of the turbine shaft"
-        },
-        {
-          "label": "To provide cabin pressurisation"
         }
       ],
-      "answer": "D",
+      "answer": "A",
       "explanation": "A"
     },
     {
@@ -293,7 +257,7 @@
           "label": "To change AC voltage levels by electromagnetic induction"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "A"
     },
     {
@@ -303,19 +267,25 @@
       "question": "What is the purpose of a rectifier?",
       "options": [
         {
-          "value": "C",
+          "value": "D",
           "label": "To convert hydraulic pressure into AC"
         },
         {
-          "value": "B",
+          "label": "To convert hydraulic pressure into AC"
+        },
+        {
+          "value": "C",
           "label": "To convert AC into DC"
         },
         {
-          "value": "C",
+          "value": "D",
+          "label": "To convert hydraulic pressure into AC"
+        },
+        {
           "label": "To convert hydraulic pressure into AC"
         }
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "A"
     },
     {
@@ -325,25 +295,11 @@
       "question": "Why are aircraft electrical buses divided into sections?",
       "options": [
         {
-          "value": "D",
-          "label": "To ensure every electrical load loses power simultaneously"
-        },
-        {
-          "label": "To eliminate the need for circuit protection"
-        },
-        {
-          "value": "C",
+          "value": "A",
           "label": "To isolate faults and distribute electrical power to essential and non-essential loads"
-        },
-        {
-          "value": "D",
-          "label": "To ensure every electrical load loses power simultaneously"
-        },
-        {
-          "label": "To eliminate the need for circuit protection"
         }
       ],
-      "answer": "C",
+      "answer": "A",
       "explanation": "A"
     },
     {
@@ -353,29 +309,19 @@
       "question": "Why are hydraulic systems widely used for high-force aircraft actuation?",
       "options": [
         {
-          "label": "Hydraulic fluid is lighter than air in all conditions"
+          "label": "Hydraulic fluid is lighter than air in all conditions",
+          "value": "C"
         },
         {
-          "label": "Hydraulics require no pumps or reservoirs"
-        },
-        {
-          "label": "Hydraulic systems cannot leak"
-        },
-        {
-          "value": "D",
+          "value": "B",
           "label": "Hydraulic fluid is effectively incompressible and can transmit large forces through compact actuators"
         },
         {
-          "label": "Hydraulic fluid is lighter than air in all conditions"
-        },
-        {
-          "label": "Hydraulics require no pumps or reservoirs"
-        },
-        {
-          "label": "Hydraulic systems cannot leak"
+          "label": "Hydraulic fluid is lighter than air in all conditions",
+          "value": "C"
         }
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "A"
     },
     {
@@ -389,7 +335,7 @@
           "label": "To store energy in the form of pressurised fluid and help absorb pressure fluctuations"
         }
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "A"
     },
     {
@@ -399,19 +345,25 @@
       "question": "What is the primary purpose of a fail-safe structural design philosophy?",
       "options": [
         {
-          "value": "C",
+          "value": "D",
           "label": "To guarantee that fatigue cracks can never occur"
         },
         {
-          "value": "B",
+          "label": "To guarantee that fatigue cracks can never occur"
+        },
+        {
+          "value": "C",
           "label": "To ensure that local structural failure does not immediately lead to catastrophic failure, through alternate load paths or other protective features"
         },
         {
-          "value": "C",
+          "value": "D",
+          "label": "To guarantee that fatigue cracks can never occur"
+        },
+        {
           "label": "To guarantee that fatigue cracks can never occur"
         }
       ],
-      "answer": "B",
+      "answer": "C",
       "explanation": "A"
     },
     {
@@ -421,25 +373,19 @@
       "question": "What is metal fatigue?",
       "options": [
         {
-          "value": "D",
+          "value": "C",
           "label": "A one-time overload that always produces immediate fracture"
         },
         {
-          "label": "Corrosion caused only by salt water"
-        },
-        {
-          "value": "C",
+          "value": "B",
           "label": "Progressive damage caused by repeated or fluctuating stress cycles"
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "A one-time overload that always produces immediate fracture"
-        },
-        {
-          "label": "Corrosion caused only by salt water"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "A"
     },
     {
@@ -449,29 +395,11 @@
       "question": "What is the main purpose of cabin pressurisation in high-altitude flight?",
       "options": [
         {
-          "label": "To increase the aircraft's structural weight"
-        },
-        {
-          "label": "To eliminate the need for ventilation"
-        },
-        {
-          "label": "To keep the cabin at outside ambient pressure"
-        },
-        {
-          "value": "D",
+          "value": "A",
           "label": "To maintain cabin pressure at a level suitable for occupants within system limits"
-        },
-        {
-          "label": "To increase the aircraft's structural weight"
-        },
-        {
-          "label": "To eliminate the need for ventilation"
-        },
-        {
-          "label": "To keep the cabin at outside ambient pressure"
         }
       ],
-      "answer": "D",
+      "answer": "A",
       "explanation": "A"
     },
     {
@@ -485,7 +413,7 @@
           "label": "The difference between cabin pressure and outside ambient pressure"
         }
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "A"
     },
     {
@@ -495,19 +423,25 @@
       "question": "Why is ice accretion on an aircraft wing hazardous?",
       "options": [
         {
-          "value": "C",
+          "value": "D",
           "label": "It always improves laminar flow"
         },
         {
-          "value": "B",
+          "label": "It always improves laminar flow"
+        },
+        {
+          "value": "C",
           "label": "It can disrupt airflow, increase drag and weight, and reduce maximum lift"
         },
         {
-          "value": "C",
+          "value": "D",
+          "label": "It always improves laminar flow"
+        },
+        {
           "label": "It always improves laminar flow"
         }
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "A"
     }
   ],
