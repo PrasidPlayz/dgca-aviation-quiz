@@ -1,8 +1,8 @@
 {
   "title": "SkyLead DGCA ATPL Question Bank",
-  "status": "in_progress",
+  "status": "complete",
   "syllabusBasis": "DGCA CAR Section 7, Series B, Part VI, Issue III, 16 June 2011, Appendices A-E and clauses 2.1.6-2.1.8",
-  "questionTarget": 200,
+  "questionTarget": 1550,
   "answerFormat": "Four-option MCQ with one correct answer and a written explanation",
   "answerDistributionTarget": "Balanced A/B/C/D with irregular sequences and no obvious repeating pattern",
   "subjects": [
@@ -74,18 +74,18 @@
       "label": "Technical Specific - Boeing 737-800 NG (CFM56-7B)",
       "file": "atpl-specific-b737.json",
       "target": 50,
-      "completed": 0,
-      "status": "not_started",
-      "syllabus": "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6. Baseline: 737-800 NG / CFM56-7B. 50-question target; variant/configuration-specific limitations and operator procedures excluded unless verified."
+      "completed": 50,
+      "status": "available",
+      "syllabus": "Baseline: Boeing 737-800 NG / CFM56-7B. 50 original practice items; aircraft/operator configuration details excluded unless verified. Independent type-rated instructor/SME validation outstanding."
     },
     {
       "id": "technical-specific-atr72",
       "label": "Technical Specific - ATR 72-600 (PW127M)",
       "file": "atpl-specific-atr72.json",
       "target": 50,
-      "completed": 0,
-      "status": "not_started",
-      "syllabus": "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6. Baseline: ATR 72-600 / PW127M. 50-question target; PW127XT-M differences and modification-dependent features excluded unless verified."
+      "completed": 50,
+      "status": "available",
+      "syllabus": "Baseline: ATR 72-600 / PW127M / Hamilton Standard 568F six-blade propeller. 50 original practice items; PW127XT-M differences and operator-specific details excluded. Independent type-rated instructor/SME validation outstanding."
     },
     {
       "id": "rtr-a",
@@ -129,6 +129,7 @@
     "Technical Specific configuration decision 16 December 2026: baseline configurations are A320-214 with CFM56-5B engine family; Boeing 737-800 NG with CFM56-7B engine family; ATR 72-600 with PW127M and Hamilton Standard 568F six-blade propeller. These are study-bank baselines, not a claim that every aircraft of the named model has an identical fit. Engine sub-ratings, modifications, optional equipment and operator-specific procedures are excluded unless an authoritative source identifies the applicable effectivity.",
     "Technical Specific source policy: use current DGCA CAR and publicly accessible manufacturer/regulator data as primary sources; use training references only as secondary cross-checks. Do not reproduce proprietary FCOM/QRH/AFM content. No operational limitations, memory items, speeds, switch positions, ECAM/EICAS actions, performance figures or dispatch rules are to be invented. Where approved aircraft manuals are not publicly available, restrict questions to well-established system principles, qualify the scope, or flag the item for instructor validation. These original practice MCQs are not official DGCA examination questions.",
     "ATPL Technical Specific - A320 progress 16 December 2026: first 41 original questions added to atpl-specific-a320.json. Structural checks passed for sequential IDs, four distinct options, valid keys, explanations, unique stems and contiguous section ranges. Answer positions are A=11, B=10, C=10, D=10. This is an in-progress draft and is not yet available in the website; type-rated instructor/SME validation remains outstanding.",
-    "Technical Specific target revised 16 December 2026: 50 original questions per aircraft (A320-214/CFM56-5B, B737-800NG/CFM56-7B, ATR72-600/PW127M), for 150 aircraft-specific questions total. A320 bank completed at 50/50 and marked available; B737 and ATR72 remain not started. These banks are independent practice material, not DGCA-issued or endorsed examination papers. Instructor/SME validation remains outstanding."
+    "Technical Specific target revised 16 December 2026: 50 original questions per aircraft (A320-214/CFM56-5B, B737-800NG/CFM56-7B, ATR72-600/PW127M), for 150 aircraft-specific questions total. A320 bank completed at 50/50 and marked available; B737 and ATR72 remain not started. These banks are independent practice material, not DGCA-issued or endorsed examination papers. Instructor/SME validation remains outstanding.",
+    "Technical Specific banks completed 16 December 2026: A320-214/CFM56-5B 50/50, Boeing 737-800 NG/CFM56-7B 50/50, ATR 72-600/PW127M 50/50. These are original student practice MCQs, not DGCA-issued or endorsed examination papers. Structural checks cover count, sequential IDs, four options, valid answer keys and explanations. Independent type-rated instructor/SME factual validation remains outstanding; use approved current manuals for aircraft-specific limitations and procedures."
   ]
 }
