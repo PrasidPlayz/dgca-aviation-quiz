@@ -2,7 +2,7 @@
   "title": "DGCA ATPL Aircraft & Engines (Technical General)",
   "durationMinutes": 180,
   "passPercent": 70,
-  "status": "in_progress",
+  "status": "available",
   "plannedQuestions": 200,
   "questionsCompleted": 200,
   "sourceBasis": [
@@ -5260,5 +5260,6 @@
     "General technical knowledge only. Aircraft-specific limitations, memory items, system logic, performance numbers and procedures must come from approved manuals for the exact aircraft and modification standard.",
     "Starter bank review found answer-key mismatches and unusable distractors in questions 1-20, and answer-key mismatches in questions 21-40. All 40 were realigned; the bank is being expanded and remains in progress.",
     "Source basis: DGCA CAR Appendix E; FAA Aviation Maintenance Technician Handbook—Airframe FAA-H-8083-31B (2023); FAA Aviation Maintenance Technician Handbook—Powerplant FAA-H-8083-32B (2023); FAA Pilot's Handbook of Aeronautical Knowledge FAA-H-8083-25C."
-  ]
+  ],
+  "contentReviewStatus": "content_review_required; structural checks pass but topic distribution and coverage need SME review"
 }
