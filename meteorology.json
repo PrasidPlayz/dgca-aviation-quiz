@@ -3081,7 +3081,8 @@
           "label": "Significant METAR Report"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "SIGMET means Significant Meteorological Information. It warns of specified en-route weather phenomena that may affect the safety of aircraft operations, such as severe turbulence, severe icing, thunderstorms, tropical cyclones or volcanic ash, according to the applicable SIGMET criteria."
     },
     {
       "id": 122,
@@ -3105,7 +3106,8 @@
           "label": "Gust; Squall"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A gust is a short-duration increase in wind speed, conventionally lasting less than one minute. A squall is a more sustained, significant increase, lasting at least one minute under the definition used in this question bank. Reporting definitions can include additional speed thresholds."
     },
     {
       "id": 123,
@@ -3129,7 +3131,8 @@
           "label": "Ridge"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "A squall line is a narrow band of active thunderstorms, often organised ahead of or along a fast-moving cold front. It can produce severe turbulence, strong gusts, heavy rain and rapid changes in wind direction."
     },
     {
       "id": 124,
@@ -3153,7 +3156,8 @@
           "label": "2 NM"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Severe Cumulonimbus should be avoided by a wide margin because of turbulence, hail, lightning and wind shear. The bank's 20 NM value is a commonly taught minimum avoidance distance, but actual avoidance should be greater when possible and follow current operational guidance; never treat 20 NM as a guarantee of safety."
     },
     {
       "id": 125,
@@ -3177,7 +3181,8 @@
           "label": "5 km"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Very heavy tropical rain can reduce horizontal visibility to only tens of metres. Visibility depends on rainfall intensity, droplet size, lighting and background contrast, so the value is an extreme possible condition rather than a fixed limit."
     },
     {
       "id": 126,
@@ -3201,7 +3206,8 @@
           "label": "Psychrometer"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "A transmissometer measures atmospheric transparency by measuring how much light is transmitted through a known path. It is used to derive instrumental visibility and can support runway visual range measurements."
     },
     {
       "id": 127,
@@ -3225,7 +3231,8 @@
           "label": "1,500 m; 2,000 m"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "RVR reporting thresholds depend on ICAO provisions, State implementation and local aerodrome procedures. This bank's answer gives 1,500 m worldwide and 2,000 m in India, but the exact trigger and reporting requirements should be checked against the current ICAO Annex 3 and Indian AIP/meteorological regulations."
     },
     {
       "id": 128,
@@ -3249,7 +3256,8 @@
           "label": "Less than 5,000 m"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Fog (FG) is reported when visibility is less than 1,000 m due to suspended water droplets or ice crystals near the surface. At or above 1,000 m, the appropriate obscuration descriptor may be mist or another phenomenon depending on conditions."
     },
     {
       "id": 129,
@@ -3273,7 +3281,8 @@
           "label": "1,000 m to 2,000 m only; 100%; lithometeors"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Under the Indian criteria used in this bank, mist (BR) is reported with visibility from 1,000 m to 5,000 m, relative humidity above 75%, and obscuration due to hydrometeors such as tiny water droplets. This distinguishes mist from haze, which is associated with dry particles."
     },
     {
       "id": 130,
@@ -3297,7 +3306,8 @@
           "label": "5,000 m or less; less than 75%; lithometeors"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Under the Indian criteria used in this bank, haze (HZ) is reported with visibility 5,000 m or less and relative humidity below 75%, with obscuration caused by lithometeors such as dust, smoke or other dry particles. Use the applicable national reporting standard when coding an actual METAR."
     },
     {
       "id": 131,
@@ -3321,7 +3331,8 @@
           "label": "High RH (> 75%), Clear sky, Light wind (2–5 kts)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Radiation fog typically requires high relative humidity, clear skies and light winds. Clear skies allow strong nocturnal radiational cooling, high humidity means only slight cooling is needed to reach saturation, and light wind mixes the cooled surface air through a shallow layer."
     },
     {
       "id": 132,
@@ -3345,7 +3356,8 @@
           "label": "It makes nights warmer"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "With clear skies, outgoing terrestrial long-wave radiation escapes efficiently, allowing the ground to cool rapidly at night. The air in contact with the ground cools, and a surface-based inversion can form; if the air reaches its dew point, radiation fog develops."
     },
     {
       "id": 133,
@@ -3369,7 +3381,8 @@
           "label": "Wind prevents condensation"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "In perfectly calm conditions, cooling may remain confined to a very shallow layer near the ground, producing dew or a very shallow fog. Light wind provides enough mixing to spread the cooled saturated air upward and deepen the fog. The ideal wind range is approximate and varies by site."
     },
     {
       "id": 134,
@@ -3393,7 +3406,8 @@
           "label": "Turn into hail"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Stronger winds mix the fog layer with warmer, drier air above, often lifting the fog into low stratus or dispersing it. The exact wind speed at which this occurs depends on stability, moisture and terrain; it is not a universal 10–15 kt threshold."
     },
     {
       "id": 135,
@@ -3417,7 +3431,8 @@
           "label": "Coastal; Monsoons"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Radiation fog forms over land as the surface cools by radiation during the night. In North India, winter fog is often favoured after the passage of Western Disturbances, which can leave moist low-level air followed by clear, calm conditions."
     },
     {
       "id": 136,
@@ -3441,7 +3456,8 @@
           "label": "Immediately at dawn"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Radiation fog commonly begins to dissipate after sunrise as solar heating warms the surface and the air, reducing relative humidity. It often clears within 1–3 hours, although thick fog, weak sunshine and persistent inversions can delay dissipation."
     },
     {
       "id": 137,
@@ -3465,7 +3481,8 @@
           "label": "Advection Fog"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Advection fog forms when warm, moist air moves horizontally over a colder land or sea surface. The air is cooled from below to its dew point, producing fog; it can occur by day or night and requires some wind for the transport."
     },
     {
       "id": 138,
@@ -3489,7 +3506,8 @@
           "label": "Requires dead calm winds"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Advection fog can form over land or sea and is transported by the wind, often arriving as a broad bank. Unlike radiation fog, it is not restricted to clear, calm nights and may persist during daytime if the cooling and moisture conditions remain."
     },
     {
       "id": 139,
@@ -3513,7 +3531,8 @@
           "label": "Rain falls through dry air"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Steaming fog, or Arctic sea smoke, forms when very cold air passes over relatively warm water. Evaporation adds water vapour to the cold air, which quickly becomes saturated and condenses into visible wisps of fog."
     },
     {
       "id": 140,
@@ -3537,7 +3556,8 @@
           "label": "Ridge of high pressure"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Frontal fog is commonly associated with a warm front. Rain falling from the warm air aloft evaporates into the cooler air ahead of the front, increasing its moisture until saturation and fog occur. It can reduce visibility over a broad area."
     },
     {
       "id": 141,
