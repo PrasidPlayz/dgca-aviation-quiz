@@ -113,7 +113,7 @@
           "label": "17.32°"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "explanation": "Meridians converge towards the poles. The approximate convergence angle is Δlongitude × sin(mean latitude). Here, 10° × sin 60° = 10 × 0.866 = 8.66°. This approximation is useful for navigation calculations over a defined latitude band."
     },
     {
@@ -163,7 +163,7 @@
           "label": "Both magnetic dip and horizontal force remain constant"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The Earth's magnetic field becomes increasingly vertical towards a magnetic pole. Magnetic dip therefore increases, while the horizontal component that provides directive force to a magnetic compass decreases. Near a magnetic pole, a direct-reading compass becomes unreliable because its horizontal directive force is very small."
     },
     {
@@ -338,8 +338,8 @@
           "label": "Steer west of 090°T"
         }
       ],
-      "answer": "B",
-      "explanation": "Wind direction is reported as the direction from which the wind blows. A southerly wind blows towards the north and pushes an eastbound aircraft to the left of its intended track. The pilot must crab into the wind by steering north of the desired 090°T track."
+      "answer": "A",
+      "explanation": "Wind direction is reported as the direction from which the wind blows. A southerly wind blows towards the north and pushes an eastbound aircraft north of its intended track. To maintain 090°T, the pilot must crab into the wind by steering south of the desired track."
     },
     {
       "id": 13,
@@ -388,7 +388,7 @@
           "label": "6°"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The 1-in-60 rule gives track error ≈ (6 ÷ 120) × 60 = 3°. This is the angular error between the intended track and the track actually flown. It is distinct from the additional correction needed to regain the original track."
     },
     {
