@@ -56,7 +56,7 @@
       "label": "Technical Performance",
       "file": "atpl-technical-performance-question-bank.json",
       "target": 200,
-      "completed": 40,
+      "completed": 60,
       "status": "in_progress",
       "syllabus": "Clause 2.1.7; aircraft-specific performance data must be variant/manual dependent"
     },
@@ -115,6 +115,7 @@
     "Aircraft & Engines expansion update: 120/200 questions now present. The original 40-question starter set was found to contain answer-key mismatches and unusable distractors; these were repaired. Structural QA at 120 questions: four distinct options, valid answer keys, explanations, no duplicate stems and balanced 30/30/30/30 answer distribution. Bank remains in_progress pending the final 80 questions and further content review.",
     "Technical Performance starter audit: corrected an answer-key mismatch in question 2 while preserving the balanced 10/10/10/10 answer distribution. Bank remains 40/200 and in_progress.",
     "RTR(A) starter audit: corrected answer-key mismatches in questions 6, 7, 22-25, 27-28, 30-32, 34-37, 39 and 40; preserved balanced 10/10/10/10 answer distribution. Bank remains 40/200 and in_progress. RTR(A) MCQs do not replace the current DGCA practical examination.",
-    "Aircraft & Engines expansion update: 140/200 questions present. The latest 20-question addition covers aircraft structures, fatigue/corrosion, hydraulics, electrical bonding and protection, fuel systems, pressurisation, environmental control and fire detection. Structural checks passed for 140 questions: four distinct options, valid keys, explanations, unique stems and balanced 35/35/35/35 answer distribution. Content remains in_progress pending 60 questions and further subject-matter review."
+    "Aircraft & Engines expansion update: 140/200 questions present. The latest 20-question addition covers aircraft structures, fatigue/corrosion, hydraulics, electrical bonding and protection, fuel systems, pressurisation, environmental control and fire detection. Structural checks passed for 140 questions: four distinct options, valid keys, explanations, unique stems and balanced 35/35/35/35 answer distribution. Content remains in_progress pending 60 questions and further subject-matter review.",
+    "Progress update 16 December 2026: 1,040/2,000 questions are structurally present across ATPL banks. Aircraft & Engines 140/200 and Technical Performance 60/200 are in progress; RTR(A) remains 40/200. New Technical Performance questions cover accelerate-stop and balanced-field concepts, runway slope and wind, climb gradient/net flight path, landing surface condition, density altitude, mass-and-moment calculations and operational performance margins. A numerical QA check is still required for all calculation items before publication."
   ]
 }
