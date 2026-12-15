@@ -60,7 +60,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "Standard phraseology gives pilots and controllers predictable, concise expressions with defined meanings. It reduces ambiguity, supports readback and hearback, and helps crews communicate effectively under high workload or in non-routine situations."
     },
     {
       "id": 2,
@@ -86,7 +86,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "The ICAO radiotelephony spelling alphabet assigns standard spoken words to letters. It helps distinguish similar-sounding letters over radio channels affected by noise, interference, accents or poor signal quality."
     },
     {
       "id": 3,
@@ -112,7 +112,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "Standard number pronunciation and grouping improve intelligibility, particularly for headings, levels, frequencies, times and runway designators. Pilots should follow the applicable ICAO and national phraseology rather than inventing abbreviations."
     },
     {
       "id": 4,
@@ -138,7 +138,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "A readback allows the controller to verify that the pilot correctly received important instructions and clearances. Hearback is the controller's monitoring of that readback. Errors should be corrected promptly to prevent misunderstandings from propagating."
     },
     {
       "id": 5,
@@ -164,7 +164,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "Safety-critical elements such as runway instructions, level, heading, speed, route clearances and clearance limits are important readback items. The exact readback requirements are specified in applicable phraseology and procedures, and pilots should read back instructions as required."
     },
     {
       "id": 6,
@@ -190,7 +190,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "B"
+      "explanation": "MAYDAY is the international radiotelephony distress signal. It indicates that an aircraft is threatened by grave and imminent danger and requires immediate assistance. The signal is normally spoken three times at the beginning of the distress call."
     },
     {
       "id": 7,
@@ -216,7 +216,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "B"
+      "explanation": "PAN PAN is the urgency signal. It indicates concern about the safety of an aircraft or person on board, but the circumstances do not yet constitute distress requiring immediate assistance. It is normally spoken three times at the beginning of the urgency call."
     },
     {
       "id": 8,
@@ -242,7 +242,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "Repeating MAYDAY three times identifies the following transmission as a distress call and helps it stand out from routine radio traffic. The crew should then provide the information needed for assistance, including aircraft identification, nature of distress, intentions and position when able."
     },
     {
       "id": 9,
@@ -268,7 +268,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "After declaring an emergency, the crew should communicate the nature of the problem, intentions and assistance required as workload permits. The aircraft's emergency checklist and safe operation take priority. ATC can provide assistance, but the PIC remains responsible for the aircraft."
     },
     {
       "id": 10,
@@ -294,7 +294,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "PAN PAN MEDICAL is used for an urgency situation involving a medical condition where assistance or priority may be required, but the circumstances do not amount to distress. The crew should communicate the nature of the medical issue and assistance needed."
     },
     {
       "id": 11,
@@ -320,7 +320,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "If an instruction is unclear, the pilot should request clarification rather than guess. Ambiguous clearances can create conflicts or incorrect aircraft configuration and flight path. A clear, concise request for repetition or explanation is safer than acting on an assumption."
     },
     {
       "id": 12,
@@ -346,7 +346,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "WILCO means 'I will comply'. It acknowledges receipt and indicates that the instruction will be followed. It should not be used where a full readback of a safety-critical clearance is required by the applicable procedures."
     },
     {
       "id": 13,
@@ -372,7 +372,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "ROGER means the last transmission has been received. It does not mean that the pilot will comply. WILCO conveys an intention to comply, while safety-critical instructions may require a full readback rather than either single-word response."
     },
     {
       "id": 14,
@@ -398,7 +398,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "SAY AGAIN requests repetition of the last transmission or the specified portion. It is preferable to guessing when a message has been blocked, clipped or misunderstood. If only one element is unclear, the pilot should identify that element where possible."
     },
     {
       "id": 15,
@@ -424,7 +424,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "When communications fail, the crew must continue to fly the aircraft safely and apply the applicable communication-failure procedure. Attempts to re-establish contact may include checking equipment and frequencies and using other available communication means, as workload permits."
     },
     {
       "id": 16,
@@ -450,7 +450,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "A suspected communication failure may result from an incorrect frequency, audio selection, volume or transmit/receive control. Basic equipment checks can identify a simple selection problem before more extensive failure procedures are required."
     },
     {
       "id": 17,
@@ -476,7 +476,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "A"
+      "explanation": "If the aircraft receives ATC transmissions but cannot transmit, the communication failure is one-way. The crew should follow the relevant procedures and use any available alternate means, such as another radio or relay, where appropriate."
     },
     {
       "id": 18,
@@ -502,7 +502,7 @@
         }
       ],
       "answer": "A",
-      "explanation": "A"
+      "explanation": "An aircraft able to communicate with both parties may relay messages when direct communication is not possible. The relay should keep messages concise and accurate, identifying the aircraft concerned and avoiding assumptions or unnecessary paraphrasing."
     },
     {
       "id": 19,
@@ -528,7 +528,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "A"
+      "explanation": "NEGATIVE is used to indicate 'no', that permission is not granted, or that the preceding information is not correct, depending on context. Its standard meaning helps avoid ambiguous conversational responses."
     },
     {
       "id": 20,
@@ -554,7 +554,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "A"
+      "explanation": "CORRECTION indicates that an error has been made in the preceding transmission and that the corrected information follows. It helps listeners identify which part of a message is being amended and reduces the risk of acting on incorrect information."
     }
   ],
   "notes": [
