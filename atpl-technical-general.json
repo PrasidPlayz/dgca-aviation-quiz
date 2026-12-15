@@ -1,0 +1,518 @@
+{
+  "title": "DGCA ATPL Aircraft & Engines (Technical General)",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "in_progress",
+  "plannedQuestions": 200,
+  "questionsCompleted": 20,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
+    "General aircraft systems and principles; type-specific limitations excluded"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Principles of Flight",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Gas Turbine Engines",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Electrical Systems",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "id": 4,
+      "title": "Hydraulic Systems",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "id": 5,
+      "title": "Aircraft Structures",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "id": 6,
+      "title": "Pressurisation & Environmental Control",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "id": 7,
+      "title": "Ice & Rain Protection",
+      "start": 20,
+      "end": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What happens to the lift coefficient required to maintain level flight if aircraft weight increases while speed and configuration remain unchanged?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What is the principal aerodynamic effect of extending a conventional trailing-edge flap?",
+      "options": [
+        {
+          "value": "C",
+          "label": "It increases camber and usually increases both lift and drag"
+        },
+        {
+          "value": "B",
+          "label": "It reduces wing camber and maximum lift"
+        },
+        {
+          "value": "C",
+          "label": "It increases camber and usually increases both lift and drag"
+        }
+      ],
+      "answer": "B",
+      "explanation": "B"
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "For a given aircraft configuration and weight, what happens to stall speed when load factor increases?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It remains unchanged"
+        },
+        {
+          "label": "It increases with the square root of load factor"
+        },
+        {
+          "value": "C",
+          "label": "It decreases in proportion to load factor"
+        },
+        {
+          "value": "D",
+          "label": "It remains unchanged"
+        },
+        {
+          "label": "It increases with the square root of load factor"
+        }
+      ],
+      "answer": "C",
+      "explanation": "C"
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What is the primary cause of induced drag?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure difference around a finite wing producing trailing vortices and downwash"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What is the usual aerodynamic consequence of moving an aircraft's centre of gravity aft, within approved limits?",
+      "options": [
+        {
+          "label": "It always increases longitudinal static stability"
+        },
+        {
+          "label": "It eliminates the need for elevator trim"
+        },
+        {
+          "label": "It guarantees a lower stall speed"
+        },
+        {
+          "value": "D",
+          "label": "It generally reduces longitudinal static stability"
+        },
+        {
+          "label": "It always increases longitudinal static stability"
+        },
+        {
+          "label": "It eliminates the need for elevator trim"
+        },
+        {
+          "label": "It guarantees a lower stall speed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "In a basic gas turbine engine, what is the primary function of the compressor?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To increase the pressure of the incoming air before combustion"
+        },
+        {
+          "value": "B",
+          "label": "To extract useful shaft power from the exhaust"
+        },
+        {
+          "value": "C",
+          "label": "To increase the pressure of the incoming air before combustion"
+        }
+      ],
+      "answer": "B",
+      "explanation": "B"
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the main function of the turbine in a turbojet or turbofan core?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drive the compressor and accessory loads by extracting energy from the gas stream"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of a combustor in a gas turbine engine?",
+      "options": [
+        {
+          "value": "D",
+          "label": "To burn fuel in the compressed airflow and raise its temperature"
+        },
+        {
+          "label": "To cool the exhaust below ambient temperature"
+        },
+        {
+          "value": "C",
+          "label": "To increase air pressure by mechanical compression"
+        },
+        {
+          "value": "D",
+          "label": "To burn fuel in the compressed airflow and raise its temperature"
+        },
+        {
+          "label": "To cool the exhaust below ambient temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "B"
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal purpose of a variable stator vane system in some axial compressors?",
+      "options": [
+        {
+          "label": "To vary the aircraft's wing sweep"
+        },
+        {
+          "label": "To reverse the direction of the turbine shaft"
+        },
+        {
+          "label": "To provide cabin pressurisation"
+        },
+        {
+          "value": "D",
+          "label": "To control airflow incidence and maintain compressor stability over a range of operating conditions"
+        },
+        {
+          "label": "To vary the aircraft's wing sweep"
+        },
+        {
+          "label": "To reverse the direction of the turbine shaft"
+        },
+        {
+          "label": "To provide cabin pressurisation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is compressor surge?",
+      "options": [
+        {
+          "value": "C",
+          "label": "A severe breakdown of normal compressor airflow, potentially involving flow reversal and large pressure fluctuations"
+        },
+        {
+          "value": "B",
+          "label": "A stable increase in compressor pressure ratio"
+        },
+        {
+          "value": "C",
+          "label": "A severe breakdown of normal compressor airflow, potentially involving flow reversal and large pressure fluctuations"
+        }
+      ],
+      "answer": "B",
+      "explanation": "B"
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "Electrical Systems",
+      "question": "What is the main function of a transformer in an aircraft AC electrical system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To change AC voltage levels by electromagnetic induction"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "Electrical Systems",
+      "question": "What is the purpose of a rectifier?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To convert hydraulic pressure into AC"
+        },
+        {
+          "value": "B",
+          "label": "To convert AC into DC"
+        },
+        {
+          "value": "C",
+          "label": "To convert hydraulic pressure into AC"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Electrical Systems",
+      "question": "Why are aircraft electrical buses divided into sections?",
+      "options": [
+        {
+          "value": "D",
+          "label": "To ensure every electrical load loses power simultaneously"
+        },
+        {
+          "label": "To eliminate the need for circuit protection"
+        },
+        {
+          "value": "C",
+          "label": "To isolate faults and distribute electrical power to essential and non-essential loads"
+        },
+        {
+          "value": "D",
+          "label": "To ensure every electrical load loses power simultaneously"
+        },
+        {
+          "label": "To eliminate the need for circuit protection"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "topic": "Hydraulic Systems",
+      "question": "Why are hydraulic systems widely used for high-force aircraft actuation?",
+      "options": [
+        {
+          "label": "Hydraulic fluid is lighter than air in all conditions"
+        },
+        {
+          "label": "Hydraulics require no pumps or reservoirs"
+        },
+        {
+          "label": "Hydraulic systems cannot leak"
+        },
+        {
+          "value": "D",
+          "label": "Hydraulic fluid is effectively incompressible and can transmit large forces through compact actuators"
+        },
+        {
+          "label": "Hydraulic fluid is lighter than air in all conditions"
+        },
+        {
+          "label": "Hydraulics require no pumps or reservoirs"
+        },
+        {
+          "label": "Hydraulic systems cannot leak"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "topic": "Hydraulic Systems",
+      "question": "What is the purpose of an accumulator in a hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To store energy in the form of pressurised fluid and help absorb pressure fluctuations"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 16,
+      "section": 5,
+      "topic": "Aircraft Structures",
+      "question": "What is the primary purpose of a fail-safe structural design philosophy?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To guarantee that fatigue cracks can never occur"
+        },
+        {
+          "value": "B",
+          "label": "To ensure that local structural failure does not immediately lead to catastrophic failure, through alternate load paths or other protective features"
+        },
+        {
+          "value": "C",
+          "label": "To guarantee that fatigue cracks can never occur"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    },
+    {
+      "id": 17,
+      "section": 5,
+      "topic": "Aircraft Structures",
+      "question": "What is metal fatigue?",
+      "options": [
+        {
+          "value": "D",
+          "label": "A one-time overload that always produces immediate fracture"
+        },
+        {
+          "label": "Corrosion caused only by salt water"
+        },
+        {
+          "value": "C",
+          "label": "Progressive damage caused by repeated or fluctuating stress cycles"
+        },
+        {
+          "value": "D",
+          "label": "A one-time overload that always produces immediate fracture"
+        },
+        {
+          "label": "Corrosion caused only by salt water"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A"
+    },
+    {
+      "id": 18,
+      "section": 6,
+      "topic": "Pressurisation & Environmental Control",
+      "question": "What is the main purpose of cabin pressurisation in high-altitude flight?",
+      "options": [
+        {
+          "label": "To increase the aircraft's structural weight"
+        },
+        {
+          "label": "To eliminate the need for ventilation"
+        },
+        {
+          "label": "To keep the cabin at outside ambient pressure"
+        },
+        {
+          "value": "D",
+          "label": "To maintain cabin pressure at a level suitable for occupants within system limits"
+        },
+        {
+          "label": "To increase the aircraft's structural weight"
+        },
+        {
+          "label": "To eliminate the need for ventilation"
+        },
+        {
+          "label": "To keep the cabin at outside ambient pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A"
+    },
+    {
+      "id": 19,
+      "section": 6,
+      "topic": "Pressurisation & Environmental Control",
+      "question": "What does cabin differential pressure represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between cabin pressure and outside ambient pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A"
+    },
+    {
+      "id": 20,
+      "section": 7,
+      "topic": "Ice & Rain Protection",
+      "question": "Why is ice accretion on an aircraft wing hazardous?",
+      "options": [
+        {
+          "value": "C",
+          "label": "It always improves laminar flow"
+        },
+        {
+          "value": "B",
+          "label": "It can disrupt airflow, increase drag and weight, and reduce maximum lift"
+        },
+        {
+          "value": "C",
+          "label": "It always improves laminar flow"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A"
+    }
+  ],
+  "notes": [
+    "Original practice questions, not official DGCA examination questions.",
+    "This bank covers general principles. Aircraft-specific values, procedures and limitations must be taken from the approved manuals for the exact aircraft and modification standard."
+  ]
+}
