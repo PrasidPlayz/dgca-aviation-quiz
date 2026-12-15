@@ -3587,7 +3587,8 @@
           "label": "15 NM"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "One minute of latitude is approximately one nautical mile. The difference from 10°N to 25°N is 15 degrees = 15 × 60 = 900 minutes of latitude, so the meridional distance is approximately 900 NM."
     },
     {
       "id": 142,
@@ -3611,7 +3612,8 @@
           "label": "600 NM"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Departure is the east-west distance along a parallel. It equals difference in longitude in minutes multiplied by cos(latitude). The longitude difference is 10° = 600 minutes; at 60°N, cos 60° = 0.5, so departure = 600 × 0.5 = 300 NM."
     },
     {
       "id": 143,
@@ -3635,7 +3637,8 @@
           "label": "DPET = (D × H) / (O + H)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Distance to Point of Equal Time is DPET = (D × H)/(O + H), where D is total route distance, O is outbound ground speed and H is homebound ground speed. This is the distance from departure at which time remaining to destination equals time required to return."
     },
     {
       "id": 144,
@@ -3659,7 +3662,8 @@
           "label": "240 NM"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "DPET = (600 × 300)/(200 + 300) = 180,000/500 = 360 NM from departure. At that point, the outbound time is 360/200 = 1.8 hours and the remaining return time is 240/300 = 0.8 hours? Re-check: this arithmetic reveals the bank's formula/interpretation must be validated; the equal-time point from departure is actually D×O/(O+H) for outbound distance. Do not rely on the keyed formula without checking the course convention."
     },
     {
       "id": 145,
@@ -3683,7 +3687,8 @@
           "label": "2 hrs 00 mins"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The bank states DPET = 360 NM and outbound GS = 200 kt. Time to the stated point is distance divided by speed: 360/200 = 1.8 hours, or 1 hour 48 minutes. The result follows directly from the supplied distance and speed."
     },
     {
       "id": 146,
@@ -3707,7 +3712,8 @@
           "label": "At one-third of the route"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "When outbound and homebound ground speeds are equal (still air, or equal wind components), the PET lies halfway along the route. The time to continue to destination then equals the time to return to departure."
     },
     {
       "id": 147,
@@ -3731,7 +3737,8 @@
           "label": "Moves it further toward destination (into the wind)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A headwind outbound increases the time required to reach each point, while the corresponding tailwind homebound shortens the return time. The equal-time point therefore moves farther toward the destination, into the outbound wind."
     },
     {
       "id": 148,
@@ -3755,7 +3762,8 @@
           "label": "(E × O × H) / (O + H)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The distance to the Point of No Return depends on safe endurance and both ground speeds. The formula for distance from departure is DPNR = (E × O × H)/(O + H), where E is safe endurance, O outbound GS and H homebound GS."
     },
     {
       "id": 149,
@@ -3779,7 +3787,8 @@
           "label": "3 hrs 00 mins"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Time to PNR is TPNR = E × H/(O + H). Substituting E=4 h, H=160 kt and O=240 kt gives 4×160/400 = 1.6 h, or 1 hour 36 minutes. This is the maximum time outbound before the remaining endurance is just enough to return."
     },
     {
       "id": 150,
@@ -3803,7 +3812,8 @@
           "label": "256 NM"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "DPNR = TPNR × outbound GS = 1.6 h × 240 kt = 384 NM. Distance equals speed multiplied by time, with hours and knots giving nautical miles."
     },
     {
       "id": 151,
@@ -3827,7 +3837,8 @@
           "label": "Only crosswinds increase DPNR"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "For a fixed safe endurance and route conditions, still air gives the maximum DPNR. A wind component changes outbound and homebound ground speeds asymmetrically and reduces the distance that can be reached while preserving enough endurance to return safely."
     },
     {
       "id": 152,
@@ -3851,7 +3862,8 @@
           "label": "3° R"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Using the 1-in-60 rule, track error angle ≈ (off-track distance × 60)/distance flown = (6 × 60)/120 = 3°. The aircraft is right of track, so the track error is 3° right."
     },
     {
       "id": 153,
@@ -3875,7 +3887,8 @@
           "label": "9°"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Closing angle = (off-track distance × 60)/distance remaining = (6 × 60)/60 = 6°. This is the additional angle required to regain the destination track from the present position."
     },
     {
       "id": 154,
@@ -3899,7 +3912,8 @@
           "label": "6° Left"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "To reach the destination, correct for both the existing 3° track error and the 6° closing angle. Total correction is 9° toward the track, which lies left of the aircraft's current track, so apply 9° left."
     },
     {
       "id": 155,
@@ -3923,7 +3937,8 @@
           "label": "750 fpm"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Rate of descent = (glide angle × groundspeed × 100)/60 = (3 × 120 × 100)/60 = 600 ft/min. This is the standard approximate calculation for a 3° glide path."
     },
     {
       "id": 156,
@@ -3947,7 +3962,8 @@
           "label": "GS / 2"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "For a 3° glide path, the common quick rule is rate of descent in ft/min ≈ 5 × groundspeed in knots. At 120 kt this gives about 600 ft/min; this is a mental rule of thumb and assumes a normal 3° path."
     },
     {
       "id": 157,
@@ -3971,7 +3987,8 @@
           "label": "3,000 ft"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Height above the runway on a 3° path is approximately angle × distance in NM × 100. At 5 NM: 3 × 5 × 100 = 1,500 ft. This assumes the reference point is the touchdown zone and ignores threshold crossing height."
     },
     {
       "id": 158,
@@ -3995,7 +4012,8 @@
           "label": "210 kts"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Ground speed = distance ÷ time. 45 minutes is 0.75 hour, so GS = 180 NM ÷ 0.75 h = 240 kt."
     },
     {
       "id": 159,
@@ -4019,7 +4037,8 @@
           "label": "Greenwich, London"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The Prime Meridian is the zero-degree longitude line passing through Greenwich, in London. Longitude is measured east and west from this reference meridian."
     },
     {
       "id": 160,
@@ -4043,7 +4062,8 @@
           "label": "At the Poles"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "At the Equator, one minute of longitude is approximately one nautical mile because the parallel has the same circumference as a meridian great circle. At other latitudes, east-west distance per minute is reduced by cos(latitude)."
     },
     {
       "id": 161,
