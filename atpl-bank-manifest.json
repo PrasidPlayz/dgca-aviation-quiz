@@ -92,7 +92,7 @@
       "label": "RTR (A)",
       "file": "atpl-rtr.json",
       "target": 200,
-      "completed": 20,
+      "completed": 40,
       "status": "in_progress",
       "syllabus": "Clause 2.1.8; practical aural/visual signal exercises need separate visual/audio formats"
     }
