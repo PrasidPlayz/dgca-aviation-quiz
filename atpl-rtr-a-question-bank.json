@@ -2,9 +2,9 @@
   "title": "DGCA ATPL Radio Telephony (RTR-A) Practice Bank",
   "durationMinutes": 180,
   "passPercent": 70,
-  "status": "in_progress",
+  "status": "complete",
   "plannedQuestions": 200,
-  "questionsCompleted": 160,
+  "questionsCompleted": 200,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.8: Radio Telephony procedures, phraseology and communication failure",
     "ICAO radiotelephony phraseology principles"
@@ -213,6 +213,54 @@
       "title": "Radio Principles and Practical Communication",
       "start": 156,
       "end": 160
+    },
+    {
+      "id": 35,
+      "title": "Call Signs, Time and Test Procedures",
+      "start": 161,
+      "end": 165
+    },
+    {
+      "id": 36,
+      "title": "Clearances, Readback and Phraseology",
+      "start": 166,
+      "end": 170
+    },
+    {
+      "id": 37,
+      "title": "Aerodrome Control: Vehicles and Runway Protection",
+      "start": 171,
+      "end": 175
+    },
+    {
+      "id": 38,
+      "title": "Approach, Area and Oceanic Phraseology",
+      "start": 176,
+      "end": 180
+    },
+    {
+      "id": 39,
+      "title": "Radio Navigation and Direction Finding",
+      "start": 181,
+      "end": 185
+    },
+    {
+      "id": 40,
+      "title": "Radio Regulations and Licensing",
+      "start": 186,
+      "end": 190
+    },
+    {
+      "id": 41,
+      "title": "Radio Regulations and Licensing: Continued",
+      "start": 191,
+      "end": 195
+    },
+    {
+      "id": 42,
+      "title": "Integrated Operational Scenario",
+      "start": 196,
+      "end": 200
     }
   ],
   "questions": [
@@ -4375,6 +4423,1046 @@
       ],
       "answer": "D",
       "explanation": "Standard phraseology should be used whenever it is appropriate. Plain language is necessary when the situation is not adequately covered, and should remain concise, clear and unambiguous."
+    },
+    {
+      "id": 161,
+      "section": 35,
+      "topic": "Call Signs, Time and Test Procedures",
+      "question": "When making an initial call to an ATS unit, which information is normally essential?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The ATS unit being called and the aircraft identification, followed by the required message"
+        },
+        {
+          "value": "B",
+          "label": "Only the aircraft's destination"
+        },
+        {
+          "value": "C",
+          "label": "Only the pilot's name"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's fuel quantity and passenger count"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An initial call should identify the station being called and the aircraft. The pilot should then provide the information required by the relevant procedure and phase of flight."
+    },
+    {
+      "id": 162,
+      "section": 35,
+      "topic": "Call Signs, Time and Test Procedures",
+      "question": "When may an aircraft use an abbreviated callsign?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Whenever the pilot prefers a shorter call"
+        },
+        {
+          "value": "B",
+          "label": "Only after the appropriate ATS unit has initiated or authorised its use in accordance with the applicable procedure"
+        },
+        {
+          "value": "C",
+          "label": "Only when flying outside controlled airspace"
+        },
+        {
+          "value": "D",
+          "label": "Whenever another aircraft has a similar registration"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Callsign abbreviation is permitted only under prescribed conditions, generally after the full callsign has been used and the ground station has initiated or accepted the abbreviation. Similar callsigns require particular care."
+    },
+    {
+      "id": 163,
+      "section": 35,
+      "topic": "Call Signs, Time and Test Procedures",
+      "question": "Why is the transmission of time in radiotelephony standardised?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To allow pilots to calculate magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "To replace position reports"
+        },
+        {
+          "value": "C",
+          "label": "To reduce ambiguity when coordinating clearances, estimates and operational events"
+        },
+        {
+          "value": "D",
+          "label": "To ensure all aircraft use local time"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Standard time transmission reduces ambiguity in coordination and reporting. UTC is used for many aviation operational times, and the applicable format should be followed."
+    },
+    {
+      "id": 164,
+      "section": 35,
+      "topic": "Call Signs, Time and Test Procedures",
+      "question": "What should a pilot do before carrying out a radio test that may interfere with an operational frequency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transmit repeated long test messages without warning"
+        },
+        {
+          "value": "B",
+          "label": "Use any frequency that sounds quiet"
+        },
+        {
+          "value": "C",
+          "label": "Ask another aircraft to transmit the test"
+        },
+        {
+          "value": "D",
+          "label": "Follow the prescribed test procedure, use the appropriate frequency and keep the test brief"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Radio tests should be conducted using the applicable procedure and appropriate frequency, with minimal duration and interference. Unnecessary transmissions can congest operational channels."
+    },
+    {
+      "id": 165,
+      "section": 35,
+      "topic": "Call Signs, Time and Test Procedures",
+      "question": "What is the main purpose of identifying the aeronautical station correctly in a call?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the message is directed to the intended ATS or ground station"
+        },
+        {
+          "value": "B",
+          "label": "To indicate the aircraft's emergency status"
+        },
+        {
+          "value": "C",
+          "label": "To confirm the aircraft's assigned level"
+        },
+        {
+          "value": "D",
+          "label": "To select the correct runway automatically"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Correct station identification helps ensure that a message is directed to the intended unit. This is particularly important where multiple ATS units or frequencies are in use."
+    },
+    {
+      "id": 166,
+      "section": 36,
+      "topic": "Clearances, Readback and Phraseology",
+      "question": "Why should a pilot read back a runway-in-use instruction or clearance when required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To request a different runway automatically"
+        },
+        {
+          "value": "B",
+          "label": "To allow the controller to verify that the safety-critical runway information was correctly received"
+        },
+        {
+          "value": "C",
+          "label": "To transfer responsibility for runway safety to ATC"
+        },
+        {
+          "value": "D",
+          "label": "To confirm that the aircraft has already landed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Readback of specified safety-critical instructions allows the controller to detect and correct errors. Runway-related instructions are especially important because a misunderstanding can create a runway incursion or conflict."
+    },
+    {
+      "id": 167,
+      "section": 36,
+      "topic": "Clearances, Readback and Phraseology",
+      "question": "What is the correct response if a pilot's readback contains an error?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore the error if the aircraft is still on the ground"
+        },
+        {
+          "value": "B",
+          "label": "Repeat the entire flight plan"
+        },
+        {
+          "value": "C",
+          "label": "Correct the readback promptly and ensure the correct instruction is understood"
+        },
+        {
+          "value": "D",
+          "label": "Change to the emergency frequency"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An incorrect readback should be corrected promptly so that both pilot and controller share the same understanding. The controller should correct an erroneous readback and the pilot should acknowledge the correction."
+    },
+    {
+      "id": 168,
+      "section": 36,
+      "topic": "Clearances, Readback and Phraseology",
+      "question": "What does the phrase UNABLE indicate in radiotelephony?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pilot has not heard the transmission"
+        },
+        {
+          "value": "B",
+          "label": "The pilot is changing frequency"
+        },
+        {
+          "value": "C",
+          "label": "The pilot has completed the instruction"
+        },
+        {
+          "value": "D",
+          "label": "The pilot cannot comply with an instruction, clearance or request"
+        }
+      ],
+      "answer": "D",
+      "explanation": "UNABLE communicates that the station cannot comply with an instruction or request. The pilot should explain the reason when useful and request an alternative where necessary."
+    },
+    {
+      "id": 169,
+      "section": 36,
+      "topic": "Clearances, Readback and Phraseology",
+      "question": "What should a pilot do when ATC issues a conditional clearance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ensure the condition is correctly understood and comply with the stated condition before acting"
+        },
+        {
+          "value": "B",
+          "label": "Treat it as an unconditional clearance"
+        },
+        {
+          "value": "C",
+          "label": "Ignore the condition if traffic appears distant"
+        },
+        {
+          "value": "D",
+          "label": "Assume the condition applies to another aircraft"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A conditional clearance is valid only when its stated condition is met. The pilot must understand the condition and ensure it is satisfied before carrying out the authorised action."
+    },
+    {
+      "id": 170,
+      "section": 36,
+      "topic": "Clearances, Readback and Phraseology",
+      "question": "What is the purpose of the word STANDBY when used by an ATS unit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It clears the aircraft to take off"
+        },
+        {
+          "value": "B",
+          "label": "It instructs the pilot to wait and the ATS unit will call back; it is not itself a clearance"
+        },
+        {
+          "value": "C",
+          "label": "It cancels the aircraft's route clearance"
+        },
+        {
+          "value": "D",
+          "label": "It requires the pilot to change to the next frequency immediately"
+        }
+      ],
+      "answer": "B",
+      "explanation": "STANDBY means wait and the ATS unit will call back. It does not constitute a clearance or authorise an action that requires separate approval."
+    },
+    {
+      "id": 171,
+      "section": 37,
+      "topic": "Aerodrome Control: Vehicles and Runway Protection",
+      "question": "What must a vehicle normally obtain before crossing an active runway?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Permission from the nearest aircraft"
+        },
+        {
+          "value": "B",
+          "label": "A clearance from the aircraft operator"
+        },
+        {
+          "value": "C",
+          "label": "The appropriate ATC clearance or permission under the aerodrome's published procedures"
+        },
+        {
+          "value": "D",
+          "label": "A radio check from the approach control unit"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Vehicles must comply with runway crossing authorisation and aerodrome procedures. Unauthorised runway entry can create a serious collision hazard."
+    },
+    {
+      "id": 172,
+      "section": 37,
+      "topic": "Aerodrome Control: Vehicles and Runway Protection",
+      "question": "Why is positive readback of runway crossing instructions important for vehicle operators?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It confirms the vehicle's fuel state"
+        },
+        {
+          "value": "B",
+          "label": "It replaces the need for runway lights"
+        },
+        {
+          "value": "C",
+          "label": "It allows vehicles to cross without stopping"
+        },
+        {
+          "value": "D",
+          "label": "It helps ensure the operator has correctly understood the runway and crossing instruction"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Readback helps the controller verify that the vehicle operator has correctly understood the runway crossing instruction, reducing the risk of runway incursions."
+    },
+    {
+      "id": 173,
+      "section": 37,
+      "topic": "Aerodrome Control: Vehicles and Runway Protection",
+      "question": "What should a vehicle driver do if radio contact with ATC is lost while approaching a runway holding position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Stop at a safe location and follow the aerodrome's communication-failure procedure; do not enter the runway without authorisation"
+        },
+        {
+          "value": "B",
+          "label": "Continue across if no aircraft is visible"
+        },
+        {
+          "value": "C",
+          "label": "Follow another vehicle across"
+        },
+        {
+          "value": "D",
+          "label": "Use the aircraft tower frequency without checking the procedure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Loss of communication does not authorise a vehicle to enter or cross a runway. The driver should stop safely and follow the aerodrome's published contingency procedure."
+    },
+    {
+      "id": 174,
+      "section": 37,
+      "topic": "Aerodrome Control: Vehicles and Runway Protection",
+      "question": "What is the purpose of instructions for vehicles towing aircraft on the manoeuvring area?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide weather information to the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "To coordinate movement safely, including route, runway crossings and any special restrictions"
+        },
+        {
+          "value": "C",
+          "label": "To authorise the aircraft to start its engines automatically"
+        },
+        {
+          "value": "D",
+          "label": "To replace the need for a tug operator"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Towing movements can have restricted visibility, unusual dimensions and limited manoeuvrability. ATC instructions coordinate the movement and protect runways and other traffic."
+    },
+    {
+      "id": 175,
+      "section": 37,
+      "topic": "Aerodrome Control: Vehicles and Runway Protection",
+      "question": "What should an aircraft crew do if a vehicle is seen entering or occupying the runway contrary to the expected clearance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Continue the take-off or landing because ATC controls the vehicle"
+        },
+        {
+          "value": "B",
+          "label": "Assume the vehicle has priority"
+        },
+        {
+          "value": "C",
+          "label": "Take appropriate action to avoid the hazard, advise ATC and discontinue the manoeuvre if necessary"
+        },
+        {
+          "value": "D",
+          "label": "Switch off the aircraft lights"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The crew must respond to an observed runway hazard and not rely solely on an expected clearance. Depending on the phase of operation, this may require rejecting take-off or going around and advising ATC."
+    },
+    {
+      "id": 176,
+      "section": 38,
+      "topic": "Approach, Area and Oceanic Phraseology",
+      "question": "What is the purpose of an instruction to report established on an approach?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm that the aircraft has landed"
+        },
+        {
+          "value": "B",
+          "label": "To request a new flight plan"
+        },
+        {
+          "value": "C",
+          "label": "To indicate that the aircraft has changed callsign"
+        },
+        {
+          "value": "D",
+          "label": "To inform ATC when the aircraft is established on the specified approach path or procedure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A report of being established gives ATC information about the aircraft's progress on the approach. The exact reporting point and phraseology depend on the procedure and ATS instructions."
+    },
+    {
+      "id": 177,
+      "section": 38,
+      "topic": "Approach, Area and Oceanic Phraseology",
+      "question": "What should a pilot do if unable to comply with a speed restriction issued by ATC?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Advise ATC promptly and request an amended instruction"
+        },
+        {
+          "value": "B",
+          "label": "Ignore the restriction without informing ATC"
+        },
+        {
+          "value": "C",
+          "label": "Change altitude to compensate without clearance"
+        },
+        {
+          "value": "D",
+          "label": "Assume the restriction expires after one minute"
+        }
+      ],
+      "answer": "A",
+      "explanation": "If unable to comply with an assigned speed, the pilot should advise ATC promptly. This allows the controller to adjust sequencing and separation."
+    },
+    {
+      "id": 178,
+      "section": 38,
+      "topic": "Approach, Area and Oceanic Phraseology",
+      "question": "What is the purpose of reporting a missed approach when instructed or when initiated by the pilot?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To request taxi instructions"
+        },
+        {
+          "value": "B",
+          "label": "To advise ATC that the aircraft is discontinuing the approach and executing the missed-approach procedure"
+        },
+        {
+          "value": "C",
+          "label": "To report that the aircraft has vacated the runway"
+        },
+        {
+          "value": "D",
+          "label": "To cancel the aircraft's destination"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A missed-approach report alerts ATC that the aircraft is climbing away from the approach and entering the missed-approach procedure. It allows traffic and separation to be coordinated."
+    },
+    {
+      "id": 179,
+      "section": 38,
+      "topic": "Approach, Area and Oceanic Phraseology",
+      "question": "Why must a pilot confirm the correct frequency when transferred between ATS units?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because frequencies determine the aircraft's true airspeed"
+        },
+        {
+          "value": "B",
+          "label": "Because the frequency selects the aircraft's flight level"
+        },
+        {
+          "value": "C",
+          "label": "To ensure communication is established with the intended unit and avoid missing instructions"
+        },
+        {
+          "value": "D",
+          "label": "To confirm the runway surface condition"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Correct frequency selection is essential for maintaining communication with the responsible ATS unit. A wrong frequency can result in missed clearances, traffic information or emergency messages."
+    },
+    {
+      "id": 180,
+      "section": 38,
+      "topic": "Approach, Area and Oceanic Phraseology",
+      "question": "What should a pilot do if a frequency change instruction is received while the aircraft is handling an emergency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Change frequency immediately without considering the emergency"
+        },
+        {
+          "value": "B",
+          "label": "Ignore all further ATC transmissions"
+        },
+        {
+          "value": "C",
+          "label": "Ask another aircraft to make the change"
+        },
+        {
+          "value": "D",
+          "label": "Prioritise the emergency and coordinate the frequency change with ATC when practicable"
+        }
+      ],
+      "answer": "D",
+      "explanation": "During an emergency, the crew should maintain effective communication with the station best able to assist. Frequency changes should be coordinated when practicable and should not compromise emergency handling."
+    },
+    {
+      "id": 181,
+      "section": 39,
+      "topic": "Radio Navigation and Direction Finding",
+      "question": "What is the main purpose of a VOR ground station in aviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide azimuth information that allows an aircraft to determine its bearing relative to the station"
+        },
+        {
+          "value": "B",
+          "label": "To provide the aircraft's radio altitude"
+        },
+        {
+          "value": "C",
+          "label": "To transmit ATIS automatically at every aerodrome"
+        },
+        {
+          "value": "D",
+          "label": "To measure runway visual range"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR provides azimuth guidance based on the phase relationship of reference and variable signals. The aircraft uses the received information to determine its bearing relative to the station."
+    },
+    {
+      "id": 182,
+      "section": 39,
+      "topic": "Radio Navigation and Direction Finding",
+      "question": "What does an NDB transmit for use by an aircraft's ADF?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A digital clearance message"
+        },
+        {
+          "value": "B",
+          "label": "A non-directional radio signal that the ADF uses to indicate bearing to the station"
+        },
+        {
+          "value": "C",
+          "label": "A radar image of surrounding traffic"
+        },
+        {
+          "value": "D",
+          "label": "A runway centreline localiser signal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An NDB transmits a non-directional radio signal. The aircraft's ADF system senses the signal and provides relative bearing information toward the station, subject to errors and limitations."
+    },
+    {
+      "id": 183,
+      "section": 39,
+      "topic": "Radio Navigation and Direction Finding",
+      "question": "What is a key limitation of using an ADF bearing without considering propagation effects?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always gives the aircraft's true track"
+        },
+        {
+          "value": "B",
+          "label": "It is unaffected by terrain and weather"
+        },
+        {
+          "value": "C",
+          "label": "The indicated bearing may be affected by errors such as night effect, coastal refraction and station interference"
+        },
+        {
+          "value": "D",
+          "label": "It provides vertical guidance to the runway"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ADF indications can be affected by propagation and environmental errors, including night effect, coastal refraction, terrain effects and interference. Pilots should cross-check navigation information."
+    },
+    {
+      "id": 184,
+      "section": 39,
+      "topic": "Radio Navigation and Direction Finding",
+      "question": "What does a relative bearing of 090 degrees indicate on an aircraft ADF indicator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The station is directly behind the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "The station is directly ahead of the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "The station is 90 degrees to the left"
+        },
+        {
+          "value": "D",
+          "label": "The station is 90 degrees to the right of the aircraft's nose"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A relative bearing of 090 degrees indicates that the station lies 90 degrees to the right of the aircraft's nose. It is relative to aircraft heading, not a compass bearing."
+    },
+    {
+      "id": 185,
+      "section": 39,
+      "topic": "Radio Navigation and Direction Finding",
+      "question": "What should a pilot do if radio-navigation indications are inconsistent with the aircraft's position or other navigation sources?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cross-check the equipment, identify the source of the discrepancy and use approved procedures before relying on the indication"
+        },
+        {
+          "value": "B",
+          "label": "Assume the newest indication is always correct"
+        },
+        {
+          "value": "C",
+          "label": "Turn toward the strongest signal without checking identification"
+        },
+        {
+          "value": "D",
+          "label": "Ignore all navigation instruments"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Inconsistent indications require cross-checking of station identification, tuning, equipment status and other navigation sources. Pilots should not follow a suspect indication without resolving the discrepancy."
+    },
+    {
+      "id": 186,
+      "section": 40,
+      "topic": "Radio Regulations and Licensing",
+      "question": "Under the Radio Telephone Operator (Restricted) Certificate and Licence Rules, 2025, which authority took over the RTR(A) examination and certificate/licence function from 1 December 2025?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Airports Authority of India"
+        },
+        {
+          "value": "B",
+          "label": "The Directorate General of Civil Aviation"
+        },
+        {
+          "value": "C",
+          "label": "The Bureau of Civil Aviation Security"
+        },
+        {
+          "value": "D",
+          "label": "The airline operating the aircraft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 2025 Rules and DGCA CAR place the RTR(A) examination and certificate/licence function with DGCA from 1 December 2025. Candidates should use current DGCA directions for examination and licensing matters."
+    },
+    {
+      "id": 187,
+      "section": 40,
+      "topic": "Radio Regulations and Licensing",
+      "question": "Under the Radio Telephone Operator (Restricted) Certificate and Licence Rules, 2025, what is the minimum age specified for a person applying to sit the examination?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fourteen years"
+        },
+        {
+          "value": "B",
+          "label": "Eighteen years"
+        },
+        {
+          "value": "C",
+          "label": "Sixteen years"
+        },
+        {
+          "value": "D",
+          "label": "Twenty-one years"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Rule 6 specifies that an applicant must have attained sixteen years of age on the date of application. Candidates should consult the current Rules and DGCA directions for all eligibility requirements."
+    },
+    {
+      "id": 188,
+      "section": 40,
+      "topic": "Radio Regulations and Licensing",
+      "question": "Which educational qualification is specified in the 2025 RTR Rules for examination eligibility?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A university degree in engineering"
+        },
+        {
+          "value": "B",
+          "label": "A commercial pilot licence"
+        },
+        {
+          "value": "C",
+          "label": "A completed aviation diploma"
+        },
+        {
+          "value": "D",
+          "label": "Class X or an equivalent examination from a recognised board"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The 2025 Rules specify passing Class X or an equivalent examination from a recognised board, in addition to the age requirement and other applicable conditions."
+    },
+    {
+      "id": 189,
+      "section": 40,
+      "topic": "Radio Regulations and Licensing",
+      "question": "According to the 2025 RTR Rules, which examinations form part of the certificate and licence examination?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A written examination and a practical examination"
+        },
+        {
+          "value": "B",
+          "label": "Only a written multiple-choice examination"
+        },
+        {
+          "value": "C",
+          "label": "Only a practical voice test"
+        },
+        {
+          "value": "D",
+          "label": "A medical examination and a flight test"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Rules provide for both written and practical examinations. The practical examination follows successful completion of the written examination, subject to the applicable DGCA requirements."
+    },
+    {
+      "id": 190,
+      "section": 40,
+      "topic": "Radio Regulations and Licensing",
+      "question": "What is the general practical skill described in the 2025 RTR Rules?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Programming the aircraft's flight management system"
+        },
+        {
+          "value": "B",
+          "label": "Using the phonetic alphabet and normal RT procedures to conduct communications with mobile and/or base stations in a simulated environment"
+        },
+        {
+          "value": "C",
+          "label": "Repairing an aircraft VHF antenna"
+        },
+        {
+          "value": "D",
+          "label": "Conducting an instrument approach without ATC"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Rules describe a simulated practical test requiring use of the phonetic alphabet and ordinary RT procedures in communications with mobile and/or base stations, including message preparation, traffic exchange, priorities, weather and emergency-related tasks."
+    },
+    {
+      "id": 191,
+      "section": 41,
+      "topic": "Radio Regulations and Licensing",
+      "question": "Under the 2025 RTR Rules, within what period after passing the written examination must the applicant pass the practical examination to obtain the certificate and licence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One year"
+        },
+        {
+          "value": "B",
+          "label": "Two years"
+        },
+        {
+          "value": "C",
+          "label": "Three years"
+        },
+        {
+          "value": "D",
+          "label": "Five years"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Rules specify that the practical examination must be passed within three years from the date of passing the written examination, subject to the detailed provisions and any applicable directions."
+    },
+    {
+      "id": 192,
+      "section": 41,
+      "topic": "Radio Regulations and Licensing",
+      "question": "What is the stated minimum age for the validity of a certificate and licence under the 2025 RTR Rules?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It expires automatically at age 40"
+        },
+        {
+          "value": "B",
+          "label": "It is valid for only five years"
+        },
+        {
+          "value": "C",
+          "label": "It must be renewed every year"
+        },
+        {
+          "value": "D",
+          "label": "Unless suspended or cancelled, it remains valid until the holder attains 80 years of age, subject to the Rules"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Rule 11 provides validity until the holder attains 80 years of age unless suspended or cancelled, with possible extension subject to DGCA-specified requirements."
+    },
+    {
+      "id": 193,
+      "section": 41,
+      "topic": "Radio Regulations and Licensing",
+      "question": "What is the purpose of the licensing requirement for operation of aircraft radio apparatus?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure that operation of aeronautical radio stations is conducted by appropriately certified or recognised operators"
+        },
+        {
+          "value": "B",
+          "label": "To allow any passenger to transmit on ATC frequencies"
+        },
+        {
+          "value": "C",
+          "label": "To replace aircraft radio equipment certification"
+        },
+        {
+          "value": "D",
+          "label": "To permit unlicensed use of any radio frequency"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The licensing requirement ensures that persons operating aircraft radio telephone services on aeronautical mobile frequencies hold a valid certificate and licence issued or recognised by the competent authority."
+    },
+    {
+      "id": 194,
+      "section": 41,
+      "topic": "Radio Regulations and Licensing",
+      "question": "What should a licence holder do if an authorised inspector requests production of the RTR certificate and licence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Refuse unless the aircraft is airborne"
+        },
+        {
+          "value": "B",
+          "label": "Produce the certificate and licence for inspection as required by the Rules"
+        },
+        {
+          "value": "C",
+          "label": "Transmit the document details on the emergency frequency"
+        },
+        {
+          "value": "D",
+          "label": "Ask the airline to issue a replacement immediately"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Rules require the holder to produce the certificate and licence when demanded for inspection by an authorised DGCA officer or other person authorised by the Central Government."
+    },
+    {
+      "id": 195,
+      "section": 41,
+      "topic": "Radio Regulations and Licensing",
+      "question": "Which statement best describes the role of ICAO Annex 10 in radiotelephony study?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is an aircraft maintenance manual"
+        },
+        {
+          "value": "B",
+          "label": "It defines airline commercial fares"
+        },
+        {
+          "value": "C",
+          "label": "It contains international standards and recommended practices relevant to aeronautical telecommunications, including communication procedures and codes"
+        },
+        {
+          "value": "D",
+          "label": "It provides aircraft-specific engine limitations"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ICAO Annex 10 addresses aeronautical telecommunications. The RTR(A) syllabus specifically refers to Q-code signals and abbreviations contained in Annex 10 volumes, alongside other communication material."
+    },
+    {
+      "id": 196,
+      "section": 42,
+      "topic": "Integrated Operational Scenario",
+      "question": "ATC issues a heading and altitude, but the pilot hears the altitude unclearly. What is the safest RT response?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read back the guessed altitude and commence the turn"
+        },
+        {
+          "value": "B",
+          "label": "Remain silent and follow the traffic ahead"
+        },
+        {
+          "value": "C",
+          "label": "Select the emergency code"
+        },
+        {
+          "value": "D",
+          "label": "Request the altitude to be repeated, then read back the confirmed instruction"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An unclear altitude is safety-critical. The pilot should request repetition or clarification and confirm the correct instruction before acting on the uncertain part."
+    },
+    {
+      "id": 197,
+      "section": 42,
+      "topic": "Integrated Operational Scenario",
+      "question": "A pilot receives a runway change after completing the approach briefing. What should the crew do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reassess the approach, runway suitability and relevant performance or operational considerations, and clarify any uncertainty with ATC"
+        },
+        {
+          "value": "B",
+          "label": "Accept automatically without checking any implications"
+        },
+        {
+          "value": "C",
+          "label": "Continue toward the original runway"
+        },
+        {
+          "value": "D",
+          "label": "Change the transponder code to indicate acceptance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A runway change can affect approach setup, minima, performance, weather exposure and briefing. The crew should reassess the operation and request clarification or additional time if needed."
+    },
+    {
+      "id": 198,
+      "section": 42,
+      "topic": "Integrated Operational Scenario",
+      "question": "During a busy frequency, a pilot hears an instruction that may be intended for an aircraft with a similar callsign. What should the pilot do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Carry it out immediately if the heading seems reasonable"
+        },
+        {
+          "value": "B",
+          "label": "Confirm that the instruction is addressed to their aircraft and query ATC if uncertain"
+        },
+        {
+          "value": "C",
+          "label": "Assume all similar callsigns share the instruction"
+        },
+        {
+          "value": "D",
+          "label": "Switch to the company frequency"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Similar callsigns can cause communication errors. A pilot should verify that an instruction is addressed to their aircraft and query ATC if there is any doubt."
+    },
+    {
+      "id": 199,
+      "section": 42,
+      "topic": "Integrated Operational Scenario",
+      "question": "An aircraft encounters rapidly deteriorating weather and the pilot requires priority but the situation does not yet meet the distress threshold. Which signal is appropriate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "MAYDAY"
+        },
+        {
+          "value": "B",
+          "label": "SEELONCE"
+        },
+        {
+          "value": "C",
+          "label": "PAN PAN"
+        },
+        {
+          "value": "D",
+          "label": "QSY"
+        }
+      ],
+      "answer": "C",
+      "explanation": "PAN PAN is the urgency signal for a situation concerning safety that does not involve the grave and imminent danger associated with MAYDAY. The pilot should state the nature of the urgency and assistance required."
+    },
+    {
+      "id": 200,
+      "section": 42,
+      "topic": "Integrated Operational Scenario",
+      "question": "A pilot receives a traffic advisory and an ACAS Resolution Advisory that conflicts with the current ATC heading instruction. What is the correct general response?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore the RA until ATC confirms it"
+        },
+        {
+          "value": "B",
+          "label": "Follow the heading instruction and silence ACAS"
+        },
+        {
+          "value": "C",
+          "label": "Ask the other aircraft to manoeuvre"
+        },
+        {
+          "value": "D",
+          "label": "Follow the RA promptly in accordance with the aircraft procedure and advise ATC as soon as practicable"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A Resolution Advisory is intended to resolve a collision threat and should be followed promptly in accordance with the aircraft procedure, even when it conflicts with an ATC instruction. ATC should be informed when workload permits."
     }
   ],
   "notes": [
@@ -4385,6 +5473,7 @@
     "Answer-key audit of the 40-question starter set found mismatches in questions 6, 7, 22-25, 27-28, 30-32, 34-37, 39 and 40. These were corrected by aligning each key with the explanation-supported option and rebalancing the key positions. The bank remains in progress and is being expanded to the current DGCA RTR(A) syllabus.",
     "Expansion to 80/200: questions 41-80 cover radio electrical quantities and wave relationships, VHF/HF propagation, receiver/audio-panel operation, aeronautical Q-codes, METAR/TAF and pre-flight briefing, NOTAM/AIP/FIR, general RT procedures, and distress/urgency and maritime distress principles. This 40-question batch has 10 answers in each A/B/C/D position. Items are original supplementary practice questions; verify local procedures and frequencies against current AIP India and DGCA material.",
     "Expansion to 120/200: questions 81-120 cover aerodrome ground movement, runway holding, take-off and landing clearances, circuit and approach control, surveillance identification/vectoring, IFR departure and arrival procedures, radar approaches, en-route reporting, airway joining and holding. This batch has 10 answer keys per letter. Local phraseology and procedures must be checked against current AIP India and applicable ATS instructions.",
-    "Expansion to 160/200: questions 121-160 cover ADS-B and transponder operation, oceanic/remote communications and SELCAL, communication-failure actions, distress/urgency handling, RVR and runway condition reporting, wind shear and wake turbulence, direction finding, ACAS/TCAS and practical transmission technique. The batch has 10 answer keys per letter. Check all State-specific procedures and operational details against current DGCA/AIP India material."
+    "Expansion to 160/200: questions 121-160 cover ADS-B and transponder operation, oceanic/remote communications and SELCAL, communication-failure actions, distress/urgency handling, RVR and runway condition reporting, wind shear and wake turbulence, direction finding, ACAS/TCAS and practical transmission technique. The batch has 10 answer keys per letter. Check all State-specific procedures and operational details against current DGCA/AIP India material.",
+    "RTR(A) question bank completed at 200/200 original supplementary MCQs. Final expansion covers callsigns and test procedures, clearances/readbacks, vehicle and runway protection, approach and area-control phraseology, radio-navigation aids and direction finding, and the Radio Telephone Operator (Restricted) Certificate and Licence Rules 2025, followed by integrated scenarios. Structural QA target: sequential IDs, 40 section ranges, four unique options per question, valid keys, explanations on every item, unique stems and balanced answer positions (50 each A/B/C/D). These MCQs support written study only and do not replace DGCA's practical examination or live radiotelephony practice. Independent instructor/SME factual validation remains recommended."
   ]
 }
