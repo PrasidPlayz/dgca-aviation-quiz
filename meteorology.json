@@ -1,1 +1,4863 @@
-{"title":"DGCA Aviation Meteorology","durationMinutes":180,"passPercent":70,"sections":[{"id":1,"title":"The Atmosphere & ISA","start":1,"end":25},{"id":2,"title":"Atmospheric Heating & Heat Budget","start":26,"end":45},{"id":3,"title":"Atmospheric Pressure & Pressure Systems","start":46,"end":70},{"id":4,"title":"Temperature, Humidity, Stability & Oktas","start":71,"end":95},{"id":5,"title":"Clouds, Thunderstorms & Severe Weather","start":96,"end":125},{"id":6,"title":"Fog, Mist, Haze & Visibility","start":126,"end":145},{"id":7,"title":"Winds, Forces & Local Circulations","start":146,"end":165},{"id":8,"title":"Airframe & Structural Icing","start":166,"end":180},{"id":9,"title":"Air Masses & Fronts","start":181,"end":200}],"questions":[{"id":1,"section":1,"question":"By volume, the approximate composition of dry air in the lower atmosphere is:","options":[{"value":"A","label":"Nitrogen 78%, Oxygen 21%, Argon 0.93%, CO2 0.035%"},{"value":"B","label":"Nitrogen 75%, Oxygen 23%, Argon 1.28%, CO2 0.05%"},{"value":"C","label":"Oxygen 78%, Nitrogen 21%, Argon 1%"},{"value":"D","label":"Nitrogen 70%, Oxygen 28%, Water vapour 2%"}],"answer":"A"},{"id":2,"section":1,"question":"By weight, the approximate proportion of Nitrogen and Oxygen in dry air is:","options":[{"value":"A","label":"78% and 21%"},{"value":"B","label":"75.5% and 23.1%"},{"value":"C","label":"80% and 19%"},{"value":"D","label":"60% and 40%"}],"answer":"B"},{"id":3,"section":1,"question":"Half (50%) of the total mass of the Earth's atmosphere is contained below approximately:","options":[{"value":"A","label":"10,000 ft"},{"value":"B","label":"20,000 ft (5.5–6 km)"},{"value":"C","label":"36,000 ft"},{"value":"D","label":"50,000 ft"}],"answer":"B"},{"id":4,"section":1,"question":"Nearly 99% of the total mass of the atmosphere lies below an altitude of:","options":[{"value":"A","label":"11 km"},{"value":"B","label":"20 km"},{"value":"C","label":"32 km"},{"value":"D","label":"80 km"}],"answer":"C"},{"id":5,"section":1,"question":"Most of the atmospheric water vapour is confined below:","options":[{"value":"A","label":"10,000 ft"},{"value":"B","label":"20,000 ft"},{"value":"C","label":"30,000 ft"},{"value":"D","label":"50,000 ft"}],"answer":"C"},{"id":6,"section":1,"question":"The maximum concentration of water vapour in warm, humid tropical air is approximately:","options":[{"value":"A","label":"0.03%"},{"value":"B","label":"0.93%"},{"value":"C","label":"3% to 4%"},{"value":"D","label":"15% to 20%"}],"answer":"C"},{"id":7,"section":1,"question":"Which statement best describes the thermal conductivity of the atmosphere?","options":[{"value":"A","label":"It is an excellent conductor of heat and electricity"},{"value":"B","label":"It is a bad conductor of heat and electricity"},{"value":"C","label":"It conducts heat rapidly but blocks electricity"},{"value":"D","label":"Conductivity increases to infinity at the tropopause"}],"answer":"B"},{"id":8,"section":1,"question":"The word \"Tropos\" from which Troposphere is derived means:","options":[{"value":"A","label":"Layered"},{"value":"B","label":"Turning / Mixing"},{"value":"C","label":"Freezing"},{"value":"D","label":"Calm"}],"answer":"B"},{"id":9,"section":1,"question":"In the International Standard Atmosphere (ISA), the MSL temperature, pressure, and density are:","options":[{"value":"A","label":"+15°C, 1013.25 hPa, 1.225 kg/m3"},{"value":"B","label":"0°C, 1000 hPa, 1.000 kg/m3"},{"value":"C","label":"+20°C, 1013.25 hPa, 1.250 kg/m3"},{"value":"D","label":"+15°C, 29.92 hPa, 1.225 kg/m3"}],"answer":"A"},{"id":10,"section":1,"question":"What is the ISA lapse rate in the troposphere?","options":[{"value":"A","label":"3°C / 1000 ft"},{"value":"B","label":"1.98°C / 1000 ft (6.5°C / km)"},{"value":"C","label":"1.5°C / 1000 ft"},{"value":"D","label":"2.5°C / 1000 ft"}],"answer":"B"},{"id":11,"section":1,"question":"In ISA, the tropopause is located at ______ where the temperature reaches ______:","options":[{"value":"A","label":"8 km; −45°C"},{"value":"B","label":"11 km (36,090 ft); −56.5°C"},{"value":"C","label":"16 km; −80°C"},{"value":"D","label":"20 km; 0°C"}],"answer":"B"},{"id":12,"section":1,"question":"From 11 km to 20 km in the ISA, the temperature:","options":[{"value":"A","label":"Decreases at 6.5°C/km"},{"value":"B","label":"Increases at 2°C/km"},{"value":"C","label":"Remains constant (isothermal) at −56.5°C"},{"value":"D","label":"Drops to −90°C"}],"answer":"C"},{"id":13,"section":1,"question":"An aircraft cruises at 29,000 ft in an atmosphere with ISA lapse rate where surface temperature is +22°C. What is the OAT?","options":[{"value":"A","label":"−25.4°C"},{"value":"B","label":"−35.4°C"},{"value":"C","label":"−42.4°C"},{"value":"D","label":"−56.5°C"}],"answer":"B"},{"id":14,"section":1,"question":"At FL 240, the actual OAT is −25°C (ISA = −32.5°C). What is the ISA temperature deviation?","options":[{"value":"A","label":"ISA −7.5°C"},{"value":"B","label":"ISA +7.5°C"},{"value":"C","label":"ISA +10°C"},{"value":"D","label":"ISA −10°C"}],"answer":"B"},{"id":15,"section":1,"question":"How does the height of the tropopause vary from the Equator to the Poles?","options":[{"value":"A","label":"Increases from 8 km at Equator to 18 km at Poles"},{"value":"B","label":"Decreases from 16–18 km at Equator to 8–10 km at Poles"},{"value":"C","label":"Remains constant at 11 km everywhere"},{"value":"D","label":"Highest at 45° latitude"}],"answer":"B"},{"id":16,"section":1,"question":"Comparing the tropopause temperature over the Equator and over the Poles:","options":[{"value":"A","label":"Equatorial tropopause is warmer than Polar tropopause"},{"value":"B","label":"Equatorial tropopause is much colder (~−80°C) than Polar tropopause (~−45°C)"},{"value":"C","label":"Both have the exact same temperature"},{"value":"D","label":"Polar tropopause is −100°C"}],"answer":"B"},{"id":17,"section":1,"question":"In summer over mid-latitudes, the tropopause height ______ and its temperature ______:","options":[{"value":"A","label":"Decreases; increases"},{"value":"B","label":"Increases; decreases (becomes colder)"},{"value":"C","label":"Remains unchanged; increases"},{"value":"D","label":"Increases; increases"}],"answer":"B"},{"id":18,"section":1,"question":"Discontinuities or \"breaks\" in the tropopause occur around 40° latitude and are associated with:","options":[{"value":"A","label":"Radiation fog"},{"value":"B","label":"Jet Streams"},{"value":"C","label":"Land breezes"},{"value":"D","label":"Anticyclones"}],"answer":"B"},{"id":19,"section":1,"question":"The temperature inversion (negative lapse rate) in the Stratosphere is caused by:","options":[{"value":"A","label":"Conduction from the ground"},{"value":"B","label":"Absorption of solar UV radiation by the Ozone layer (20–35 km)"},{"value":"C","label":"Latent heat of condensation"},{"value":"D","label":"Friction from meteors"}],"answer":"B"},{"id":20,"section":1,"question":"Rare Nacreous (Mother-of-Pearl) clouds occur in winter in which atmospheric layer?","options":[{"value":"A","label":"Troposphere"},{"value":"B","label":"Stratosphere (20–30 km)"},{"value":"C","label":"Mesosphere"},{"value":"D","label":"Thermosphere"}],"answer":"B"},{"id":21,"section":1,"question":"Noctilucent clouds are observed in summer at approximately 80 km in the:","options":[{"value":"A","label":"Troposphere"},{"value":"B","label":"Stratosphere"},{"value":"C","label":"Mesosphere"},{"value":"D","label":"Tropopause"}],"answer":"C"},{"id":22,"section":1,"question":"The coldest temperatures in the Earth's atmosphere (around −90°C to −100°C) occur at the:","options":[{"value":"A","label":"Tropopause"},{"value":"B","label":"Stratopause"},{"value":"C","label":"Mesopause (80 km)"},{"value":"D","label":"Surface"}],"answer":"C"},{"id":23,"section":1,"question":"Which region of the upper atmosphere reflects HF radio waves for long-distance aviation communication?","options":[{"value":"A","label":"Troposphere"},{"value":"B","label":"Ozone layer"},{"value":"C","label":"Ionosphere"},{"value":"D","label":"Tropopause"}],"answer":"C"},{"id":24,"section":1,"question":"A layer in which temperature remains constant with increasing altitude has a:","options":[{"value":"A","label":"Positive lapse rate"},{"value":"B","label":"Negative lapse rate"},{"value":"C","label":"Zero lapse rate (Isothermal layer)"},{"value":"D","label":"Super-adiabatic lapse rate"}],"answer":"C"},{"id":25,"section":1,"question":"In the real atmosphere, the Environmental Lapse Rate (ELR):","options":[{"value":"A","label":"Is always fixed at 1.98°C/1000 ft"},{"value":"B","label":"Can take any value and varies with time and location"},{"value":"C","label":"Is always negative"},{"value":"D","label":"Never exceeds 1°C/1000 ft"}],"answer":"B"},{"id":26,"section":2,"question":"Which phase transitions of water ABSORB latent heat from the surrounding air?","options":[{"value":"A","label":"Condensation, Freezing, Deposition"},{"value":"B","label":"Melting, Evaporation, Sublimation"},{"value":"C","label":"Freezing and Condensation only"},{"value":"D","label":"Deposition only"}],"answer":"B"},{"id":27,"section":2,"question":"Which phase transitions RELEASE latent heat and warm the surrounding air?","options":[{"value":"A","label":"Evaporation and Melting"},{"value":"B","label":"Condensation, Freezing, and Deposition"},{"value":"C","label":"Sublimation only"},{"value":"D","label":"Melting only"}],"answer":"B"},{"id":28,"section":2,"question":"The direct transition of water vapour into ice without passing through the liquid state is called:","options":[{"value":"A","label":"Evaporation"},{"value":"B","label":"Deposition / Sublimation"},{"value":"C","label":"Melting"},{"value":"D","label":"Advection"}],"answer":"B"},{"id":29,"section":2,"question":"Vertical transfer of heat in the atmosphere by upward-moving air parcels is called:","options":[{"value":"A","label":"Conduction"},{"value":"B","label":"Convection"},{"value":"C","label":"Advection"},{"value":"D","label":"Radiation"}],"answer":"B"},{"id":30,"section":2,"question":"Horizontal transfer of heat by wind moving across surfaces of differing temperatures is called:","options":[{"value":"A","label":"Convection"},{"value":"B","label":"Conduction"},{"value":"C","label":"Advection"},{"value":"D","label":"Insolation"}],"answer":"C"},{"id":31,"section":2,"question":"Solar radiation (Insolation) reaches the Earth primarily as:","options":[{"value":"A","label":"Long-wave infrared radiation"},{"value":"B","label":"Short-wave visible and ultraviolet radiation"},{"value":"C","label":"Radio waves"},{"value":"D","label":"Conduction currents"}],"answer":"B"},{"id":32,"section":2,"question":"In Earth's solar heat budget, approximately what percentage of incoming solar radiation is reflected back to space (Albedo)?","options":[{"value":"A","label":"10%"},{"value":"B","label":"30%"},{"value":"C","label":"50%"},{"value":"D","label":"70%"}],"answer":"B"},{"id":33,"section":2,"question":"Approximately what percentage of incoming solar radiation is absorbed directly by the atmosphere and reached by Earth's surface respectively?","options":[{"value":"A","label":"20% atmosphere; 50% Earth's surface"},{"value":"B","label":"50% atmosphere; 20% Earth's surface"},{"value":"C","label":"70% atmosphere; 0% Earth's surface"},{"value":"D","label":"10% atmosphere; 80% Earth's surface"}],"answer":"A"},{"id":34,"section":2,"question":"Which surface has the HIGHEST Albedo (reflectivity)?","options":[{"value":"A","label":"Dark ocean water"},{"value":"B","label":"Coniferous forest"},{"value":"C","label":"Fresh snow (80–90%)"},{"value":"D","label":"Black asphalt runway"}],"answer":"C"},{"id":35,"section":2,"question":"The troposphere is heated primarily:","options":[{"value":"A","label":"From above by direct absorption of short-wave sunlight"},{"value":"B","label":"From below by outgoing long-wave terrestrial infrared radiation"},{"value":"C","label":"By friction from winds"},{"value":"D","label":"By cosmic rays"}],"answer":"B"},{"id":36,"section":2,"question":"Which atmospheric gas is the single most effective absorber of outgoing terrestrial long-wave radiation?","options":[{"value":"A","label":"Nitrogen"},{"value":"B","label":"Oxygen"},{"value":"C","label":"Water vapour (followed by CO2)"},{"value":"D","label":"Argon"}],"answer":"C"},{"id":37,"section":2,"question":"On a clear day, the maximum surface air temperature normally occurs around:","options":[{"value":"A","label":"12:00 noon"},{"value":"B","label":"14:00 to 15:00 local time"},{"value":"C","label":"17:00 local time"},{"value":"D","label":"Sunset"}],"answer":"B"},{"id":38,"section":2,"question":"The minimum surface air temperature in a 24-hour cycle normally occurs:","options":[{"value":"A","label":"At midnight"},{"value":"B","label":"1 hour before sunrise"},{"value":"C","label":"Approximately 30 minutes after sunrise"},{"value":"D","label":"At 10:00 AM"}],"answer":"C"},{"id":39,"section":2,"question":"Why is the diurnal temperature range over oceans much smaller than over inland deserts?","options":[{"value":"A","label":"Water has a much higher specific heat than land (heats slowly, cools slowly)"},{"value":"B","label":"Oceans reflect 100% of sunlight"},{"value":"C","label":"There is no wind over oceans"},{"value":"D","label":"Oceans have zero water vapour"}],"answer":"A"},{"id":40,"section":2,"question":"How does a thick overcast cloud layer affect diurnal surface temperatures?","options":[{"value":"A","label":"Warmer days and colder nights"},{"value":"B","label":"Colder days (reflects sunlight) and warmer nights (traps outgoing IR)"},{"value":"C","label":"Colder days and colder nights"},{"value":"D","label":"No effect"}],"answer":"B"},{"id":41,"section":2,"question":"How does strong surface wind affect diurnal temperatures compared to calm conditions?","options":[{"value":"A","label":"Colder days and warmer nights (due to vertical mixing)"},{"value":"B","label":"Hotter days and colder nights"},{"value":"C","label":"Warmer days and warmer nights"},{"value":"D","label":"Colder days and colder nights"}],"answer":"A"},{"id":42,"section":2,"question":"In the Standard Isobaric Table, the 500 hPa pressure level corresponds approximately to:","options":[{"value":"A","label":"FL 050"},{"value":"B","label":"FL 100"},{"value":"C","label":"FL 180"},{"value":"D","label":"FL 300"}],"answer":"C"},{"id":43,"section":2,"question":"Which standard isobaric level corresponds approximately to FL 300 (30,000 ft)?","options":[{"value":"A","label":"700 hPa"},{"value":"B","label":"500 hPa"},{"value":"C","label":"300 hPa"},{"value":"D","label":"200 hPa"}],"answer":"C"},{"id":44,"section":2,"question":"The 850 hPa and 700 hPa levels correspond approximately to which Flight Levels?","options":[{"value":"A","label":"FL 050 and FL 100"},{"value":"B","label":"FL 100 and FL 180"},{"value":"C","label":"FL 240 and FL 340"},{"value":"D","label":"FL 340 and FL 380"}],"answer":"A"},{"id":45,"section":2,"question":"The 200 hPa standard pressure level corresponds approximately to:","options":[{"value":"A","label":"FL 240"},{"value":"B","label":"FL 300"},{"value":"C","label":"FL 340"},{"value":"D","label":"FL 380 / 390"}],"answer":"D"},{"id":46,"section":3,"question":"At approximately constant pressure, when an air parcel is warmed, its density generally:","options":[{"value":"A","label":"Increases"},{"value":"B","label":"Decreases as the parcel expands"},{"value":"C","label":"Remains unchanged"},{"value":"D","label":"Becomes zero"}],"answer":"B"},{"id":47,"section":3,"question":"With increasing altitude, atmospheric pressure decreases:","options":[{"value":"A","label":"Linearly"},{"value":"B","label":"Exponentially (rapidly at low levels, slower at high levels)"},{"value":"C","label":"Only above the tropopause"},{"value":"D","label":"At 1 hPa per 100 ft everywhere"}],"answer":"B"},{"id":48,"section":3,"question":"What is the approximate vertical height change for 1 hPa at MSL, 10,000 ft, and 30,000 ft respectively?","options":[{"value":"A","label":"27 ft, 37 ft, 64 ft"},{"value":"B","label":"64 ft, 37 ft, 27 ft"},{"value":"C","label":"27 ft, 27 ft, 27 ft"},{"value":"D","label":"10 ft, 50 ft, 100 ft"}],"answer":"A"},{"id":49,"section":3,"question":"In the semi-diurnal variation of atmospheric pressure, the two maxima occur at ______ and the two minima occur at ______:","options":[{"value":"A","label":"0400 & 1600; 1000 & 2200"},{"value":"B","label":"10:00 AM & 10:00 PM; 4:00 PM & 4:00 AM"},{"value":"C","label":"1200 & 0000; 0600 & 1800"},{"value":"D","label":"Sunrise & Sunset; Noon & Midnight"}],"answer":"B"},{"id":50,"section":3,"question":"Semi-diurnal pressure variation is most pronounced in:","options":[{"value":"A","label":"Polar regions"},{"value":"B","label":"The Tropics (e.g., India)"},{"value":"C","label":"High latitudes in winter"},{"value":"D","label":"The Stratosphere"}],"answer":"B"},{"id":51,"section":3,"question":"Isobars on a surface synoptic weather chart join places of equal:","options":[{"value":"A","label":"QNH"},{"value":"B","label":"QFE"},{"value":"C","label":"QFF (MSL pressure under actual conditions)"},{"value":"D","label":"Temperature"}],"answer":"C"},{"id":52,"section":3,"question":"Pressure Gradient is defined as the horizontal rate of change of pressure per unit distance, usually measured per:","options":[{"value":"A","label":"10 NM"},{"value":"B","label":"100 NM"},{"value":"C","label":"500 NM"},{"value":"D","label":"1,000 ft"}],"answer":"B"},{"id":53,"section":3,"question":"Closely spaced isobars on a surface weather chart indicate:","options":[{"value":"A","label":"A weak pressure gradient and generally light winds"},{"value":"B","label":"A steep pressure gradient and generally stronger winds"},{"value":"C","label":"A zero pressure gradient"},{"value":"D","label":"A stationary front"}],"answer":"B"},{"id":54,"section":3,"question":"Widely spaced isobars on a surface weather chart indicate:","options":[{"value":"A","label":"A steep pressure gradient and strong gales"},{"value":"B","label":"A weak pressure gradient and generally lighter winds"},{"value":"C","label":"A zero pressure gradient in all conditions"},{"value":"D","label":"A thunderstorm boundary"}],"answer":"B"},{"id":55,"section":3,"question":"Pressure Tendency is calculated over ______ in tropical countries like India, and over ______ in mid-latitudes:","options":[{"value":"A","label":"3 hours; 24 hours"},{"value":"B","label":"24 hours; 3 hours"},{"value":"C","label":"1 hour; 12 hours"},{"value":"D","label":"6 hours; 6 hours"}],"answer":"B"},{"id":56,"section":3,"question":"Around a Low Pressure system, surface winds blow:","options":[{"value":"A","label":"Clockwise and outward in NH"},{"value":"B","label":"Anti-clockwise and inward in NH; Clockwise and inward in SH"},{"value":"C","label":"Anti-clockwise in SH"},{"value":"D","label":"Straight outward"}],"answer":"B"},{"id":57,"section":3,"question":"In a Low Pressure system, vertical air motion is characterized by:","options":[{"value":"A","label":"Convergence aloft and subsidence"},{"value":"B","label":"Surface convergence, rising air (updrafts), and divergence aloft"},{"value":"C","label":"Pure horizontal flow"},{"value":"D","label":"Downward compression"}],"answer":"B"},{"id":58,"section":3,"question":"According to Buys Ballot's Law, if you stand with your back to the wind in the Northern Hemisphere, Low Pressure is on your:","options":[{"value":"A","label":"Right"},{"value":"B","label":"Left"},{"value":"C","label":"Front"},{"value":"D","label":"Back"}],"answer":"B"},{"id":59,"section":3,"question":"If an aircraft flies from higher pressure into lower pressure without resetting its altimeter, its true altitude will be:","options":[{"value":"A","label":"Higher than the indicated altitude"},{"value":"B","label":"Lower than the indicated altitude"},{"value":"C","label":"Equal to the indicated altitude"},{"value":"D","label":"Unaffected by the pressure change"}],"answer":"B"},{"id":60,"section":3,"question":"A line extending from a Low Pressure area along which pressure is lowest and away from which pressure increases is a:","options":[{"value":"A","label":"Ridge of High"},{"value":"B","label":"Trough of Low"},{"value":"C","label":"Col"},{"value":"D","label":"Isobar"}],"answer":"B"},{"id":61,"section":3,"question":"According to IMD / IC Joshi classification, a Low Pressure system with surface winds of 17–27 kts is a:","options":[{"value":"A","label":"Low Pressure Area"},{"value":"B","label":"Depression"},{"value":"C","label":"Deep Depression"},{"value":"D","label":"Cyclonic Storm"}],"answer":"B"},{"id":62,"section":3,"question":"In IMD classification, a Cyclonic Storm and a Severe Cyclonic Storm have wind speeds of ______ and ______ respectively:","options":[{"value":"A","label":"28–33 kts; 34–47 kts"},{"value":"B","label":"34–47 kts; 48–63 kts"},{"value":"C","label":"48–63 kts; ≥ 64 kts"},{"value":"D","label":"17–27 kts; 28–33 kts"}],"answer":"B"},{"id":63,"section":3,"question":"Surface winds in a Low Pressure system are reported as 33 m/s (1 m/s ≈ 1.94 kts). How is this system classified?","options":[{"value":"A","label":"Deep Depression"},{"value":"B","label":"Cyclonic Storm"},{"value":"C","label":"Severe Cyclonic Storm"},{"value":"D","label":"Very Severe Cyclonic Storm (VSCS; 64–90 kt)"}],"answer":"D"},{"id":64,"section":3,"question":"A High Pressure system (Anticyclone) is characterized by:","options":[{"value":"A","label":"Clockwise winds in NH, convergence aloft, subsidence, and fair/dry weather"},{"value":"B","label":"Anti-clockwise winds in NH and heavy rain"},{"value":"C","label":"Closely packed isobars and severe turbulence"},{"value":"D","label":"Updrafts and Cb clouds"}],"answer":"A"},{"id":65,"section":3,"question":"A U-shaped extension of high pressure from an anticyclone is called a:","options":[{"value":"A","label":"Trough"},{"value":"B","label":"Ridge (Wedge) of High"},{"value":"C","label":"Col"},{"value":"D","label":"Front"}],"answer":"B"},{"id":66,"section":3,"question":"A region of uniform pressure and light/calm variable winds situated between two Highs and two Lows is a:","options":[{"value":"A","label":"Trough"},{"value":"B","label":"Ridge"},{"value":"C","label":"Col"},{"value":"D","label":"Depression"}],"answer":"C"},{"id":67,"section":3,"question":"For an airfield located ABOVE Mean Sea Level on a day that is COLDER than ISA, which relationship holds true?","options":[{"value":"A","label":"QNH < QFF"},{"value":"B","label":"QFF < QNH"},{"value":"C","label":"QNH = QFF"},{"value":"D","label":"QFE > QNH"}],"answer":"A"},{"id":68,"section":3,"question":"For an airfield located ABOVE MSL on a day that is HOTTER than ISA:","options":[{"value":"A","label":"QNH < QFF"},{"value":"B","label":"QFF < QNH"},{"value":"C","label":"QNH = QFF"},{"value":"D","label":"QFF = QFE"}],"answer":"B"},{"id":69,"section":3,"question":"For an airfield located BELOW MSL on a COLDER-than-ISA day:","options":[{"value":"A","label":"QNH < QFF"},{"value":"B","label":"QFF < QNH"},{"value":"C","label":"QNH = QFF"},{"value":"D","label":"QFE < QNH"}],"answer":"B"},{"id":70,"section":3,"question":"When is QNH exactly equal to QFF at any aerodrome?","options":[{"value":"A","label":"Never"},{"value":"B","label":"When the airfield is at MSL or when the temperature equals ISA"},{"value":"C","label":"Only at night"},{"value":"D","label":"Only in winter"}],"answer":"B"},{"id":71,"section":4,"question":"Why are Alcohol thermometers used instead of Mercury thermometers in extremely cold polar regions?","options":[{"value":"A","label":"Alcohol is heavier"},{"value":"B","label":"Mercury freezes at −39°C, whereas alcohol freezes at −114°C"},{"value":"C","label":"Mercury boils at 0°C"},{"value":"D","label":"Alcohol is cheaper"}],"answer":"B"},{"id":72,"section":4,"question":"At what temperature do the Celsius and Fahrenheit scales give the exact same numerical reading?","options":[{"value":"A","label":"0°"},{"value":"B","label":"−32°"},{"value":"C","label":"−40°"},{"value":"D","label":"+100°"}],"answer":"C"},{"id":73,"section":4,"question":"Convert +25°C to Fahrenheit and Kelvin:","options":[{"value":"A","label":"77°F and 298 K"},{"value":"B","label":"57°F and 298 K"},{"value":"C","label":"77°F and 248 K"},{"value":"D","label":"45°F and 273 K"}],"answer":"A"},{"id":74,"section":4,"question":"A Stevenson Screen is mounted at a standard height of ______ above grass and has ______ walls painted white:","options":[{"value":"A","label":"1.25 m (4 ft); louvered"},{"value":"B","label":"3 m (10 ft); solid glass"},{"value":"C","label":"0.5 m; black metal"},{"value":"D","label":"10 m; solid wood"}],"answer":"A"},{"id":75,"section":4,"question":"Wet Bulb Temperature is measured by covering a thermometer bulb with a wet muslin cloth and relies on the principle of:","options":[{"value":"A","label":"Conduction"},{"value":"B","label":"Evaporative cooling (adiabatic saturation)"},{"value":"C","label":"Radiation"},{"value":"D","label":"Compression"}],"answer":"B"},{"id":76,"section":4,"question":"The temperature to which a parcel of air must be cooled at constant pressure to become 100% saturated is the:","options":[{"value":"A","label":"Dry Bulb Temperature"},{"value":"B","label":"Dew Point Temperature"},{"value":"C","label":"Wet Bulb Temperature"},{"value":"D","label":"Virtual Temperature"}],"answer":"B"},{"id":77,"section":4,"question":"How does the density of moist air compare to dry air at the same temperature and pressure?","options":[{"value":"A","label":"Moist air is denser than dry air"},{"value":"B","label":"Moist air is LESS dense than dry air (water vapour is ~5/8 as dense as dry air)"},{"value":"C","label":"Both have identical density"},{"value":"D","label":"Moist air is twice as heavy"}],"answer":"B"},{"id":78,"section":4,"question":"As air temperature increases, the capacity of air to hold water vapour:","options":[{"value":"A","label":"Decreases"},{"value":"B","label":"Increases"},{"value":"C","label":"Remains constant"},{"value":"D","label":"Drops to zero"}],"answer":"B"},{"id":79,"section":4,"question":"Relative Humidity (RH) is measured using an instrument called a:","options":[{"value":"A","label":"Barometer"},{"value":"B","label":"Psychrometer (wet & dry bulb) / Hygrometer"},{"value":"C","label":"Anemometer"},{"value":"D","label":"Transmissometer"}],"answer":"B"},{"id":80,"section":4,"question":"If the temperature of an unsaturated air parcel increases while its water vapour content remains unchanged, its Relative Humidity will:","options":[{"value":"A","label":"Increase"},{"value":"B","label":"Decrease"},{"value":"C","label":"Remain 100%"},{"value":"D","label":"Not change"}],"answer":"B"},{"id":81,"section":4,"question":"When Dry Bulb Temperature equals Dew Point Temperature, the Relative Humidity is:","options":[{"value":"A","label":"0%"},{"value":"B","label":"50%"},{"value":"C","label":"75%"},{"value":"D","label":"100%"}],"answer":"D"},{"id":82,"section":4,"question":"According to aviation rules of thumb, if (Dry Bulb − Dew Point) is greater than 10°C, the air is classified as ______, and if less than 10°C, as ______:","options":[{"value":"A","label":"Moist; Dry"},{"value":"B","label":"Dry; Moist"},{"value":"C","label":"Saturated; Super-saturated"},{"value":"D","label":"Unstable; Stable"}],"answer":"B"},{"id":83,"section":4,"question":"The mass of water vapour present per unit mass of DRY air (in g/kg) is called ______, whereas per unit mass of MOIST air is ______:","options":[{"value":"A","label":"Specific Humidity; Humidity Mixing Ratio"},{"value":"B","label":"Humidity Mixing Ratio; Specific Humidity"},{"value":"C","label":"Relative Humidity; Dew Point"},{"value":"D","label":"Absolute Humidity; Vapour Pressure"}],"answer":"B"},{"id":84,"section":4,"question":"Which combination of atmospheric conditions produces the WORST aircraft take-off and climb performance?","options":[{"value":"A","label":"Low elevation, cold, dry"},{"value":"B","label":"High elevation, hot, humid (\"High, Hot, and Humid\")"},{"value":"C","label":"Sea level, cold, humid"},{"value":"D","label":"High elevation, cold, dry"}],"answer":"B"},{"id":85,"section":4,"question":"In aviation weather reports, sky coverage is reported in Oktas, which divides the sky into:","options":[{"value":"A","label":"4 quarters"},{"value":"B","label":"8 eighths"},{"value":"C","label":"10 tenths"},{"value":"D","label":"12 sectors"}],"answer":"B"},{"id":86,"section":4,"question":"Which Okta ranges correspond to FEW, SCATTERED, BROKEN, and OVERCAST respectively?","options":[{"value":"A","label":"1–2, 3–4, 5–7, 8"},{"value":"B","label":"1–3, 4–5, 6–7, 8"},{"value":"C","label":"0–1, 2–4, 5–6, 7–8"},{"value":"D","label":"1–2, 3–5, 6–7, 8"}],"answer":"A"},{"id":87,"section":4,"question":"By ICAO/DGCA definition, the \"Ceiling\" is the height of the lowest cloud layer covering:","options":[{"value":"A","label":"1–2 oktas (FEW)"},{"value":"B","label":"3–4 oktas (SCT)"},{"value":"C","label":"More than half the sky — 5 to 8 oktas (BKN or OVC)"},{"value":"D","label":"8 oktas only"}],"answer":"C"},{"id":88,"section":4,"question":"The Dry Adiabatic Lapse Rate (DALR) for unsaturated rising air is:","options":[{"value":"A","label":"1.5°C / 1000 ft"},{"value":"B","label":"1.98°C / 1000 ft"},{"value":"C","label":"3.0°C / 1000 ft (9.8°C / km)"},{"value":"D","label":"5.0°C / 1000 ft"}],"answer":"C"},{"id":89,"section":4,"question":"Why is the Saturated Adiabatic Lapse Rate (SALR ≈ 1.5°C/1000 ft) less than the DALR?","options":[{"value":"A","label":"Saturated air is heavier"},{"value":"B","label":"Latent heat released during condensation partially offsets adiabatic cooling"},{"value":"C","label":"Gravity is weaker in clouds"},{"value":"D","label":"Sunlight heats the cloud"}],"answer":"B"},{"id":90,"section":4,"question":"The atmosphere is said to be ABSOLUTELY UNSTABLE when:","options":[{"value":"A","label":"ELR < SALR"},{"value":"B","label":"SALR < ELR < DALR"},{"value":"C","label":"ELR > DALR (> 3°C / 1000 ft)"},{"value":"D","label":"ELR = 0"}],"answer":"C"},{"id":91,"section":4,"question":"Conditional Instability exists when the Environmental Lapse Rate (ELR) lies:","options":[{"value":"A","label":"Above DALR"},{"value":"B","label":"Between SALR and DALR (1.5°C < ELR < 3.0°C per 1000 ft)"},{"value":"C","label":"Below SALR"},{"value":"D","label":"Below 0°C/1000 ft"}],"answer":"B"},{"id":92,"section":4,"question":"If Surface Temperature is 32°C and Dew Point is 24°C, what is the approximate convective cloud base?","options":[{"value":"A","label":"1,600 ft AGL"},{"value":"B","label":"3,200 ft AGL"},{"value":"C","label":"4,800 ft AGL"},{"value":"D","label":"8,000 ft AGL"}],"answer":"B"},{"id":93,"section":4,"question":"A temperature inversion (temperature increasing with height) represents:","options":[{"value":"A","label":"Extreme instability"},{"value":"B","label":"Marked atmospheric stability"},{"value":"C","label":"Conditional instability"},{"value":"D","label":"Super-adiabatic conditions"}],"answer":"B"},{"id":94,"section":4,"question":"When an unsaturated parcel of air subsides (descends) adiabatically, it warms at:","options":[{"value":"A","label":"1.5°C / 1000 ft"},{"value":"B","label":"1.98°C / 1000 ft"},{"value":"C","label":"3.0°C / 1000 ft (DALR)"},{"value":"D","label":"0°C / 1000 ft"}],"answer":"C"},{"id":95,"section":4,"question":"If a parcel of air is lifted to its Condensation Level and then continues rising, its cooling rate changes from:","options":[{"value":"A","label":"SALR to DALR"},{"value":"B","label":"DALR to SALR"},{"value":"C","label":"ELR to DALR"},{"value":"D","label":"Zero to 3°C/1000 ft"}],"answer":"B"},{"id":96,"section":5,"question":"Which statement best describes typical high-level clouds such as Cirrus, Cirrostratus, and Cirrocumulus?","options":[{"value":"A","label":"They consist mainly of liquid water droplets and commonly produce structural icing"},{"value":"B","label":"They consist mainly of ice crystals and generally do not produce significant airframe icing"},{"value":"C","label":"They are composed entirely of hail and indicate thunderstorms"},{"value":"D","label":"They form only below 2,000 ft"}],"answer":"B"},{"id":97,"section":5,"question":"Which cloud produces an optical \"Halo\" around the Sun or Moon?","options":[{"value":"A","label":"Altostratus (As)"},{"value":"B","label":"Cirrostratus (Cs)"},{"value":"C","label":"Stratus (St)"},{"value":"D","label":"Cumulus (Cu)"}],"answer":"B"},{"id":98,"section":5,"question":"Which cloud produces a \"Corona\" effect and continuous light rain or drizzle?","options":[{"value":"A","label":"Cirrus (Ci)"},{"value":"B","label":"Altostratus (As)"},{"value":"C","label":"Cirrocumulus (Cc)"},{"value":"D","label":"Fair-weather Cumulus"}],"answer":"B"},{"id":99,"section":5,"question":"Precipitation falling from a cloud base that evaporates before reaching the Earth's surface is called:","options":[{"value":"A","label":"Mammatus"},{"value":"B","label":"Virga"},{"value":"C","label":"Tuba"},{"value":"D","label":"Halo"}],"answer":"B"},{"id":100,"section":5,"question":"Which cloud is typically associated with widespread continuous precipitation and can produce significant airframe icing, often with less turbulence than Cumulonimbus?","options":[{"value":"A","label":"Cumulonimbus (Cb)"},{"value":"B","label":"Nimbostratus (Ns)"},{"value":"C","label":"Stratus (St)"},{"value":"D","label":"Altocumulus (Ac)"}],"answer":"B"},{"id":101,"section":5,"question":"Which cloud is associated with BOTH severe icing and severe turbulence, plus hail, lightning, and showers?","options":[{"value":"A","label":"Nimbostratus (Ns)"},{"value":"B","label":"Cumulonimbus (Cb)"},{"value":"C","label":"Stratocumulus (Sc)"},{"value":"D","label":"Cirrostratus (Cs)"}],"answer":"B"},{"id":102,"section":5,"question":"What are the three essential conditions required for the formation of a Cumulonimbus (Cb) cloud?","options":[{"value":"A","label":"RH < 50%, inversion, subsidence"},{"value":"B","label":"RH > 75%, steep ELR (instability), and an uplifting/triggering action"},{"value":"C","label":"Calm wind, clear sky, high pressure"},{"value":"D","label":"Cold sea, warm land, subsidence"}],"answer":"B"},{"id":103,"section":5,"question":"The total life cycle of a single-cell Cumulonimbus (Cb) cloud is approximately:","options":[{"value":"A","label":"15–20 minutes"},{"value":"B","label":"2 to 3 hours"},{"value":"C","label":"12 hours"},{"value":"D","label":"24 to 48 hours"}],"answer":"B"},{"id":104,"section":5,"question":"During Stage 1 (Cumulus / Developing Stage, lasting 20–30 mins) of a Cb cloud, air motion consists of:","options":[{"value":"A","label":"Downdrafts only"},{"value":"B","label":"Updrafts only (up to 100 fps / 6,000 fpm)"},{"value":"C","label":"Equal updrafts and downdrafts"},{"value":"D","label":"Horizontal winds only"}],"answer":"B"},{"id":105,"section":5,"question":"The Mature Stage (Stage 2) of a thunderstorm begins when:","options":[{"value":"A","label":"The anvil forms"},{"value":"B","label":"Precipitation (rain) starts reaching the ground and downdrafts develop"},{"value":"C","label":"Updrafts stop completely"},{"value":"D","label":"The cloud dissipates"}],"answer":"B"},{"id":106,"section":5,"question":"In the Mature Stage of a Cb, updrafts (100 fps / 6,000 fpm) carry a ______ charge in the upper cloud, while downdrafts (40 fps / 2,400 fpm) carry a ______ charge near the base:","options":[{"value":"A","label":"Negative (−ve); Positive (+ve)"},{"value":"B","label":"Positive (+ve); Negative (−ve)"},{"value":"C","label":"Neutral; Positive (+ve)"},{"value":"D","label":"Negative (−ve); Neutral"}],"answer":"B"},{"id":107,"section":5,"question":"Stage 3 (Dissipating Stage, ~30 mins) of a Cb cloud is characterized by:","options":[{"value":"A","label":"Updrafts only"},{"value":"B","label":"Downdrafts only (40 fps / 2,400 fpm) and formation of a fibrous Anvil"},{"value":"C","label":"Rapid vertical growth"},{"value":"D","label":"Maximum rainfall rate"}],"answer":"B"},{"id":108,"section":5,"question":"The direction in which a Cb Anvil spreads indicates the direction of:","options":[{"value":"A","label":"Surface wind"},{"value":"B","label":"Upper-level winds at the tropopause/cloud top"},{"value":"C","label":"True North"},{"value":"D","label":"Updrafts"}],"answer":"B"},{"id":109,"section":5,"question":"The horizontal movement of a thunderstorm is steered primarily by winds between:","options":[{"value":"A","label":"Surface and 2,000 ft"},{"value":"B","label":"10,000 ft and 15,000 ft"},{"value":"C","label":"30,000 ft and 40,000 ft"},{"value":"D","label":"50,000 ft and 60,000 ft"}],"answer":"B"},{"id":110,"section":5,"question":"A \"Cloud Burst\" (such as the Kedarnath disaster) occurs when:","options":[{"value":"A","label":"Winds at 10,000–15,000 ft are weak/calm, keeping the Cb stationary over mountains so it dumps all its water in one spot"},{"value":"B","label":"A thunderstorm moves at 100 kts"},{"value":"C","label":"Two cold fronts collide over the ocean"},{"value":"D","label":"Radiation fog lifts rapidly"}],"answer":"A"},{"id":111,"section":5,"question":"Over inland India, thunderstorm activity reaches its diurnal maximum:","options":[{"value":"A","label":"Early morning"},{"value":"B","label":"Afternoon (~14:00 onwards) due to intense solar heating"},{"value":"C","label":"Midnight"},{"value":"D","label":"Sunrise"}],"answer":"B"},{"id":112,"section":5,"question":"In well-defined valleys (e.g., Mawsynram/Cherrapunji) and over coastal seas, thunderstorm activity is maximum during:","options":[{"value":"A","label":"Afternoon"},{"value":"B","label":"Night / early morning"},{"value":"C","label":"Midday"},{"value":"D","label":"10:00 AM"}],"answer":"B"},{"id":113,"section":5,"question":"Violent pre-monsoon afternoon thunderstorms in West Bengal, Bihar, and Odisha are locally known as:","options":[{"value":"A","label":"Loo"},{"value":"B","label":"Nor'westers / Kal Baisakhi"},{"value":"C","label":"Mango showers"},{"value":"D","label":"Western Disturbances"}],"answer":"B"},{"id":114,"section":5,"question":"A Microburst has a horizontal diameter of ______, lasts ______, and is best detected by ______:","options":[{"value":"A","label":"20 NM; 1 hour; Barometer"},{"value":"B","label":"≤ 4 km (2 NM); ≤ 5 minutes (peak 1–2 mins); Doppler Radar"},{"value":"C","label":"50 km; 30 mins; Hygrometer"},{"value":"D","label":"100 m; 10 seconds; Altimeter"}],"answer":"B"},{"id":115,"section":5,"question":"During a microburst, vertical downdrafts can reach ______ and horizontal outflow winds can reach ______:","options":[{"value":"A","label":"20 kts; 30 kts"},{"value":"B","label":"55 kts (~5500–6000 fpm); 80 kts"},{"value":"C","label":"100 kts; 200 kts"},{"value":"D","label":"10 kts; 15 kts"}],"answer":"B"},{"id":116,"section":5,"question":"An aircraft flying into a microburst on final approach experiences:","options":[{"value":"A","label":"Tailwind → Updraft → Headwind"},{"value":"B","label":"Sudden Headwind (pitch/climb) → Violent Downdraft → Sudden Tailwind (airspeed loss/sink)"},{"value":"C","label":"Smooth laminar flow"},{"value":"D","label":"Constant crosswind only"}],"answer":"B"},{"id":117,"section":5,"question":"A rotating column of air extending from a Cb cloud that does NOT touch the ground is a ______, whereas if it touches water it is a ______:","options":[{"value":"A","label":"Tornado; Microburst"},{"value":"B","label":"Funnel Cloud (Tuba); Waterspout"},{"value":"C","label":"Roll cloud; Squall"},{"value":"D","label":"Virga; Mammatus"}],"answer":"B"},{"id":118,"section":5,"question":"Lens-shaped clouds that form over/downwind of mountains and indicate Mountain Waves and severe Clear Air Turbulence (CAT) are:","options":[{"value":"A","label":"Altocumulus Castellanus"},{"value":"B","label":"Altocumulus Lenticularis"},{"value":"C","label":"Cumulus Humilis"},{"value":"D","label":"Cirrus Uncinus"}],"answer":"B"},{"id":119,"section":5,"question":"Turret-shaped mid-level clouds that indicate upper instability and have the highest chance of developing into Cb are:","options":[{"value":"A","label":"Altocumulus Castellanus"},{"value":"B","label":"Altocumulus Lenticularis"},{"value":"C","label":"Stratus Fractus"},{"value":"D","label":"Cirrostratus"}],"answer":"A"},{"id":120,"section":5,"question":"Match the cloud species: Cumulus with cauliflower-like vertical growth is ______, while Cb with a fibrous anvil is ______:","options":[{"value":"A","label":"Humilis; Calvus"},{"value":"B","label":"Congestus; Capillatus"},{"value":"C","label":"Mediocris; Mammatus"},{"value":"D","label":"Tuba; Virga"}],"answer":"B"},{"id":121,"section":5,"question":"In aviation meteorology, SIGMET stands for:","options":[{"value":"A","label":"Significant METAR Report"},{"value":"B","label":"Significant Meteorological Information"},{"value":"C","label":"Signal Meteorology"},{"value":"D","label":"Surface Ice & Gust Measurement"}],"answer":"B"},{"id":122,"section":5,"question":"A sudden increase in wind speed lasting LESS than 1 minute is a ______, whereas one lasting 1 minute or more is a ______:","options":[{"value":"A","label":"Squall; Gust"},{"value":"B","label":"Gust; Squall"},{"value":"C","label":"Microburst; Tornado"},{"value":"D","label":"Veering; Backing"}],"answer":"B"},{"id":123,"section":5,"question":"A narrow band of active thunderstorms often forming ahead of a fast-moving cold front is called a:","options":[{"value":"A","label":"Warm sector"},{"value":"B","label":"Squall line"},{"value":"C","label":"Col"},{"value":"D","label":"Ridge"}],"answer":"B"},{"id":124,"section":5,"question":"By what minimum distance should an aircraft circumnavigate a severe Cumulonimbus cell?","options":[{"value":"A","label":"2 NM"},{"value":"B","label":"5 NM"},{"value":"C","label":"20 NM"},{"value":"D","label":"100 NM"}],"answer":"C"},{"id":125,"section":5,"question":"In a heavy tropical downpour, horizontal visibility can drop to:","options":[{"value":"A","label":"5 km"},{"value":"B","label":"2 km"},{"value":"C","label":"Tens of metres"},{"value":"D","label":"10 NM"}],"answer":"C"},{"id":126,"section":6,"question":"Horizontal visibility at an aerodrome is measured instrumentally by a:","options":[{"value":"A","label":"Ceilometer"},{"value":"B","label":"Transmissometer"},{"value":"C","label":"Barograph"},{"value":"D","label":"Psychrometer"}],"answer":"B"},{"id":127,"section":6,"question":"Runway Visual Range (RVR) is issued worldwide when visibility falls below ______, and in India when it falls below ______:","options":[{"value":"A","label":"1,000 m; 1,500 m"},{"value":"B","label":"1,500 m; 2,000 m"},{"value":"C","label":"2,000 m; 3,000 m"},{"value":"D","label":"500 m; 1,000 m"}],"answer":"B"},{"id":128,"section":6,"question":"What is the ICAO visibility threshold for reporting FOG (FG)?","options":[{"value":"A","label":"Less than 5,000 m"},{"value":"B","label":"Less than 2,000 m"},{"value":"C","label":"Less than 1,000 m"},{"value":"D","label":"Less than 100 m"}],"answer":"C"},{"id":129,"section":6,"question":"Mist (BR) occurs when Relative Humidity is ______ and visibility is ______:","options":[{"value":"A","label":"< 75%; > 2,000 m"},{"value":"B","label":"≥ 75%; 1,000 m to 2,000 m (up to 5,000 m ICAO)"},{"value":"C","label":"100%; < 500 m"},{"value":"D","label":"< 50%; < 1,000 m"}],"answer":"B"},{"id":130,"section":6,"question":"Haze (HZ) is caused by dry suspended dust/smoke particles with Relative Humidity ______ and visibility ______:","options":[{"value":"A","label":"< 75%; > 2,000 m"},{"value":"B","label":"> 90%; < 1,000 m"},{"value":"C","label":"100%; 500 m"},{"value":"D","label":"≥ 75%; 1,000 m"}],"answer":"A"},{"id":131,"section":6,"question":"Which three conditions are essential for the formation of Radiation Fog?","options":[{"value":"A","label":"High RH (> 75%), Clear sky, Light wind (2–5 kts)"},{"value":"B","label":"Overcast sky, strong wind (> 20 kts), low RH"},{"value":"C","label":"Warm sea, cold land, afternoon heating"},{"value":"D","label":"Heavy rain, steep ELR, high pressure"}],"answer":"A"},{"id":132,"section":6,"question":"Why is a clear sky necessary for Radiation Fog formation?","options":[{"value":"A","label":"It makes nights warmer"},{"value":"B","label":"It allows outgoing terrestrial radiation to escape freely, cooling the ground rapidly to form a nocturnal inversion"},{"value":"C","label":"It increases wind speed"},{"value":"D","label":"It prevents evaporation"}],"answer":"B"},{"id":133,"section":6,"question":"Why does Radiation Fog require a light wind (2–5 kts) rather than dead calm (0 kts)?","options":[{"value":"A","label":"Dead calm only forms dew/frost on grass; light wind mixes cooled air upward to thicken the fog layer"},{"value":"B","label":"Wind brings moisture from the stratosphere"},{"value":"C","label":"Calm air is too warm"},{"value":"D","label":"Wind prevents condensation"}],"answer":"A"},{"id":134,"section":6,"question":"If wind speed increases above 10–15 kts in a Radiation Fog area, the fog will:","options":[{"value":"A","label":"Become denser at the surface"},{"value":"B","label":"Lift off the ground into low Stratus clouds (or disperse)"},{"value":"C","label":"Turn into hail"},{"value":"D","label":"Turn into advection fog"}],"answer":"B"},{"id":135,"section":6,"question":"Radiation fog is strictly a ______ fog and in North India occurs predominantly in winter after the passage of ______:","options":[{"value":"A","label":"Sea; Tropical cyclones"},{"value":"B","label":"Land; Western Disturbances"},{"value":"C","label":"Mountain; Sea breezes"},{"value":"D","label":"Coastal; Monsoons"}],"answer":"B"},{"id":136,"section":6,"question":"Radiation fog normally dissipates ______ hours after sunrise due to solar heating:","options":[{"value":"A","label":"1 to 3 hours"},{"value":"B","label":"8 to 10 hours"},{"value":"C","label":"Immediately at dawn"},{"value":"D","label":"Never dissipates"}],"answer":"A"},{"id":137,"section":6,"question":"Fog formed when warm, moist air blows horizontally over a colder land or sea surface is called:","options":[{"value":"A","label":"Radiation Fog"},{"value":"B","label":"Advection Fog"},{"value":"C","label":"Steaming Fog"},{"value":"D","label":"Hill Fog"}],"answer":"B"},{"id":138,"section":6,"question":"Unlike Radiation Fog, Advection Fog:","options":[{"value":"A","label":"Forms only at night"},{"value":"B","label":"Can form day or night, moves in as a thick bank, and forms over both land and sea"},{"value":"C","label":"Requires dead calm winds"},{"value":"D","label":"Occurs only in deserts"}],"answer":"B"},{"id":139,"section":6,"question":"Steaming Fog (Arctic Sea Smoke) forms when:","options":[{"value":"A","label":"Warm air blows over cold ice"},{"value":"B","label":"Very cold air blows over a much warmer water body"},{"value":"C","label":"Rain falls through dry air"},{"value":"D","label":"Air descends a mountain"}],"answer":"B"},{"id":140,"section":6,"question":"Frontal Fog is most commonly associated with the passage of a:","options":[{"value":"A","label":"Cold front"},{"value":"B","label":"Warm front (warm rain saturating cold air below)"},{"value":"C","label":"Ridge of high pressure"},{"value":"D","label":"Sea breeze"}],"answer":"B"},{"id":141,"section":6,"question":"Hill (Upslope) Fog forms because warm, moist air blowing up a slope cools:","options":[{"value":"A","label":"By conduction"},{"value":"B","label":"Adiabatically by expansion to its dew point"},{"value":"C","label":"By radiation"},{"value":"D","label":"By compression"}],"answer":"B"},{"id":142,"section":6,"question":"Freezing Fog consists of:","options":[{"value":"A","label":"Ice crystals only"},{"value":"B","label":"Supercooled water droplets at sub-zero temperatures that freeze on impact"},{"value":"C","label":"Dry dust"},{"value":"D","label":"Snowflakes"}],"answer":"B"},{"id":143,"section":6,"question":"In a METAR report, 2400 1400SW indicates:","options":[{"value":"A","label":"Wind 240° at 14 kts"},{"value":"B","label":"Prevailing visibility 2400 m, with minimum visibility 1400 m to the Southwest (Multidirectional visibility)"},{"value":"C","label":"Cloud base 2400 ft"},{"value":"D","label":"RVR 1400 m"}],"answer":"B"},{"id":144,"section":6,"question":"Why is Slant Visibility on final approach often worse than reported horizontal visibility in shallow fog?","options":[{"value":"A","label":"The pilot looks diagonally through a longer path of fog than a horizontal sensor"},{"value":"B","label":"Windshields magnify fog"},{"value":"C","label":"Fog is thicker at 10,000 ft"},{"value":"D","label":"Altimeter lag"}],"answer":"A"},{"id":145,"section":6,"question":"Which condition is MOST favourable for Radiation Fog to thicken slightly just after sunrise before dissipating?","options":[{"value":"A","label":"Strong gale winds"},{"value":"B","label":"Initial gentle solar warming evaporating dew and causing slight convective mixing"},{"value":"C","label":"Heavy hail"},{"value":"D","label":"Sudden pressure rise of 20 hPa"}],"answer":"B"},{"id":146,"section":7,"question":"The Inter-Tropical Convergence Zone (ITCZ) migrates seasonally between approximately:","options":[{"value":"A","label":"0° and 10°N"},{"value":"B","label":"23½°N and 23½°S"},{"value":"C","label":"30°N and 60°N"},{"value":"D","label":"66½°N and 66½°S"}],"answer":"B"},{"id":147,"section":7,"question":"The Coriolis Force acts at 90° to the wind direction, deflecting moving air to the ______ in the NH and to the ______ in the SH:","options":[{"value":"A","label":"Left; Right"},{"value":"B","label":"Right; Left"},{"value":"C","label":"Left; Left"},{"value":"D","label":"Right; Right"}],"answer":"B"},{"id":148,"section":7,"question":"The formula for Coriolis Force (CF) is:","options":[{"value":"A","label":"2 × ρ × Ω × V × sin(Lat)"},{"value":"B","label":"2 × ρ × Ω × V × cos(Lat)"},{"value":"C","label":"ρ × V2 / r"},{"value":"D","label":"P / (ρ × T)"}],"answer":"A"},{"id":149,"section":7,"question":"Where is the Coriolis Force ZERO, and where is it MAXIMUM?","options":[{"value":"A","label":"Zero at Poles; Max at Equator"},{"value":"B","label":"Zero at Equator (0°); Max at Poles (90°)"},{"value":"C","label":"Zero at 45°; Max at Equator"},{"value":"D","label":"Constant at all latitudes"}],"answer":"B"},{"id":150,"section":7,"question":"Geostrophic Wind is the theoretical wind resulting from the exact balance between:","options":[{"value":"A","label":"Pressure Gradient Force (PGF) and Coriolis Force"},{"value":"B","label":"PGF and Centripetal Force"},{"value":"C","label":"Coriolis and Friction"},{"value":"D","label":"Gravity and Lift"}],"answer":"A"},{"id":151,"section":7,"question":"Geostrophic Wind blows:","options":[{"value":"A","label":"Perpendicular to isobars from High to Low"},{"value":"B","label":"Parallel to straight, parallel isobars above the friction layer"},{"value":"C","label":"In tight circles around tornadoes"},{"value":"D","label":"At 45° across isobars"}],"answer":"B"},{"id":152,"section":7,"question":"Gradient Wind blows parallel to curved isobars and represents a balance of:","options":[{"value":"A","label":"PGF and Friction"},{"value":"B","label":"PGF, Coriolis Force, and Centripetal Force"},{"value":"C","label":"Coriolis and Gravity"},{"value":"D","label":"PGF only"}],"answer":"B"},{"id":153,"section":7,"question":"Cyclostrophic Wind (balance of PGF and Centripetal Force where Coriolis is negligible) occurs in:","options":[{"value":"A","label":"Large mid-latitude highs"},{"value":"B","label":"Tornadoes, dust devils, and intense small-scale vortices near the Equator"},{"value":"C","label":"Sea breezes"},{"value":"D","label":"Jet streams"}],"answer":"B"},{"id":154,"section":7,"question":"Below 2,000–3,000 ft AGL (the Friction Layer) in the Northern Hemisphere, surface friction slows the wind and causes it to:","options":[{"value":"A","label":"Veer and increase"},{"value":"B","label":"Back and cross the isobars (~30° over land, 10–15° over sea) toward Low Pressure"},{"value":"C","label":"Blow parallel to isobars"},{"value":"D","label":"Blow toward High Pressure"}],"answer":"B"},{"id":155,"section":7,"question":"As an aircraft climbs from the surface up to 3,000 ft in the Northern Hemisphere, the wind normally:","options":[{"value":"A","label":"Backs and decreases"},{"value":"B","label":"Veers and increases in speed"},{"value":"C","label":"Remains unchanged"},{"value":"D","label":"Reverses by 180°"}],"answer":"B"},{"id":156,"section":7,"question":"A change in wind direction from 220° to 260° is called ______, whereas from 260° to 220° is ______:","options":[{"value":"A","label":"Backing; Veering"},{"value":"B","label":"Veering (clockwise); Backing (anti-clockwise)"},{"value":"C","label":"Gusting; Squalling"},{"value":"D","label":"Drift; Topple"}],"answer":"B"},{"id":157,"section":7,"question":"A Sea Breeze blows during the ______ from ______ to ______:","options":[{"value":"A","label":"Night; Land to Sea"},{"value":"B","label":"Day; Cool Sea (High P) to Warm Land (Low P)"},{"value":"C","label":"Night; Sea to Land"},{"value":"D","label":"Day; Land to Sea"}],"answer":"B"},{"id":158,"section":7,"question":"Typical maximum speed, inland penetration, and vertical depth of a Sea Breeze are:","options":[{"value":"A","label":"7 kts, 5 NM, 500 ft"},{"value":"B","label":"15–35 kts, ~25 NM (50 km) inland, ~3,000 ft (1 km) thick"},{"value":"C","label":"60 kts, 200 NM, 30,000 ft"},{"value":"D","label":"2 kts, 1 NM, 100 ft"}],"answer":"B"},{"id":159,"section":7,"question":"A Land Breeze blows at night from Land to Sea and is much weaker than a Sea Breeze (typically up to ______ kts) because:","options":[{"value":"A","label":"~7 kts; the night temperature contrast between land and sea is smaller than during the day"},{"value":"B","label":"~40 kts; Coriolis is stronger at night"},{"value":"C","label":"~25 kts; land heats up at night"},{"value":"D","label":"0 kts; wind stops at night"}],"answer":"A"},{"id":160,"section":7,"question":"Daytime upslope mountain winds are called ______ winds, while nighttime cold downslope winds are ______ winds:","options":[{"value":"A","label":"Katabatic; Anabatic"},{"value":"B","label":"Anabatic; Katabatic"},{"value":"C","label":"Geostrophic; Gradient"},{"value":"D","label":"Föhn; Chinook"}],"answer":"B"},{"id":161,"section":7,"question":"Compared to Geostrophic Wind for the same isobar spacing, Gradient Wind around a Low is ______ and around a High is ______:","options":[{"value":"A","label":"Super-geostrophic; Sub-geostrophic"},{"value":"B","label":"Sub-geostrophic (slower); Super-geostrophic (faster)"},{"value":"C","label":"Identical; Identical"},{"value":"D","label":"Zero; Infinite"}],"answer":"B"},{"id":162,"section":7,"question":"If the Pressure Gradient Force doubles at a constant latitude, the Geostrophic Wind speed will:","options":[{"value":"A","label":"Halve"},{"value":"B","label":"Double"},{"value":"C","label":"Quadruple"},{"value":"D","label":"Remain unchanged"}],"answer":"B"},{"id":163,"section":7,"question":"For the same isobar spacing (constant PGF), Geostrophic Wind speed at 60°N compared to 30°N is:","options":[{"value":"A","label":"Faster at 60°N"},{"value":"B","label":"Slower at 60°N (because sin 60° > sin 30°, so larger Coriolis balances PGF at lower speed)"},{"value":"C","label":"Identical"},{"value":"D","label":"Zero at 60°N"}],"answer":"B"},{"id":164,"section":7,"question":"In the Northern Hemisphere, over the sea, surface friction turns the wind from the geostrophic direction by approximately:","options":[{"value":"A","label":"10° to 15°"},{"value":"B","label":"30° to 45°"},{"value":"C","label":"60°"},{"value":"D","label":"90°"}],"answer":"A"},{"id":165,"section":7,"question":"In the Southern Hemisphere, surface friction causes wind to blow across the isobars:","options":[{"value":"A","label":"Clockwise inward toward Low Pressure"},{"value":"B","label":"Anti-clockwise inward toward Low Pressure"},{"value":"C","label":"Clockwise outward from Low Pressure"},{"value":"D","label":"Straight North"}],"answer":"A"},{"id":166,"section":8,"question":"Supercooled Water Droplets (SCWD) can remain in a liquid state down to ______ due to the absence of ______:","options":[{"value":"A","label":"−10°C; salt"},{"value":"B","label":"−40°C; freezing nuclei (dust/binding particles)"},{"value":"C","label":"−100°C; pressure"},{"value":"D","label":"0°C; wind"}],"answer":"B"},{"id":167,"section":8,"question":"White, feathery crystalline ice deposited directly from water vapour (sublimation/deposition) on a cold-soaked aircraft is:","options":[{"value":"A","label":"Clear Ice"},{"value":"B","label":"Rime Ice"},{"value":"C","label":"Hoar Frost"},{"value":"D","label":"Freezing Rain"}],"answer":"C"},{"id":168,"section":8,"question":"Hoar Frost can form in flight when an aircraft flying for a long time at sub-zero temperatures:","options":[{"value":"A","label":"Climbs into the stratosphere"},{"value":"B","label":"Descends rapidly into warm, humid air"},{"value":"C","label":"Flies into dry desert air"},{"value":"D","label":"Accelerates to Mach 0.85"}],"answer":"B"},{"id":169,"section":8,"question":"Rime Ice is formed by ______ supercooled water droplets, has a ______ appearance, and is ______ to shed:","options":[{"value":"A","label":"Large; glossy; very difficult"},{"value":"B","label":"Small; opaque/milky rough brittle; relatively easy"},{"value":"C","label":"Large; transparent; impossible"},{"value":"D","label":"Ice crystals; feathery; heavy"}],"answer":"B"},{"id":170,"section":8,"question":"Clear (Glaze) Ice forms from ______ supercooled droplets that spread backward before freezing, creating a ______ leading edge:","options":[{"value":"A","label":"Small; sharp"},{"value":"B","label":"Large; heavy, glossy, blunt horn-shaped"},{"value":"C","label":"Frozen; smooth"},{"value":"D","label":"Dry; brittle"}],"answer":"B"},{"id":171,"section":8,"question":"Severe icing (Clear Ice) occurs most frequently in which temperature range?","options":[{"value":"A","label":"0°C to −7°C (up to −10°C)"},{"value":"B","label":"−12°C to −20°C"},{"value":"C","label":"−20°C to −40°C"},{"value":"D","label":"Above +5°C"}],"answer":"A"},{"id":172,"section":8,"question":"Which statement best describes severe airframe icing?","options":[{"value":"A","label":"Ice accumulation remains below the rate of sublimation"},{"value":"B","label":"Ice protection systems cannot keep up with accumulation, requiring immediate exit from the icing conditions"},{"value":"C","label":"Occasional cycling of de-icing equipment is always sufficient"},{"value":"D","label":"Ice forms only on unprotected surfaces and is not hazardous"}],"answer":"B"},{"id":173,"section":8,"question":"Freezing Rain occurs when rain formed in a warm layer aloft falls through a:","options":[{"value":"A","label":"Hot dry layer"},{"value":"B","label":"Sub-zero (< 0°C) air layer near the ground, becoming supercooled and freezing on impact"},{"value":"C","label":"Vacuum"},{"value":"D","label":"Stratospheric inversion"}],"answer":"B"},{"id":174,"section":8,"question":"Encountering Freezing Rain in flight is a reliable indicator that:","options":[{"value":"A","label":"Air is colder at all altitudes above"},{"value":"B","label":"Warmer air (a temperature inversion above 0°C) exists at a higher altitude"},{"value":"C","label":"A cold front has passed"},{"value":"D","label":"Hail is impossible"}],"answer":"B"},{"id":175,"section":8,"question":"Which four aerodynamic effects occur simultaneously when ice accumulates on an aircraft wing?","options":[{"value":"A","label":"Lift ↑, Drag ↓, Weight ↓, Thrust ↑"},{"value":"B","label":"Lift ↓, Drag ↑, Weight ↑, Thrust ↓ (and Stall Speed ↑)"},{"value":"C","label":"Lift ↑, Drag ↑, Weight ↓, Thrust ↓"},{"value":"D","label":"No change in stall speed"}],"answer":"B"},{"id":176,"section":8,"question":"Why is Mixed Ice particularly hazardous to aircraft?","options":[{"value":"A","label":"It melts immediately"},{"value":"B","label":"It combines the rapid accretion of rime with the heavy, tenacious, shape-distorting glaze of clear ice"},{"value":"C","label":"It occurs only above 40,000 ft"},{"value":"D","label":"It only forms on the tail"}],"answer":"B"},{"id":177,"section":8,"question":"Below −40°C in clouds, airframe icing is virtually negligible because:","options":[{"value":"A","label":"Air is too dry"},{"value":"B","label":"Almost all water droplets have already frozen into ice crystals, which bounce off the airframe"},{"value":"C","label":"Kinetic heating melts them"},{"value":"D","label":"Pressure is too low"}],"answer":"B"},{"id":178,"section":8,"question":"Even a thin layer of Hoar Frost left on wings before take-off must be removed because it:","options":[{"value":"A","label":"Weighs 5,000 kg"},{"value":"B","label":"Disrupts smooth boundary-layer airflow, increasing drag and causing premature stall"},{"value":"C","label":"Blocks the pitot tube"},{"value":"D","label":"Corrodes aluminum instantly"}],"answer":"B"},{"id":179,"section":8,"question":"In which cloud type are large supercooled water droplets most abundant between 0°C and −7°C?","options":[{"value":"A","label":"Cirrus"},{"value":"B","label":"Nimbostratus (Ns) and Cumulonimbus (Cb)"},{"value":"C","label":"Cirrostratus"},{"value":"D","label":"Fair-weather Cumulus"}],"answer":"B"},{"id":180,"section":8,"question":"Kinetic (aerodynamic) heating on high-speed aircraft wings:","options":[{"value":"A","label":"Cools the wing below OAT"},{"value":"B","label":"Raises skin temperature above SAT, sometimes preventing icing when SAT is slightly below 0°C"},{"value":"C","label":"Increases rime ice"},{"value":"D","label":"Has no effect"}],"answer":"B"},{"id":181,"section":9,"question":"A Maritime Tropical (mT) air mass is characterized by:","options":[{"value":"A","label":"Cold and dry air"},{"value":"B","label":"Warm and moist air"},{"value":"C","label":"Cold and moist air"},{"value":"D","label":"Hot and dry air"}],"answer":"B"},{"id":182,"section":9,"question":"A Continental Polar (cP) air mass originating over Siberia in winter is:","options":[{"value":"A","label":"Warm and moist"},{"value":"B","label":"Cold and dry"},{"value":"C","label":"Cold and moist"},{"value":"D","label":"Warm and dry"}],"answer":"B"},{"id":183,"section":9,"question":"The formation or intensification of a front is called ______, while its dissipation is called ______:","options":[{"value":"A","label":"Frontolysis; Frontogenesis"},{"value":"B","label":"Frontogenesis; Frontolysis"},{"value":"C","label":"Occlusion; Cyclogenesis"},{"value":"D","label":"Subsidence; Convection"}],"answer":"B"},{"id":184,"section":9,"question":"In a Warm Front, warm air overrides retreating cold air along a gentle slope of approximately:","options":[{"value":"A","label":"1 : 10"},{"value":"B","label":"1 : 50"},{"value":"C","label":"1 : 100 (to 1 : 150)"},{"value":"D","label":"1 : 1"}],"answer":"C"},{"id":185,"section":9,"question":"Which sequence of clouds heralds the approach of a Warm Front from 500 NM ahead to the surface front?","options":[{"value":"A","label":"Cb → Cu → Sc"},{"value":"B","label":"Cirrus (Ci) → Cirrostratus (Cs) → Altostratus (As) → Nimbostratus (Ns) & Stratus (St)"},{"value":"C","label":"St → As → Ci"},{"value":"D","label":"Ac Lenticularis → Cb"}],"answer":"B"},{"id":186,"section":9,"question":"Continuous rain ahead of a Warm Front typically begins about ______ ahead of the surface front:","options":[{"value":"A","label":"50 NM"},{"value":"B","label":"200 NM"},{"value":"C","label":"500 NM"},{"value":"D","label":"1,000 NM"}],"answer":"B"},{"id":187,"section":9,"question":"As a Warm Front approaches a station, the wind ______ and pressure ______; during passage, the wind ______ and temperature ______:","options":[{"value":"A","label":"Veers; rises; backs; falls"},{"value":"B","label":"Backs; falls; veers; rises"},{"value":"C","label":"Backs; rises; veers; falls"},{"value":"D","label":"Remains steady"}],"answer":"B"},{"id":188,"section":9,"question":"A Warm Front is typically associated with ______, whereas a Cold Front is more often associated with ______:","options":[{"value":"A","label":"Instability; Stability"},{"value":"B","label":"Stability (stratiform clouds); Instability (cumuliform clouds)"},{"value":"C","label":"Subsidence; Calm"},{"value":"D","label":"Dryness; Drought"}],"answer":"B"},{"id":189,"section":9,"question":"A Cold Front has a steeper slope (~1 : 50), moves faster (~1 day passage), and produces heavy showers/thunderstorms in a band of:","options":[{"value":"A","label":"500 NM ahead"},{"value":"B","label":"50 to 150 NM around the front"},{"value":"C","label":"1,000 NM behind"},{"value":"D","label":"Zero width"}],"answer":"B"},{"id":190,"section":9,"question":"Upon the passage of a Cold Front in the Northern Hemisphere:","options":[{"value":"A","label":"Temperature rises, QNH falls, wind backs"},{"value":"B","label":"Temperature drops sharply, pressure (QNH/QFE) rises, and wind veers sharply"},{"value":"C","label":"Cloud base lowers to 100 ft for 3 days"},{"value":"D","label":"Radiation fog forms"}],"answer":"B"},{"id":191,"section":9,"question":"An Occluded Front forms when:","options":[{"value":"A","label":"Two warm fronts merge"},{"value":"B","label":"A faster-moving cold front overtakes a warm front, lifting the warm air mass off the ground"},{"value":"C","label":"A high pressure ridge splits"},{"value":"D","label":"Trade winds meet at the Equator"}],"answer":"B"},{"id":192,"section":9,"question":"On a surface synoptic weather chart, a Warm Front, Cold Front, and Occluded Front are drawn with:","options":[{"value":"A","label":"Triangles; Semi-circles; Alternating symbols"},{"value":"B","label":"Red semi-circles; Blue triangles; Purple alternating semi-circles and triangles"},{"value":"C","label":"Dashed lines; Dotted lines; Solid lines"},{"value":"D","label":"Crosses; Circles; Squares"}],"answer":"B"},{"id":193,"section":9,"question":"A frontal depression moves in the direction of the isobars in the:","options":[{"value":"A","label":"Cold sector ahead"},{"value":"B","label":"Warm sector (area behind warm front and ahead of cold front)"},{"value":"C","label":"Cold sector behind"},{"value":"D","label":"Stratosphere"}],"answer":"B"},{"id":194,"section":9,"question":"In a Cold Occlusion, the air behind the cold front is ______ than the air ahead of the warm front:","options":[{"value":"A","label":"Warmer"},{"value":"B","label":"Colder (so it undercuts both the warm sector and the cool air ahead)"},{"value":"C","label":"Identical in temperature"},{"value":"D","label":"Drier and warmer"}],"answer":"B"},{"id":195,"section":9,"question":"A stationary region of heavy, cold air trapped inside a valley or basin causing persistent poor visibility is called a:","options":[{"value":"A","label":"Warm sector"},{"value":"B","label":"Cold air pool"},{"value":"C","label":"Squall line"},{"value":"D","label":"Col"}],"answer":"B"},{"id":196,"section":9,"question":"Flying ACROSS/THROUGH a front in the Northern Hemisphere typically encounters ______ winds, whereas flying ALONG/PARALLEL to it encounters ______:","options":[{"value":"A","label":"Backing & turbulent; Veering / calmer"},{"value":"B","label":"Calm; Hurricane force"},{"value":"C","label":"Zero wind; Constant tailwind"},{"value":"D","label":"Headwind; Tailwind"}],"answer":"A"},{"id":197,"section":9,"question":"Which front is associated with severe icing due to Freezing Rain ahead of the surface boundary?","options":[{"value":"A","label":"Warm Front"},{"value":"B","label":"Cold Front"},{"value":"C","label":"Sea breeze front"},{"value":"D","label":"ITCZ"}],"answer":"A"},{"id":198,"section":9,"question":"Western Disturbances that bring winter rain and snow to Northwest India originate as frontal depressions over the:","options":[{"value":"A","label":"Bay of Bengal"},{"value":"B","label":"Mediterranean Sea / Atlantic region"},{"value":"C","label":"South China Sea"},{"value":"D","label":"Australian desert"}],"answer":"B"},{"id":199,"section":9,"question":"A Stationary Front is represented on a weather map by:","options":[{"value":"A","label":"Alternating red semi-circles and blue triangles on OPPOSITE sides of the line"},{"value":"B","label":"Triangles on the same side"},{"value":"C","label":"Semi-circles on the same side"},{"value":"D","label":"Double dashed lines"}],"answer":"A"},{"id":200,"section":9,"question":"When an aircraft maintains the same indicated altitude while entering a colder-than-standard air mass, with the pressure setting unchanged, its true altitude will:","options":[{"value":"A","label":"Be higher than the indicated altitude"},{"value":"B","label":"Be lower than the indicated altitude"},{"value":"C","label":"Be equal to the indicated altitude"},{"value":"D","label":"Be impossible to determine from temperature alone"}],"answer":"B"}]}
+{
+  "title": "DGCA Aviation Meteorology",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "sections": [
+    {
+      "id": 1,
+      "title": "The Atmosphere & ISA",
+      "start": 1,
+      "end": 25
+    },
+    {
+      "id": 2,
+      "title": "Atmospheric Heating & Heat Budget",
+      "start": 26,
+      "end": 45
+    },
+    {
+      "id": 3,
+      "title": "Atmospheric Pressure & Pressure Systems",
+      "start": 46,
+      "end": 70
+    },
+    {
+      "id": 4,
+      "title": "Temperature, Humidity, Stability & Oktas",
+      "start": 71,
+      "end": 95
+    },
+    {
+      "id": 5,
+      "title": "Clouds, Thunderstorms & Severe Weather",
+      "start": 96,
+      "end": 125
+    },
+    {
+      "id": 6,
+      "title": "Fog, Mist, Haze & Visibility",
+      "start": 126,
+      "end": 145
+    },
+    {
+      "id": 7,
+      "title": "Winds, Forces & Local Circulations",
+      "start": 146,
+      "end": 165
+    },
+    {
+      "id": 8,
+      "title": "Airframe & Structural Icing",
+      "start": 166,
+      "end": 180
+    },
+    {
+      "id": 9,
+      "title": "Air Masses & Fronts",
+      "start": 181,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "By volume, the approximate composition of dry air in the lower atmosphere is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Nitrogen 78%, Oxygen 21%, Argon 0.93%, CO2 0.035%"
+        },
+        {
+          "value": "B",
+          "label": "Nitrogen 75%, Oxygen 23%, Argon 1.28%, CO2 0.05%"
+        },
+        {
+          "value": "C",
+          "label": "Oxygen 78%, Nitrogen 21%, Argon 1%"
+        },
+        {
+          "value": "D",
+          "label": "Nitrogen 70%, Oxygen 28%, Water vapour 2%"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "By weight, the approximate proportion of Nitrogen and Oxygen in dry air is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "78% and 21%"
+        },
+        {
+          "value": "B",
+          "label": "75.5% and 23.1%"
+        },
+        {
+          "value": "C",
+          "label": "80% and 19%"
+        },
+        {
+          "value": "D",
+          "label": "60% and 40%"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "Half (50%) of the total mass of the Earth's atmosphere is contained below approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "20,000 ft (5.5–6 km)"
+        },
+        {
+          "value": "C",
+          "label": "36,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "50,000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "Nearly 99% of the total mass of the atmosphere lies below an altitude of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "11 km"
+        },
+        {
+          "value": "B",
+          "label": "20 km"
+        },
+        {
+          "value": "C",
+          "label": "32 km"
+        },
+        {
+          "value": "D",
+          "label": "80 km"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "question": "Most of the atmospheric water vapour is confined below:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "20,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "30,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "50,000 ft"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "question": "The maximum concentration of water vapour in warm, humid tropical air is approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "0.03%"
+        },
+        {
+          "value": "B",
+          "label": "0.93%"
+        },
+        {
+          "value": "C",
+          "label": "3% to 4%"
+        },
+        {
+          "value": "D",
+          "label": "15% to 20%"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "question": "Which statement best describes the thermal conductivity of the atmosphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is an excellent conductor of heat and electricity"
+        },
+        {
+          "value": "B",
+          "label": "It is a bad conductor of heat and electricity"
+        },
+        {
+          "value": "C",
+          "label": "It conducts heat rapidly but blocks electricity"
+        },
+        {
+          "value": "D",
+          "label": "Conductivity increases to infinity at the tropopause"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "section": 1,
+      "question": "The word \"Tropos\" from which Troposphere is derived means:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Layered"
+        },
+        {
+          "value": "B",
+          "label": "Turning / Mixing"
+        },
+        {
+          "value": "C",
+          "label": "Freezing"
+        },
+        {
+          "value": "D",
+          "label": "Calm"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "section": 1,
+      "question": "In the International Standard Atmosphere (ISA), the MSL temperature, pressure, and density are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "+15°C, 1013.25 hPa, 1.225 kg/m3"
+        },
+        {
+          "value": "B",
+          "label": "0°C, 1000 hPa, 1.000 kg/m3"
+        },
+        {
+          "value": "C",
+          "label": "+20°C, 1013.25 hPa, 1.250 kg/m3"
+        },
+        {
+          "value": "D",
+          "label": "+15°C, 29.92 hPa, 1.225 kg/m3"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "section": 1,
+      "question": "What is the ISA lapse rate in the troposphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3°C / 1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "1.98°C / 1000 ft (6.5°C / km)"
+        },
+        {
+          "value": "C",
+          "label": "1.5°C / 1000 ft"
+        },
+        {
+          "value": "D",
+          "label": "2.5°C / 1000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "section": 1,
+      "question": "In ISA, the tropopause is located at ______ where the temperature reaches ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "8 km; −45°C"
+        },
+        {
+          "value": "B",
+          "label": "11 km (36,090 ft); −56.5°C"
+        },
+        {
+          "value": "C",
+          "label": "16 km; −80°C"
+        },
+        {
+          "value": "D",
+          "label": "20 km; 0°C"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "section": 1,
+      "question": "From 11 km to 20 km in the ISA, the temperature:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Decreases at 6.5°C/km"
+        },
+        {
+          "value": "B",
+          "label": "Increases at 2°C/km"
+        },
+        {
+          "value": "C",
+          "label": "Remains constant (isothermal) at −56.5°C"
+        },
+        {
+          "value": "D",
+          "label": "Drops to −90°C"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "section": 1,
+      "question": "An aircraft cruises at 29,000 ft in an atmosphere with ISA lapse rate where surface temperature is +22°C. What is the OAT?",
+      "options": [
+        {
+          "value": "A",
+          "label": "−25.4°C"
+        },
+        {
+          "value": "B",
+          "label": "−35.4°C"
+        },
+        {
+          "value": "C",
+          "label": "−42.4°C"
+        },
+        {
+          "value": "D",
+          "label": "−56.5°C"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "section": 1,
+      "question": "At FL 240, the actual OAT is −25°C (ISA = −32.5°C). What is the ISA temperature deviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ISA −7.5°C"
+        },
+        {
+          "value": "B",
+          "label": "ISA +7.5°C"
+        },
+        {
+          "value": "C",
+          "label": "ISA +10°C"
+        },
+        {
+          "value": "D",
+          "label": "ISA −10°C"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "section": 1,
+      "question": "How does the height of the tropopause vary from the Equator to the Poles?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases from 8 km at Equator to 18 km at Poles"
+        },
+        {
+          "value": "B",
+          "label": "Decreases from 16–18 km at Equator to 8–10 km at Poles"
+        },
+        {
+          "value": "C",
+          "label": "Remains constant at 11 km everywhere"
+        },
+        {
+          "value": "D",
+          "label": "Highest at 45° latitude"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "section": 1,
+      "question": "Comparing the tropopause temperature over the Equator and over the Poles:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Equatorial tropopause is warmer than Polar tropopause"
+        },
+        {
+          "value": "B",
+          "label": "Equatorial tropopause is much colder (~−80°C) than Polar tropopause (~−45°C)"
+        },
+        {
+          "value": "C",
+          "label": "Both have the exact same temperature"
+        },
+        {
+          "value": "D",
+          "label": "Polar tropopause is −100°C"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "section": 1,
+      "question": "In summer over mid-latitudes, the tropopause height ______ and its temperature ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Decreases; increases"
+        },
+        {
+          "value": "B",
+          "label": "Increases; decreases (becomes colder)"
+        },
+        {
+          "value": "C",
+          "label": "Remains unchanged; increases"
+        },
+        {
+          "value": "D",
+          "label": "Increases; increases"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "section": 1,
+      "question": "Discontinuities or \"breaks\" in the tropopause occur around 40° latitude and are associated with:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radiation fog"
+        },
+        {
+          "value": "B",
+          "label": "Jet Streams"
+        },
+        {
+          "value": "C",
+          "label": "Land breezes"
+        },
+        {
+          "value": "D",
+          "label": "Anticyclones"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "section": 1,
+      "question": "The temperature inversion (negative lapse rate) in the Stratosphere is caused by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conduction from the ground"
+        },
+        {
+          "value": "B",
+          "label": "Absorption of solar UV radiation by the Ozone layer (20–35 km)"
+        },
+        {
+          "value": "C",
+          "label": "Latent heat of condensation"
+        },
+        {
+          "value": "D",
+          "label": "Friction from meteors"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "section": 1,
+      "question": "Rare Nacreous (Mother-of-Pearl) clouds occur in winter in which atmospheric layer?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Troposphere"
+        },
+        {
+          "value": "B",
+          "label": "Stratosphere (20–30 km)"
+        },
+        {
+          "value": "C",
+          "label": "Mesosphere"
+        },
+        {
+          "value": "D",
+          "label": "Thermosphere"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "section": 1,
+      "question": "Noctilucent clouds are observed in summer at approximately 80 km in the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Troposphere"
+        },
+        {
+          "value": "B",
+          "label": "Stratosphere"
+        },
+        {
+          "value": "C",
+          "label": "Mesosphere"
+        },
+        {
+          "value": "D",
+          "label": "Tropopause"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "section": 1,
+      "question": "The coldest temperatures in the Earth's atmosphere (around −90°C to −100°C) occur at the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tropopause"
+        },
+        {
+          "value": "B",
+          "label": "Stratopause"
+        },
+        {
+          "value": "C",
+          "label": "Mesopause (80 km)"
+        },
+        {
+          "value": "D",
+          "label": "Surface"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "section": 1,
+      "question": "Which region of the upper atmosphere reflects HF radio waves for long-distance aviation communication?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Troposphere"
+        },
+        {
+          "value": "B",
+          "label": "Ozone layer"
+        },
+        {
+          "value": "C",
+          "label": "Ionosphere"
+        },
+        {
+          "value": "D",
+          "label": "Tropopause"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "section": 1,
+      "question": "A layer in which temperature remains constant with increasing altitude has a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Positive lapse rate"
+        },
+        {
+          "value": "B",
+          "label": "Negative lapse rate"
+        },
+        {
+          "value": "C",
+          "label": "Zero lapse rate (Isothermal layer)"
+        },
+        {
+          "value": "D",
+          "label": "Super-adiabatic lapse rate"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "section": 1,
+      "question": "In the real atmosphere, the Environmental Lapse Rate (ELR):",
+      "options": [
+        {
+          "value": "A",
+          "label": "Is always fixed at 1.98°C/1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "Can take any value and varies with time and location"
+        },
+        {
+          "value": "C",
+          "label": "Is always negative"
+        },
+        {
+          "value": "D",
+          "label": "Never exceeds 1°C/1000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "section": 2,
+      "question": "Which phase transitions of water ABSORB latent heat from the surrounding air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Condensation, Freezing, Deposition"
+        },
+        {
+          "value": "B",
+          "label": "Melting, Evaporation, Sublimation"
+        },
+        {
+          "value": "C",
+          "label": "Freezing and Condensation only"
+        },
+        {
+          "value": "D",
+          "label": "Deposition only"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "section": 2,
+      "question": "Which phase transitions RELEASE latent heat and warm the surrounding air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Evaporation and Melting"
+        },
+        {
+          "value": "B",
+          "label": "Condensation, Freezing, and Deposition"
+        },
+        {
+          "value": "C",
+          "label": "Sublimation only"
+        },
+        {
+          "value": "D",
+          "label": "Melting only"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "section": 2,
+      "question": "The direct transition of water vapour into ice without passing through the liquid state is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Evaporation"
+        },
+        {
+          "value": "B",
+          "label": "Deposition / Sublimation"
+        },
+        {
+          "value": "C",
+          "label": "Melting"
+        },
+        {
+          "value": "D",
+          "label": "Advection"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 29,
+      "section": 2,
+      "question": "Vertical transfer of heat in the atmosphere by upward-moving air parcels is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conduction"
+        },
+        {
+          "value": "B",
+          "label": "Convection"
+        },
+        {
+          "value": "C",
+          "label": "Advection"
+        },
+        {
+          "value": "D",
+          "label": "Radiation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "section": 2,
+      "question": "Horizontal transfer of heat by wind moving across surfaces of differing temperatures is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Convection"
+        },
+        {
+          "value": "B",
+          "label": "Conduction"
+        },
+        {
+          "value": "C",
+          "label": "Advection"
+        },
+        {
+          "value": "D",
+          "label": "Insolation"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "section": 2,
+      "question": "Solar radiation (Insolation) reaches the Earth primarily as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Long-wave infrared radiation"
+        },
+        {
+          "value": "B",
+          "label": "Short-wave visible and ultraviolet radiation"
+        },
+        {
+          "value": "C",
+          "label": "Radio waves"
+        },
+        {
+          "value": "D",
+          "label": "Conduction currents"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "section": 2,
+      "question": "In Earth's solar heat budget, approximately what percentage of incoming solar radiation is reflected back to space (Albedo)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "10%"
+        },
+        {
+          "value": "B",
+          "label": "30%"
+        },
+        {
+          "value": "C",
+          "label": "50%"
+        },
+        {
+          "value": "D",
+          "label": "70%"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "section": 2,
+      "question": "Approximately what percentage of incoming solar radiation is absorbed directly by the atmosphere and reached by Earth's surface respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "20% atmosphere; 50% Earth's surface"
+        },
+        {
+          "value": "B",
+          "label": "50% atmosphere; 20% Earth's surface"
+        },
+        {
+          "value": "C",
+          "label": "70% atmosphere; 0% Earth's surface"
+        },
+        {
+          "value": "D",
+          "label": "10% atmosphere; 80% Earth's surface"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 34,
+      "section": 2,
+      "question": "Which surface has the HIGHEST Albedo (reflectivity)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dark ocean water"
+        },
+        {
+          "value": "B",
+          "label": "Coniferous forest"
+        },
+        {
+          "value": "C",
+          "label": "Fresh snow (80–90%)"
+        },
+        {
+          "value": "D",
+          "label": "Black asphalt runway"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "section": 2,
+      "question": "The troposphere is heated primarily:",
+      "options": [
+        {
+          "value": "A",
+          "label": "From above by direct absorption of short-wave sunlight"
+        },
+        {
+          "value": "B",
+          "label": "From below by outgoing long-wave terrestrial infrared radiation"
+        },
+        {
+          "value": "C",
+          "label": "By friction from winds"
+        },
+        {
+          "value": "D",
+          "label": "By cosmic rays"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "section": 2,
+      "question": "Which atmospheric gas is the single most effective absorber of outgoing terrestrial long-wave radiation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Nitrogen"
+        },
+        {
+          "value": "B",
+          "label": "Oxygen"
+        },
+        {
+          "value": "C",
+          "label": "Water vapour (followed by CO2)"
+        },
+        {
+          "value": "D",
+          "label": "Argon"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 37,
+      "section": 2,
+      "question": "On a clear day, the maximum surface air temperature normally occurs around:",
+      "options": [
+        {
+          "value": "A",
+          "label": "12:00 noon"
+        },
+        {
+          "value": "B",
+          "label": "14:00 to 15:00 local time"
+        },
+        {
+          "value": "C",
+          "label": "17:00 local time"
+        },
+        {
+          "value": "D",
+          "label": "Sunset"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "section": 2,
+      "question": "The minimum surface air temperature in a 24-hour cycle normally occurs:",
+      "options": [
+        {
+          "value": "A",
+          "label": "At midnight"
+        },
+        {
+          "value": "B",
+          "label": "1 hour before sunrise"
+        },
+        {
+          "value": "C",
+          "label": "Approximately 30 minutes after sunrise"
+        },
+        {
+          "value": "D",
+          "label": "At 10:00 AM"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "section": 2,
+      "question": "Why is the diurnal temperature range over oceans much smaller than over inland deserts?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Water has a much higher specific heat than land (heats slowly, cools slowly)"
+        },
+        {
+          "value": "B",
+          "label": "Oceans reflect 100% of sunlight"
+        },
+        {
+          "value": "C",
+          "label": "There is no wind over oceans"
+        },
+        {
+          "value": "D",
+          "label": "Oceans have zero water vapour"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "section": 2,
+      "question": "How does a thick overcast cloud layer affect diurnal surface temperatures?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warmer days and colder nights"
+        },
+        {
+          "value": "B",
+          "label": "Colder days (reflects sunlight) and warmer nights (traps outgoing IR)"
+        },
+        {
+          "value": "C",
+          "label": "Colder days and colder nights"
+        },
+        {
+          "value": "D",
+          "label": "No effect"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "section": 2,
+      "question": "How does strong surface wind affect diurnal temperatures compared to calm conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Colder days and warmer nights (due to vertical mixing)"
+        },
+        {
+          "value": "B",
+          "label": "Hotter days and colder nights"
+        },
+        {
+          "value": "C",
+          "label": "Warmer days and warmer nights"
+        },
+        {
+          "value": "D",
+          "label": "Colder days and colder nights"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "section": 2,
+      "question": "In the Standard Isobaric Table, the 500 hPa pressure level corresponds approximately to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "FL 050"
+        },
+        {
+          "value": "B",
+          "label": "FL 100"
+        },
+        {
+          "value": "C",
+          "label": "FL 180"
+        },
+        {
+          "value": "D",
+          "label": "FL 300"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 43,
+      "section": 2,
+      "question": "Which standard isobaric level corresponds approximately to FL 300 (30,000 ft)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "700 hPa"
+        },
+        {
+          "value": "B",
+          "label": "500 hPa"
+        },
+        {
+          "value": "C",
+          "label": "300 hPa"
+        },
+        {
+          "value": "D",
+          "label": "200 hPa"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "section": 2,
+      "question": "The 850 hPa and 700 hPa levels correspond approximately to which Flight Levels?",
+      "options": [
+        {
+          "value": "A",
+          "label": "FL 050 and FL 100"
+        },
+        {
+          "value": "B",
+          "label": "FL 100 and FL 180"
+        },
+        {
+          "value": "C",
+          "label": "FL 240 and FL 340"
+        },
+        {
+          "value": "D",
+          "label": "FL 340 and FL 380"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "section": 2,
+      "question": "The 200 hPa standard pressure level corresponds approximately to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "FL 240"
+        },
+        {
+          "value": "B",
+          "label": "FL 300"
+        },
+        {
+          "value": "C",
+          "label": "FL 340"
+        },
+        {
+          "value": "D",
+          "label": "FL 380 / 390"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "section": 3,
+      "question": "At approximately constant pressure, when an air parcel is warmed, its density generally:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases"
+        },
+        {
+          "value": "B",
+          "label": "Decreases as the parcel expands"
+        },
+        {
+          "value": "C",
+          "label": "Remains unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Becomes zero"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "section": 3,
+      "question": "With increasing altitude, atmospheric pressure decreases:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Linearly"
+        },
+        {
+          "value": "B",
+          "label": "Exponentially (rapidly at low levels, slower at high levels)"
+        },
+        {
+          "value": "C",
+          "label": "Only above the tropopause"
+        },
+        {
+          "value": "D",
+          "label": "At 1 hPa per 100 ft everywhere"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 48,
+      "section": 3,
+      "question": "What is the approximate vertical height change for 1 hPa at MSL, 10,000 ft, and 30,000 ft respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "27 ft, 37 ft, 64 ft"
+        },
+        {
+          "value": "B",
+          "label": "64 ft, 37 ft, 27 ft"
+        },
+        {
+          "value": "C",
+          "label": "27 ft, 27 ft, 27 ft"
+        },
+        {
+          "value": "D",
+          "label": "10 ft, 50 ft, 100 ft"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "section": 3,
+      "question": "In the semi-diurnal variation of atmospheric pressure, the two maxima occur at ______ and the two minima occur at ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "0400 & 1600; 1000 & 2200"
+        },
+        {
+          "value": "B",
+          "label": "10:00 AM & 10:00 PM; 4:00 PM & 4:00 AM"
+        },
+        {
+          "value": "C",
+          "label": "1200 & 0000; 0600 & 1800"
+        },
+        {
+          "value": "D",
+          "label": "Sunrise & Sunset; Noon & Midnight"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 50,
+      "section": 3,
+      "question": "Semi-diurnal pressure variation is most pronounced in:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Polar regions"
+        },
+        {
+          "value": "B",
+          "label": "The Tropics (e.g., India)"
+        },
+        {
+          "value": "C",
+          "label": "High latitudes in winter"
+        },
+        {
+          "value": "D",
+          "label": "The Stratosphere"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 51,
+      "section": 3,
+      "question": "Isobars on a surface synoptic weather chart join places of equal:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH"
+        },
+        {
+          "value": "B",
+          "label": "QFE"
+        },
+        {
+          "value": "C",
+          "label": "QFF (MSL pressure under actual conditions)"
+        },
+        {
+          "value": "D",
+          "label": "Temperature"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 52,
+      "section": 3,
+      "question": "Pressure Gradient is defined as the horizontal rate of change of pressure per unit distance, usually measured per:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10 NM"
+        },
+        {
+          "value": "B",
+          "label": "100 NM"
+        },
+        {
+          "value": "C",
+          "label": "500 NM"
+        },
+        {
+          "value": "D",
+          "label": "1,000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 53,
+      "section": 3,
+      "question": "Closely spaced isobars on a surface weather chart indicate:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A weak pressure gradient and generally light winds"
+        },
+        {
+          "value": "B",
+          "label": "A steep pressure gradient and generally stronger winds"
+        },
+        {
+          "value": "C",
+          "label": "A zero pressure gradient"
+        },
+        {
+          "value": "D",
+          "label": "A stationary front"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 54,
+      "section": 3,
+      "question": "Widely spaced isobars on a surface weather chart indicate:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A steep pressure gradient and strong gales"
+        },
+        {
+          "value": "B",
+          "label": "A weak pressure gradient and generally lighter winds"
+        },
+        {
+          "value": "C",
+          "label": "A zero pressure gradient in all conditions"
+        },
+        {
+          "value": "D",
+          "label": "A thunderstorm boundary"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 55,
+      "section": 3,
+      "question": "Pressure Tendency is calculated over ______ in tropical countries like India, and over ______ in mid-latitudes:",
+      "options": [
+        {
+          "value": "A",
+          "label": "3 hours; 24 hours"
+        },
+        {
+          "value": "B",
+          "label": "24 hours; 3 hours"
+        },
+        {
+          "value": "C",
+          "label": "1 hour; 12 hours"
+        },
+        {
+          "value": "D",
+          "label": "6 hours; 6 hours"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 56,
+      "section": 3,
+      "question": "Around a Low Pressure system, surface winds blow:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clockwise and outward in NH"
+        },
+        {
+          "value": "B",
+          "label": "Anti-clockwise and inward in NH; Clockwise and inward in SH"
+        },
+        {
+          "value": "C",
+          "label": "Anti-clockwise in SH"
+        },
+        {
+          "value": "D",
+          "label": "Straight outward"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 57,
+      "section": 3,
+      "question": "In a Low Pressure system, vertical air motion is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Convergence aloft and subsidence"
+        },
+        {
+          "value": "B",
+          "label": "Surface convergence, rising air (updrafts), and divergence aloft"
+        },
+        {
+          "value": "C",
+          "label": "Pure horizontal flow"
+        },
+        {
+          "value": "D",
+          "label": "Downward compression"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 58,
+      "section": 3,
+      "question": "According to Buys Ballot's Law, if you stand with your back to the wind in the Northern Hemisphere, Low Pressure is on your:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Right"
+        },
+        {
+          "value": "B",
+          "label": "Left"
+        },
+        {
+          "value": "C",
+          "label": "Front"
+        },
+        {
+          "value": "D",
+          "label": "Back"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 59,
+      "section": 3,
+      "question": "If an aircraft flies from higher pressure into lower pressure without resetting its altimeter, its true altitude will be:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Higher than the indicated altitude"
+        },
+        {
+          "value": "B",
+          "label": "Lower than the indicated altitude"
+        },
+        {
+          "value": "C",
+          "label": "Equal to the indicated altitude"
+        },
+        {
+          "value": "D",
+          "label": "Unaffected by the pressure change"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 60,
+      "section": 3,
+      "question": "A line extending from a Low Pressure area along which pressure is lowest and away from which pressure increases is a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ridge of High"
+        },
+        {
+          "value": "B",
+          "label": "Trough of Low"
+        },
+        {
+          "value": "C",
+          "label": "Col"
+        },
+        {
+          "value": "D",
+          "label": "Isobar"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 61,
+      "section": 3,
+      "question": "According to IMD / IC Joshi classification, a Low Pressure system with surface winds of 17–27 kts is a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Low Pressure Area"
+        },
+        {
+          "value": "B",
+          "label": "Depression"
+        },
+        {
+          "value": "C",
+          "label": "Deep Depression"
+        },
+        {
+          "value": "D",
+          "label": "Cyclonic Storm"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 62,
+      "section": 3,
+      "question": "In IMD classification, a Cyclonic Storm and a Severe Cyclonic Storm have wind speeds of ______ and ______ respectively:",
+      "options": [
+        {
+          "value": "A",
+          "label": "28–33 kts; 34–47 kts"
+        },
+        {
+          "value": "B",
+          "label": "34–47 kts; 48–63 kts"
+        },
+        {
+          "value": "C",
+          "label": "48–63 kts; ≥ 64 kts"
+        },
+        {
+          "value": "D",
+          "label": "17–27 kts; 28–33 kts"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 63,
+      "section": 3,
+      "question": "Surface winds in a Low Pressure system are reported as 33 m/s (1 m/s ≈ 1.94 kts). How is this system classified?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Deep Depression"
+        },
+        {
+          "value": "B",
+          "label": "Cyclonic Storm"
+        },
+        {
+          "value": "C",
+          "label": "Severe Cyclonic Storm"
+        },
+        {
+          "value": "D",
+          "label": "Very Severe Cyclonic Storm (VSCS; 64–90 kt)"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 64,
+      "section": 3,
+      "question": "A High Pressure system (Anticyclone) is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clockwise winds in NH, convergence aloft, subsidence, and fair/dry weather"
+        },
+        {
+          "value": "B",
+          "label": "Anti-clockwise winds in NH and heavy rain"
+        },
+        {
+          "value": "C",
+          "label": "Closely packed isobars and severe turbulence"
+        },
+        {
+          "value": "D",
+          "label": "Updrafts and Cb clouds"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 65,
+      "section": 3,
+      "question": "A U-shaped extension of high pressure from an anticyclone is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Trough"
+        },
+        {
+          "value": "B",
+          "label": "Ridge (Wedge) of High"
+        },
+        {
+          "value": "C",
+          "label": "Col"
+        },
+        {
+          "value": "D",
+          "label": "Front"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 66,
+      "section": 3,
+      "question": "A region of uniform pressure and light/calm variable winds situated between two Highs and two Lows is a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Trough"
+        },
+        {
+          "value": "B",
+          "label": "Ridge"
+        },
+        {
+          "value": "C",
+          "label": "Col"
+        },
+        {
+          "value": "D",
+          "label": "Depression"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 67,
+      "section": 3,
+      "question": "For an airfield located ABOVE Mean Sea Level on a day that is COLDER than ISA, which relationship holds true?",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH < QFF"
+        },
+        {
+          "value": "B",
+          "label": "QFF < QNH"
+        },
+        {
+          "value": "C",
+          "label": "QNH = QFF"
+        },
+        {
+          "value": "D",
+          "label": "QFE > QNH"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 68,
+      "section": 3,
+      "question": "For an airfield located ABOVE MSL on a day that is HOTTER than ISA:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH < QFF"
+        },
+        {
+          "value": "B",
+          "label": "QFF < QNH"
+        },
+        {
+          "value": "C",
+          "label": "QNH = QFF"
+        },
+        {
+          "value": "D",
+          "label": "QFF = QFE"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 69,
+      "section": 3,
+      "question": "For an airfield located BELOW MSL on a COLDER-than-ISA day:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH < QFF"
+        },
+        {
+          "value": "B",
+          "label": "QFF < QNH"
+        },
+        {
+          "value": "C",
+          "label": "QNH = QFF"
+        },
+        {
+          "value": "D",
+          "label": "QFE < QNH"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 70,
+      "section": 3,
+      "question": "When is QNH exactly equal to QFF at any aerodrome?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Never"
+        },
+        {
+          "value": "B",
+          "label": "When the airfield is at MSL or when the temperature equals ISA"
+        },
+        {
+          "value": "C",
+          "label": "Only at night"
+        },
+        {
+          "value": "D",
+          "label": "Only in winter"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 71,
+      "section": 4,
+      "question": "Why are Alcohol thermometers used instead of Mercury thermometers in extremely cold polar regions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Alcohol is heavier"
+        },
+        {
+          "value": "B",
+          "label": "Mercury freezes at −39°C, whereas alcohol freezes at −114°C"
+        },
+        {
+          "value": "C",
+          "label": "Mercury boils at 0°C"
+        },
+        {
+          "value": "D",
+          "label": "Alcohol is cheaper"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 72,
+      "section": 4,
+      "question": "At what temperature do the Celsius and Fahrenheit scales give the exact same numerical reading?",
+      "options": [
+        {
+          "value": "A",
+          "label": "0°"
+        },
+        {
+          "value": "B",
+          "label": "−32°"
+        },
+        {
+          "value": "C",
+          "label": "−40°"
+        },
+        {
+          "value": "D",
+          "label": "+100°"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 73,
+      "section": 4,
+      "question": "Convert +25°C to Fahrenheit and Kelvin:",
+      "options": [
+        {
+          "value": "A",
+          "label": "77°F and 298 K"
+        },
+        {
+          "value": "B",
+          "label": "57°F and 298 K"
+        },
+        {
+          "value": "C",
+          "label": "77°F and 248 K"
+        },
+        {
+          "value": "D",
+          "label": "45°F and 273 K"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 74,
+      "section": 4,
+      "question": "A Stevenson Screen is mounted at a standard height of ______ above grass and has ______ walls painted white:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.25 m (4 ft); louvered"
+        },
+        {
+          "value": "B",
+          "label": "3 m (10 ft); solid glass"
+        },
+        {
+          "value": "C",
+          "label": "0.5 m; black metal"
+        },
+        {
+          "value": "D",
+          "label": "10 m; solid wood"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 75,
+      "section": 4,
+      "question": "Wet Bulb Temperature is measured by covering a thermometer bulb with a wet muslin cloth and relies on the principle of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conduction"
+        },
+        {
+          "value": "B",
+          "label": "Evaporative cooling (adiabatic saturation)"
+        },
+        {
+          "value": "C",
+          "label": "Radiation"
+        },
+        {
+          "value": "D",
+          "label": "Compression"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 76,
+      "section": 4,
+      "question": "The temperature to which a parcel of air must be cooled at constant pressure to become 100% saturated is the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dry Bulb Temperature"
+        },
+        {
+          "value": "B",
+          "label": "Dew Point Temperature"
+        },
+        {
+          "value": "C",
+          "label": "Wet Bulb Temperature"
+        },
+        {
+          "value": "D",
+          "label": "Virtual Temperature"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 77,
+      "section": 4,
+      "question": "How does the density of moist air compare to dry air at the same temperature and pressure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Moist air is denser than dry air"
+        },
+        {
+          "value": "B",
+          "label": "Moist air is LESS dense than dry air (water vapour is ~5/8 as dense as dry air)"
+        },
+        {
+          "value": "C",
+          "label": "Both have identical density"
+        },
+        {
+          "value": "D",
+          "label": "Moist air is twice as heavy"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 78,
+      "section": 4,
+      "question": "As air temperature increases, the capacity of air to hold water vapour:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Decreases"
+        },
+        {
+          "value": "B",
+          "label": "Increases"
+        },
+        {
+          "value": "C",
+          "label": "Remains constant"
+        },
+        {
+          "value": "D",
+          "label": "Drops to zero"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 79,
+      "section": 4,
+      "question": "Relative Humidity (RH) is measured using an instrument called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Barometer"
+        },
+        {
+          "value": "B",
+          "label": "Psychrometer (wet & dry bulb) / Hygrometer"
+        },
+        {
+          "value": "C",
+          "label": "Anemometer"
+        },
+        {
+          "value": "D",
+          "label": "Transmissometer"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 80,
+      "section": 4,
+      "question": "If the temperature of an unsaturated air parcel increases while its water vapour content remains unchanged, its Relative Humidity will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase"
+        },
+        {
+          "value": "B",
+          "label": "Decrease"
+        },
+        {
+          "value": "C",
+          "label": "Remain 100%"
+        },
+        {
+          "value": "D",
+          "label": "Not change"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 81,
+      "section": 4,
+      "question": "When Dry Bulb Temperature equals Dew Point Temperature, the Relative Humidity is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "0%"
+        },
+        {
+          "value": "B",
+          "label": "50%"
+        },
+        {
+          "value": "C",
+          "label": "75%"
+        },
+        {
+          "value": "D",
+          "label": "100%"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 82,
+      "section": 4,
+      "question": "According to aviation rules of thumb, if (Dry Bulb − Dew Point) is greater than 10°C, the air is classified as ______, and if less than 10°C, as ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Moist; Dry"
+        },
+        {
+          "value": "B",
+          "label": "Dry; Moist"
+        },
+        {
+          "value": "C",
+          "label": "Saturated; Super-saturated"
+        },
+        {
+          "value": "D",
+          "label": "Unstable; Stable"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 83,
+      "section": 4,
+      "question": "The mass of water vapour present per unit mass of DRY air (in g/kg) is called ______, whereas per unit mass of MOIST air is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Specific Humidity; Humidity Mixing Ratio"
+        },
+        {
+          "value": "B",
+          "label": "Humidity Mixing Ratio; Specific Humidity"
+        },
+        {
+          "value": "C",
+          "label": "Relative Humidity; Dew Point"
+        },
+        {
+          "value": "D",
+          "label": "Absolute Humidity; Vapour Pressure"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 84,
+      "section": 4,
+      "question": "Which combination of atmospheric conditions produces the WORST aircraft take-off and climb performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Low elevation, cold, dry"
+        },
+        {
+          "value": "B",
+          "label": "High elevation, hot, humid (\"High, Hot, and Humid\")"
+        },
+        {
+          "value": "C",
+          "label": "Sea level, cold, humid"
+        },
+        {
+          "value": "D",
+          "label": "High elevation, cold, dry"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 85,
+      "section": 4,
+      "question": "In aviation weather reports, sky coverage is reported in Oktas, which divides the sky into:",
+      "options": [
+        {
+          "value": "A",
+          "label": "4 quarters"
+        },
+        {
+          "value": "B",
+          "label": "8 eighths"
+        },
+        {
+          "value": "C",
+          "label": "10 tenths"
+        },
+        {
+          "value": "D",
+          "label": "12 sectors"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 86,
+      "section": 4,
+      "question": "Which Okta ranges correspond to FEW, SCATTERED, BROKEN, and OVERCAST respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1–2, 3–4, 5–7, 8"
+        },
+        {
+          "value": "B",
+          "label": "1–3, 4–5, 6–7, 8"
+        },
+        {
+          "value": "C",
+          "label": "0–1, 2–4, 5–6, 7–8"
+        },
+        {
+          "value": "D",
+          "label": "1–2, 3–5, 6–7, 8"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 87,
+      "section": 4,
+      "question": "By ICAO/DGCA definition, the \"Ceiling\" is the height of the lowest cloud layer covering:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1–2 oktas (FEW)"
+        },
+        {
+          "value": "B",
+          "label": "3–4 oktas (SCT)"
+        },
+        {
+          "value": "C",
+          "label": "More than half the sky — 5 to 8 oktas (BKN or OVC)"
+        },
+        {
+          "value": "D",
+          "label": "8 oktas only"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 88,
+      "section": 4,
+      "question": "The Dry Adiabatic Lapse Rate (DALR) for unsaturated rising air is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.5°C / 1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "1.98°C / 1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "3.0°C / 1000 ft (9.8°C / km)"
+        },
+        {
+          "value": "D",
+          "label": "5.0°C / 1000 ft"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 89,
+      "section": 4,
+      "question": "Why is the Saturated Adiabatic Lapse Rate (SALR ≈ 1.5°C/1000 ft) less than the DALR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Saturated air is heavier"
+        },
+        {
+          "value": "B",
+          "label": "Latent heat released during condensation partially offsets adiabatic cooling"
+        },
+        {
+          "value": "C",
+          "label": "Gravity is weaker in clouds"
+        },
+        {
+          "value": "D",
+          "label": "Sunlight heats the cloud"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 90,
+      "section": 4,
+      "question": "The atmosphere is said to be ABSOLUTELY UNSTABLE when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "ELR < SALR"
+        },
+        {
+          "value": "B",
+          "label": "SALR < ELR < DALR"
+        },
+        {
+          "value": "C",
+          "label": "ELR > DALR (> 3°C / 1000 ft)"
+        },
+        {
+          "value": "D",
+          "label": "ELR = 0"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 91,
+      "section": 4,
+      "question": "Conditional Instability exists when the Environmental Lapse Rate (ELR) lies:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Above DALR"
+        },
+        {
+          "value": "B",
+          "label": "Between SALR and DALR (1.5°C < ELR < 3.0°C per 1000 ft)"
+        },
+        {
+          "value": "C",
+          "label": "Below SALR"
+        },
+        {
+          "value": "D",
+          "label": "Below 0°C/1000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 92,
+      "section": 4,
+      "question": "If Surface Temperature is 32°C and Dew Point is 24°C, what is the approximate convective cloud base?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,600 ft AGL"
+        },
+        {
+          "value": "B",
+          "label": "3,200 ft AGL"
+        },
+        {
+          "value": "C",
+          "label": "4,800 ft AGL"
+        },
+        {
+          "value": "D",
+          "label": "8,000 ft AGL"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 93,
+      "section": 4,
+      "question": "A temperature inversion (temperature increasing with height) represents:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Extreme instability"
+        },
+        {
+          "value": "B",
+          "label": "Marked atmospheric stability"
+        },
+        {
+          "value": "C",
+          "label": "Conditional instability"
+        },
+        {
+          "value": "D",
+          "label": "Super-adiabatic conditions"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 94,
+      "section": 4,
+      "question": "When an unsaturated parcel of air subsides (descends) adiabatically, it warms at:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.5°C / 1000 ft"
+        },
+        {
+          "value": "B",
+          "label": "1.98°C / 1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "3.0°C / 1000 ft (DALR)"
+        },
+        {
+          "value": "D",
+          "label": "0°C / 1000 ft"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 95,
+      "section": 4,
+      "question": "If a parcel of air is lifted to its Condensation Level and then continues rising, its cooling rate changes from:",
+      "options": [
+        {
+          "value": "A",
+          "label": "SALR to DALR"
+        },
+        {
+          "value": "B",
+          "label": "DALR to SALR"
+        },
+        {
+          "value": "C",
+          "label": "ELR to DALR"
+        },
+        {
+          "value": "D",
+          "label": "Zero to 3°C/1000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 96,
+      "section": 5,
+      "question": "Which statement best describes typical high-level clouds such as Cirrus, Cirrostratus, and Cirrocumulus?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They consist mainly of liquid water droplets and commonly produce structural icing"
+        },
+        {
+          "value": "B",
+          "label": "They consist mainly of ice crystals and generally do not produce significant airframe icing"
+        },
+        {
+          "value": "C",
+          "label": "They are composed entirely of hail and indicate thunderstorms"
+        },
+        {
+          "value": "D",
+          "label": "They form only below 2,000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 97,
+      "section": 5,
+      "question": "Which cloud produces an optical \"Halo\" around the Sun or Moon?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altostratus (As)"
+        },
+        {
+          "value": "B",
+          "label": "Cirrostratus (Cs)"
+        },
+        {
+          "value": "C",
+          "label": "Stratus (St)"
+        },
+        {
+          "value": "D",
+          "label": "Cumulus (Cu)"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 98,
+      "section": 5,
+      "question": "Which cloud produces a \"Corona\" effect and continuous light rain or drizzle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cirrus (Ci)"
+        },
+        {
+          "value": "B",
+          "label": "Altostratus (As)"
+        },
+        {
+          "value": "C",
+          "label": "Cirrocumulus (Cc)"
+        },
+        {
+          "value": "D",
+          "label": "Fair-weather Cumulus"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 99,
+      "section": 5,
+      "question": "Precipitation falling from a cloud base that evaporates before reaching the Earth's surface is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mammatus"
+        },
+        {
+          "value": "B",
+          "label": "Virga"
+        },
+        {
+          "value": "C",
+          "label": "Tuba"
+        },
+        {
+          "value": "D",
+          "label": "Halo"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 100,
+      "section": 5,
+      "question": "Which cloud is typically associated with widespread continuous precipitation and can produce significant airframe icing, often with less turbulence than Cumulonimbus?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cumulonimbus (Cb)"
+        },
+        {
+          "value": "B",
+          "label": "Nimbostratus (Ns)"
+        },
+        {
+          "value": "C",
+          "label": "Stratus (St)"
+        },
+        {
+          "value": "D",
+          "label": "Altocumulus (Ac)"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 101,
+      "section": 5,
+      "question": "Which cloud is associated with BOTH severe icing and severe turbulence, plus hail, lightning, and showers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Nimbostratus (Ns)"
+        },
+        {
+          "value": "B",
+          "label": "Cumulonimbus (Cb)"
+        },
+        {
+          "value": "C",
+          "label": "Stratocumulus (Sc)"
+        },
+        {
+          "value": "D",
+          "label": "Cirrostratus (Cs)"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 102,
+      "section": 5,
+      "question": "What are the three essential conditions required for the formation of a Cumulonimbus (Cb) cloud?",
+      "options": [
+        {
+          "value": "A",
+          "label": "RH < 50%, inversion, subsidence"
+        },
+        {
+          "value": "B",
+          "label": "RH > 75%, steep ELR (instability), and an uplifting/triggering action"
+        },
+        {
+          "value": "C",
+          "label": "Calm wind, clear sky, high pressure"
+        },
+        {
+          "value": "D",
+          "label": "Cold sea, warm land, subsidence"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 103,
+      "section": 5,
+      "question": "The total life cycle of a single-cell Cumulonimbus (Cb) cloud is approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15–20 minutes"
+        },
+        {
+          "value": "B",
+          "label": "2 to 3 hours"
+        },
+        {
+          "value": "C",
+          "label": "12 hours"
+        },
+        {
+          "value": "D",
+          "label": "24 to 48 hours"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 104,
+      "section": 5,
+      "question": "During Stage 1 (Cumulus / Developing Stage, lasting 20–30 mins) of a Cb cloud, air motion consists of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Downdrafts only"
+        },
+        {
+          "value": "B",
+          "label": "Updrafts only (up to 100 fps / 6,000 fpm)"
+        },
+        {
+          "value": "C",
+          "label": "Equal updrafts and downdrafts"
+        },
+        {
+          "value": "D",
+          "label": "Horizontal winds only"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 105,
+      "section": 5,
+      "question": "The Mature Stage (Stage 2) of a thunderstorm begins when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "The anvil forms"
+        },
+        {
+          "value": "B",
+          "label": "Precipitation (rain) starts reaching the ground and downdrafts develop"
+        },
+        {
+          "value": "C",
+          "label": "Updrafts stop completely"
+        },
+        {
+          "value": "D",
+          "label": "The cloud dissipates"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 106,
+      "section": 5,
+      "question": "In the Mature Stage of a Cb, updrafts (100 fps / 6,000 fpm) carry a ______ charge in the upper cloud, while downdrafts (40 fps / 2,400 fpm) carry a ______ charge near the base:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Negative (−ve); Positive (+ve)"
+        },
+        {
+          "value": "B",
+          "label": "Positive (+ve); Negative (−ve)"
+        },
+        {
+          "value": "C",
+          "label": "Neutral; Positive (+ve)"
+        },
+        {
+          "value": "D",
+          "label": "Negative (−ve); Neutral"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 107,
+      "section": 5,
+      "question": "Stage 3 (Dissipating Stage, ~30 mins) of a Cb cloud is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Updrafts only"
+        },
+        {
+          "value": "B",
+          "label": "Downdrafts only (40 fps / 2,400 fpm) and formation of a fibrous Anvil"
+        },
+        {
+          "value": "C",
+          "label": "Rapid vertical growth"
+        },
+        {
+          "value": "D",
+          "label": "Maximum rainfall rate"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 108,
+      "section": 5,
+      "question": "The direction in which a Cb Anvil spreads indicates the direction of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Surface wind"
+        },
+        {
+          "value": "B",
+          "label": "Upper-level winds at the tropopause/cloud top"
+        },
+        {
+          "value": "C",
+          "label": "True North"
+        },
+        {
+          "value": "D",
+          "label": "Updrafts"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 109,
+      "section": 5,
+      "question": "The horizontal movement of a thunderstorm is steered primarily by winds between:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Surface and 2,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "10,000 ft and 15,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "30,000 ft and 40,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "50,000 ft and 60,000 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 110,
+      "section": 5,
+      "question": "A \"Cloud Burst\" (such as the Kedarnath disaster) occurs when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Winds at 10,000–15,000 ft are weak/calm, keeping the Cb stationary over mountains so it dumps all its water in one spot"
+        },
+        {
+          "value": "B",
+          "label": "A thunderstorm moves at 100 kts"
+        },
+        {
+          "value": "C",
+          "label": "Two cold fronts collide over the ocean"
+        },
+        {
+          "value": "D",
+          "label": "Radiation fog lifts rapidly"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 111,
+      "section": 5,
+      "question": "Over inland India, thunderstorm activity reaches its diurnal maximum:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Early morning"
+        },
+        {
+          "value": "B",
+          "label": "Afternoon (~14:00 onwards) due to intense solar heating"
+        },
+        {
+          "value": "C",
+          "label": "Midnight"
+        },
+        {
+          "value": "D",
+          "label": "Sunrise"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 112,
+      "section": 5,
+      "question": "In well-defined valleys (e.g., Mawsynram/Cherrapunji) and over coastal seas, thunderstorm activity is maximum during:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Afternoon"
+        },
+        {
+          "value": "B",
+          "label": "Night / early morning"
+        },
+        {
+          "value": "C",
+          "label": "Midday"
+        },
+        {
+          "value": "D",
+          "label": "10:00 AM"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 113,
+      "section": 5,
+      "question": "Violent pre-monsoon afternoon thunderstorms in West Bengal, Bihar, and Odisha are locally known as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Loo"
+        },
+        {
+          "value": "B",
+          "label": "Nor'westers / Kal Baisakhi"
+        },
+        {
+          "value": "C",
+          "label": "Mango showers"
+        },
+        {
+          "value": "D",
+          "label": "Western Disturbances"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 114,
+      "section": 5,
+      "question": "A Microburst has a horizontal diameter of ______, lasts ______, and is best detected by ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "20 NM; 1 hour; Barometer"
+        },
+        {
+          "value": "B",
+          "label": "≤ 4 km (2 NM); ≤ 5 minutes (peak 1–2 mins); Doppler Radar"
+        },
+        {
+          "value": "C",
+          "label": "50 km; 30 mins; Hygrometer"
+        },
+        {
+          "value": "D",
+          "label": "100 m; 10 seconds; Altimeter"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 115,
+      "section": 5,
+      "question": "During a microburst, vertical downdrafts can reach ______ and horizontal outflow winds can reach ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "20 kts; 30 kts"
+        },
+        {
+          "value": "B",
+          "label": "55 kts (~5500–6000 fpm); 80 kts"
+        },
+        {
+          "value": "C",
+          "label": "100 kts; 200 kts"
+        },
+        {
+          "value": "D",
+          "label": "10 kts; 15 kts"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 116,
+      "section": 5,
+      "question": "An aircraft flying into a microburst on final approach experiences:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tailwind → Updraft → Headwind"
+        },
+        {
+          "value": "B",
+          "label": "Sudden Headwind (pitch/climb) → Violent Downdraft → Sudden Tailwind (airspeed loss/sink)"
+        },
+        {
+          "value": "C",
+          "label": "Smooth laminar flow"
+        },
+        {
+          "value": "D",
+          "label": "Constant crosswind only"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 117,
+      "section": 5,
+      "question": "A rotating column of air extending from a Cb cloud that does NOT touch the ground is a ______, whereas if it touches water it is a ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tornado; Microburst"
+        },
+        {
+          "value": "B",
+          "label": "Funnel Cloud (Tuba); Waterspout"
+        },
+        {
+          "value": "C",
+          "label": "Roll cloud; Squall"
+        },
+        {
+          "value": "D",
+          "label": "Virga; Mammatus"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 118,
+      "section": 5,
+      "question": "Lens-shaped clouds that form over/downwind of mountains and indicate Mountain Waves and severe Clear Air Turbulence (CAT) are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altocumulus Castellanus"
+        },
+        {
+          "value": "B",
+          "label": "Altocumulus Lenticularis"
+        },
+        {
+          "value": "C",
+          "label": "Cumulus Humilis"
+        },
+        {
+          "value": "D",
+          "label": "Cirrus Uncinus"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 119,
+      "section": 5,
+      "question": "Turret-shaped mid-level clouds that indicate upper instability and have the highest chance of developing into Cb are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altocumulus Castellanus"
+        },
+        {
+          "value": "B",
+          "label": "Altocumulus Lenticularis"
+        },
+        {
+          "value": "C",
+          "label": "Stratus Fractus"
+        },
+        {
+          "value": "D",
+          "label": "Cirrostratus"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 120,
+      "section": 5,
+      "question": "Match the cloud species: Cumulus with cauliflower-like vertical growth is ______, while Cb with a fibrous anvil is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Humilis; Calvus"
+        },
+        {
+          "value": "B",
+          "label": "Congestus; Capillatus"
+        },
+        {
+          "value": "C",
+          "label": "Mediocris; Mammatus"
+        },
+        {
+          "value": "D",
+          "label": "Tuba; Virga"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 121,
+      "section": 5,
+      "question": "In aviation meteorology, SIGMET stands for:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Significant METAR Report"
+        },
+        {
+          "value": "B",
+          "label": "Significant Meteorological Information"
+        },
+        {
+          "value": "C",
+          "label": "Signal Meteorology"
+        },
+        {
+          "value": "D",
+          "label": "Surface Ice & Gust Measurement"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 122,
+      "section": 5,
+      "question": "A sudden increase in wind speed lasting LESS than 1 minute is a ______, whereas one lasting 1 minute or more is a ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Squall; Gust"
+        },
+        {
+          "value": "B",
+          "label": "Gust; Squall"
+        },
+        {
+          "value": "C",
+          "label": "Microburst; Tornado"
+        },
+        {
+          "value": "D",
+          "label": "Veering; Backing"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 123,
+      "section": 5,
+      "question": "A narrow band of active thunderstorms often forming ahead of a fast-moving cold front is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm sector"
+        },
+        {
+          "value": "B",
+          "label": "Squall line"
+        },
+        {
+          "value": "C",
+          "label": "Col"
+        },
+        {
+          "value": "D",
+          "label": "Ridge"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 124,
+      "section": 5,
+      "question": "By what minimum distance should an aircraft circumnavigate a severe Cumulonimbus cell?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 NM"
+        },
+        {
+          "value": "B",
+          "label": "5 NM"
+        },
+        {
+          "value": "C",
+          "label": "20 NM"
+        },
+        {
+          "value": "D",
+          "label": "100 NM"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 125,
+      "section": 5,
+      "question": "In a heavy tropical downpour, horizontal visibility can drop to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "5 km"
+        },
+        {
+          "value": "B",
+          "label": "2 km"
+        },
+        {
+          "value": "C",
+          "label": "Tens of metres"
+        },
+        {
+          "value": "D",
+          "label": "10 NM"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 126,
+      "section": 6,
+      "question": "Horizontal visibility at an aerodrome is measured instrumentally by a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ceilometer"
+        },
+        {
+          "value": "B",
+          "label": "Transmissometer"
+        },
+        {
+          "value": "C",
+          "label": "Barograph"
+        },
+        {
+          "value": "D",
+          "label": "Psychrometer"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 127,
+      "section": 6,
+      "question": "Runway Visual Range (RVR) is issued worldwide when visibility falls below ______, and in India when it falls below ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,000 m; 1,500 m"
+        },
+        {
+          "value": "B",
+          "label": "1,500 m; 2,000 m"
+        },
+        {
+          "value": "C",
+          "label": "2,000 m; 3,000 m"
+        },
+        {
+          "value": "D",
+          "label": "500 m; 1,000 m"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 128,
+      "section": 6,
+      "question": "What is the ICAO visibility threshold for reporting FOG (FG)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Less than 5,000 m"
+        },
+        {
+          "value": "B",
+          "label": "Less than 2,000 m"
+        },
+        {
+          "value": "C",
+          "label": "Less than 1,000 m"
+        },
+        {
+          "value": "D",
+          "label": "Less than 100 m"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 129,
+      "section": 6,
+      "question": "Under Indian aviation meteorological reporting criteria, Mist (BR) is reported when visibility is ______, relative humidity is ______, and the obscuration is due to ______.",
+      "options": [
+        {
+          "value": "A",
+          "label": "Less than 1,000 m; any RH; lithometeors"
+        },
+        {
+          "value": "B",
+          "label": "1,000 m to 5,000 m; more than 75%; hydrometeors"
+        },
+        {
+          "value": "C",
+          "label": "More than 5,000 m; less than 75%; hydrometeors"
+        },
+        {
+          "value": "D",
+          "label": "1,000 m to 2,000 m only; 100%; lithometeors"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 130,
+      "section": 6,
+      "question": "Under Indian aviation meteorological reporting criteria, Haze (HZ) is reported when visibility is ______, relative humidity is ______, and the obscuration is due to ______.",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,000 m to 5,000 m; more than 75%; hydrometeors"
+        },
+        {
+          "value": "B",
+          "label": "Less than 1,000 m; any RH; hydrometeors"
+        },
+        {
+          "value": "C",
+          "label": "5,000 m or less; less than 75%; lithometeors"
+        },
+        {
+          "value": "D",
+          "label": "More than 5,000 m; more than 75%; lithometeors"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 131,
+      "section": 6,
+      "question": "Which three conditions are essential for the formation of Radiation Fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "High RH (> 75%), Clear sky, Light wind (2–5 kts)"
+        },
+        {
+          "value": "B",
+          "label": "Overcast sky, strong wind (> 20 kts), low RH"
+        },
+        {
+          "value": "C",
+          "label": "Warm sea, cold land, afternoon heating"
+        },
+        {
+          "value": "D",
+          "label": "Heavy rain, steep ELR, high pressure"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 132,
+      "section": 6,
+      "question": "Why is a clear sky necessary for Radiation Fog formation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It makes nights warmer"
+        },
+        {
+          "value": "B",
+          "label": "It allows outgoing terrestrial radiation to escape freely, cooling the ground rapidly to form a nocturnal inversion"
+        },
+        {
+          "value": "C",
+          "label": "It increases wind speed"
+        },
+        {
+          "value": "D",
+          "label": "It prevents evaporation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 133,
+      "section": 6,
+      "question": "Why does Radiation Fog require a light wind (2–5 kts) rather than dead calm (0 kts)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dead calm only forms dew/frost on grass; light wind mixes cooled air upward to thicken the fog layer"
+        },
+        {
+          "value": "B",
+          "label": "Wind brings moisture from the stratosphere"
+        },
+        {
+          "value": "C",
+          "label": "Calm air is too warm"
+        },
+        {
+          "value": "D",
+          "label": "Wind prevents condensation"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 134,
+      "section": 6,
+      "question": "If wind speed increases above 10–15 kts in a Radiation Fog area, the fog will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Become denser at the surface"
+        },
+        {
+          "value": "B",
+          "label": "Lift off the ground into low Stratus clouds (or disperse)"
+        },
+        {
+          "value": "C",
+          "label": "Turn into hail"
+        },
+        {
+          "value": "D",
+          "label": "Turn into advection fog"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 135,
+      "section": 6,
+      "question": "Radiation fog is strictly a ______ fog and in North India occurs predominantly in winter after the passage of ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sea; Tropical cyclones"
+        },
+        {
+          "value": "B",
+          "label": "Land; Western Disturbances"
+        },
+        {
+          "value": "C",
+          "label": "Mountain; Sea breezes"
+        },
+        {
+          "value": "D",
+          "label": "Coastal; Monsoons"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 136,
+      "section": 6,
+      "question": "Radiation fog normally dissipates ______ hours after sunrise due to solar heating:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 to 3 hours"
+        },
+        {
+          "value": "B",
+          "label": "8 to 10 hours"
+        },
+        {
+          "value": "C",
+          "label": "Immediately at dawn"
+        },
+        {
+          "value": "D",
+          "label": "Never dissipates"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 137,
+      "section": 6,
+      "question": "Fog formed when warm, moist air blows horizontally over a colder land or sea surface is called:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radiation Fog"
+        },
+        {
+          "value": "B",
+          "label": "Advection Fog"
+        },
+        {
+          "value": "C",
+          "label": "Steaming Fog"
+        },
+        {
+          "value": "D",
+          "label": "Hill Fog"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 138,
+      "section": 6,
+      "question": "Unlike Radiation Fog, Advection Fog:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Forms only at night"
+        },
+        {
+          "value": "B",
+          "label": "Can form day or night, moves in as a thick bank, and forms over both land and sea"
+        },
+        {
+          "value": "C",
+          "label": "Requires dead calm winds"
+        },
+        {
+          "value": "D",
+          "label": "Occurs only in deserts"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 139,
+      "section": 6,
+      "question": "Steaming Fog (Arctic Sea Smoke) forms when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm air blows over cold ice"
+        },
+        {
+          "value": "B",
+          "label": "Very cold air blows over a much warmer water body"
+        },
+        {
+          "value": "C",
+          "label": "Rain falls through dry air"
+        },
+        {
+          "value": "D",
+          "label": "Air descends a mountain"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 140,
+      "section": 6,
+      "question": "Frontal Fog is most commonly associated with the passage of a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold front"
+        },
+        {
+          "value": "B",
+          "label": "Warm front (warm rain saturating cold air below)"
+        },
+        {
+          "value": "C",
+          "label": "Ridge of high pressure"
+        },
+        {
+          "value": "D",
+          "label": "Sea breeze"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 141,
+      "section": 6,
+      "question": "Hill (Upslope) Fog forms because warm, moist air blowing up a slope cools:",
+      "options": [
+        {
+          "value": "A",
+          "label": "By conduction"
+        },
+        {
+          "value": "B",
+          "label": "Adiabatically by expansion to its dew point"
+        },
+        {
+          "value": "C",
+          "label": "By radiation"
+        },
+        {
+          "value": "D",
+          "label": "By compression"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 142,
+      "section": 6,
+      "question": "Freezing Fog consists of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice crystals only"
+        },
+        {
+          "value": "B",
+          "label": "Supercooled water droplets at sub-zero temperatures that freeze on impact"
+        },
+        {
+          "value": "C",
+          "label": "Dry dust"
+        },
+        {
+          "value": "D",
+          "label": "Snowflakes"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 143,
+      "section": 6,
+      "question": "In a METAR report, 2400 1400SW indicates:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Wind 240° at 14 kts"
+        },
+        {
+          "value": "B",
+          "label": "Prevailing visibility 2400 m, with minimum visibility 1400 m to the Southwest (Multidirectional visibility)"
+        },
+        {
+          "value": "C",
+          "label": "Cloud base 2400 ft"
+        },
+        {
+          "value": "D",
+          "label": "RVR 1400 m"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 144,
+      "section": 6,
+      "question": "Why is Slant Visibility on final approach often worse than reported horizontal visibility in shallow fog?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pilot looks diagonally through a longer path of fog than a horizontal sensor"
+        },
+        {
+          "value": "B",
+          "label": "Windshields magnify fog"
+        },
+        {
+          "value": "C",
+          "label": "Fog is thicker at 10,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "Altimeter lag"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 145,
+      "section": 6,
+      "question": "Which condition is MOST favourable for Radiation Fog to thicken slightly just after sunrise before dissipating?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Strong gale winds"
+        },
+        {
+          "value": "B",
+          "label": "Initial gentle solar warming evaporating dew and causing slight convective mixing"
+        },
+        {
+          "value": "C",
+          "label": "Heavy hail"
+        },
+        {
+          "value": "D",
+          "label": "Sudden pressure rise of 20 hPa"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 146,
+      "section": 7,
+      "question": "The Inter-Tropical Convergence Zone (ITCZ) migrates seasonally between approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "0° and 10°N"
+        },
+        {
+          "value": "B",
+          "label": "23½°N and 23½°S"
+        },
+        {
+          "value": "C",
+          "label": "30°N and 60°N"
+        },
+        {
+          "value": "D",
+          "label": "66½°N and 66½°S"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 147,
+      "section": 7,
+      "question": "The Coriolis Force acts at 90° to the wind direction, deflecting moving air to the ______ in the NH and to the ______ in the SH:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Left; Right"
+        },
+        {
+          "value": "B",
+          "label": "Right; Left"
+        },
+        {
+          "value": "C",
+          "label": "Left; Left"
+        },
+        {
+          "value": "D",
+          "label": "Right; Right"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 148,
+      "section": 7,
+      "question": "The formula for Coriolis Force (CF) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 × ρ × Ω × V × sin(Lat)"
+        },
+        {
+          "value": "B",
+          "label": "2 × ρ × Ω × V × cos(Lat)"
+        },
+        {
+          "value": "C",
+          "label": "ρ × V2 / r"
+        },
+        {
+          "value": "D",
+          "label": "P / (ρ × T)"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 149,
+      "section": 7,
+      "question": "Where is the Coriolis Force ZERO, and where is it MAXIMUM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Zero at Poles; Max at Equator"
+        },
+        {
+          "value": "B",
+          "label": "Zero at Equator (0°); Max at Poles (90°)"
+        },
+        {
+          "value": "C",
+          "label": "Zero at 45°; Max at Equator"
+        },
+        {
+          "value": "D",
+          "label": "Constant at all latitudes"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 150,
+      "section": 7,
+      "question": "Geostrophic Wind is the theoretical wind resulting from the exact balance between:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressure Gradient Force (PGF) and Coriolis Force"
+        },
+        {
+          "value": "B",
+          "label": "PGF and Centripetal Force"
+        },
+        {
+          "value": "C",
+          "label": "Coriolis and Friction"
+        },
+        {
+          "value": "D",
+          "label": "Gravity and Lift"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 151,
+      "section": 7,
+      "question": "Geostrophic Wind blows:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Perpendicular to isobars from High to Low"
+        },
+        {
+          "value": "B",
+          "label": "Parallel to straight, parallel isobars above the friction layer"
+        },
+        {
+          "value": "C",
+          "label": "In tight circles around tornadoes"
+        },
+        {
+          "value": "D",
+          "label": "At 45° across isobars"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 152,
+      "section": 7,
+      "question": "Gradient Wind blows parallel to curved isobars and represents a balance of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "PGF and Friction"
+        },
+        {
+          "value": "B",
+          "label": "PGF, Coriolis Force, and Centripetal Force"
+        },
+        {
+          "value": "C",
+          "label": "Coriolis and Gravity"
+        },
+        {
+          "value": "D",
+          "label": "PGF only"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 153,
+      "section": 7,
+      "question": "Cyclostrophic Wind (balance of PGF and Centripetal Force where Coriolis is negligible) occurs in:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Large mid-latitude highs"
+        },
+        {
+          "value": "B",
+          "label": "Tornadoes, dust devils, and intense small-scale vortices near the Equator"
+        },
+        {
+          "value": "C",
+          "label": "Sea breezes"
+        },
+        {
+          "value": "D",
+          "label": "Jet streams"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 154,
+      "section": 7,
+      "question": "Below 2,000–3,000 ft AGL (the Friction Layer) in the Northern Hemisphere, surface friction slows the wind and causes it to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Veer and increase"
+        },
+        {
+          "value": "B",
+          "label": "Back and cross the isobars (~30° over land, 10–15° over sea) toward Low Pressure"
+        },
+        {
+          "value": "C",
+          "label": "Blow parallel to isobars"
+        },
+        {
+          "value": "D",
+          "label": "Blow toward High Pressure"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 155,
+      "section": 7,
+      "question": "As an aircraft climbs from the surface up to 3,000 ft in the Northern Hemisphere, the wind normally:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Backs and decreases"
+        },
+        {
+          "value": "B",
+          "label": "Veers and increases in speed"
+        },
+        {
+          "value": "C",
+          "label": "Remains unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Reverses by 180°"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 156,
+      "section": 7,
+      "question": "A change in wind direction from 220° to 260° is called ______, whereas from 260° to 220° is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Backing; Veering"
+        },
+        {
+          "value": "B",
+          "label": "Veering (clockwise); Backing (anti-clockwise)"
+        },
+        {
+          "value": "C",
+          "label": "Gusting; Squalling"
+        },
+        {
+          "value": "D",
+          "label": "Drift; Topple"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 157,
+      "section": 7,
+      "question": "A Sea Breeze blows during the ______ from ______ to ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Night; Land to Sea"
+        },
+        {
+          "value": "B",
+          "label": "Day; Cool Sea (High P) to Warm Land (Low P)"
+        },
+        {
+          "value": "C",
+          "label": "Night; Sea to Land"
+        },
+        {
+          "value": "D",
+          "label": "Day; Land to Sea"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 158,
+      "section": 7,
+      "question": "Typical maximum speed, inland penetration, and vertical depth of a Sea Breeze are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "7 kts, 5 NM, 500 ft"
+        },
+        {
+          "value": "B",
+          "label": "15–35 kts, ~25 NM (50 km) inland, ~3,000 ft (1 km) thick"
+        },
+        {
+          "value": "C",
+          "label": "60 kts, 200 NM, 30,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "2 kts, 1 NM, 100 ft"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 159,
+      "section": 7,
+      "question": "A Land Breeze blows at night from Land to Sea and is much weaker than a Sea Breeze (typically up to ______ kts) because:",
+      "options": [
+        {
+          "value": "A",
+          "label": "~7 kts; the night temperature contrast between land and sea is smaller than during the day"
+        },
+        {
+          "value": "B",
+          "label": "~40 kts; Coriolis is stronger at night"
+        },
+        {
+          "value": "C",
+          "label": "~25 kts; land heats up at night"
+        },
+        {
+          "value": "D",
+          "label": "0 kts; wind stops at night"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 160,
+      "section": 7,
+      "question": "Daytime upslope mountain winds are called ______ winds, while nighttime cold downslope winds are ______ winds:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Katabatic; Anabatic"
+        },
+        {
+          "value": "B",
+          "label": "Anabatic; Katabatic"
+        },
+        {
+          "value": "C",
+          "label": "Geostrophic; Gradient"
+        },
+        {
+          "value": "D",
+          "label": "Föhn; Chinook"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 161,
+      "section": 7,
+      "question": "Compared to Geostrophic Wind for the same isobar spacing, Gradient Wind around a Low is ______ and around a High is ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Super-geostrophic; Sub-geostrophic"
+        },
+        {
+          "value": "B",
+          "label": "Sub-geostrophic (slower); Super-geostrophic (faster)"
+        },
+        {
+          "value": "C",
+          "label": "Identical; Identical"
+        },
+        {
+          "value": "D",
+          "label": "Zero; Infinite"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 162,
+      "section": 7,
+      "question": "If the Pressure Gradient Force doubles at a constant latitude, the Geostrophic Wind speed will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Halve"
+        },
+        {
+          "value": "B",
+          "label": "Double"
+        },
+        {
+          "value": "C",
+          "label": "Quadruple"
+        },
+        {
+          "value": "D",
+          "label": "Remain unchanged"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 163,
+      "section": 7,
+      "question": "For the same isobar spacing (constant PGF), Geostrophic Wind speed at 60°N compared to 30°N is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Faster at 60°N"
+        },
+        {
+          "value": "B",
+          "label": "Slower at 60°N (because sin 60° > sin 30°, so larger Coriolis balances PGF at lower speed)"
+        },
+        {
+          "value": "C",
+          "label": "Identical"
+        },
+        {
+          "value": "D",
+          "label": "Zero at 60°N"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 164,
+      "section": 7,
+      "question": "In the Northern Hemisphere, over the sea, surface friction turns the wind from the geostrophic direction by approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10° to 15°"
+        },
+        {
+          "value": "B",
+          "label": "30° to 45°"
+        },
+        {
+          "value": "C",
+          "label": "60°"
+        },
+        {
+          "value": "D",
+          "label": "90°"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 165,
+      "section": 7,
+      "question": "In the Southern Hemisphere, surface friction causes wind to blow across the isobars:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clockwise inward toward Low Pressure"
+        },
+        {
+          "value": "B",
+          "label": "Anti-clockwise inward toward Low Pressure"
+        },
+        {
+          "value": "C",
+          "label": "Clockwise outward from Low Pressure"
+        },
+        {
+          "value": "D",
+          "label": "Straight North"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 166,
+      "section": 8,
+      "question": "Supercooled Water Droplets (SCWD) can remain in a liquid state down to ______ due to the absence of ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "−10°C; salt"
+        },
+        {
+          "value": "B",
+          "label": "−40°C; freezing nuclei (dust/binding particles)"
+        },
+        {
+          "value": "C",
+          "label": "−100°C; pressure"
+        },
+        {
+          "value": "D",
+          "label": "0°C; wind"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 167,
+      "section": 8,
+      "question": "White, feathery crystalline ice deposited directly from water vapour (sublimation/deposition) on a cold-soaked aircraft is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clear Ice"
+        },
+        {
+          "value": "B",
+          "label": "Rime Ice"
+        },
+        {
+          "value": "C",
+          "label": "Hoar Frost"
+        },
+        {
+          "value": "D",
+          "label": "Freezing Rain"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 168,
+      "section": 8,
+      "question": "Hoar Frost can form in flight when an aircraft flying for a long time at sub-zero temperatures:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Climbs into the stratosphere"
+        },
+        {
+          "value": "B",
+          "label": "Descends rapidly into warm, humid air"
+        },
+        {
+          "value": "C",
+          "label": "Flies into dry desert air"
+        },
+        {
+          "value": "D",
+          "label": "Accelerates to Mach 0.85"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 169,
+      "section": 8,
+      "question": "Rime Ice is formed by ______ supercooled water droplets, has a ______ appearance, and is ______ to shed:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Large; glossy; very difficult"
+        },
+        {
+          "value": "B",
+          "label": "Small; opaque/milky rough brittle; relatively easy"
+        },
+        {
+          "value": "C",
+          "label": "Large; transparent; impossible"
+        },
+        {
+          "value": "D",
+          "label": "Ice crystals; feathery; heavy"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 170,
+      "section": 8,
+      "question": "Clear (Glaze) Ice forms from ______ supercooled droplets that spread backward before freezing, creating a ______ leading edge:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Small; sharp"
+        },
+        {
+          "value": "B",
+          "label": "Large; heavy, glossy, blunt horn-shaped"
+        },
+        {
+          "value": "C",
+          "label": "Frozen; smooth"
+        },
+        {
+          "value": "D",
+          "label": "Dry; brittle"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 171,
+      "section": 8,
+      "question": "Severe icing (Clear Ice) occurs most frequently in which temperature range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "0°C to −7°C (up to −10°C)"
+        },
+        {
+          "value": "B",
+          "label": "−12°C to −20°C"
+        },
+        {
+          "value": "C",
+          "label": "−20°C to −40°C"
+        },
+        {
+          "value": "D",
+          "label": "Above +5°C"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 172,
+      "section": 8,
+      "question": "Which statement best describes severe airframe icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice accumulation remains below the rate of sublimation"
+        },
+        {
+          "value": "B",
+          "label": "Ice protection systems cannot keep up with accumulation, requiring immediate exit from the icing conditions"
+        },
+        {
+          "value": "C",
+          "label": "Occasional cycling of de-icing equipment is always sufficient"
+        },
+        {
+          "value": "D",
+          "label": "Ice forms only on unprotected surfaces and is not hazardous"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 173,
+      "section": 8,
+      "question": "Freezing Rain occurs when rain formed in a warm layer aloft falls through a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hot dry layer"
+        },
+        {
+          "value": "B",
+          "label": "Sub-zero (< 0°C) air layer near the ground, becoming supercooled and freezing on impact"
+        },
+        {
+          "value": "C",
+          "label": "Vacuum"
+        },
+        {
+          "value": "D",
+          "label": "Stratospheric inversion"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 174,
+      "section": 8,
+      "question": "Encountering Freezing Rain in flight is a reliable indicator that:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Air is colder at all altitudes above"
+        },
+        {
+          "value": "B",
+          "label": "Warmer air (a temperature inversion above 0°C) exists at a higher altitude"
+        },
+        {
+          "value": "C",
+          "label": "A cold front has passed"
+        },
+        {
+          "value": "D",
+          "label": "Hail is impossible"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 175,
+      "section": 8,
+      "question": "Which four aerodynamic effects occur simultaneously when ice accumulates on an aircraft wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift ↑, Drag ↓, Weight ↓, Thrust ↑"
+        },
+        {
+          "value": "B",
+          "label": "Lift ↓, Drag ↑, Weight ↑, Thrust ↓ (and Stall Speed ↑)"
+        },
+        {
+          "value": "C",
+          "label": "Lift ↑, Drag ↑, Weight ↓, Thrust ↓"
+        },
+        {
+          "value": "D",
+          "label": "No change in stall speed"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 176,
+      "section": 8,
+      "question": "Why is Mixed Ice particularly hazardous to aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It melts immediately"
+        },
+        {
+          "value": "B",
+          "label": "It combines the rapid accretion of rime with the heavy, tenacious, shape-distorting glaze of clear ice"
+        },
+        {
+          "value": "C",
+          "label": "It occurs only above 40,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "It only forms on the tail"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 177,
+      "section": 8,
+      "question": "Below −40°C in clouds, airframe icing is virtually negligible because:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Air is too dry"
+        },
+        {
+          "value": "B",
+          "label": "Almost all water droplets have already frozen into ice crystals, which bounce off the airframe"
+        },
+        {
+          "value": "C",
+          "label": "Kinetic heating melts them"
+        },
+        {
+          "value": "D",
+          "label": "Pressure is too low"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 178,
+      "section": 8,
+      "question": "Even a thin layer of Hoar Frost left on wings before take-off must be removed because it:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Weighs 5,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "Disrupts smooth boundary-layer airflow, increasing drag and causing premature stall"
+        },
+        {
+          "value": "C",
+          "label": "Blocks the pitot tube"
+        },
+        {
+          "value": "D",
+          "label": "Corrodes aluminum instantly"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 179,
+      "section": 8,
+      "question": "In which cloud type are large supercooled water droplets most abundant between 0°C and −7°C?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cirrus"
+        },
+        {
+          "value": "B",
+          "label": "Nimbostratus (Ns) and Cumulonimbus (Cb)"
+        },
+        {
+          "value": "C",
+          "label": "Cirrostratus"
+        },
+        {
+          "value": "D",
+          "label": "Fair-weather Cumulus"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 180,
+      "section": 8,
+      "question": "Kinetic (aerodynamic) heating on high-speed aircraft wings:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cools the wing below OAT"
+        },
+        {
+          "value": "B",
+          "label": "Raises skin temperature above SAT, sometimes preventing icing when SAT is slightly below 0°C"
+        },
+        {
+          "value": "C",
+          "label": "Increases rime ice"
+        },
+        {
+          "value": "D",
+          "label": "Has no effect"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 181,
+      "section": 9,
+      "question": "A Maritime Tropical (mT) air mass is characterized by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold and dry air"
+        },
+        {
+          "value": "B",
+          "label": "Warm and moist air"
+        },
+        {
+          "value": "C",
+          "label": "Cold and moist air"
+        },
+        {
+          "value": "D",
+          "label": "Hot and dry air"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 182,
+      "section": 9,
+      "question": "A Continental Polar (cP) air mass originating over Siberia in winter is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm and moist"
+        },
+        {
+          "value": "B",
+          "label": "Cold and dry"
+        },
+        {
+          "value": "C",
+          "label": "Cold and moist"
+        },
+        {
+          "value": "D",
+          "label": "Warm and dry"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 183,
+      "section": 9,
+      "question": "The formation or intensification of a front is called ______, while its dissipation is called ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Frontolysis; Frontogenesis"
+        },
+        {
+          "value": "B",
+          "label": "Frontogenesis; Frontolysis"
+        },
+        {
+          "value": "C",
+          "label": "Occlusion; Cyclogenesis"
+        },
+        {
+          "value": "D",
+          "label": "Subsidence; Convection"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 184,
+      "section": 9,
+      "question": "In a Warm Front, warm air overrides retreating cold air along a gentle slope of approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 : 10"
+        },
+        {
+          "value": "B",
+          "label": "1 : 50"
+        },
+        {
+          "value": "C",
+          "label": "1 : 100 (to 1 : 150)"
+        },
+        {
+          "value": "D",
+          "label": "1 : 1"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 185,
+      "section": 9,
+      "question": "Which sequence of clouds heralds the approach of a Warm Front from 500 NM ahead to the surface front?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cb → Cu → Sc"
+        },
+        {
+          "value": "B",
+          "label": "Cirrus (Ci) → Cirrostratus (Cs) → Altostratus (As) → Nimbostratus (Ns) & Stratus (St)"
+        },
+        {
+          "value": "C",
+          "label": "St → As → Ci"
+        },
+        {
+          "value": "D",
+          "label": "Ac Lenticularis → Cb"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 186,
+      "section": 9,
+      "question": "Continuous rain ahead of a Warm Front typically begins about ______ ahead of the surface front:",
+      "options": [
+        {
+          "value": "A",
+          "label": "50 NM"
+        },
+        {
+          "value": "B",
+          "label": "200 NM"
+        },
+        {
+          "value": "C",
+          "label": "500 NM"
+        },
+        {
+          "value": "D",
+          "label": "1,000 NM"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 187,
+      "section": 9,
+      "question": "As a Warm Front approaches a station, the wind ______ and pressure ______; during passage, the wind ______ and temperature ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Veers; rises; backs; falls"
+        },
+        {
+          "value": "B",
+          "label": "Backs; falls; veers; rises"
+        },
+        {
+          "value": "C",
+          "label": "Backs; rises; veers; falls"
+        },
+        {
+          "value": "D",
+          "label": "Remains steady"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 188,
+      "section": 9,
+      "question": "A Warm Front is typically associated with ______, whereas a Cold Front is more often associated with ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Instability; Stability"
+        },
+        {
+          "value": "B",
+          "label": "Stability (stratiform clouds); Instability (cumuliform clouds)"
+        },
+        {
+          "value": "C",
+          "label": "Subsidence; Calm"
+        },
+        {
+          "value": "D",
+          "label": "Dryness; Drought"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 189,
+      "section": 9,
+      "question": "A Cold Front has a steeper slope (~1 : 50), moves faster (~1 day passage), and produces heavy showers/thunderstorms in a band of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "500 NM ahead"
+        },
+        {
+          "value": "B",
+          "label": "50 to 150 NM around the front"
+        },
+        {
+          "value": "C",
+          "label": "1,000 NM behind"
+        },
+        {
+          "value": "D",
+          "label": "Zero width"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 190,
+      "section": 9,
+      "question": "Upon the passage of a Cold Front in the Northern Hemisphere:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Temperature rises, QNH falls, wind backs"
+        },
+        {
+          "value": "B",
+          "label": "Temperature drops sharply, pressure (QNH/QFE) rises, and wind veers sharply"
+        },
+        {
+          "value": "C",
+          "label": "Cloud base lowers to 100 ft for 3 days"
+        },
+        {
+          "value": "D",
+          "label": "Radiation fog forms"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 191,
+      "section": 9,
+      "question": "An Occluded Front forms when:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Two warm fronts merge"
+        },
+        {
+          "value": "B",
+          "label": "A faster-moving cold front overtakes a warm front, lifting the warm air mass off the ground"
+        },
+        {
+          "value": "C",
+          "label": "A high pressure ridge splits"
+        },
+        {
+          "value": "D",
+          "label": "Trade winds meet at the Equator"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 192,
+      "section": 9,
+      "question": "On a surface synoptic weather chart, a Warm Front, Cold Front, and Occluded Front are drawn with:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Triangles; Semi-circles; Alternating symbols"
+        },
+        {
+          "value": "B",
+          "label": "Red semi-circles; Blue triangles; Purple alternating semi-circles and triangles"
+        },
+        {
+          "value": "C",
+          "label": "Dashed lines; Dotted lines; Solid lines"
+        },
+        {
+          "value": "D",
+          "label": "Crosses; Circles; Squares"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 193,
+      "section": 9,
+      "question": "A frontal depression moves in the direction of the isobars in the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold sector ahead"
+        },
+        {
+          "value": "B",
+          "label": "Warm sector (area behind warm front and ahead of cold front)"
+        },
+        {
+          "value": "C",
+          "label": "Cold sector behind"
+        },
+        {
+          "value": "D",
+          "label": "Stratosphere"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 194,
+      "section": 9,
+      "question": "In a Cold Occlusion, the air behind the cold front is ______ than the air ahead of the warm front:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warmer"
+        },
+        {
+          "value": "B",
+          "label": "Colder (so it undercuts both the warm sector and the cool air ahead)"
+        },
+        {
+          "value": "C",
+          "label": "Identical in temperature"
+        },
+        {
+          "value": "D",
+          "label": "Drier and warmer"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 195,
+      "section": 9,
+      "question": "A stationary region of heavy, cold air trapped inside a valley or basin causing persistent poor visibility is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm sector"
+        },
+        {
+          "value": "B",
+          "label": "Cold air pool"
+        },
+        {
+          "value": "C",
+          "label": "Squall line"
+        },
+        {
+          "value": "D",
+          "label": "Col"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 196,
+      "section": 9,
+      "question": "Flying ACROSS/THROUGH a front in the Northern Hemisphere typically encounters ______ winds, whereas flying ALONG/PARALLEL to it encounters ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Backing & turbulent; Veering / calmer"
+        },
+        {
+          "value": "B",
+          "label": "Calm; Hurricane force"
+        },
+        {
+          "value": "C",
+          "label": "Zero wind; Constant tailwind"
+        },
+        {
+          "value": "D",
+          "label": "Headwind; Tailwind"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 197,
+      "section": 9,
+      "question": "Which front is associated with severe icing due to Freezing Rain ahead of the surface boundary?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warm Front"
+        },
+        {
+          "value": "B",
+          "label": "Cold Front"
+        },
+        {
+          "value": "C",
+          "label": "Sea breeze front"
+        },
+        {
+          "value": "D",
+          "label": "ITCZ"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 198,
+      "section": 9,
+      "question": "Western Disturbances that bring winter rain and snow to Northwest India originate as frontal depressions over the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bay of Bengal"
+        },
+        {
+          "value": "B",
+          "label": "Mediterranean Sea / Atlantic region"
+        },
+        {
+          "value": "C",
+          "label": "South China Sea"
+        },
+        {
+          "value": "D",
+          "label": "Australian desert"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 199,
+      "section": 9,
+      "question": "A Stationary Front is represented on a weather map by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Alternating red semi-circles and blue triangles on OPPOSITE sides of the line"
+        },
+        {
+          "value": "B",
+          "label": "Triangles on the same side"
+        },
+        {
+          "value": "C",
+          "label": "Semi-circles on the same side"
+        },
+        {
+          "value": "D",
+          "label": "Double dashed lines"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 200,
+      "section": 9,
+      "question": "When an aircraft maintains the same indicated altitude while entering a colder-than-standard air mass, with the pressure setting unchanged, its true altitude will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Be higher than the indicated altitude"
+        },
+        {
+          "value": "B",
+          "label": "Be lower than the indicated altitude"
+        },
+        {
+          "value": "C",
+          "label": "Be equal to the indicated altitude"
+        },
+        {
+          "value": "D",
+          "label": "Be impossible to determine from temperature alone"
+        }
+      ],
+      "answer": "B"
+    }
+  ]
+}
