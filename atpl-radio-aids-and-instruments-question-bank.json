@@ -143,15 +143,15 @@
         },
         {
           "value": "B",
-          "label": "To confirm the correct facility"
+          "label": "To provide slant-range distance to the station"
         },
         {
           "value": "C",
-          "label": "Slant-range distance to the ground transponder"
+          "label": "To provide vertical guidance on an instrument approach"
         },
         {
           "value": "D",
-          "label": "The direct range includes vertical separation"
+          "label": "To indicate the relative bearing of an NDB"
         }
       ],
       "answer": "A",
@@ -169,15 +169,15 @@
         },
         {
           "value": "B",
-          "label": "Round-trip propagation time for range calculation"
+          "label": "The magnetic bearing from the aircraft to the VOR station"
         },
         {
           "value": "C",
-          "label": "No, it provides distance"
+          "label": "The aircraft's magnetic heading"
         },
         {
           "value": "D",
-          "label": "The desired course for CDI and TO-FROM display"
+          "label": "The aircraft's ground track over the surface"
         }
       ],
       "answer": "A",
@@ -191,15 +191,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Aircraft azimuth around the station"
+          "label": "Horizontal ground distance to the station"
         },
         {
           "value": "B",
-          "label": "Aircraft is on or near the selected course"
+          "label": "Bearing from the aircraft to the station"
         },
         {
           "value": "C",
-          "label": "Reflections from terrain or structures"
+          "label": "Groundspeed relative to the station"
         },
         {
           "value": "D",
@@ -217,7 +217,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The airborne unit acquires valid station replies"
+          "label": "DME corrects the measured range for wind"
         },
         {
           "value": "B",
@@ -225,11 +225,11 @@
         },
         {
           "value": "C",
-          "label": "The unit maintains continuous range measurement"
+          "label": "DME measures distance along the aircraft's ground track"
         },
         {
           "value": "D",
-          "label": "Retaining distance from a selected station while retuning navigation frequency"
+          "label": "DME converts true distance into magnetic distance"
         }
       ],
       "answer": "B",
@@ -243,15 +243,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Directional response with nulls"
+          "label": "Subtract the relative bearing from magnetic heading"
         },
         {
           "value": "B",
-          "label": "The loop's 180-degree ambiguity"
+          "label": "Add the relative bearing to true heading"
         },
         {
           "value": "C",
-          "label": "The station is directly to the right"
+          "label": "Subtract magnetic heading from relative bearing"
         },
         {
           "value": "D",
@@ -269,11 +269,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Objects can distort the vertical guidance signal"
+          "label": "Glide path"
         },
         {
           "value": "B",
-          "label": "Visual cues during transition to landing"
+          "label": "Marker beacon"
         },
         {
           "value": "C",
@@ -281,7 +281,7 @@
         },
         {
           "value": "D",
-          "label": "Scanning microwave beams allow more flexible approach paths"
+          "label": "Approach lighting system"
         }
       ],
       "answer": "C",
@@ -429,15 +429,15 @@
         },
         {
           "value": "B",
-          "label": "Precipitation reflectivity ahead of the aircraft"
+          "label": "7500"
         },
         {
           "value": "C",
-          "label": "Radar attenuation weakens the beam and return"
+          "label": "7600"
         },
         {
           "value": "D",
-          "label": "No, it primarily detects precipitation reflectivity"
+          "label": "7000"
         }
       ],
       "answer": "A",
@@ -451,15 +451,15 @@
       "options": [
         {
           "value": "A",
-          "label": "7700"
+          "label": "7500"
         },
         {
           "value": "B",
-          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+          "label": "7700"
         },
         {
           "value": "C",
-          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+          "label": "7000"
         },
         {
           "value": "D",
@@ -529,11 +529,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Flight along a desired path using suitable navigation sensors"
+          "label": "Dead reckoning using heading and airspeed only"
         },
         {
           "value": "B",
-          "label": "Ground radio aids, GNSS and inertial sensors"
+          "label": "Comparing localizer and glide-path signals"
         },
         {
           "value": "C",
@@ -541,7 +541,7 @@
         },
         {
           "value": "D",
-          "label": "Navigation, performance and guidance functions"
+          "label": "Triangulation using only two satellites"
         }
       ],
       "answer": "C",
@@ -1725,7 +1725,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Sky-wave interference with ground-wave reception"
+          "label": "Magnetic bearing to the beacon"
         },
         {
           "value": "B",
@@ -1733,11 +1733,11 @@
         },
         {
           "value": "C",
-          "label": "Lightning-generated radio static"
+          "label": "True bearing from the station"
         },
         {
           "value": "D",
-          "label": "A region near the beacon with unreliable bearing"
+          "label": "Slant-range distance to the beacon"
         }
       ],
       "answer": "B",
@@ -2665,15 +2665,15 @@
         },
         {
           "value": "B",
-          "label": "Published DME distances or fixes"
+          "label": "Glide path"
         },
         {
           "value": "C",
-          "label": "A signal defining the extended runway centreline"
+          "label": "Marker beacon"
         },
         {
           "value": "D",
-          "label": "Glide path"
+          "label": "DME distance"
         }
       ],
       "answer": "A",
@@ -3597,15 +3597,15 @@
       "options": [
         {
           "value": "A",
-          "label": "To detect sensor, position or database errors"
+          "label": "Following only direct tracks between ground radio stations"
         },
         {
           "value": "B",
-          "label": "Trilateration from satellite signal travel times"
+          "label": "Maintaining position by visual reference alone"
         },
         {
           "value": "C",
-          "label": "Three position coordinates and receiver clock offset must be solved"
+          "label": "Receiving ATC radar vectors without onboard navigation"
         },
         {
           "value": "D",
@@ -4065,7 +4065,7 @@
       "options": [
         {
           "value": "A",
-          "label": "The pressure datum for altitude indication"
+          "label": "Static pressure"
         },
         {
           "value": "B",
@@ -4073,11 +4073,11 @@
         },
         {
           "value": "C",
-          "label": "Rate of change of static pressure"
+          "label": "Dynamic pressure only"
         },
         {
           "value": "D",
-          "label": "Reducing response lag"
+          "label": "Cabin differential pressure"
         }
       ],
       "answer": "B",
