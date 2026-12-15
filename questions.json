@@ -4587,7 +4587,8 @@
           "label": "Usable fuel"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Basic Empty Mass includes the aircraft structure, installed equipment, standard items and safety equipment, plus unusable fuel and the specified operating fluids. It excludes usable fuel, payload and variable operating load. Exact definitions follow the aircraft's approved mass-and-balance documentation."
     },
     {
       "id": 182,
@@ -4611,7 +4612,8 @@
           "label": "BEM + Payload"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Dry Operating Mass is Basic Empty Mass plus the variable operating items required for the operation, such as crew, catering and potable water, as defined by the operator. It excludes traffic load and usable fuel."
     },
     {
       "id": 183,
@@ -4635,7 +4637,8 @@
           "label": "Passengers, baggage, and cargo/freight"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Traffic load, or payload, consists of passengers, baggage and cargo/freight carried for the flight. Crew and operating items are part of the operating mass, while fuel is accounted for separately."
     },
     {
       "id": 184,
@@ -4659,7 +4662,8 @@
           "label": "Reserve fuel only"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Fuel on Board is the total usable fuel carried for the flight. In this simplified breakdown it comprises trip (flight/burn-off) fuel plus reserve fuel. Taxi fuel is normally accounted for separately when converting ramp mass to take-off mass."
     },
     {
       "id": 185,
@@ -4683,7 +4687,8 @@
           "label": "MTOM − MLM"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Useful load is the load available above the basic empty mass, commonly expressed as payload plus usable fuel. It represents the combined amount of fuel and traffic load that can be carried within the aircraft's mass limits."
     },
     {
       "id": 186,
@@ -4707,7 +4712,8 @@
           "label": "DOM + Payload"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Zero Fuel Mass equals Dry Operating Mass plus payload. It is the aircraft's mass excluding usable fuel, and it must not exceed the Maximum Zero Fuel Mass structural limit."
     },
     {
       "id": 187,
@@ -4731,7 +4737,8 @@
           "label": "MLM − Trip Fuel"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Take-Off Mass is Zero Fuel Mass plus fuel remaining on board at take-off. Equivalently, it is Dry Operating Mass plus payload plus take-off fuel. Taxi fuel has already been consumed before the take-off roll."
     },
     {
       "id": 188,
@@ -4755,7 +4762,8 @@
           "label": "MZFM"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Maximum Ramp Mass is the highest permitted mass for ground manoeuvring, including start-up and taxi. It is normally higher than MTOM by the amount of taxi fuel allowed, subject to the aircraft's approved limitations."
     },
     {
       "id": 189,
@@ -4779,7 +4787,8 @@
           "label": "Always equal to MZFM"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Regulated Take-Off Mass is the lower of the structural Maximum Take-Off Mass and the performance-limited take-off mass. The aircraft must satisfy both structural limits and the runway/obstacle/engine-out performance requirements."
     },
     {
       "id": 190,
@@ -4803,7 +4812,8 @@
           "label": "RTOM, (MLM + Trip Fuel), and (MZFM + FOB)"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "The allowed take-off mass is the lowest applicable limit: RTOM, the landing-mass limit converted to a take-off limit (MLM + trip fuel), and the zero-fuel-mass limit converted to a take-off limit (MZFM + fuel on board). These limits are added because the aircraft burns fuel between take-off and landing and because ZFM excludes usable fuel."
     },
     {
       "id": 191,
@@ -4827,7 +4837,8 @@
           "label": "MZFM − FOB"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Maximum allowed payload = allowed take-off mass − dry operating mass − fuel on board. Subtracting DOM and fuel leaves the mass available for passengers, baggage and cargo."
     },
     {
       "id": 192,
@@ -4851,7 +4862,8 @@
           "label": "54,000 kg"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Calculate the three limits: RTOM = 65,000 kg; MLM + trip fuel = 58,000 + 8,000 = 66,000 kg; MZFM + FOB = 54,000 + 11,000 = 65,000 kg. The lowest is 65,000 kg, so that is the allowed take-off mass."
     },
     {
       "id": 193,
@@ -4875,7 +4887,8 @@
           "label": "22,000 kg"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Maximum payload = allowed TOM − DOM − FOB = 65,000 − 35,000 − 11,000 = 19,000 kg. This is the remaining mass available for traffic load after accounting for operating mass and fuel."
     },
     {
       "id": 194,
@@ -4899,7 +4912,8 @@
           "label": "None"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "Compare the limits: RTOM = 45,000 kg; MLM + trip fuel = 40,000 + 6,000 = 46,000 kg; MZFM + FOB = 32,000 + 8,000 = 40,000 kg. The most restrictive is the 40,000 kg MZFM-plus-fuel limit."
     },
     {
       "id": 195,
@@ -4923,7 +4937,8 @@
           "label": "10,000 kg"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Maximum payload = allowed TOM − DOM − FOB = 40,000 − 20,000 − 8,000 = 12,000 kg. This is the maximum traffic load that fits within the limiting take-off mass after operating mass and fuel are included."
     },
     {
       "id": 196,
@@ -4947,7 +4962,8 @@
           "label": "50,000 kg"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "Calculate each take-off constraint: RTOM = 50,000 kg; MLM + trip fuel = 42,000 + 5,000 = 47,000 kg; MZFM + FOB = 44,000 + 7,000 = 51,000 kg. The lowest is 47,000 kg, which is the allowed TOM."
     },
     {
       "id": 197,
@@ -4971,7 +4987,8 @@
           "label": "51,000 kg"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Landing mass is take-off mass minus trip fuel burned during the flight. 60,000 − 9,000 = 51,000 kg. This assumes the stated trip fuel is the actual fuel burn and ignores any other mass changes."
     },
     {
       "id": 198,
@@ -4995,7 +5012,8 @@
           "label": "Performance Limited TOM"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "Performance-limited take-off mass is affected by runway condition, temperature, pressure altitude, wind, runway slope and obstacles. A wet runway, high temperature or high aerodrome elevation can reduce the allowable take-off mass even when structural limits remain unchanged."
     },
     {
       "id": 199,
@@ -5019,7 +5037,8 @@
           "label": "64,000 kg"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Zero Fuel Mass = Dry Operating Mass + payload = 40,000 + 12,000 = 52,000 kg. Usable fuel is excluded from ZFM; it is added afterward to obtain take-off mass."
     },
     {
       "id": 200,
@@ -5043,7 +5062,8 @@
           "label": "66,000 kg"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "Maximum mass at the start of the take-off roll is ramp mass minus taxi fuel: 65,500 − 500 = 65,000 kg. This is the take-off mass and must also be within the applicable MTOM and performance limits."
     }
   ]
 }
