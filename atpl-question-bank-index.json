@@ -65,9 +65,9 @@
       "label": "Technical Specific - Airbus A320-200 (CFM56)",
       "file": "atpl-specific-a320.json",
       "target": 200,
-      "completed": 0,
-      "status": "not_started",
-      "syllabus": "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6. Baseline: A320-214 / CFM56-5B engine family. Variant-specific ratings, modification-dependent features and operator procedures are excluded unless directly sourced."
+      "completed": 41,
+      "status": "in_progress",
+      "syllabus": "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6. Baseline: A320-214 / CFM56-5B engine family. 41/200 initial questions drafted; type-rated instructor/SME validation outstanding."
     },
     {
       "id": "technical-specific-b737",
@@ -127,6 +127,7 @@
     "RTR(A) progress update: expanded to 160/200 original practice questions. Questions 121-160 add ADS-B/transponder services, oceanic and remote communication, SELCAL, radio communication failure, distress/urgency, RVR and runway condition reporting, wind shear/wake turbulence, direction finding, ACAS/TCAS and transmission practice. Structural QA passed for sequential IDs, four unique options, valid answer keys, explanations, unique stems and balanced answer positions (40 each A/B/C/D). Independent instructor/SME review remains outstanding.",
     "RTR(A) completed and marked available: 200 original supplementary MCQs are connected through the ATPL subject index. Structural QA passed for 200 sequential IDs, 42 section ranges, four distinct options per question, valid answer keys, explanations on every question, no duplicate stems and balanced answer positions (50 each A/B/C/D). Coverage follows the DGCA CAR Section 7 Series G Part VI Issue I written syllabus and includes radio regulations/procedure, radio principles/practice and radiotelephony. This is a written practice bank only; it does not replace the separate DGCA practical examination. Independent instructor/SME factual validation remains recommended.",
     "Technical Specific configuration decision 16 December 2026: baseline configurations are A320-214 with CFM56-5B engine family; Boeing 737-800 NG with CFM56-7B engine family; ATR 72-600 with PW127M and Hamilton Standard 568F six-blade propeller. These are study-bank baselines, not a claim that every aircraft of the named model has an identical fit. Engine sub-ratings, modifications, optional equipment and operator-specific procedures are excluded unless an authoritative source identifies the applicable effectivity.",
-    "Technical Specific source policy: use current DGCA CAR and publicly accessible manufacturer/regulator data as primary sources; use training references only as secondary cross-checks. Do not reproduce proprietary FCOM/QRH/AFM content. No operational limitations, memory items, speeds, switch positions, ECAM/EICAS actions, performance figures or dispatch rules are to be invented. Where approved aircraft manuals are not publicly available, restrict questions to well-established system principles, qualify the scope, or flag the item for instructor validation. These original practice MCQs are not official DGCA examination questions."
+    "Technical Specific source policy: use current DGCA CAR and publicly accessible manufacturer/regulator data as primary sources; use training references only as secondary cross-checks. Do not reproduce proprietary FCOM/QRH/AFM content. No operational limitations, memory items, speeds, switch positions, ECAM/EICAS actions, performance figures or dispatch rules are to be invented. Where approved aircraft manuals are not publicly available, restrict questions to well-established system principles, qualify the scope, or flag the item for instructor validation. These original practice MCQs are not official DGCA examination questions.",
+    "ATPL Technical Specific - A320 progress 16 December 2026: first 41 original questions added to atpl-specific-a320.json. Structural checks passed for sequential IDs, four distinct options, valid keys, explanations, unique stems and contiguous section ranges. Answer positions are A=11, B=10, C=10, D=10. This is an in-progress draft and is not yet available in the website; type-rated instructor/SME validation remains outstanding."
   ]
 }
