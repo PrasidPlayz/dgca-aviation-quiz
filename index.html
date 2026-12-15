@@ -1318,7 +1318,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function syncTrainingDashboard(level){const atpl=level==='atpl';document.getElementById('cplDashboard')?.classList.toggle('atpl-hidden',atpl);document.getElementById('atplDashboard')?.classList.toggle('atpl-hidden',!atpl);}
-async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment');document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'2 subjects · 400 MCQs';syncTrainingDashboard(selected);if(save)localStorage.setItem('dgcaTrainingLevel',selected);}
+async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'2 subjects · 400 MCQs';syncTrainingDashboard(selected);if(save)localStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
 const atplModal=document.getElementById('atplConfirmModal');
 let atplPreviousFocus=null;
 function closeAtplConfirm(){if(!atplModal)return;atplModal.classList.remove('is-open');atplModal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(atplPreviousFocus&&typeof atplPreviousFocus.focus==='function')atplPreviousFocus.focus();}
@@ -1363,6 +1363,7 @@ $('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',documen
  let revealObserver=null;
  function hiddenByAncestor(el){
   for(let n=el;n&&n!==document.body;n=n.parentElement){
+   if(n.hasAttribute&&n.hasAttribute('inert'))return true;
    if(n.classList&&(n.classList.contains('hidden')||n.classList.contains('atpl-hidden')))return true;
   }
   return false;
@@ -1417,10 +1418,11 @@ $('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',documen
     });
    },{threshold:.12,rootMargin:'0px 0px -4% 0px'});
   }
-  reveal(document);
+  const app=document.querySelector('main.wrap');
+  const resumeMotion=()=>{if(app&&app.hasAttribute('inert'))return;reveal(app||document);const home=document.getElementById('home');if(home)enterScreen(home);};
+  window.skyleadResumeMotion=resumeMotion;
+  if(!app||!app.hasAttribute('inert'))resumeMotion();
   if(!reduce){
-   const home=document.getElementById('home');
-   if(home)enterScreen(home);
    const mo=new MutationObserver(records=>{
     let questionChanged=false;
     records.forEach(record=>{
@@ -1446,16 +1448,18 @@ $('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',documen
 
 
 /* SkyLead cinematic transition controller */
-async function skyleadTransition(title,tone,phase){
+async function skyleadTransition(title,tone,phase,onCovered){
  const layer=document.getElementById('slCinematicTransition');
- if(!layer)return;
+ if(!layer){if(typeof onCovered==='function')onCovered();return;}
  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  layer.dataset.tone=tone==='atpl'?'atpl':'cpl';
- layer.querySelector('.sl-transition-title').innerHTML=String(title||'ROUTE ESTABLISHED').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'<span>.</span>';
+ layer.querySelector('.sl-transition-title').innerHTML=String(title||'ROUTE ESTABLISHED').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]))+'<span>.</span>';
  layer.querySelector('.sl-transition-subtitle').textContent=phase||'Synchronising your flight deck';
  layer.querySelector('.sl-transition-phase').textContent=tone==='atpl'?'ATPL FLIGHT DECK':'CPL FLIGHT DECK';
  layer.classList.remove('is-active');void layer.offsetWidth;layer.classList.add('is-active');
- await new Promise(resolve=>setTimeout(resolve,reduced?460:1660));
+ await new Promise(resolve=>setTimeout(resolve,reduced?80:560));
+ if(typeof onCovered==='function')onCovered();
+ await new Promise(resolve=>setTimeout(resolve,reduced?80:790));
  layer.classList.remove('is-active');
 }
 
@@ -1509,12 +1513,12 @@ async function skyleadTransition(title,tone,phase){
  enter.addEventListener('click',()=>{
   if(enter.disabled||!accepted.checked)return;
   enter.disabled=true;
-  app.removeAttribute('inert');
   gate.setAttribute('aria-hidden','true');
+  const unlock=()=>{gate.hidden=true;app.removeAttribute('inert');document.body.style.overflow='';if(typeof window.skyleadResumeMotion==='function')requestAnimationFrame(()=>window.skyleadResumeMotion());};
   const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduced){gate.hidden=true;document.body.style.overflow='';return;}
+  if(reduced){unlock();return;}
   gate.classList.add('is-leaving');
-  gate.addEventListener('animationend',()=>{gate.hidden=true;document.body.style.overflow=''}, {once:true});
+  gate.addEventListener('animationend',unlock,{once:true});
  });
 })();
 </script></body></html>
