@@ -2530,7 +2530,7 @@
       "id": 97,
       "section": 3,
       "topic": "Piston Engines",
-      "question": "What is pre-ignition?",
+      "question": "Which condition characterises pre-ignition in a spark-ignition piston engine?",
       "options": [
         {
           "value": "A",
@@ -2920,7 +2920,7 @@
       "id": 112,
       "section": 3,
       "topic": "Propellers",
-      "question": "What is the purpose of a constant-speed propeller governor?",
+      "question": "Which task is performed by the governor of a constant-speed propeller?",
       "options": [
         {
           "value": "A",
