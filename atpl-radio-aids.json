@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 23,
+  "questionsCompleted": 43,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix C: Radio Aids and Instruments (Avionics)"
   ],
@@ -38,6 +38,42 @@
       "title": "Flight Instruments & Systems",
       "start": 20,
       "end": 23
+    },
+    {
+      "id": 6,
+      "title": "VOR & ADF",
+      "start": 24,
+      "end": 27
+    },
+    {
+      "id": 7,
+      "title": "DME & Distance",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "id": 8,
+      "title": "ILS & Approach Aids",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "id": 9,
+      "title": "GNSS Augmentation & Area Navigation",
+      "start": 34,
+      "end": 37
+    },
+    {
+      "id": 10,
+      "title": "Surveillance Systems",
+      "start": 38,
+      "end": 40
+    },
+    {
+      "id": 11,
+      "title": "Flight Instruments",
+      "start": 41,
+      "end": 43
     }
   ],
   "questions": [
@@ -638,6 +674,526 @@
       ],
       "answer": "A",
       "explanation": "EGPWS combines aircraft data with terrain and obstacle databases and other inputs to provide alerts for hazardous proximity to terrain. The exact functions depend on system fit and database status. It supplements, rather than replaces, sound flight planning, instrument monitoring and terrain-avoidance procedures."
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is cone of confusion associated with a VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A region near and above the station where bearing indications may become unreliable"
+        },
+        {
+          "value": "B",
+          "label": "A region where DME distance is always zero"
+        },
+        {
+          "value": "C",
+          "label": "A region where the localizer becomes active"
+        },
+        {
+          "value": "D",
+          "label": "A region where magnetic variation is doubled"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The cone of confusion is the area above and near a VOR where the signal geometry can cause unstable or unreliable bearing indications. Pilots should anticipate station passage and use the appropriate navigation indications rather than interpreting transient fluctuations as a reliable course."
+    },
+    {
+      "id": 25,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is station passage commonly indicated by when tracking directly over a VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A permanent loss of all electrical power"
+        },
+        {
+          "value": "B",
+          "label": "A rapid change or reversal in the TO/FROM indication and movement of the CDI through the centre"
+        },
+        {
+          "value": "C",
+          "label": "A sudden increase in DME slant range to infinity"
+        },
+        {
+          "value": "D",
+          "label": "A change in the aircraft's magnetic variation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "When passing over a VOR, the radial changes rapidly and the TO/FROM indication changes as the aircraft crosses the station. The course deviation indicator may fluctuate in the station's overhead region. The pilot should recognise the station passage rather than chase transient indications."
+    },
+    {
+      "id": 26,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is one limitation of an NDB/ADF system compared with VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ADF provides precise vertical guidance"
+        },
+        {
+          "value": "B",
+          "label": "NDB signals are unaffected by terrain or weather"
+        },
+        {
+          "value": "C",
+          "label": "ADF bearings can be affected by propagation and atmospheric effects such as coastal refraction and thunderstorms"
+        },
+        {
+          "value": "D",
+          "label": "ADF always gives true bearing without correction"
+        }
+      ],
+      "answer": "C",
+      "explanation": "NDB/ADF bearings can be affected by night effect, coastal refraction, terrain, thunderstorms and other propagation effects. VOR generally provides more stable azimuth guidance within its service volume, though it too has limitations and requires monitoring."
+    },
+    {
+      "id": 27,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is the meaning of an ADF relative bearing of 000 degrees?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The station is directly behind the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "The station is directly to the right"
+        },
+        {
+          "value": "C",
+          "label": "The station is directly to the left"
+        },
+        {
+          "value": "D",
+          "label": "The station is directly ahead of the aircraft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Relative bearing is measured clockwise from the aircraft's nose. A relative bearing of 000° means the station is directly ahead, while 180° means directly behind. The magnetic bearing to the station is obtained by combining relative bearing with magnetic heading."
+    },
+    {
+      "id": 28,
+      "section": 7,
+      "topic": "DME & Distance",
+      "question": "Why does DME slant-range error become proportionally more significant close to the station?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The DME transmitter changes frequency"
+        },
+        {
+          "value": "B",
+          "label": "The vertical component becomes a larger fraction of the short horizontal distance"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's magnetic heading becomes unstable"
+        },
+        {
+          "value": "D",
+          "label": "The ground station stops replying at low range"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DME measures line-of-sight slant range. When horizontal distance is small compared with aircraft height above the station, the vertical component makes up a larger proportion of the measured range. The displayed distance may therefore be appreciably greater than horizontal ground distance."
+    },
+    {
+      "id": 29,
+      "section": 7,
+      "topic": "DME & Distance",
+      "question": "What does DME hold mode generally allow in an aircraft equipped with suitable systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The DME receiver can retain the selected station while the navigation frequency is changed, subject to system design"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft holds its altitude automatically"
+        },
+        {
+          "value": "C",
+          "label": "The DME transponder transmits without interrogation"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft maintains a constant distance from the station"
+        }
+      ],
+      "answer": "A",
+      "explanation": "DME hold is a receiver function that can retain the selected DME channel or station association while the pilot changes a related navigation frequency, depending on avionics design. It does not cause the aircraft to maintain a fixed distance or altitude."
+    },
+    {
+      "id": 30,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is the purpose of an ILS localizer monitor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control aircraft speed during final approach"
+        },
+        {
+          "value": "B",
+          "label": "To determine the aircraft's landing mass"
+        },
+        {
+          "value": "C",
+          "label": "To provide the runway braking coefficient"
+        },
+        {
+          "value": "D",
+          "label": "To detect certain facility faults or out-of-tolerance conditions and provide warnings or shutdown as designed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ILS facilities include monitoring arrangements that detect certain faults or signal conditions outside specified tolerances. Depending on the facility design, the monitor can trigger warnings, remove the signal or take the facility out of service to prevent misleading guidance."
+    },
+    {
+      "id": 31,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is localizer course width?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The physical width of the runway"
+        },
+        {
+          "value": "B",
+          "label": "The distance between the outer and middle marker"
+        },
+        {
+          "value": "C",
+          "label": "The angular width of the localizer course sector defined by the signal characteristics"
+        },
+        {
+          "value": "D",
+          "label": "The length of the glide path antenna array"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Localizer course width describes the angular sector over which the localizer provides its course guidance characteristics. The sensitivity of the course deviation indication depends on the facility and receiver. Pilots must use the published approach and not assume identical sensitivity for all installations."
+    },
+    {
+      "id": 32,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is the main operational risk of an ILS false glide path?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It may provide misleading vertical guidance at an unintended angle"
+        },
+        {
+          "value": "B",
+          "label": "It always indicates the correct three-degree path"
+        },
+        {
+          "value": "C",
+          "label": "It changes the runway magnetic bearing"
+        },
+        {
+          "value": "D",
+          "label": "It prevents localizer reception"
+        }
+      ],
+      "answer": "A",
+      "explanation": "False glide paths can occur at angles above the intended glide path due to the signal structure. Capturing an unintended lobe may lead to an unstable or unsafe descent profile. Pilots should intercept the published glide path from below in accordance with procedure and aircraft guidance."
+    },
+    {
+      "id": 33,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is the purpose of approach lighting systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide radio bearing to the runway"
+        },
+        {
+          "value": "B",
+          "label": "To provide visual cues that help pilots transition from instrument guidance to visual alignment and landing"
+        },
+        {
+          "value": "C",
+          "label": "To replace runway edge lights in all conditions"
+        },
+        {
+          "value": "D",
+          "label": "To measure runway surface friction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Approach lighting systems provide visual references during the transition from instrument approach to visual landing. They help pilots assess alignment, distance and runway environment, but do not replace the requirement to meet the applicable visual reference and landing criteria."
+    },
+    {
+      "id": 34,
+      "section": 9,
+      "topic": "GNSS Augmentation",
+      "question": "What is the principal function of SBAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide aircraft engine thrust data"
+        },
+        {
+          "value": "B",
+          "label": "To replace the flight management system"
+        },
+        {
+          "value": "C",
+          "label": "To augment GNSS with wide-area corrections and integrity information"
+        },
+        {
+          "value": "D",
+          "label": "To provide weather radar returns"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Satellite-based augmentation systems use a network of reference stations and geostationary satellites to provide corrections and integrity information over a wide area. They can improve GNSS accuracy, availability and integrity for supported operations, subject to receiver and procedure approval."
+    },
+    {
+      "id": 35,
+      "section": 9,
+      "topic": "GNSS Augmentation",
+      "question": "What is the principal function of GBAS at an aerodrome?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide en-route voice communication"
+        },
+        {
+          "value": "B",
+          "label": "To replace the airport surface movement radar"
+        },
+        {
+          "value": "C",
+          "label": "To measure aircraft fuel quantity"
+        },
+        {
+          "value": "D",
+          "label": "To provide local GNSS augmentation for precision approach guidance and related operations"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ground-based augmentation systems use local reference equipment at or near an aerodrome to provide corrections and integrity data for supported GNSS operations. GBAS can support precision approach guidance where approved and published, using compatible airborne equipment."
+    },
+    {
+      "id": 36,
+      "section": 9,
+      "topic": "Area Navigation",
+      "question": "What does RNAV capability allow an aircraft to do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Navigate on a desired flight path within the coverage of suitable navigation aids or within the capability of self-contained systems"
+        },
+        {
+          "value": "B",
+          "label": "Fly only directly between ground radio stations"
+        },
+        {
+          "value": "C",
+          "label": "Operate without any navigation database or sensor input"
+        },
+        {
+          "value": "D",
+          "label": "Maintain a constant indicated airspeed automatically"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Area navigation allows an aircraft to fly a desired path within the coverage of suitable ground or space-based navigation aids, or within the limits of self-contained systems. It is not restricted to routes directly between conventional ground stations."
+    },
+    {
+      "id": 37,
+      "section": 9,
+      "topic": "Area Navigation",
+      "question": "What is a key distinction between RNAV and RNP specifications?",
+      "options": [
+        {
+          "value": "A",
+          "label": "RNAV always requires onboard monitoring and alerting while RNP does not"
+        },
+        {
+          "value": "B",
+          "label": "RNP includes an onboard performance monitoring and alerting requirement"
+        },
+        {
+          "value": "C",
+          "label": "RNP is a type of weather radar"
+        },
+        {
+          "value": "D",
+          "label": "RNAV applies only to VOR navigation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "RNP is a navigation specification that includes onboard performance monitoring and alerting. RNAV specifications do not necessarily include that requirement. The applicable navigation specification, aircraft capability and operational approval must be established for the route or procedure."
+    },
+    {
+      "id": 38,
+      "section": 10,
+      "topic": "Surveillance Systems",
+      "question": "What is the main difference between primary and secondary radar?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Primary radar requires a transponder, while secondary radar does not"
+        },
+        {
+          "value": "B",
+          "label": "Both systems use only optical sensors"
+        },
+        {
+          "value": "C",
+          "label": "Secondary radar measures runway friction"
+        },
+        {
+          "value": "D",
+          "label": "Primary radar detects reflected energy, while secondary radar relies on aircraft transponder replies"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Primary surveillance radar detects reflected radio energy from an aircraft and does not require an onboard transponder. Secondary surveillance radar interrogates a transponder and receives coded replies, which can provide identity and altitude information."
+    },
+    {
+      "id": 39,
+      "section": 10,
+      "topic": "Surveillance Systems",
+      "question": "What additional capability is associated with Mode S transponders compared with basic Mode A/C operation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Automatic weather avoidance"
+        },
+        {
+          "value": "B",
+          "label": "Direct measurement of runway visual range"
+        },
+        {
+          "value": "C",
+          "label": "Selective addressing and aircraft-specific data exchange, depending on equipment"
+        },
+        {
+          "value": "D",
+          "label": "Automatic control of the aircraft's autopilot"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mode S supports selective interrogation using an aircraft-specific address and can exchange additional data depending on transponder and surveillance system capability. It supports more advanced surveillance functions than basic identity and pressure-altitude replies."
+    },
+    {
+      "id": 40,
+      "section": 10,
+      "topic": "Surveillance Systems",
+      "question": "What is ADS-B Out?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A system that receives only weather images"
+        },
+        {
+          "value": "B",
+          "label": "Automatic broadcast of aircraft-derived position and other surveillance data to compatible receivers"
+        },
+        {
+          "value": "C",
+          "label": "A method of measuring engine vibration"
+        },
+        {
+          "value": "D",
+          "label": "A type of localizer signal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ADS-B Out automatically broadcasts aircraft-derived surveillance information, such as position, altitude, velocity and identification, using onboard navigation and surveillance equipment. The accuracy and integrity of the broadcast depend on the aircraft systems and applicable performance requirements."
+    },
+    {
+      "id": 41,
+      "section": 11,
+      "topic": "Flight Instruments",
+      "question": "What is the purpose of an AHRS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide attitude and heading information using sensors and processing"
+        },
+        {
+          "value": "B",
+          "label": "To measure fuel temperature only"
+        },
+        {
+          "value": "C",
+          "label": "To provide DME distance"
+        },
+        {
+          "value": "D",
+          "label": "To control engine ignition timing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An attitude and heading reference system uses sensors such as gyroscopes, accelerometers and magnetometers, with processing, to provide aircraft attitude and heading information. It replaces or supplements traditional mechanical gyroscopic instruments depending on the aircraft design."
+    },
+    {
+      "id": 42,
+      "section": 11,
+      "topic": "Flight Instruments",
+      "question": "What is a key difference between a pressure altimeter and a radio altimeter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A pressure altimeter measures groundspeed; a radio altimeter measures true airspeed"
+        },
+        {
+          "value": "B",
+          "label": "Both measure height above mean sea level using GPS"
+        },
+        {
+          "value": "C",
+          "label": "A pressure altimeter derives altitude from static pressure; a radio altimeter measures height above the surface below"
+        },
+        {
+          "value": "D",
+          "label": "A radio altimeter uses magnetic variation to calculate altitude"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pressure altimeter senses static pressure and indicates altitude relative to a selected barometric datum. A radio altimeter uses radio signals to measure height above the terrain or surface directly below the aircraft within its operating range."
+    },
+    {
+      "id": 43,
+      "section": 11,
+      "topic": "Flight Instruments",
+      "question": "What is the main purpose of an air data computer?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To generate the aircraft's electrical power"
+        },
+        {
+          "value": "B",
+          "label": "To provide cabin entertainment audio"
+        },
+        {
+          "value": "C",
+          "label": "To control the landing gear mechanically"
+        },
+        {
+          "value": "D",
+          "label": "To process pitot-static and other sensor inputs to calculate air data parameters for aircraft systems and displays"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An air data computer processes inputs such as pitot and static pressure and temperature to calculate parameters including airspeed, altitude, vertical speed and Mach number. These values are distributed to displays and other aircraft systems, subject to sensor and system architecture."
     }
   ],
   "notes": [
