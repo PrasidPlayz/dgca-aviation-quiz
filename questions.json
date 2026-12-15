@@ -212,7 +212,8 @@
           "label": "Magnetic variation"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "True Airspeed is Equivalent Airspeed corrected for the effect of air density. At a given EAS, the aircraft must move faster through thinner air to produce the same aerodynamic pressure. Density varies mainly with altitude and temperature. Remember the sequence: IAS → CAS → EAS → TAS."
     },
     {
       "id": 7,
@@ -236,7 +237,8 @@
           "label": "Drop to zero at the tropopause"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "At constant IAS in ISA conditions, TAS increases as the aircraft climbs because air density decreases. A useful rule of thumb in the lower atmosphere is roughly 2% more TAS per 1,000 ft for the same IAS. The exact relationship depends on the atmospheric conditions."
     },
     {
       "id": 8,
@@ -260,7 +262,8 @@
           "label": "200 kts"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "At 10,000 ft, the rule of thumb gives an increase of about 20%: 200 kt × 1.20 = 240 kt. This is an approximation for quick mental calculations, not a substitute for a proper TAS calculation using pressure and temperature."
     },
     {
       "id": 9,
@@ -284,7 +287,8 @@
           "label": "Under-read"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "With the static source blocked, the ASI case traps the pressure from the moment of blockage. During a climb, outside static pressure falls but the trapped case pressure stays higher. The pressure difference across the ASI mechanism becomes too small, so the instrument under-reads."
     },
     {
       "id": 10,
@@ -308,7 +312,8 @@
           "label": "Remain frozen"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "With the static source blocked, the case retains the pressure present at the time of blockage. During a descent, outside static pressure rises while the trapped case pressure remains lower. This makes the pitot-to-case pressure difference too large, so the ASI over-reads."
     },
     {
       "id": 11,
@@ -332,7 +337,8 @@
           "label": "Remain constant"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "When both the pitot opening and drain are blocked, total pressure is trapped in the pitot line. In a climb, static pressure falls while trapped total pressure remains nearly fixed, increasing the pressure difference sensed by the ASI. It therefore over-reads, behaving somewhat like an altimeter."
     },
     {
       "id": 12,
@@ -356,7 +362,8 @@
           "label": "Read accurately"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "With the pitot opening and drain blocked, total pressure remains trapped. During a descent, outside static pressure rises toward the trapped total pressure, reducing the pressure difference across the ASI. The indicated airspeed therefore decreases and under-reads."
     },
     {
       "id": 13,
@@ -380,7 +387,8 @@
           "label": "Under-read"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "A leak in the pitot line allows total pressure to escape, so the pressure delivered to the ASI capsule is lower than it should be. The sensed pitot-static difference is reduced and the ASI under-reads. The basic effect is the loss of pitot pressure, regardless of whether the aircraft is pressurised."
     },
     {
       "id": 14,
@@ -404,7 +412,8 @@
           "label": "Compressibility"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "In an unpressurised aircraft, a static-line leak inside the fuselage can expose the instrument to cabin pressure. Aerodynamic suction can make cabin pressure lower than the true outside static pressure. The lower case pressure increases the pitot-to-static differential, causing an over-read."
     },
     {
       "id": 15,
@@ -428,7 +437,8 @@
           "label": "Over-read"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "In a pressurised aircraft, cabin pressure is normally higher than outside ambient static pressure. If a static-line leak exposes the instruments to cabin pressure, the pressure around the ASI capsule becomes too high. This reduces the sensed differential pressure and causes an under-read."
     },
     {
       "id": 16,
@@ -452,7 +462,8 @@
           "label": "The aircraft will stall at a higher indicated airspeed"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "An over-reading ASI shows a speed higher than the aircraft's actual speed. On approach, the pilot may believe the aircraft is safely above the stall speed while the true airspeed is already too low. The aircraft can therefore stall while the ASI still indicates a seemingly higher speed."
     },
     {
       "id": 17,
@@ -476,7 +487,8 @@
           "label": "VFE"
         }
       ],
-      "answer": "C"
+      "answer": "C",
+      "explanation": "The white arc is the flap operating range. Its lower limit is VSO, the stall speed or minimum steady-flight speed in the landing configuration. VS1 is the corresponding reference stall speed in a specified configuration, commonly the clean configuration, and is associated with the green arc's lower limit."
     },
     {
       "id": 18,
@@ -500,7 +512,8 @@
           "label": "VNO"
         }
       ],
-      "answer": "D"
+      "answer": "D",
+      "explanation": "VNO is the maximum structural cruising speed and marks the upper limit of the green arc. The green arc is the normal operating range; above VNO, operation is generally restricted to smooth air and with caution. VNE is the never-exceed speed, shown by the red radial line."
     },
     {
       "id": 19,
@@ -524,7 +537,8 @@
           "label": "VFE"
         }
       ],
-      "answer": "A"
+      "answer": "A",
+      "explanation": "VLO is the maximum speed at which the landing gear may be operated, meaning raised or lowered. VLE is the maximum speed at which the aircraft may fly with the gear extended. The distinction is gear movement versus gear already down."
     },
     {
       "id": 20,
@@ -548,7 +562,8 @@
           "label": "VFE"
         }
       ],
-      "answer": "B"
+      "answer": "B",
+      "explanation": "The red radial line marks VNE, the never-exceed speed. It is the maximum speed that must not be exceeded because structural or aerodynamic limits may be compromised. VNO is the top of the green arc, not the red line."
     },
     {
       "id": 21,
