@@ -51,7 +51,7 @@
     },
     {
       "id": 8,
-      "title": "Mountain Meteorology",
+      "title": "Mountain & Local Wind Meteorology",
       "start": 146,
       "end": 156
     },
@@ -280,27 +280,27 @@
     {
       "id": 9,
       "section": 1,
-      "question": "A pilot receives a SIGMET for severe turbulence affecting the planned route and flight level. What is the correct operational interpretation?",
+      "question": "Which gas makes up the largest proportion of the Earth's dry atmosphere near sea level?",
       "options": [
         {
           "value": "A",
-          "label": "It confirms that turbulence will occur continuously throughout the entire FIR"
+          "label": "Oxygen, at approximately 78 percent"
         },
         {
           "value": "B",
-          "label": "It is routine information that can be disregarded if the sky is clear"
+          "label": "Argon, at approximately 21 percent"
         },
         {
           "value": "C",
-          "label": "It is a warning of significant en-route weather requiring assessment and appropriate avoidance or mitigation"
+          "label": "Nitrogen, at approximately 78 percent"
         },
         {
           "value": "D",
-          "label": "It applies only to aircraft flying below 5,000 ft"
+          "label": "Carbon dioxide, at approximately 21 percent"
         }
       ],
       "answer": "C",
-      "explanation": "A SIGMET warns of specified significant en-route weather phenomena, including severe turbulence. The pilot and operator should assess the affected area, levels, validity and movement, then plan avoidance or other appropriate operational measures. A SIGMET does not mean the phenomenon is continuous at every point in the stated area.",
+      "explanation": "Nitrogen makes up about 78 percent of dry air by volume, while oxygen accounts for about 21 percent. Argon and carbon dioxide are present in much smaller proportions. Water vapour is variable and is not included in the dry-air percentages.",
       "topic": "Atmosphere, ISA & Altimetry"
     },
     {
@@ -1840,27 +1840,27 @@
     {
       "id": 69,
       "section": 4,
-      "question": "Why can freezing rain create particularly hazardous icing conditions?",
+      "question": "Which description best defines drizzle?",
       "options": [
         {
           "value": "A",
-          "label": "It consists only of dry snow crystals"
+          "label": "Precipitation consisting only of large ice pellets"
         },
         {
           "value": "B",
-          "label": "It occurs only when the aircraft is above the tropopause"
+          "label": "A shower of large raindrops from cumulonimbus"
         },
         {
           "value": "C",
-          "label": "Supercooled liquid drops freeze on contact and may produce rapid ice accretion"
+          "label": "Fairly uniform precipitation composed of very small water droplets"
         },
         {
           "value": "D",
-          "label": "It cannot adhere to aircraft surfaces"
+          "label": "Precipitation that evaporates before reaching the ground"
         }
       ],
       "answer": "C",
-      "explanation": "Freezing rain consists of supercooled liquid drops that freeze on contact with a surface below 0°C. The large droplets can spread over surfaces before freezing, creating rapid and potentially severe clear or mixed ice accretion.",
+      "explanation": "Drizzle consists of very small, numerous water droplets that fall relatively uniformly from low cloud, commonly stratus. It differs from rain, which has larger drops, and from showers, which are more showery in character.",
       "topic": "Clouds, Fog & Precipitation"
     },
     {
@@ -2075,27 +2075,27 @@
       "id": 78,
       "section": 4,
       "topic": "Clouds, Fog & Precipitation",
-      "question": "Which process is most important in producing precipitation in many deep, cold clouds containing both ice crystals and supercooled water droplets?",
+      "question": "Which process produces precipitation in warm clouds when larger droplets grow by colliding and merging with smaller droplets?",
       "options": [
         {
           "value": "A",
-          "label": "Collision and coalescence between liquid droplets in warm clouds"
+          "label": "The Bergeron-Findeisen process"
         },
         {
           "value": "B",
-          "label": "The Bergeron-Findeisen ice-crystal growth process"
+          "label": "Collision and coalescence"
         },
         {
           "value": "C",
-          "label": "Evaporation of all cloud droplets before they grow"
+          "label": "Deposition of water vapour directly onto ice crystals"
         },
         {
           "value": "D",
-          "label": "Direct freezing of all water vapour into hailstones"
+          "label": "Riming of snow crystals by supercooled droplets"
         }
       ],
       "answer": "B",
-      "explanation": "In mixed-phase clouds, ice crystals can grow at the expense of supercooled droplets because saturation vapour pressure is lower over ice than over liquid water. This Bergeron-Findeisen process contributes to precipitation development."
+      "explanation": "In warm-cloud collision and coalescence, larger droplets fall faster and collide with smaller droplets, merging and growing until they can fall as precipitation. The Bergeron-Findeisen process is important in mixed-phase clouds containing ice and supercooled water."
     },
     {
       "id": 79,
@@ -2205,27 +2205,27 @@
       "id": 83,
       "section": 5,
       "topic": "Air Masses, Fronts & Pressure Systems",
-      "question": "What is a typical feature of a warm front?",
+      "question": "What is an air mass?",
       "options": [
         {
           "value": "A",
-          "label": "A sudden temperature decrease before the front"
+          "label": "A narrow boundary separating two frontal systems"
         },
         {
           "value": "B",
-          "label": "A guaranteed clear-air corridor"
+          "label": "A small rotating column of air beneath a thunderstorm"
         },
         {
           "value": "C",
-          "label": "A narrow line of dry air with no cloud"
+          "label": "A local wind circulation confined to a coastal strip"
         },
         {
           "value": "D",
-          "label": "A broad area of layered cloud and precipitation ahead of the surface front"
+          "label": "A large body of air with relatively uniform temperature and moisture characteristics over a broad horizontal area"
         }
       ],
       "answer": "D",
-      "explanation": "Warm air commonly ascends gradually over retreating colder air along a warm frontal surface. This favours widespread layered cloud and precipitation ahead of the surface front, with visibility and icing hazards depending on the vertical temperature profile."
+      "explanation": "An air mass is a large body of air with relatively uniform horizontal temperature and moisture characteristics. Its properties reflect its source region and may be modified as it moves over different surfaces."
     },
     {
       "id": 84,
@@ -3505,27 +3505,27 @@
       "id": 133,
       "section": 7,
       "topic": "Flight Hazards",
-      "question": "Why is freezing drizzle hazardous to aircraft?",
+      "question": "Why can mountain terrain increase the likelihood of airframe icing in suitable cloud conditions?",
       "options": [
         {
           "value": "A",
-          "label": "It reduces drag by smoothing the wing"
+          "label": "Mountain air is always warmer than the surrounding atmosphere"
         },
         {
           "value": "B",
-          "label": "Supercooled droplets can accrete rapidly and may extend beyond protected areas"
+          "label": "Orographic lifting can enhance cloud formation and maintain supercooled liquid water in rising air"
         },
         {
           "value": "C",
-          "label": "It occurs only at temperatures above freezing"
+          "label": "Icing can occur only in descending air on the lee side"
         },
         {
           "value": "D",
-          "label": "It cannot form outside cumulonimbus clouds"
+          "label": "Terrain prevents clouds from containing supercooled droplets"
         }
       ],
       "answer": "B",
-      "explanation": "Freezing drizzle contains supercooled liquid droplets that freeze on contact with aircraft surfaces. Accretion may be rapid and can extend beyond protected zones, so crews must follow aircraft-specific icing procedures and avoid hazardous conditions."
+      "explanation": "Air forced up mountain slopes expands and cools, which can produce or intensify cloud and precipitation. Where the cloud contains supercooled liquid droplets and aircraft surfaces are below freezing, icing may occur. The actual hazard depends on moisture, temperature and cloud microphysics."
     },
     {
       "id": 134,
@@ -3557,27 +3557,27 @@
       "id": 135,
       "section": 7,
       "topic": "Flight Hazards",
-      "question": "How is a microburst defined in aviation meteorology?",
+      "question": "What is a dry microburst?",
       "options": [
         {
           "value": "A",
-          "label": "A broad, long-lasting upper-level jet stream"
+          "label": "A microburst that occurs only over open water"
         },
         {
           "value": "B",
-          "label": "A gradual increase in wind speed with height over several hundred kilometres"
+          "label": "A weak updraft beneath a fair-weather cumulus cloud"
         },
         {
           "value": "C",
-          "label": "A rotating column of air extending from a cloud to the ground"
+          "label": "A broad area of steady wind with no downdraft"
         },
         {
           "value": "D",
-          "label": "A concentrated downdraught that spreads outward on reaching the surface"
+          "label": "A microburst in which precipitation evaporates before reaching the surface or is very limited, while a strong downdraft still reaches the ground"
         }
       ],
       "answer": "D",
-      "explanation": "A microburst is a small-scale, intense downdraft that reaches the ground and spreads outward. Its outflow can produce rapid headwind-to-tailwind changes and severe low-level wind shear."
+      "explanation": "A dry microburst is associated with a deep, dry sub-cloud layer in which precipitation evaporates or sublimates, cooling the air and strengthening the downdraft. The outflow can produce severe low-level wind shear even when little precipitation reaches the surface."
     },
     {
       "id": 136,
