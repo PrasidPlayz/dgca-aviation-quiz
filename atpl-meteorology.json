@@ -4,7 +4,7 @@
   "passPercent": 70,
   "status": "in_progress",
   "plannedQuestions": 200,
-  "questionsCompleted": 80,
+  "questionsCompleted": 100,
   "sourceBasis": [
     "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix B: Aviation Meteorology"
   ],
@@ -152,6 +152,18 @@
       "title": "Weather Reports, Forecasts & Operational Hazards",
       "start": 77,
       "end": 80
+    },
+    {
+      "id": 25,
+      "title": "Indian Climatology & Monsoon Systems",
+      "start": 81,
+      "end": 90
+    },
+    {
+      "id": 26,
+      "title": "Weather Observations, Reports & Forecasts",
+      "start": 91,
+      "end": 100
     }
   ],
   "questions": [
@@ -2194,6 +2206,526 @@
       ],
       "answer": "B",
       "explanation": "A microburst is a concentrated downdraft that descends from a convective cloud and spreads radially after reaching the surface. The resulting rapid changes in headwind, tailwind and vertical airflow can be extremely hazardous during take-off and landing."
+    },
+    {
+      "id": 81,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "Which broad seasonal circulation reversal is central to the South-West monsoon over much of India?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A seasonal reversal of low-level winds associated with land-sea thermal contrast and large-scale pressure patterns"
+        },
+        {
+          "value": "B",
+          "label": "A permanent shift of trade winds into westerlies throughout the year"
+        },
+        {
+          "value": "C",
+          "label": "A daily reversal caused only by coastal sea breezes"
+        },
+        {
+          "value": "D",
+          "label": "A wintertime movement of the polar front across the entire subcontinent"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The South-West monsoon is part of a seasonal circulation system. Strong summer heating over the Asian landmass and broader pressure and circulation changes help establish moist south-westerly flow towards India. It is not simply a local sea-breeze effect."
+    },
+    {
+      "id": 82,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "The North-East monsoon contributes a significant share of rainfall mainly to which part of India?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The western Rajasthan desert"
+        },
+        {
+          "value": "B",
+          "label": "The Tamil Nadu and south-east coastal region"
+        },
+        {
+          "value": "C",
+          "label": "The upper Indus valley only"
+        },
+        {
+          "value": "D",
+          "label": "The north-west Himalayan region"
+        }
+      ],
+      "answer": "B",
+      "explanation": "During the retreating or North-East monsoon season, north-easterly flow can acquire moisture over the Bay of Bengal and bring important rainfall to Tamil Nadu and parts of the south-east coast. Regional rainfall distribution varies from year to year."
+    },
+    {
+      "id": 83,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "What is a western disturbance in the context of Indian weather?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A tropical cyclone originating over the Arabian Sea"
+        },
+        {
+          "value": "B",
+          "label": "A local afternoon thunderstorm caused by sea-breeze convergence"
+        },
+        {
+          "value": "C",
+          "label": "An eastward-moving extra-tropical weather system that can bring winter precipitation to north-western India"
+        },
+        {
+          "value": "D",
+          "label": "A permanent high-pressure cell over the Bay of Bengal"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Western disturbances are eastward-moving extra-tropical systems embedded in the westerly flow. They commonly influence north-western India in the cool season, bringing cloud, rain and snowfall to the region."
+    },
+    {
+      "id": 84,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "The hot, dry summer wind known as the Loo is most characteristically associated with which region and season?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Coastal Kerala during the South-West monsoon"
+        },
+        {
+          "value": "B",
+          "label": "The Andaman Sea during winter"
+        },
+        {
+          "value": "C",
+          "label": "The eastern Himalaya during the retreating monsoon"
+        },
+        {
+          "value": "D",
+          "label": "The north and north-western plains of India during the pre-monsoon hot season"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Loo is a hot, dry wind that affects parts of northern and north-western India during the pre-monsoon summer. It can produce very high daytime temperatures and significant heat stress."
+    },
+    {
+      "id": 85,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "What is the Intertropical Convergence Zone (ITCZ) generally characterised by?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A belt where trade-wind flows converge, favouring rising motion and convective cloud"
+        },
+        {
+          "value": "B",
+          "label": "A narrow zone of descending air at the subtropical highs"
+        },
+        {
+          "value": "C",
+          "label": "A permanent boundary between polar easterlies and westerlies"
+        },
+        {
+          "value": "D",
+          "label": "A region with no horizontal pressure gradient"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The ITCZ is a broad, seasonally migrating convergence zone where the trade-wind systems meet. Convergence promotes ascent, deep convection and frequent showers or thunderstorms, although its exact structure varies."
+    },
+    {
+      "id": 86,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "Which description best fits a pre-monsoon nor'wester or Kal Baisakhi over eastern India and Bangladesh?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A long-duration winter drizzle from a warm front"
+        },
+        {
+          "value": "B",
+          "label": "A dry katabatic wind descending from the Himalaya"
+        },
+        {
+          "value": "C",
+          "label": "A local name for a tropical cyclone eye"
+        },
+        {
+          "value": "D",
+          "label": "A squally pre-monsoon thunderstorm, often with gusty winds and heavy rain"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nor'westers, often called Kal Baisakhi in the Bengal region, are severe pre-monsoon convective storms. They may produce squalls, heavy showers, lightning and hail, creating hazards for aviation and ground operations."
+    },
+    {
+      "id": 87,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "Why can the passage of the South-West monsoon trough be important to rainfall distribution across India?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It fixes the tropopause at one altitude across the country"
+        },
+        {
+          "value": "B",
+          "label": "Its position influences where low-level convergence, ascent and monsoon rainfall are concentrated"
+        },
+        {
+          "value": "C",
+          "label": "It prevents depressions from forming over the Bay of Bengal"
+        },
+        {
+          "value": "D",
+          "label": "It eliminates the influence of topography on rainfall"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The monsoon trough is an elongated low-pressure zone whose position and movement influence rainfall belts and the development or track of monsoon disturbances. A shift in its position can alter which regions receive active rainfall."
+    },
+    {
+      "id": 88,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "What is an easterly wave in tropical meteorology?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A stationary mountain wave aligned with an east-west ridge"
+        },
+        {
+          "value": "B",
+          "label": "A wave disturbance that always travels from east to west in the polar westerlies"
+        },
+        {
+          "value": "C",
+          "label": "A westward-moving disturbance embedded in tropical easterly flow, sometimes enhancing showers and thunderstorms"
+        },
+        {
+          "value": "D",
+          "label": "A daily oscillation of sea-level pressure caused only by tides"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An easterly wave is a westward-propagating disturbance in the tropical easterlies. Its convergence and uplift can enhance cloud and precipitation, and some disturbances may contribute to tropical cyclone development when other conditions are favourable."
+    },
+    {
+      "id": 89,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "Which factor most directly explains why the windward side of the Western Ghats often receives heavy monsoon rainfall?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Subsidence warming on the windward slope"
+        },
+        {
+          "value": "B",
+          "label": "A permanent absence of moisture in Arabian Sea air"
+        },
+        {
+          "value": "C",
+          "label": "The Coriolis force stopping the air at the coast"
+        },
+        {
+          "value": "D",
+          "label": "Orographic uplift of moist onshore flow, promoting cooling and condensation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Moist south-westerly monsoon flow from the Arabian Sea is forced to rise over the Western Ghats. The resulting adiabatic cooling and condensation produce substantial orographic rainfall on windward slopes, with a rain-shadow effect farther east."
+    },
+    {
+      "id": 90,
+      "section": 25,
+      "topic": "Indian Climatology",
+      "question": "A marked break in the South-West monsoon commonly refers to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A period of substantially reduced rainfall over broad parts of the monsoon region, often linked to a shift in the monsoon trough"
+        },
+        {
+          "value": "B",
+          "label": "The permanent end of the monsoon over all of India"
+        },
+        {
+          "value": "C",
+          "label": "A sudden reversal of the upper-level jet to easterly flow at every latitude"
+        },
+        {
+          "value": "D",
+          "label": "A period when all tropical convection ceases"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A monsoon break is a spell of reduced rainfall over major parts of the monsoon region, often associated with a northward shift or weakening of the monsoon trough. Rainfall may continue or intensify in other areas, so it does not mean that all monsoon activity stops."
+    },
+    {
+      "id": 91,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "In a routine METAR, what does the group 9999 normally indicate for prevailing visibility?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Visibility is exactly 9,999 metres"
+        },
+        {
+          "value": "B",
+          "label": "Visibility is 10 kilometres or more"
+        },
+        {
+          "value": "C",
+          "label": "Visibility is less than 100 metres"
+        },
+        {
+          "value": "D",
+          "label": "Runway visual range is unavailable"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In the standard METAR visibility group, 9999 denotes a prevailing visibility of 10 kilometres or more. It is a coded threshold group, not a precise measurement of 9,999 metres."
+    },
+    {
+      "id": 92,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "What does the METAR weather group -RA represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Heavy rain"
+        },
+        {
+          "value": "B",
+          "label": "Freezing rain"
+        },
+        {
+          "value": "C",
+          "label": "Light rain"
+        },
+        {
+          "value": "D",
+          "label": "Rain showers"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In METAR coding, the minus sign indicates light intensity and RA denotes rain. Thus -RA means light rain. SHRA would indicate rain showers, while FZRA identifies freezing rain."
+    },
+    {
+      "id": 93,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "In a METAR cloud group, what does BKN indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A few clouds, 1 to 2 oktas"
+        },
+        {
+          "value": "B",
+          "label": "Scattered cloud, 3 to 4 oktas"
+        },
+        {
+          "value": "C",
+          "label": "Overcast, 8 oktas"
+        },
+        {
+          "value": "D",
+          "label": "Broken cloud, 5 to 7 oktas"
+        }
+      ],
+      "answer": "D",
+      "explanation": "BKN denotes broken cloud, with cloud amount from 5 to 7 oktas. FEW represents 1 to 2 oktas, SCT 3 to 4 oktas and OVC 8 oktas. Ceiling is based on the lowest broken or overcast layer, or vertical visibility when applicable."
+    },
+    {
+      "id": 94,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "What is the main purpose of a SPECI report?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A special aerodrome weather report issued when specified significant changes occur between routine reports"
+        },
+        {
+          "value": "B",
+          "label": "A long-range seasonal climate outlook"
+        },
+        {
+          "value": "C",
+          "label": "A replacement for all routine METAR reports during daylight"
+        },
+        {
+          "value": "D",
+          "label": "A forecast of upper winds along an airway"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A SPECI is a special aerodrome weather report issued when specified criteria for significant changes in observed conditions are met. It supplements routine reports; exact criteria and national procedures are defined by the applicable reporting standards."
+    },
+    {
+      "id": 95,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "What is the distinction between a TAF validity period and its issue time?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They are always identical"
+        },
+        {
+          "value": "B",
+          "label": "Issue time is when the forecast is prepared or issued; validity period is the interval for which it applies"
+        },
+        {
+          "value": "C",
+          "label": "Validity period refers only to the time of the next observation"
+        },
+        {
+          "value": "D",
+          "label": "Issue time is the time the aircraft is expected to land"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The issue time identifies when the TAF was issued. Its validity period specifies the forecast interval. A crew must check both, as well as amendments and the applicable aerodrome forecast procedures."
+    },
+    {
+      "id": 96,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "In a TAF, what does TEMPO indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A permanent change expected to last for the remainder of the forecast"
+        },
+        {
+          "value": "B",
+          "label": "A routine observation taken at a fixed hour"
+        },
+        {
+          "value": "C",
+          "label": "Temporary fluctuations expected during the stated period, with specified duration and frequency criteria"
+        },
+        {
+          "value": "D",
+          "label": "A probability of exactly 50 per cent"
+        }
+      ],
+      "answer": "C",
+      "explanation": "TEMPO introduces temporary fluctuations expected during the stated period. The fluctuations are expected to last for limited periods and meet defined frequency and duration criteria; it does not describe a permanent prevailing change."
+    },
+    {
+      "id": 97,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "What does the term CAVOK signify in an aerodrome weather report when its use is permitted?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Visibility 10 km or more, no significant weather, and no cloud below the prescribed height or relevant cumulonimbus/towering cumulus"
+        },
+        {
+          "value": "B",
+          "label": "Visibility is unknown and cloud amount is omitted"
+        },
+        {
+          "value": "C",
+          "label": "The aerodrome is closed because of fog"
+        },
+        {
+          "value": "D",
+          "label": "Visibility is exactly 5 km with no precipitation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "CAVOK combines specified visibility, cloud and significant-weather criteria. It is not simply a synonym for clear skies: the visibility threshold, absence of significant weather and cloud restrictions must all be satisfied under the applicable reporting standard."
+    },
+    {
+      "id": 98,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "What is the principal role of VOLMET in aviation meteorological services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transmit aircraft position reports to ATC"
+        },
+        {
+          "value": "B",
+          "label": "To provide runway lighting control"
+        },
+        {
+          "value": "C",
+          "label": "To broadcast selected meteorological information for aircraft in flight"
+        },
+        {
+          "value": "D",
+          "label": "To issue airworthiness directives"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOLMET is a broadcast service that provides selected meteorological information, such as aerodrome reports and forecasts, to aircraft in flight. Frequency, content and service arrangements depend on the region and provider."
+    },
+    {
+      "id": 99,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "Which observation method is particularly useful for identifying the vertical temperature and humidity structure of the atmosphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A surface rain gauge alone"
+        },
+        {
+          "value": "B",
+          "label": "A runway transmissometer"
+        },
+        {
+          "value": "C",
+          "label": "A sea-level pressure chart alone"
+        },
+        {
+          "value": "D",
+          "label": "A radiosonde carried aloft by a weather balloon"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A radiosonde measures atmospheric variables such as pressure, temperature and humidity as it ascends, with wind often derived from tracking its movement. The resulting upper-air profile supports analysis of stability, moisture, freezing levels and other aviation-weather features."
+    },
+    {
+      "id": 100,
+      "section": 26,
+      "topic": "Weather Observations & Reports",
+      "question": "What is an important limitation of an airborne weather radar display?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It detects all forms of turbulence and clear-air turbulence directly"
+        },
+        {
+          "value": "B",
+          "label": "It shows precipitation-related reflectivity, but may not depict clear-air turbulence and can be affected by attenuation and display settings"
+        },
+        {
+          "value": "C",
+          "label": "It measures the exact wind at every point along the route"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees that a displayed gap between cells is safe to fly through"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Airborne weather radar primarily detects precipitation reflectivity, not turbulence itself. Attenuation behind intense precipitation, tilt and gain settings, beam geometry and cell movement can affect interpretation. A radar gap must not automatically be treated as a safe route."
     }
   ]
 }
