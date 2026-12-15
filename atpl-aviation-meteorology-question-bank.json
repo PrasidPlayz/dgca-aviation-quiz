@@ -365,7 +365,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A stable layer that suppresses vertical mixing"
+          "label": "The stratosphere"
         },
         {
           "value": "B",
@@ -373,15 +373,15 @@
         },
         {
           "value": "C",
-          "label": "Suppression of vertical motion and trapping of pollutants or haze"
+          "label": "The mesosphere"
         },
         {
           "value": "D",
-          "label": "Anticlockwise and inward"
+          "label": "The thermosphere"
         }
       ],
       "answer": "B",
-      "explanation": "The troposphere. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "The troposphere contains most atmospheric water vapour and almost all ordinary weather because it is the lowest layer, where moisture and surface-driven convection are concentrated. Its depth varies with latitude and season."
     },
     {
       "id": 13,
@@ -391,15 +391,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The tropical troposphere is deeper due to stronger heating and convection"
+          "label": "About 2 to 4 km"
         },
         {
           "value": "B",
-          "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
+          "label": "About 18 to 20 km"
         },
         {
           "value": "C",
-          "label": "The troposphere"
+          "label": "About 30 to 40 km"
         },
         {
           "value": "D",
@@ -407,7 +407,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Roughly 8 to 12 km, with significant variation. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "The mid-latitude tropopause is commonly found around 8 to 12 km, but this is not a fixed boundary. It is generally higher in the tropics and lower toward the poles, and its height changes with synoptic conditions."
     },
     {
       "id": 14,
@@ -417,23 +417,23 @@
       "options": [
         {
           "value": "A",
-          "label": "Approximately 6.5°C per 1,000 m"
-        },
-        {
-          "value": "B",
           "label": "The tropical troposphere is deeper due to stronger heating and convection"
         },
         {
+          "value": "B",
+          "label": "The Coriolis force is strongest at the equator"
+        },
+        {
           "value": "C",
-          "label": "The weight of the overlying air column decreases"
+          "label": "The tropopause is fixed at the same height worldwide"
         },
         {
           "value": "D",
-          "label": "Points of equal geopotential height"
+          "label": "The polar stratosphere is warmer throughout the year"
         }
       ],
       "answer": "B",
-      "explanation": "The tropical troposphere is deeper due to stronger heating and convection. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "Strong heating and deep convection expand the tropical troposphere, placing the tropopause much higher than in polar regions. The tropopause is a transition region, not a constant altitude."
     },
     {
       "id": 15,
@@ -443,11 +443,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Suppression of vertical motion and trapping of pollutants or haze"
+          "label": "Heat from the Earth's core"
         },
         {
           "value": "B",
-          "label": "Anticlockwise and inward"
+          "label": "Tidal heating by the Moon"
         },
         {
           "value": "C",
@@ -455,11 +455,11 @@
         },
         {
           "value": "D",
-          "label": "Density altitude increases"
+          "label": "Radioactive decay in the crust"
         }
       ],
       "answer": "C",
-      "explanation": "Solar radiation, redistributed by the atmosphere and Earth's surface. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "Solar energy is the principal energy source for weather. Unequal heating of the Earth's surface drives temperature and pressure differences; the atmosphere and oceans redistribute that energy."
     },
     {
       "id": 16,
@@ -473,19 +473,19 @@
         },
         {
           "value": "B",
-          "label": "The tropical troposphere is deeper due to stronger heating and convection"
+          "label": "Pressure altitude is corrected for humidity only"
         },
         {
           "value": "C",
-          "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
+          "label": "Density altitude is the height above the aerodrome"
         },
         {
           "value": "D",
-          "label": "Roughly 8 to 12 km, with significant variation"
+          "label": "Pressure altitude and density altitude are always identical"
         }
       ],
       "answer": "A",
-      "explanation": "Density altitude is pressure altitude corrected for non-standard air density, especially temperature. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "Pressure altitude is the altitude indicated with 1013.25 hPa set. Density altitude expresses the altitude in the ISA at which the current air density would occur, so it reflects temperature and, where relevant, humidity effects."
     },
     {
       "id": 17,
@@ -495,23 +495,23 @@
       "options": [
         {
           "value": "A",
-          "label": "Lower than indicated altitude"
+          "label": "Higher than indicated altitude"
         },
         {
           "value": "B",
-          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
+          "label": "Lower than indicated altitude"
         },
         {
           "value": "C",
-          "label": "Points of equal geopotential height"
+          "label": "Equal to indicated altitude in all cases"
         },
         {
           "value": "D",
-          "label": "Approximately 6.5°C per 1,000 m"
+          "label": "Unrelated to the temperature profile"
         }
       ],
       "answer": "A",
-      "explanation": "Lower than indicated altitude. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "In colder-than-standard air, pressure levels are closer together than in the standard atmosphere. Consequently, true altitude is lower than indicated altitude, an important terrain-clearance consideration."
     },
     {
       "id": 18,
@@ -521,7 +521,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Anticlockwise and inward"
+          "label": "1000 hPa"
         },
         {
           "value": "B",
@@ -529,15 +529,15 @@
         },
         {
           "value": "C",
-          "label": "Density altitude increases"
+          "label": "1025 hPa"
         },
         {
           "value": "D",
-          "label": "It is a warning of significant en-route weather requiring assessment and appropriate avoidance or mitigation"
+          "label": "1000 millibars exactly at every aerodrome"
         }
       ],
       "answer": "B",
-      "explanation": "1013.25 hPa. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "The ISA reference pressure at mean sea level is 1013.25 hPa. It is a standard datum used for pressure-altitude and flight-level calculations, not a local weather observation."
     },
     {
       "id": 19,
@@ -547,23 +547,23 @@
       "options": [
         {
           "value": "A",
-          "label": "Solar radiation, redistributed by the atmosphere and Earth's surface"
+          "label": "0°C"
         },
         {
           "value": "B",
-          "label": "Density altitude is pressure altitude corrected for non-standard air density, especially temperature"
+          "label": "-15°C"
         },
         {
           "value": "C",
-          "label": "The tropical troposphere is deeper due to stronger heating and convection"
+          "label": "+15°C"
         },
         {
           "value": "D",
-          "label": "+15°C"
+          "label": "+25°C"
         }
       ],
       "answer": "D",
-      "explanation": "+15°C. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "ISA sea-level temperature is +15°C. Actual temperature normally differs, and the difference from ISA is relevant to density and aircraft performance."
     },
     {
       "id": 20,
@@ -573,23 +573,23 @@
       "options": [
         {
           "value": "A",
-          "label": "The aerodrome elevation above mean sea level"
-        },
-        {
-          "value": "B",
-          "label": "Approximately 6.5°C per 1,000 m"
-        },
-        {
-          "value": "C",
           "label": "The weight of the overlying air column decreases"
         },
         {
+          "value": "B",
+          "label": "The Coriolis force becomes weaker with height"
+        },
+        {
+          "value": "C",
+          "label": "Solar radiation is absorbed by water vapour"
+        },
+        {
           "value": "D",
-          "label": "1013.25 hPa, 0°C, 1.225 kg/m³"
+          "label": "Air density is constant with height"
         }
       ],
       "answer": "C",
-      "explanation": "The weight of the overlying air column decreases. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "Pressure at a point is the weight per unit area of the air above it. As height increases, less air remains overhead, so atmospheric pressure decreases."
     },
     {
       "id": 21,
@@ -599,15 +599,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Density altitude increases"
+          "label": "Points of equal temperature"
         },
         {
           "value": "B",
-          "label": "It is a warning of significant en-route weather requiring assessment and appropriate avoidance or mitigation"
+          "label": "Points of equal wind speed"
         },
         {
           "value": "C",
-          "label": "A squally pre-monsoon thunderstorm, often with gusty winds and heavy rain"
+          "label": "Points of equal rainfall"
         },
         {
           "value": "D",
@@ -615,7 +615,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Points of equal geopotential height. The ISA is a common reference model, not a forecast of actual conditions. Pressure, temperature and density departures affect altimetry and aircraft performance, so crews must apply current altimeter-setting and temperature-correction procedures."
+      "explanation": "An isohypse, or contour on a constant-pressure chart, joins points of equal geopotential height. Its pattern depicts the shape and slope of the pressure surface and helps infer upper-air flow."
     },
     {
       "id": 22,
@@ -937,23 +937,23 @@
       "options": [
         {
           "value": "A",
-          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
-        },
-        {
-          "value": "B",
           "label": "Unequal solar heating between latitudes, modified by Earth's rotation"
         },
         {
+          "value": "B",
+          "label": "Tidal forces exerted by the Moon"
+        },
+        {
           "value": "C",
-          "label": "It can create significant low-level wind shear across the inversion"
+          "label": "The Earth's magnetic field"
         },
         {
           "value": "D",
-          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
+          "label": "Volcanic heat as the dominant global driver"
         }
       ],
       "answer": "B",
-      "explanation": "Unequal solar heating between latitudes, modified by Earth's rotation. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "Large-scale circulation is driven primarily by unequal solar heating between latitudes. Earth's rotation introduces the Coriolis effect, while pressure gradients, friction and land-sea contrasts shape the resulting circulation."
     },
     {
       "id": 35,
@@ -1015,23 +1015,23 @@
       "options": [
         {
           "value": "A",
-          "label": "To show forecast or analysed wind direction, speed and temperature at specified pressure levels"
+          "label": "A weaker pressure gradient and generally lighter wind"
         },
         {
           "value": "B",
-          "label": "It can create significant low-level wind shear across the inversion"
+          "label": "A stronger pressure gradient and generally stronger wind"
         },
         {
           "value": "C",
-          "label": "It can cause rapid airspeed and flight-path changes when height and recovery time are limited"
+          "label": "A reversal of the Coriolis force"
         },
         {
           "value": "D",
-          "label": "A stronger pressure gradient and generally stronger wind"
+          "label": "A reduction in air density without a wind response"
         }
       ],
       "answer": "D",
-      "explanation": "A stronger pressure gradient and generally stronger wind. Atmospheric wind is governed by pressure-gradient and Coriolis forces, with friction, curvature and terrain modifying the idealised flow. Actual wind and shear should be assessed using current observations and forecasts."
+      "explanation": "Closer isobars indicate a larger horizontal pressure gradient. With other factors comparable, this generally supports stronger winds, although friction, stability, curvature and terrain also affect actual speed."
     },
     {
       "id": 38,
@@ -1405,23 +1405,23 @@
       "options": [
         {
           "value": "A",
-          "label": "About 9.8°C per kilometre"
-        },
-        {
-          "value": "B",
           "label": "The actual temperature change with height in the surrounding atmosphere"
         },
         {
+          "value": "B",
+          "label": "The standard ISA temperature decrease only"
+        },
+        {
           "value": "C",
-          "label": "Latent heat released during condensation offsets some cooling"
+          "label": "The temperature change of a dry parcel rising adiabatically"
         },
         {
           "value": "D",
-          "label": "Condensation of water vapour into liquid water"
+          "label": "The temperature difference between the surface and tropopause"
         }
       ],
       "answer": "B",
-      "explanation": "The actual temperature change with height in the surrounding atmosphere. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "The environmental lapse rate is the observed temperature change with height in the surrounding atmosphere. It is measured from a sounding and compared with parcel adiabatic rates to assess stability."
     },
     {
       "id": 53,
@@ -1431,23 +1431,23 @@
       "options": [
         {
           "value": "A",
-          "label": "About 9.8°C per kilometre"
+          "label": "About 6.5°C per kilometre"
         },
         {
           "value": "B",
-          "label": "A stable layer formed when sinking air warms by compression above cooler air"
+          "label": "About 9.8°C per kilometre"
         },
         {
           "value": "C",
-          "label": "The level where surface-heated air rising freely becomes saturated"
+          "label": "About 1.0°C per kilometre"
         },
         {
           "value": "D",
-          "label": "Relative humidity generally decreases while dew point stays nearly constant"
+          "label": "It varies directly with relative humidity"
         }
       ],
       "answer": "A",
-      "explanation": "About 9.8°C per kilometre. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "The dry adiabatic lapse rate is approximately 9.8°C per kilometre for an unsaturated parcel. It results from expansion during ascent or compression during descent without heat exchange with the environment."
     },
     {
       "id": 54,
@@ -1457,23 +1457,23 @@
       "options": [
         {
           "value": "A",
-          "label": "The atmosphere is absolutely stable"
-        },
-        {
-          "value": "B",
           "label": "Latent heat released during condensation offsets some cooling"
         },
         {
+          "value": "B",
+          "label": "Condensation removes all heat from the parcel"
+        },
+        {
           "value": "C",
-          "label": "The atmosphere is unstable for saturated parcels but stable for unsaturated parcels"
+          "label": "Saturated air expands less than dry air at every pressure"
         },
         {
           "value": "D",
-          "label": "Adiabatic cooling"
+          "label": "The parcel stops rising when saturation occurs"
         }
       ],
       "answer": "B",
-      "explanation": "Latent heat released during condensation offsets some cooling. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "When saturated air rises and water vapour condenses, latent heat is released. This partly offsets adiabatic cooling, so the saturated adiabatic lapse rate is generally smaller and varies with temperature and moisture content."
     },
     {
       "id": 55,
@@ -1483,11 +1483,11 @@
       "options": [
         {
           "value": "A",
-          "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
+          "label": "An environmental lapse rate greater than the dry adiabatic rate"
         },
         {
           "value": "B",
-          "label": "The level where a rising unsaturated parcel first becomes saturated"
+          "label": "An environmental lapse rate less than the saturated adiabatic rate"
         },
         {
           "value": "C",
@@ -1495,11 +1495,11 @@
         },
         {
           "value": "D",
-          "label": "An environmental lapse rate greater than the dry adiabatic lapse rate"
+          "label": "A layer unstable when unsaturated but stable when saturated"
         }
       ],
       "answer": "C",
-      "explanation": "A layer stable when unsaturated but unstable when saturated. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "Conditional instability means the environment is stable to an unsaturated parcel but unstable to a saturated parcel. Lifting to saturation can therefore change the parcel's buoyancy and allow further vertical development."
     },
     {
       "id": 56,
@@ -1509,15 +1509,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The environmental lapse rate compared with the dry adiabatic lapse rate"
+          "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
         },
         {
           "value": "B",
-          "label": "It is released to the surrounding air"
+          "label": "An environmental lapse rate equal to the ISA lapse rate"
         },
         {
           "value": "C",
-          "label": "Adiabatic expansion and cooling as pressure decreases"
+          "label": "An environmental lapse rate between the dry and saturated adiabatic rates"
         },
         {
           "value": "D",
@@ -1525,7 +1525,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An environmental lapse rate greater than the dry adiabatic lapse rate. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "Absolute instability occurs when the environmental lapse rate is steeper than the dry adiabatic lapse rate. Both saturated and unsaturated displaced parcels are then warmer than the environment when lifted, favouring continued ascent."
     },
     {
       "id": 57,
@@ -1535,23 +1535,23 @@
       "options": [
         {
           "value": "A",
-          "label": "The actual temperature change with height in the surrounding atmosphere"
+          "label": "An environmental lapse rate greater than the dry adiabatic lapse rate"
         },
         {
           "value": "B",
-          "label": "About 9.8°C per kilometre"
-        },
-        {
-          "value": "C",
           "label": "An environmental lapse rate less than the saturated adiabatic lapse rate"
         },
         {
+          "value": "C",
+          "label": "An environmental lapse rate equal to the dry adiabatic lapse rate"
+        },
+        {
           "value": "D",
-          "label": "Latent heat released during condensation offsets some cooling"
+          "label": "A temperature inversion only"
         }
       ],
       "answer": "C",
-      "explanation": "An environmental lapse rate less than the saturated adiabatic lapse rate. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "An environmental lapse rate smaller than the saturated adiabatic rate is absolutely stable. A displaced parcel, whether saturated or unsaturated, tends to be colder and denser than its environment when lifted."
     },
     {
       "id": 58,
@@ -1561,23 +1561,23 @@
       "options": [
         {
           "value": "A",
-          "label": "A stable layer formed when sinking air warms by compression above cooler air"
+          "label": "The level where a rising unsaturated parcel first becomes saturated"
         },
         {
           "value": "B",
-          "label": "It increases as the saturation vapour pressure falls"
+          "label": "The altitude where all cloud droplets freeze"
         },
         {
           "value": "C",
-          "label": "Relative humidity generally decreases while dew point stays nearly constant"
+          "label": "The level where the environmental lapse rate becomes zero"
         },
         {
           "value": "D",
-          "label": "The level where a rising unsaturated parcel first becomes saturated"
+          "label": "The height of the tropopause"
         }
       ],
       "answer": "D",
-      "explanation": "The level where a rising unsaturated parcel first becomes saturated. Atmospheric stability is assessed by comparing the environmental lapse rate with dry and saturated adiabatic rates. Moisture and latent heat influence parcel temperature, cloud development and vertical motion."
+      "explanation": "The lifting condensation level is the height at which a rising unsaturated parcel cools to its dew point and becomes saturated. It is often used as an estimate of the base of a convective cloud."
     },
     {
       "id": 59,
@@ -2189,19 +2189,19 @@
         },
         {
           "value": "B",
-          "label": "They provide surfaces on which water vapour can condense into droplets"
+          "label": "Radiative cooling of the ground on a clear calm night"
         },
         {
           "value": "C",
-          "label": "High cloud thickening and lowering through cirrostratus and altostratus towards nimbostratus"
+          "label": "Cold air flowing over warm water"
         },
         {
           "value": "D",
-          "label": "Precipitation that evaporates or sublimates before reaching the surface"
+          "label": "Moist air moving over a warmer surface"
         }
       ],
       "answer": "A",
-      "explanation": "Rain evaporating into cooler air below a frontal cloud layer. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Frontal or precipitation fog can form when rain falls from warmer air into a cooler, relatively dry layer below the frontal cloud. Evaporation adds water vapour until the lower air becomes saturated."
     },
     {
       "id": 83,
@@ -2211,7 +2211,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Strong updrafts can keep ice particles aloft long enough for them to grow through repeated collection of supercooled water"
+          "label": "Fog caused by nocturnal radiative cooling"
         },
         {
           "value": "B",
@@ -2219,15 +2219,15 @@
         },
         {
           "value": "C",
-          "label": "Warm moist air moves over a colder surface and is cooled to saturation"
+          "label": "Fog caused by warm rain falling through dry air"
         },
         {
           "value": "D",
-          "label": "It can produce rapid ice accretion from supercooled liquid water"
+          "label": "Fog formed only over snow-covered land"
         }
       ],
       "answer": "B",
-      "explanation": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Steaming fog, also called evaporation fog, forms when cold air passes over warmer water. Evaporation adds moisture to the cold air, producing saturation and visible fog or steam-like wisps."
     },
     {
       "id": 84,
@@ -2237,23 +2237,23 @@
       "options": [
         {
           "value": "A",
-          "label": "Supercooled liquid drops freeze on contact and may produce rapid ice accretion"
+          "label": "Collision and coalescence of large warm cloud droplets"
         },
         {
           "value": "B",
-          "label": "The Tamil Nadu and south-east coastal region"
+          "label": "Freezing of raindrops before reaching the ground"
         },
         {
           "value": "C",
-          "label": "Its position influences where low-level convergence, ascent and monsoon rainfall are concentrated"
+          "label": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets"
         },
         {
           "value": "D",
-          "label": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets"
+          "label": "Riming of snow crystals by supercooled droplets only"
         }
       ],
       "answer": "D",
-      "explanation": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "In the Bergeron-Findeisen process, ice crystals grow at the expense of supercooled water droplets because saturation vapour pressure is lower over ice than over liquid water. This supports precipitation growth in mixed-phase clouds."
     },
     {
       "id": 85,
@@ -2263,23 +2263,23 @@
       "options": [
         {
           "value": "A",
-          "label": "Fog formed when cold air moves over relatively warm water and receives moisture by evaporation"
+          "label": "A hard, transparent ice pellet formed by refreezing rain"
         },
         {
           "value": "B",
-          "label": "Ice crystals grow as water vapour deposits onto ice at the expense of supercooled droplets"
+          "label": "A soft, rimed ice particle formed when supercooled droplets freeze onto a snow crystal"
         },
         {
           "value": "C",
-          "label": "Rain evaporating into cooler air below a frontal cloud layer"
+          "label": "A large hailstone with concentric layers"
         },
         {
           "value": "D",
-          "label": "A soft, rimed ice particle formed when supercooled droplets freeze onto a snow crystal"
+          "label": "A snow crystal that has not collected liquid water"
         }
       ],
       "answer": "D",
-      "explanation": "A soft, rimed ice particle formed when supercooled droplets freeze onto a snow crystal. Cloud and precipitation processes depend on cooling, saturation, condensation nuclei and the vertical temperature profile. For aviation, cloud type must be considered alongside visibility, icing and turbulence hazards."
+      "explanation": "Graupel forms when supercooled cloud droplets collide with and freeze onto a snow crystal. The result is a soft, white, opaque rimed particle, distinct from dense hail."
     },
     {
       "id": 86,
@@ -3147,23 +3147,23 @@
       "options": [
         {
           "value": "A",
-          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
+          "label": "A storm-generated rise in coastal sea level caused mainly by wind stress and atmospheric pressure"
         },
         {
           "value": "B",
-          "label": "A hot, dry pre-monsoon wind affecting parts of northern India"
+          "label": "A seasonal rise in mean sea level caused by thermal expansion alone"
         },
         {
           "value": "C",
-          "label": "A dry, dusty north-easterly trade wind affecting West Africa"
+          "label": "A tsunami generated by an undersea earthquake"
         },
         {
           "value": "D",
-          "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
+          "label": "A tidal bore unrelated to weather"
         }
       ],
       "answer": "D",
-      "explanation": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "Storm surge is an abnormal rise in coastal water level driven mainly by storm winds pushing water toward the coast, with low atmospheric pressure also contributing. It can worsen coastal flooding when combined with high tide and waves."
     },
     {
       "id": 120,
@@ -3225,11 +3225,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A warm-core low-pressure system with an eye, eyewall and spiral rainbands"
+          "label": "A winter western disturbance"
         },
         {
           "value": "B",
-          "label": "A warm or hot wind from the Sahara that may carry dust towards the Mediterranean"
+          "label": "A dry hot wind from north-west India"
         },
         {
           "value": "C",
@@ -3237,11 +3237,11 @@
         },
         {
           "value": "D",
-          "label": "A sufficiently warm ocean, abundant moisture and relatively weak vertical wind shear"
+          "label": "A tropical cyclone over the Arabian Sea"
         }
       ],
       "answer": "C",
-      "explanation": "A squally pre-monsoon thunderstorm affecting eastern India and Bangladesh. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "Kal Baisakhi is the regional name commonly used for severe pre-monsoon nor'westers in eastern India and Bangladesh. These thunderstorms can produce squalls, lightning, heavy rain and hail."
     },
     {
       "id": 123,
@@ -3277,7 +3277,7 @@
       "options": [
         {
           "value": "A",
-          "label": "June to September"
+          "label": "A warm, dry wind from the Sahara towards the Mediterranean"
         },
         {
           "value": "B",
@@ -3285,15 +3285,15 @@
         },
         {
           "value": "C",
-          "label": "An eastward-moving extra-tropical system that can bring winter precipitation to north-western India"
+          "label": "A cold downslope wind from the Himalaya"
         },
         {
           "value": "D",
-          "label": "An abnormal rise of coastal sea level driven mainly by storm winds and pressure"
+          "label": "A humid south-westerly monsoon wind"
         }
       ],
       "answer": "B",
-      "explanation": "A dry, dusty north-easterly trade wind affecting West Africa. Tropical and Indian weather varies with seasonal circulation, moisture supply and synoptic disturbances. Regional climatology supports planning, but current IMD observations, forecasts and warnings remain essential."
+      "explanation": "The Harmattan is a dry, dusty north-easterly trade wind affecting West Africa, especially during the boreal winter. It can reduce visibility and create operational concerns through dust and haze."
     },
     {
       "id": 125,
@@ -3485,7 +3485,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A concentrated downdraught that spreads outward on reaching the surface"
+          "label": "Large supercooled droplets spreading before freezing"
         },
         {
           "value": "B",
@@ -3493,15 +3493,15 @@
         },
         {
           "value": "C",
-          "label": "A gust front"
+          "label": "Dry snow crystals adhering to the wing"
         },
         {
           "value": "D",
-          "label": "An organised line or band of active thunderstorms"
+          "label": "Rainwater freezing only after landing"
         }
       ],
       "answer": "B",
-      "explanation": "Small supercooled droplets freezing rapidly on impact and trapping air. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Rime ice is usually associated with small supercooled droplets that freeze quickly on impact, trapping air and producing a rough, opaque deposit. Its effect on lift and drag can still be significant."
     },
     {
       "id": 133,
@@ -3511,11 +3511,11 @@
       "options": [
         {
           "value": "A",
-          "label": "A combination of severe turbulence, icing, hail, lightning, heavy precipitation and wind shear"
+          "label": "Small droplets freezing instantly into opaque rough ice"
         },
         {
           "value": "B",
-          "label": "They may spread beyond protected leading-edge areas and freeze aft of the normal ice-protection zones"
+          "label": "Ice crystals depositing directly from water vapour"
         },
         {
           "value": "C",
@@ -3523,11 +3523,11 @@
         },
         {
           "value": "D",
-          "label": "A small-scale, intense downdraft that spreads out near the surface and can produce hazardous wind shear"
+          "label": "Hailstones striking the aircraft"
         }
       ],
       "answer": "C",
-      "explanation": "Larger supercooled droplets spreading before freezing. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Clear ice is commonly associated with larger supercooled droplets that spread over a surface before freezing. It can be dense, difficult to detect and may accrete beyond the normally protected areas."
     },
     {
       "id": 134,
@@ -3537,7 +3537,7 @@
       "options": [
         {
           "value": "A",
-          "label": "A gust front"
+          "label": "It reduces drag by smoothing the wing"
         },
         {
           "value": "B",
@@ -3545,15 +3545,15 @@
         },
         {
           "value": "C",
-          "label": "A change in wind speed and/or direction over a short distance"
+          "label": "It occurs only at temperatures above freezing"
         },
         {
           "value": "D",
-          "label": "A concentrated downdraught that spreads outward on reaching the surface"
+          "label": "It cannot form outside cumulonimbus clouds"
         }
       ],
       "answer": "B",
-      "explanation": "Supercooled droplets can accrete rapidly and may extend beyond protected areas. These hazards can rapidly affect aircraft performance, control and visibility. Avoidance, approved aircraft procedures and current meteorological warnings take priority over attempting to penetrate hazardous conditions."
+      "explanation": "Freezing drizzle contains supercooled liquid droplets that freeze on contact with aircraft surfaces. Accretion may be rapid and can extend beyond protected zones, so crews must follow aircraft-specific icing procedures and avoid hazardous conditions."
     },
     {
       "id": 135,
@@ -3927,15 +3927,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Stable air flowing across a mountain range and oscillating vertically downstream"
+          "label": "Strong solar heating of a smooth surface"
         },
         {
           "value": "B",
-          "label": "Stable air crossing a mountain range with a suitable cross-barrier wind"
+          "label": "Latent heat release in cloud"
         },
         {
           "value": "C",
-          "label": "Air forced to rise by terrain, cooling adiabatically as it ascends"
+          "label": "A change in magnetic field strength"
         },
         {
           "value": "D",
@@ -3943,7 +3943,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Wind flowing over rough surfaces, buildings, trees or irregular terrain. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "Mechanical turbulence is generated when wind is disrupted by surface roughness and obstacles such as buildings, trees, ridges and irregular terrain. It is generally strongest at lower levels and increases with wind speed and roughness."
     },
     {
       "id": 150,
@@ -3957,19 +3957,19 @@
         },
         {
           "value": "B",
-          "label": "A lens-shaped cloud that may mark standing mountain waves"
+          "label": "Valley winds are always calm at night"
         },
         {
           "value": "C",
-          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
+          "label": "Airflow is unaffected by valley orientation"
         },
         {
           "value": "D",
-          "label": "Wind flowing over rough surfaces, buildings, trees or irregular terrain"
+          "label": "Strong valley winds eliminate mountain waves"
         }
       ],
       "answer": "A",
-      "explanation": "Channelled flow can create turbulence, wind shear and abrupt changes near terrain. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "Valley shape and orientation can channel or accelerate airflow. Strong valley winds may produce turbulence, wind shear and abrupt local changes, particularly near bends, constrictions and terrain transitions."
     },
     {
       "id": 151,
@@ -4035,19 +4035,19 @@
         },
         {
           "value": "B",
-          "label": "A warm, dry downslope wind on the lee side of a mountain range"
+          "label": "Air sinking on the lee side and warming by compression"
         },
         {
           "value": "C",
-          "label": "A lens-shaped cloud that may mark standing mountain waves"
+          "label": "A horizontal wind change caused only by the Coriolis force"
         },
         {
           "value": "D",
-          "label": "A turbulent rolling circulation that can form beneath the wave, commonly on the lee side"
+          "label": "A cloud-free region beneath a ridge"
         }
       ],
       "answer": "A",
-      "explanation": "Air forced to rise by terrain, cooling adiabatically as it ascends. Terrain modifies airflow through uplift, channeling and lee-side waves. Conditions can change sharply over short distances, so route and altitude selection require conservative terrain and turbulence margins."
+      "explanation": "Orographic uplift occurs when airflow is forced up a slope or over a ridge. The rising air expands and cools adiabatically; if it reaches saturation, cloud and precipitation may form on the windward side."
     },
     {
       "id": 154,
@@ -4733,15 +4733,15 @@
       "options": [
         {
           "value": "A",
-          "label": "The aircraft's own navigation database"
+          "label": "Turbulence caused only by engine exhaust"
         },
         {
           "value": "B",
-          "label": "Latent heat release in a thunderstorm only"
+          "label": "Turbulence caused by latent heat release"
         },
         {
           "value": "C",
-          "label": "The Earth's magnetic field"
+          "label": "Turbulence caused by geomagnetic variation"
         },
         {
           "value": "D",
@@ -4749,7 +4749,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "Mechanical turbulence results when airflow is disturbed by surface roughness and obstacles such as hills, buildings or trees. Its intensity depends on wind speed, stability, terrain shape and obstacle characteristics, and it is generally strongest near the surface."
+      "explanation": "Mechanical turbulence occurs when airflow is disrupted by surface friction and obstacles such as terrain, buildings and vegetation. Its severity depends on wind speed, stability, obstacle geometry and height above the surface."
     },
     {
       "id": 181,
@@ -4775,7 +4775,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "Convective turbulence is associated with rising and sinking air in an unstable atmosphere, often driven by surface heating. It can be strongest in and around cumulus and cumulonimbus clouds, with significant vertical gusts and rapid changes in aircraft loading."
+      "explanation": "Convective turbulence is produced by buoyant rising and sinking currents, commonly caused by uneven surface heating or thunderstorms. It can create rapid vertical accelerations and variable aircraft loading."
     },
     {
       "id": 182,
@@ -5217,7 +5217,7 @@
         }
       ],
       "answer": "D",
-      "explanation": "An amended forecast may change expected conditions and destination or alternate suitability. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "TAF amendments communicate significant changes to the aerodrome forecast. A new or amended group may alter expected visibility, cloud base, wind or weather and therefore affect approach minima, alternate selection and fuel planning."
     },
     {
       "id": 199,
@@ -5269,10 +5269,11 @@
         }
       ],
       "answer": "B",
-      "explanation": "It is guidance with uncertainty and must be interpreted with observations and updates. Meteorological codes and charts are area- and time-specific. Verify issue and validity times, amendments and operational relevance, then combine products with observations and in-flight monitoring."
+      "explanation": "Numerical weather prediction models approximate atmospheric processes and are affected by initial-condition errors, model resolution and parameterisation. Their output is guidance, so crews should compare it with observations, warnings and later updates."
     }
   ],
   "notes": [
-    "QA repair: section and topic metadata backfilled from the declared section ranges for every question. Content remains in_review pending full subject-matter validation."
+    "QA repair: section and topic metadata backfilled from the declared section ranges for every question. Content remains in_review pending full subject-matter validation.",
+    "Meteorology content repair pass: replaced cross-question distractor contamination in identified items and rewrote boilerplate explanations for the listed questions. Further full subject-matter review and final QA remain required; bank is not approved for release."
   ]
 }
