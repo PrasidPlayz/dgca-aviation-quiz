@@ -966,6 +966,7 @@ html[data-level="atpl"] .support,html[data-level="atpl"] .site-footer{border-col
 
 /* SKYLEAD ENTRY EXPERIENCE */
 body:has(#welcomeGate:not([hidden])){overflow:hidden}
+.welcome-gate[hidden]{display:none!important}
 .welcome-gate{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;overflow:hidden;padding:clamp(18px,3vw,42px) clamp(18px,5.2vw,78px) 20px;background:radial-gradient(ellipse at 74% 46%,rgba(19,102,161,.2),transparent 34%),radial-gradient(ellipse at 10% 0%,rgba(36,75,130,.22),transparent 38%),linear-gradient(135deg,#050a12 0%,#091523 52%,#060c15 100%);color:#eff8ff;isolation:isolate}
 .welcome-gate:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background-image:linear-gradient(rgba(105,171,218,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(105,171,218,.1) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(110deg,black,transparent 88%);pointer-events:none}
 .welcome-grain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E")}
@@ -1751,7 +1752,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Static release checker. Update this version alongside patch-notes.json for each release. */
 (function(){
- const CURRENT_VERSION='2026.12.16.15';
+ const CURRENT_VERSION='2026.12.16.16';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
