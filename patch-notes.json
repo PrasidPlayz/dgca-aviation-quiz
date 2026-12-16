@@ -1,0 +1,11 @@
+{
+  "version": "2026.12.16.1",
+  "publishedAt": "2026-12-16T13:56:14+05:30",
+  "notes": [
+    {
+      "type": "Feature",
+      "title": "Quick updates and patch notes",
+      "description": "A compact side tab now lets you check for the latest published version and read a timestamped, easy-to-scan update history."
+    }
+  ]
+}
