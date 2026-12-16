@@ -1097,6 +1097,13 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 @media(prefers-reduced-motion:reduce){.cpl-resources-view{animation:none}.resource-card{transition:none}}
 
 
+
+.subject-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:18px}
+.subject-resource-grid .resource-card{text-decoration:none;min-height:104px}
+.subject-resource-grid .resource-card-copy small{display:inline-block;margin-top:7px}
+.subject-resource-grid .resource-card:hover .resource-file-icon{border-color:#6fcaff;box-shadow:0 0 20px #39aee522}
+@media(max-width:650px){.subject-resource-grid{grid-template-columns:1fr}}
+
 /* Google Drive resource library embed */
 .drive-open{white-space:nowrap}.drive-browser-shell{overflow:hidden;border:1px solid #294762;border-radius:17px;background:#0b1725;box-shadow:0 18px 45px #0003}.drive-browser-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid #29415a;background:linear-gradient(100deg,#12283c,#0d1c2c);color:#9dc5df;font:800 9px ui-monospace,monospace;letter-spacing:.12em}.drive-browser-top span{display:flex;align-items:center;gap:9px}.drive-browser-top i{width:7px;height:7px;border-radius:50%;background:#45d6a0;box-shadow:0 0 12px #45d6a0}.drive-browser-top small{color:#718da6;font:inherit}.drive-resource-frame{display:block;width:100%;height:650px;border:0;background:#fff}.drive-fallback{margin:0;padding:12px 16px;border-top:1px solid #29415a;color:#91a9bf;font-size:11px}.drive-fallback a{color:#78cfff;font-weight:750;text-decoration:none}.drive-fallback a:hover{text-decoration:underline}@media(max-width:650px){.resources-toolbar{align-items:flex-start;flex-direction:column}.drive-open{width:100%;justify-content:center}.drive-resource-frame{height:72vh;min-height:480px}.drive-browser-top{padding:11px 12px;font-size:8px}}
 
@@ -1424,14 +1431,17 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  
 <section id="cplResourcesView" class="cpl-resources-view hidden" aria-labelledby="cplResourcesTitle">
   <div class="resources-hero">
-   <div><div class="eyebrow">CPL · STUDY LIBRARY</div><h2 id="cplResourcesTitle">Resources<span>.</span></h2><p>Reference notes, study PDFs and useful material, gathered in one place for your CPL preparation.</p></div>
+   <div><div class="eyebrow">CPL · STUDY LIBRARY</div><h2 id="cplResourcesTitle">Resources<span>.</span></h2><p>Reference notes, study PDFs and useful material, organised by CPL subject for quick access.</p></div>
    <div class="resources-hero-mark" aria-hidden="true">PDF<span>LIBRARY</span></div>
   </div>
-  <div class="resources-toolbar"><div><span class="resources-kicker">THE LIBRARY</span><h3>Browse CPL notes</h3><p>Choose a subject, then open the Skylead or DGCA collection.</p></div><a class="resource-open drive-open" href="https://drive.google.com/drive/folders/1L59zbD_t_hv8kzy7kfciZubzddpBL2sI" target="_blank" rel="noopener noreferrer">OPEN IN GOOGLE DRIVE ↗</a></div>
-  <div class="drive-browser-shell">
-   <div class="drive-browser-top"><span><i></i> CONNECTED RESOURCE LIBRARY</span><small>GOOGLE DRIVE</small></div>
-   <iframe class="drive-resource-frame" src="https://drive.google.com/embeddedfolderview?id=1L59zbD_t_hv8kzy7kfciZubzddpBL2sI#list" title="SkyLead CPL Resources Google Drive folder" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen"></iframe>
-   <p class="drive-fallback">If the folder does not load here, use <a href="https://drive.google.com/drive/folders/1L59zbD_t_hv8kzy7kfciZubzddpBL2sI" target="_blank" rel="noopener noreferrer">Open in Google Drive</a>.</p>
+  <div class="resources-toolbar"><div><span class="resources-kicker">THE LIBRARY</span><h3>Choose a subject</h3><p>Open the relevant subject folder in Google Drive.</p></div><a class="resource-open drive-open" href="https://drive.google.com/drive/folders/1L59zbD_t_hv8kzy7kfciZubzddpBL2sI" target="_blank" rel="noopener noreferrer">OPEN MASTER FOLDER ↗</a></div>
+  <div class="cpl-resource-grid subject-resource-grid" aria-label="CPL subject resource folders">
+   <a class="resource-card" href="https://drive.google.com/drive/folders/1DYSGM5h5DP0AFq1u0NvlC6TlDw-MqV6e" target="_blank" rel="noopener noreferrer"><span class="resource-file-icon">01</span><span class="resource-card-copy"><strong>Air Navigation</strong><p>Navigation notes and study material</p><small>OPEN SUBJECT FOLDER ↗</small></span></a>
+   <a class="resource-card" href="https://drive.google.com/drive/folders/1JRwK37e2gPPp_LUae7SN9iiy6EH4aNt2" target="_blank" rel="noopener noreferrer"><span class="resource-file-icon">03</span><span class="resource-card-copy"><strong>Air Regulations</strong><p>Regulations and operational reference notes</p><small>OPEN SUBJECT FOLDER ↗</small></span></a>
+   <a class="resource-card" href="https://drive.google.com/drive/folders/1RUqs5NovDcJ37Sj3OU63fWqg6jrahA7b" target="_blank" rel="noopener noreferrer"><span class="resource-file-icon">02</span><span class="resource-card-copy"><strong>Aviation Meteorology</strong><p>Weather theory and meteorology notes</p><small>OPEN SUBJECT FOLDER ↗</small></span></a>
+   <a class="resource-card" href="https://drive.google.com/drive/folders/1OwbZHRXNE00kbq2MTPSVZvvRLz6NKO_i" target="_blank" rel="noopener noreferrer"><span class="resource-file-icon">06</span><span class="resource-card-copy"><strong>RTR (A)</strong><p>Radiotelephony study material</p><small>OPEN SUBJECT FOLDER ↗</small></span></a>
+   <a class="resource-card" href="https://drive.google.com/drive/folders/108N7MJ1F2lpFtsEt_L65WEmO9OJvNZl_" target="_blank" rel="noopener noreferrer"><span class="resource-file-icon">04</span><span class="resource-card-copy"><strong>Technical General</strong><p>Aircraft systems and technical theory</p><small>OPEN SUBJECT FOLDER ↗</small></span></a>
+   <a class="resource-card" href="https://drive.google.com/drive/folders/1lkHoPyVDuY5IeGdo2WSWw065kkpwHjBl" target="_blank" rel="noopener noreferrer"><span class="resource-file-icon">05</span><span class="resource-card-copy"><strong>Technical Specific</strong><p>Aircraft-specific technical study notes</p><small>OPEN SUBJECT FOLDER ↗</small></span></a>
   </div>
   <p class="resources-footnote">Use these notes as supplementary study material. Always verify technical information against current authoritative publications and your instructor’s guidance.</p>
  </section>
