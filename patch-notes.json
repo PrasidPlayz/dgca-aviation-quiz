@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.6",
-  "publishedAt": "2026-12-16T16:05:00+05:30",
+  "version": "2026.12.16.7",
+  "publishedAt": "2026-12-16T16:35:00+05:30",
   "notes": [
+    {
+      "type": "Bug fix",
+      "publishedAt": "2026-12-16T16:35:00+05:30",
+      "title": "Launch hub navigation stabilised",
+      "description": "Fixed the launch hub's app reference scope and reset navigation states when moving between the hub, question banks and resources. Leaving an active quiz now preserves it as a resumable attempt."
+    },
     {
       "type": "Navigation",
       "publishedAt": "2026-12-16T16:05:00+05:30",
