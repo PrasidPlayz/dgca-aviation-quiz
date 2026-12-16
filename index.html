@@ -1185,11 +1185,34 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  .launch-hub .attribution-mark{width:30px;height:30px;flex-basis:30px;font-size:16px}
  .launch-hub .attribution-card{padding:14px 12px}
 }
+
+/* Restore the official academy link wherever the user enters or navigates the hub. */
+.launch-hub-actions{display:flex;align-items:center;gap:16px}
+.welcome-about{position:relative;z-index:3;flex:0 0 auto}
+.launch-mark{font-size:0;line-height:0;display:grid;place-items:center;align-self:center}
+.launch-mark svg{display:block;width:34px;height:34px;overflow:visible}
+@media(max-width:620px){
+ .welcome-top{gap:10px}
+ .welcome-top .welcome-about{padding:8px 11px;font-size:10px}
+ .launch-hub-actions{gap:9px}
+ .launch-hub-actions .about-btn{padding:8px 10px;font-size:10px}
+ .launch-hub-status{font-size:8px;letter-spacing:.09em}
+ .top-actions{flex-wrap:wrap;justify-content:flex-end}
+ .app-about{padding:8px 9px;font-size:10px}
+ .launch-heading{align-items:center}
+ .launch-mark{width:38px;height:38px;flex:0 0 38px}
+ .launch-mark svg{width:30px;height:30px}
+}
+@media(max-width:370px){
+ .launch-hub-actions{gap:6px}
+ .launch-hub-status{font-size:7px;letter-spacing:.06em}
+ .app-about{padding:7px 7px;font-size:9px}
+}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
   <a class="welcome-brand" href="#" aria-label="SkyLead Global home"><span class="welcome-mark">✈</span><span><b>SKYLEAD</b><small>GLOBAL · FLIGHT ACADEMY</small></span></a>
-  <span class="welcome-top-label">INDEPENDENT AVIATION PRACTICE</span>
+  <a class="about-btn welcome-about" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a>
  </header>
  <div class="welcome-main">
   <div class="welcome-copy">
@@ -1242,7 +1265,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 </div>
 <section id="launchHub" class="launch-hub hidden" aria-labelledby="launchHubTitle">
  <div class="launch-hub-grid"></div><div class="launch-hub-orbit"></div>
- <header class="launch-hub-top"><a class="launch-hub-brand" href="#" aria-label="SkyLead launch hub"><span>✈</span><b>SKYLEAD</b><small>FLIGHT OPERATIONS</small></a><span class="launch-hub-status"><i></i> SYSTEM READY</span></header>
+ <header class="launch-hub-top"><a class="launch-hub-brand" href="#" aria-label="SkyLead launch hub"><span>✈</span><b>SKYLEAD</b><small>FLIGHT OPERATIONS</small></a><div class="launch-hub-actions"><a class="about-btn" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a><span class="launch-hub-status"><i></i> SYSTEM READY</span></div></header>
  <div class="launch-hub-content"><div class="launch-hub-intro"><span class="launch-hub-kicker">YOUR TRAINING ENVIRONMENT</span><h1 id="launchHubTitle">Choose your<br><em>destination.</em></h1><p>One place for your theory preparation, flight simulation and study material.</p></div>
   <div class="launch-destinations" aria-label="Choose a SkyLead destination">
    <button type="button" class="launch-destination launch-destination-primary" id="openQuestionBanks"><span class="destination-index">01 / KNOWLEDGE</span><span class="destination-art destination-art-bank" aria-hidden="true"><svg viewBox="0 0 120 100"><path d="M20 20h55l18 18v47H20z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M75 20v19h18M34 51h43M34 63h43M34 75h30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="destination-copy"><strong>Question Banks</strong><small>CPL &amp; ATPL · Subject practice · Mock exams</small></span><span class="destination-arrow">↗</span></button>
@@ -1314,7 +1337,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  <div class="sl-transition-aircraft" aria-hidden="true"><svg viewBox="0 0 180 100"><path d="M8 48 67 40 91 5Q96 -1 101 5L94 40 168 46Q178 48 168 51L94 56 101 91Q96 97 91 91L67 56 8 51Q0 50 8 48Z" fill="currentColor"/><path d="m67 43-35-17m35 31L32 74" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"/></svg></div>
  <div class="sl-transition-copy"><span class="sl-transition-overline">SKYLEAD GLOBAL · TRAINING ENVIRONMENT</span><strong class="sl-transition-title">ROUTE ESTABLISHED<span>.</span></strong><span class="sl-transition-subtitle">Synchronising your flight deck</span></div>
  <div class="sl-transition-bottom"><span class="sl-transition-status"><i></i> SYSTEMS NOMINAL</span><span class="sl-transition-destination">INDIA · DGCA TRAINING</span><div class="sl-transition-progress"><i></i></div></div>
-</div><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2/6 banks live · 400 MCQs</span></div></div><div class="top-actions"><button type="button" id="returnLaunchHub" class="hidden" aria-label="Return to launch hub">← HUB</button><button type="button" id="headerQuizHome" class="hidden" aria-label="Return to home">← HOME</button><div class="level-switch" role="group" aria-label="Training level"><button type="button" class="level-option is-active" data-level-choice="cpl" aria-pressed="true">CPL</button><button type="button" class="level-option" data-level-choice="atpl" aria-pressed="false">ATPL</button></div></div></header>
+</div><header class="top"><div class="brand"><div class="logo" aria-hidden="true">✈</div><div class="brand-copy"><div class="eyebrow">SKYLEAD GLOBAL</div><h1>DGCA Practice Hub</h1><span class="small">2/6 banks live · 400 MCQs</span></div></div><div class="top-actions"><a class="about-btn app-about" href="https://www.skyleadglobal.com/" target="_blank" rel="noopener noreferrer">ABOUT ↗</a><button type="button" id="returnLaunchHub" class="hidden" aria-label="Return to launch hub">← HUB</button><button type="button" id="headerQuizHome" class="hidden" aria-label="Return to home">← HOME</button><div class="level-switch" role="group" aria-label="Training level"><button type="button" class="level-option is-active" data-level-choice="cpl" aria-pressed="true">CPL</button><button type="button" class="level-option" data-level-choice="atpl" aria-pressed="false">ATPL</button></div></div></header>
 <div id="atplConfirmModal" class="atpl-confirm-overlay" aria-hidden="true">
  <section class="atpl-confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="atplConfirmTitle" aria-describedby="atplConfirmText">
   <p class="atpl-confirm-kicker">Training level change</p>
@@ -1428,7 +1451,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  </div>
  </section>
  <section class="launch-panel" id="launchPanel" aria-labelledby="launchTitle">
-  <div class="launch-heading"><div><div class="eyebrow">SET UP YOUR SESSION</div><h2 id="launchTitle">Ready for takeoff?</h2><p>Choose your mode and question range, then launch your session.</p></div><div class="launch-mark" aria-hidden="true">✈</div></div>
+  <div class="launch-heading"><div><div class="eyebrow">SET UP YOUR SESSION</div><h2 id="launchTitle">Ready for takeoff?</h2><p>Choose your mode and question range, then launch your session.</p></div><div class="launch-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><path d="M29 5.5c1.1-2.1 4.9-2.1 6 0l5.2 19.8 16.2 6.1c2.7 1 2.7 2.9 0 3.9l-16.2 2.9L35 58.5c-.6 2.7-5.4 2.7-6 0l-5.2-20.3-16.2-2.9c-2.7-1-2.7-2.9 0-3.9l16.2-6.1L29 5.5Z" fill="currentColor"/><path d="m24 28-10-5m10 13-10 5m26-13 10-5m-10 18 10 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".55"/></svg></div></div>
   <div class="launch-grid">
    <div class="field subject-summary"><label>SELECTED SUBJECT</label><div class="selected-subject-name" id="selectedSubjectName">General Navigation &amp; Aviation Instruments</div><span class="small" id="selectedSubjectMeta">10 sections · 200 questions</span></div>
   </div>
@@ -1778,7 +1801,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Static release checker. Update this version alongside patch-notes.json for each release. */
 (function(){
- const CURRENT_VERSION='2026.12.16.17';
+ const CURRENT_VERSION='2026.12.16.18';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
