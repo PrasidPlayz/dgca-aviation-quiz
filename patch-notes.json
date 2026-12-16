@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.16.12",
+  "version": "2026.12.16.13",
   "publishedAt": "2026-12-16",
   "notes": [
     {
       "type": "Reliability",
       "publishedAt": "2026-12-16",
       "title": "Quiz recovery and update checks improved",
-      "description": "Saved attempts now wait until you enter Question Banks, remain resumable after returning to the launch hub, and resume correctly from ATPL subject cards. The update checker no longer loops when checking again and clearly states what it verifies."
+      "description": "Saved attempts now wait until you enter Question Banks, remain resumable after returning to the launch hub, and resume correctly from ATPL subject cards. The update checker no longer loops, and question feedback and section results render bank text safely."
     },
     {
       "type": "Navigation",
