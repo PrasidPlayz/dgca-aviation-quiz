@@ -1,168 +1,48 @@
 {
-  "version": "2026.12.16.11",
-  "publishedAt": "2026-12-16T17:35:00+05:30",
+  "version": "2026.12.16.12",
+  "publishedAt": "2026-12-16",
   "notes": [
     {
-      "type": "Correction",
-      "publishedAt": "2026-12-16T17:35:00+05:30",
-      "title": "Corrected CPL resource folder mapping",
-      "description": "Swapped the Google Drive destinations for Air Regulations and Aviation Meteorology to match the intended subject folders."
-    },
-    {
-      "type": "Bug fix",
-      "publishedAt": "2026-12-16T17:20:00+05:30",
-      "title": "CPL Resources page visibility",
-      "description": "Moved the Resources view out of the hidden dashboard container so its subject folders render when opened from the launch hub."
-    },
-    {
-      "type": "Bug fix",
-      "publishedAt": "2026-12-16T17:00:00+05:30",
-      "title": "Terms acceptance restored",
-      "description": "Removed a duplicate JavaScript variable declaration that prevented the welcome screen script from running, restoring the Agree and continue action and launch hub navigation."
-    },
-    {
-      "type": "Feature",
-      "publishedAt": "2026-12-16T16:45:00+05:30",
-      "title": "Subject-wise CPL resource folders",
-      "description": "Added direct Google Drive destinations for all six CPL subjects, using the supplied folder links and subject mapping, with a separate link to the master resources folder."
-    },
-    {
-      "type": "Bug fix",
-      "publishedAt": "2026-12-16T16:35:00+05:30",
-      "title": "Launch hub navigation stabilised",
-      "description": "Fixed the launch hub's app reference scope and reset navigation states when moving between the hub, question banks and resources. Leaving an active quiz now preserves it as a resumable attempt."
+      "type": "Reliability",
+      "publishedAt": "2026-12-16",
+      "title": "Quiz recovery and update checks improved",
+      "description": "Saved attempts now wait until you enter Question Banks, remain resumable after returning to the launch hub, and resume correctly from ATPL subject cards. The update checker no longer loops when checking again and clearly states what it verifies."
     },
     {
       "type": "Navigation",
-      "publishedAt": "2026-12-16T16:05:00+05:30",
-      "title": "New SkyLead launch hub",
-      "description": "After Terms acceptance, users now land on a dedicated hub with three destinations: CPL/ATPL question banks, GeoFS flight simulator and CPL resources. Creator details, acknowledgements and question-bank source notes now appear beneath the destination cards. Redundant About and information blocks have been removed from the practice pages."
+      "publishedAt": "2026-12-16",
+      "title": "SkyLead launch hub",
+      "description": "A single destination hub brings together CPL/ATPL question banks, the GeoFS flight simulator and CPL study resources, with project information and acknowledgements below."
     },
     {
-      "type": "Feature",
-      "publishedAt": "2026-12-16T15:29:00+05:30",
-      "title": "GeoFS flight simulator shortcut",
-      "description": "Added a dedicated Flight Sim control to the SkyLead header. It opens GeoFS 3.9 in a separate tab, keeping the practice session available."
+      "type": "Resources",
+      "publishedAt": "2026-12-16",
+      "title": "CPL subject-wise study resources",
+      "description": "Six subject folders and a master Google Drive folder are available from the Resources destination. Folder access depends on the sharing permissions set in Google Drive."
     },
     {
-      "type": "Navigation",
-      "publishedAt": "2026-12-16T14:15:00+05:30",
-      "title": "Dedicated Home navigation inside quizzes",
-      "description": "Added a Home control to the top header during active quizzes and hid the CPL/ATPL switcher until the attempt is exited. Returning Home restores the current training-level dashboard."
+      "type": "Question banks",
+      "publishedAt": "2026-12-16",
+      "title": "CPL and ATPL practice libraries",
+      "description": "Two CPL banks provide 400 questions. Ten supplementary ATPL banks provide 1,550 questions, including three aircraft-specific sets. These are independent practice questions; instructor and subject-matter validation remains outstanding."
     },
     {
-      "type": "Bug fix",
-      "publishedAt": "2026-12-16T14:04:15+05:30",
-      "title": "Quiz response and launch behaviour fixed",
-      "description": "Fixed a feedback-animation observer loop that could freeze the page after selecting an answer. Starting or resuming a quiz now resets the page to the top."
-    },
-    {
-      "type": "Feature",
-      "title": "Compact updates panel",
-      "description": "Added a small side tab for checking the latest published version and opening the SkyLead patch notes.",
-      "publishedAt": "2026-12-16T13:56:44+05:30"
-    },
-    {
-      "type": "Feature",
-      "title": "CPL Resources connected to Google Drive",
-      "description": "Connected the CPL Resources tab to the shared notes folder, with an option to open the library directly in Google Drive.",
-      "publishedAt": "2026-12-16T13:38:00+05:30"
-    },
-    {
-      "type": "Feature",
-      "title": "CPL Resources tab",
-      "description": "Added a dedicated Resources area inside CPL so students can access study notes separately from practice questions.",
-      "publishedAt": "2026-12-16T13:18:18+05:30"
-    },
-    {
-      "type": "Improvement",
-      "title": "Captain Dhritaj acknowledgement",
-      "description": "Corrected the name in the acknowledgements and updated the wording to remove the title 'Sir'.",
-      "publishedAt": "2026-12-16T10:55:59+05:30"
-    },
-    {
-      "type": "Improvement",
-      "title": "Acknowledgement name corrected",
-      "description": "Updated the acknowledgement spelling to Captain Dhritaj.",
-      "publishedAt": "2026-12-16T10:55:29+05:30"
-    },
-    {
-      "type": "Improvement",
-      "title": "CPL subject artwork refreshed",
-      "description": "Added custom aviation illustrations for Air Regulations, Technical General, Technical Specific and RTR (A), matching the live subject-card artwork.",
-      "publishedAt": "2026-12-16T05:04:02+05:30"
-    },
-    {
-      "type": "Feature",
-      "title": "Six-subject CPL layout prepared",
-      "description": "Added the four remaining CPL subject cards: Air Regulations, Technical General, Technical Specific and RTR (A). The cards are marked in preparation until their question banks are ready.",
-      "publishedAt": "2026-12-16T05:00:30+05:30"
-    },
-    {
-      "type": "Content",
-      "title": "ATPL content status updated",
-      "description": "Clarified that all 10 supplementary ATPL subject banks are published, covering 1,550 practice questions, while independent subject-matter validation remains outstanding. RTR (A) is identified as written-preparation support.",
-      "publishedAt": "2026-12-16T04:56:20+05:30"
-    },
-    {
-      "type": "Improvement",
-      "title": "Sources and acknowledgements made visible",
-      "description": "Moved creator information, acknowledgements and question-bank source notes into a clearly visible section instead of leaving them hidden in a collapsed panel.",
-      "publishedAt": "2026-12-16T04:46:27+05:30"
-    },
-    {
-      "type": "Fix",
-      "title": "Welcome and level-switch transitions refined",
-      "description": "Reduced the delay after accepting the Terms and covered CPL/ATPL changes during transitions to prevent the previous screen flashing briefly.",
-      "publishedAt": "2026-12-16T04:51:57+05:30"
-    },
-    {
-      "type": "Legal",
-      "title": "Independent project ownership clarified",
-      "description": "Updated the Terms to explain that SkyLead is an independently created student practice resource and does not claim ownership of or affiliation with the SkyLead Global institute.",
-      "publishedAt": "2026-12-16T04:42:18+05:30"
-    },
-    {
-      "type": "Feature",
+      "type": "Welcome",
+      "publishedAt": "2026-12-16",
       "title": "Welcome screen and Terms of Service",
-      "description": "Added a dedicated welcome screen and a Terms of Service acknowledgement gate before entering the practice website.",
-      "publishedAt": "2026-12-16T04:38:21+05:30"
-    },
-    {
-      "type": "Fix",
-      "title": "QR interaction stability",
-      "description": "Removed QR-related observer and click-listener behaviour that could repeatedly trigger animations and cause the page to crash when opening the QR view.",
-      "publishedAt": "2026-12-16T04:28:14+05:30"
+      "description": "A dedicated welcome and Terms of Service step explains the independent student-created nature of SkyLead before users enter the site."
     },
     {
       "type": "Design",
-      "title": "Flight-deck interface redesign",
-      "description": "Introduced a stronger aviation-inspired interface across the hero, dashboard, question area, support section and footer, with distinct CPL cyan and ATPL warm colour identities.",
-      "publishedAt": "2026-12-16T04:21:33+05:30"
+      "publishedAt": "2026-12-16",
+      "title": "Flight-deck interface and animation system",
+      "description": "The interface has a futuristic aviation direction, coordinated screen and quiz animations, responsive layouts, reduced-motion support, and distinct CPL cyan and ATPL warm colour identities."
     },
     {
-      "type": "Improvement",
-      "title": "Interactive card depth",
-      "description": "Added more pronounced hover lift and pointer-aware artwork movement to subject cards, mode cards, question sets and dashboard panels, with reduced-motion support.",
-      "publishedAt": "2026-12-16T04:15:29+05:30"
-    },
-    {
-      "type": "Improvement",
-      "title": "CPL and ATPL cinematic transitions",
-      "description": "Added dedicated transitions for changing training levels, entering practice sessions and completing quizzes, while keeping the CPL and ATPL visual identities separate.",
-      "publishedAt": "2026-12-16T04:09:50+05:30"
-    },
-    {
-      "type": "Feature",
-      "title": "Full-site animation system",
-      "description": "Introduced coordinated entrance and reveal animations across the website, including dynamically appearing quiz content, feedback, results and support panels.",
-      "publishedAt": "2026-12-16T04:05:45+05:30"
-    },
-    {
-      "type": "Fix",
-      "title": "Screen entrance animation stability",
-      "description": "Hardened the screen-entry observer so dynamically shown screens animate more reliably.",
-      "publishedAt": "2026-12-16T04:05:24+05:30"
+      "type": "Acknowledgements",
+      "publishedAt": "2026-12-16",
+      "title": "Sources and acknowledgements",
+      "description": "Creator information, question-bank source notes and the acknowledgement to Captain Dhritaj are presented openly on the launch hub."
     }
   ]
 }
