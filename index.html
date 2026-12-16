@@ -1475,7 +1475,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function syncTrainingDashboard(level){const atpl=level==='atpl';document.getElementById('cplDashboard')?.classList.toggle('atpl-hidden',atpl);document.getElementById('atplDashboard')?.classList.toggle('atpl-hidden',!atpl);}
-async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'2/6 banks live · 400 MCQs';syncTrainingDashboard(selected);if(save)localStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
+async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'2/6 banks live · 400 MCQs';syncTrainingDashboard(selected);if(selected==='cpl'&&String(subject).startsWith('atpl-')){document.getElementById('subject').value='navigation';subject='navigation';if(typeof syncSubjectCards==='function')syncSubjectCards();loadBank().catch(()=>{});}if(save)localStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
 const atplModal=document.getElementById('atplConfirmModal');
 let atplPreviousFocus=null;
 function closeAtplConfirm(){if(!atplModal)return;atplModal.classList.remove('is-open');atplModal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(atplPreviousFocus&&typeof atplPreviousFocus.focus==='function')atplPreviousFocus.focus();}
@@ -1751,7 +1751,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Static release checker. Update this version alongside patch-notes.json for each release. */
 (function(){
- const CURRENT_VERSION='2026.12.16.13';
+ const CURRENT_VERSION='2026.12.16.14';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
