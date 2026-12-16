@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.8",
-  "publishedAt": "2026-12-16T16:45:00+05:30",
+  "version": "2026.12.16.9",
+  "publishedAt": "2026-12-16T17:00:00+05:30",
   "notes": [
+    {
+      "type": "Bug fix",
+      "publishedAt": "2026-12-16T17:00:00+05:30",
+      "title": "Terms acceptance restored",
+      "description": "Removed a duplicate JavaScript variable declaration that prevented the welcome screen script from running, restoring the Agree and continue action and launch hub navigation."
+    },
     {
       "type": "Feature",
       "publishedAt": "2026-12-16T16:45:00+05:30",
