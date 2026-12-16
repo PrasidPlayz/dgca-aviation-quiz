@@ -99,12 +99,13 @@ try{
    const layout=await page.evaluate(()=>{
     const panel=document.querySelector('.launch-hub .attribution-panel'),footer=document.querySelector('.launch-hub .site-footer');
     const cards=[...document.querySelectorAll('.launch-hub .attribution-card')];
+    const content=[...document.querySelectorAll('.launch-hub .attribution-heading,.launch-hub .attribution-card h3,.launch-hub .attribution-card p,.launch-hub .site-footer p,.launch-hub .site-footer li')];
     const bounds=el=>{const r=el.getBoundingClientRect();return {left:r.left,right:r.right,width:r.width,scroll:el.scrollWidth,client:el.clientWidth}};
-    return {viewport:document.documentElement.clientWidth,doc:document.documentElement.scrollWidth,panel:bounds(panel),footer:bounds(footer),cards:cards.map(bounds),cardCount:cards.length,visible:!!panel&&!!footer&&getComputedStyle(panel).display!=='none'};
+    return {viewport:document.documentElement.clientWidth,doc:document.documentElement.scrollWidth,panel:bounds(panel),footer:bounds(footer),cards:cards.map(bounds),content:content.map(bounds),cardCount:cards.length,visible:!!panel&&!!footer&&getComputedStyle(panel).display!=='none'};
    });
    if(layout.doc>layout.viewport+1)throw Error(width+'px viewport has horizontal page overflow');
    if(!layout.visible||layout.cardCount!==3)throw Error(width+'px viewport: transparency panel or credit cards missing');
-   for(const [name,b] of [['panel',layout.panel],['footer',layout.footer],...layout.cards.map((b,i)=>['credit '+i,b])]){
+   for(const [name,b] of [['panel',layout.panel],['footer',layout.footer],...layout.cards.map((b,i)=>['credit '+i,b]),...layout.content.map((b,i)=>['text '+i,b])]){
     if(b.left< -1||b.right>width+1||b.width<=0||b.scroll>b.client+2)throw Error(width+'px viewport: '+name+' clips or overflows ('+JSON.stringify(b)+')');
    }
   }
