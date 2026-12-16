@@ -4,6 +4,7 @@ const browser=await chromium.launch({headless:true});
 const failures=[],pageErrors=[],failedRequests=[];
 const check=async(name,fn)=>{try{await fn();console.log('PASS',name);}catch(e){failures.push({name,message:e.message});console.error('FAIL',name,e.message);}};
 const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
 page.on('pageerror',e=>pageErrors.push(e.message));
 page.on('requestfailed',r=>failedRequests.push(r.url()+' '+(r.failure()?.errorText||'')));
 try{
