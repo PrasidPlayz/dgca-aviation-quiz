@@ -1094,6 +1094,9 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 @media(max-width:650px){.cpl-workspace-tabs{gap:5px;padding:5px}.cpl-workspace-tab{gap:8px;padding:10px 8px}.cpl-workspace-tab .tab-icon{width:32px;height:32px;flex-basis:32px;font-size:17px}.cpl-workspace-tab b{font-size:12px}.cpl-workspace-tab small{font-size:9px}.tab-count{display:none}.resources-hero{padding:23px 19px}.resources-hero-mark{width:76px;height:90px;flex-basis:76px;font-size:20px}.resources-hero-mark span{font-size:7px}.resources-toolbar{align-items:stretch;flex-direction:column}.resource-search{width:100%}.cpl-resource-grid{grid-template-columns:1fr}.resources-empty{padding:42px 18px}}
 @media(prefers-reduced-motion:reduce){.cpl-resources-view{animation:none}.resource-card{transition:none}}
 
+
+/* Google Drive resource library embed */
+.drive-open{white-space:nowrap}.drive-browser-shell{overflow:hidden;border:1px solid #294762;border-radius:17px;background:#0b1725;box-shadow:0 18px 45px #0003}.drive-browser-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid #29415a;background:linear-gradient(100deg,#12283c,#0d1c2c);color:#9dc5df;font:800 9px ui-monospace,monospace;letter-spacing:.12em}.drive-browser-top span{display:flex;align-items:center;gap:9px}.drive-browser-top i{width:7px;height:7px;border-radius:50%;background:#45d6a0;box-shadow:0 0 12px #45d6a0}.drive-browser-top small{color:#718da6;font:inherit}.drive-resource-frame{display:block;width:100%;height:650px;border:0;background:#fff}.drive-fallback{margin:0;padding:12px 16px;border-top:1px solid #29415a;color:#91a9bf;font-size:11px}.drive-fallback a{color:#78cfff;font-weight:750;text-decoration:none}.drive-fallback a:hover{text-decoration:underline}@media(max-width:650px){.resources-toolbar{align-items:flex-start;flex-direction:column}.drive-open{width:100%;justify-content:center}.drive-resource-frame{height:72vh;min-height:480px}.drive-browser-top{padding:11px 12px;font-size:8px}}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1317,9 +1320,11 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
    <div><div class="eyebrow">CPL · STUDY LIBRARY</div><h2 id="cplResourcesTitle">Resources<span>.</span></h2><p>Reference notes, study PDFs and useful material, gathered in one place for your CPL preparation.</p></div>
    <div class="resources-hero-mark" aria-hidden="true">PDF<span>LIBRARY</span></div>
   </div>
-  <div class="resources-toolbar"><div><span class="resources-kicker">THE LIBRARY</span><h3>Study material</h3><p id="cplResourceCount">No documents published yet</p></div><label class="resource-search"><span>⌕</span><input id="cplResourceSearch" type="search" placeholder="Search notes or subjects..." aria-label="Search resources"></label></div>
-  <div id="cplResourceGrid" class="cpl-resource-grid" aria-live="polite">
-   <div class="resources-empty"><div class="empty-file" aria-hidden="true">PDF</div><h3>Your study library is being prepared.</h3><p>CPL notes and reference PDFs will appear here, organised by subject. Check back when the first resources are published.</p><span> C P L &nbsp; / &nbsp; RESOURCES</span></div>
+  <div class="resources-toolbar"><div><span class="resources-kicker">THE LIBRARY</span><h3>Browse CPL notes</h3><p>Choose a subject, then open the Skylead or DGCA collection.</p></div><a class="resource-open drive-open" href="https://drive.google.com/drive/folders/1L59zbD_t_hv8kzy7kfciZubzddpBL2sI" target="_blank" rel="noopener noreferrer">OPEN IN GOOGLE DRIVE ↗</a></div>
+  <div class="drive-browser-shell">
+   <div class="drive-browser-top"><span><i></i> CONNECTED RESOURCE LIBRARY</span><small>GOOGLE DRIVE</small></div>
+   <iframe class="drive-resource-frame" src="https://drive.google.com/embeddedfolderview?id=1L59zbD_t_hv8kzy7kfciZubzddpBL2sI#list" title="SkyLead CPL Resources Google Drive folder" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen"></iframe>
+   <p class="drive-fallback">If the folder does not load here, use <a href="https://drive.google.com/drive/folders/1L59zbD_t_hv8kzy7kfciZubzddpBL2sI" target="_blank" rel="noopener noreferrer">Open in Google Drive</a>.</p>
   </div>
   <p class="resources-footnote">Use these notes as supplementary study material. Always verify technical information against current authoritative publications and your instructor’s guidance.</p>
  </section>
@@ -1421,51 +1426,27 @@ document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',(
 function syncSubjectCards(){const v=$('subject').value;document.querySelectorAll('[data-card]').forEach(card=>{const active=card.dataset.card===v;card.classList.toggle('is-selected',active);card.setAttribute('aria-current',active?'true':'false')});$('selectedSubjectName').textContent=v==='meteorology'?'Aviation Meteorology':'General Navigation & Aviation Instruments';$('selectedSubjectMeta').textContent=v==='meteorology'?'9 sections · 200 questions':'10 sections · 200 questions'}
 document.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',()=>{$('subject').value=btn.dataset.subject;syncSubjectCards();clearInterval(timer);$('resume').classList.add('hidden');loadBank();$('launchTitle').textContent='Ready for takeoff?';$('launchPanel')?.scrollIntoView({behavior:'smooth',block:'center'})}));
 $('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',document.documentElement.dataset.level||'cpl','Returning to training dashboard');save('home');clearInterval(timer);$('quiz').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()));window.scrollTo(0,0)};$('resultsHome').onclick=async()=>{await skyleadTransition('FLIGHT DECK READY',document.documentElement.dataset.level||'cpl','Returning to training dashboard');$('results').classList.add('hidden');$('home').classList.remove('hidden');window.scrollTo(0,0)};$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>{begin(true);save('quiz')};$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=async()=>{await skyleadTransition('NEW FLIGHT PLAN',document.documentElement.dataset.level||'cpl','Preparing a fresh attempt');localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{const qr=$("supportQr"),button=$("showSupportQr"),open=qr.classList.toggle("show");button.textContent=open?"Hide QR code":"Show UPI QR code";button.setAttribute("aria-expanded",String(open));};syncSubjectCards();syncModeCards();initAtplChoices();init();
-/* CPL workspace tabs and resource library */
+/* CPL workspace tabs */
 (function(){
  const tabs=[...document.querySelectorAll('[data-cpl-tab]')];
  const practice=document.getElementById('cplPracticeView');
  const resources=document.getElementById('cplResourcesView');
- const search=document.getElementById('cplResourceSearch');
- const grid=document.getElementById('cplResourceGrid');
- const count=document.getElementById('cplResourceCount');
  if(!tabs.length||!practice||!resources)return;
- // Add PDF entries here as they are published in the repository's resources/cpl/ folder.
- const documents=[];
- function render(query=''){
-  const q=query.trim().toLowerCase();
-  const matches=documents.filter(doc=>[doc.title,doc.subject,doc.description].join(' ').toLowerCase().includes(q));
-  count.textContent=documents.length?documents.length+' resource'+(documents.length===1?'':'s')+' available': 'No documents published yet';
-  grid.innerHTML='';
-  if(!matches.length){
-   const empty=document.createElement('div');empty.className='resources-empty';
-   const icon=document.createElement('div');icon.className='empty-file';icon.textContent='PDF';
-   const heading=document.createElement('h3');heading.textContent=documents.length?'No matching notes found.':'Your study library is being prepared.';
-   const description=document.createElement('p');description.textContent=documents.length?'Try another title or subject.':'CPL notes and reference PDFs will appear here, organised by subject. Check back when the first resources are published.';
-   const label=document.createElement('span');label.textContent='CPL / RESOURCES';empty.append(icon,heading,description,label);grid.append(empty);return;
-  }
-  matches.forEach(doc=>{
-   const card=document.createElement('article');card.className='resource-card';
-   const icon=document.createElement('span');icon.className='resource-file-icon';icon.textContent='PDF';
-   const copy=document.createElement('div');copy.className='resource-card-copy';
-   const title=document.createElement('strong');title.textContent=doc.title;
-   const description=document.createElement('p');description.textContent=doc.description||'CPL reference notes';
-   const subject=document.createElement('small');subject.textContent=(doc.subject||'CPL').toUpperCase();copy.append(title,description,subject);
-   const link=document.createElement('a');link.className='resource-open';link.href=doc.file;link.target='_blank';link.rel='noopener noreferrer';link.textContent='OPEN PDF ↗';
-   card.append(icon,copy,link);grid.append(card);
-  });
- }
  function activate(name){
-  const showResources=name==='resources';practice.classList.toggle('hidden',showResources);resources.classList.toggle('hidden',!showResources);
-  tabs.forEach(tab=>{const active=tab.dataset.cplTab===name;tab.classList.toggle('is-active',active);tab.setAttribute('aria-selected',String(active));});
-  if(showResources){render(search?search.value:'');resources.scrollIntoView({behavior:'smooth',block:'start'});}
+  const showResources=name==='resources';
+  practice.classList.toggle('hidden',showResources);
+  resources.classList.toggle('hidden',!showResources);
+  tabs.forEach(tab=>{
+   const active=tab.dataset.cplTab===name;
+   tab.classList.toggle('is-active',active);
+   tab.setAttribute('aria-selected',String(active));
+  });
+  if(showResources)resources.scrollIntoView({behavior:'smooth',block:'start'});
  }
  tabs.forEach(tab=>tab.addEventListener('click',()=>activate(tab.dataset.cplTab)));
- if(search)search.addEventListener('input',()=>render(search.value));
- render();
 })();
-
-
+ 
+ 
 /* SkyLead motion orchestration: viewport choreography + live quiz states */
 (function(){
  'use strict';
