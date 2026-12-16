@@ -1,0 +1,42 @@
+name: SkyLead QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-and-browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout production source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser test runtime
+        run: npm install --no-save --package-lock=false playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run static code and question-bank audit
+        run: node tests/static-audit.mjs
+      - name: Start local static server
+        run: |
+          python3 -m http.server 4173 --directory . > /tmp/skylead-http.log 2>&1 &
+          for i in {1..20}; do
+            if curl -fsS http://127.0.0.1:4173/index.html > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/skylead-http.log
+          exit 1
+      - name: Run desktop and mobile browser smoke tests
+        env:
+          BASE_URL: http://127.0.0.1:4173
+        run: node tests/browser-smoke.mjs
