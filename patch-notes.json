@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.4",
-  "publishedAt": "2026-12-16T14:15:00+05:30",
+  "version": "2026.12.16.5",
+  "publishedAt": "2026-12-16T15:29:00+05:30",
   "notes": [
+    {
+      "type": "Feature",
+      "publishedAt": "2026-12-16T15:29:00+05:30",
+      "title": "GeoFS flight simulator shortcut",
+      "description": "Added a dedicated Flight Sim control to the SkyLead header. It opens GeoFS 3.9 in a separate tab, keeping the practice session available."
+    },
     {
       "type": "Navigation",
       "publishedAt": "2026-12-16T14:15:00+05:30",
