@@ -50,6 +50,17 @@ try{
    if(!(await page.locator('#count').innerText()).includes('of 1'))throw Error(daily+' did not launch a one-question daily attempt');
    await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
   }
+  await page.locator('[data-subject="technical-general"]').click();
+  await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  if(!(await page.locator('#count').innerText()).includes('200'))throw Error('CPL Technical General 200-question bank did not load');
+  if(await page.locator('#opts .option').count()!==4)throw Error('Technical General options missing');
+  const tg=await page.evaluate(async()=>await (await fetch('cpl-technical-general-question-bank.json')).json());
+  if(tg.questions.length!==200)throw Error('Technical General question count mismatch');
+  const keys=tg.questions.map(q=>q.answer),counts=Object.fromEntries(['A','B','C','D'].map(k=>[k,keys.filter(v=>v===k).length]));
+  if(Object.values(counts).some(v=>v!==50))throw Error('Technical General answer positions are not balanced');
+  if(keys.some((v,i)=>i>1&&v===keys[i-1]&&v===keys[i-2]))throw Error('Technical General answer sequence has a triple');
+  if(new Set(tg.questions.map(q=>q.question.trim().toLowerCase().replace(/[^a-z0-9]+/g,' '))).size!==200)throw Error('Duplicate Technical General question stems');
+  await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
   await page.locator('#showSupportQr').click();
   if(!await page.locator('#supportQr').isVisible())throw Error('UPI QR did not open');
   await page.locator('#showSupportQr').click();
