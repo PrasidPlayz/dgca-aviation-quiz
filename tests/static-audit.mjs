@@ -7,7 +7,7 @@ const errors = [];
 const pass = (name, detail = '') => console.log('PASS', name, detail);
 const fail = (name, detail = '') => errors.push({ name, detail });
 const banks = [
-'cpl-general-navigation-question-bank.json','cpl-aviation-meteorology-question-bank.json',
+'cpl-general-navigation-question-bank.json','cpl-aviation-meteorology-question-bank.json','cpl-technical-general-question-bank.json',
 'atpl-air-navigation-question-bank.json','atpl-aviation-meteorology-question-bank.json',
 'atpl-air-regulations-question-bank.json','atpl-radio-aids-and-instruments-question-bank.json',
 'atpl-aircraft-and-engines-question-bank.json','atpl-technical-performance-question-bank.json',
@@ -68,9 +68,9 @@ for(const file of banks){
  if(problems.length)fail('Question bank '+file,problems.length+' issue(s): '+problems.slice(0,10).join('; '));
  else pass('Question bank '+file,qs.length+' questions / '+bank.sections.length+' sections');
 }
-if(cpl!==400)fail('CPL total','Expected 400, found '+cpl);else pass('CPL total',String(cpl));
+if(cpl!==600)fail('CPL total','Expected 600, found '+cpl);else pass('CPL total',String(cpl));
 if(atpl!==1550)fail('ATPL total','Expected 1550, found '+atpl);else pass('ATPL total',String(atpl));
-if(total!==1950)fail('Overall total','Expected 1950, found '+total);else pass('Overall total',String(total));
+if(total!==2150)fail('Overall total','Expected 2150, found '+total);else pass('Overall total',String(total));
 try{
  const index=JSON.parse(fs.readFileSync(path.join(root,'atpl-question-bank-index.json'),'utf8'));
  for(const subject of index.subjects||[]){
