@@ -1423,7 +1423,6 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
  </div>
  
 <section id="cplResourcesView" class="cpl-resources-view hidden" aria-labelledby="cplResourcesTitle">
-  <button type="button" class="hub-back-button" id="resourcesHubBack">← BACK TO LAUNCH HUB</button>
   <div class="resources-hero">
    <div><div class="eyebrow">CPL · STUDY LIBRARY</div><h2 id="cplResourcesTitle">Resources<span>.</span></h2><p>Reference notes, study PDFs and useful material, gathered in one place for your CPL preparation.</p></div>
    <div class="resources-hero-mark" aria-hidden="true">PDF<span>LIBRARY</span></div>
@@ -1680,7 +1679,6 @@ async function skyleadTransition(title,tone,phase,onCovered){
  }
  document.getElementById('openQuestionBanks')?.addEventListener('click',()=>openApp('banks'));
  document.getElementById('openResources')?.addEventListener('click',()=>openApp('resources'));
- document.getElementById('resourcesHubBack')?.addEventListener('click',showHub);
  returnButton?.addEventListener('click',showHub);
 })();
 </script>
