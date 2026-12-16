@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.10",
-  "publishedAt": "2026-12-16T17:20:00+05:30",
+  "version": "2026.12.16.11",
+  "publishedAt": "2026-12-16T17:35:00+05:30",
   "notes": [
+    {
+      "type": "Correction",
+      "publishedAt": "2026-12-16T17:35:00+05:30",
+      "title": "Corrected CPL resource folder mapping",
+      "description": "Swapped the Google Drive destinations for Air Regulations and Aviation Meteorology to match the intended subject folders."
+    },
     {
       "type": "Bug fix",
       "publishedAt": "2026-12-16T17:20:00+05:30",
