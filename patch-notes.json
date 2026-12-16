@@ -1,11 +1,114 @@
 {
-  "version": "2026.12.16.1",
-  "publishedAt": "2026-12-16T13:56:14+05:30",
+  "version": "2026.12.16.2",
+  "publishedAt": "2026-12-16T13:56:44+05:30",
   "notes": [
     {
       "type": "Feature",
-      "title": "Quick updates and patch notes",
-      "description": "A compact side tab now lets you check for the latest published version and read a timestamped, easy-to-scan update history."
+      "title": "Compact updates panel",
+      "description": "Added a small side tab for checking the latest published version and opening the SkyLead patch notes.",
+      "publishedAt": "2026-12-16T13:56:44+05:30"
+    },
+    {
+      "type": "Feature",
+      "title": "CPL Resources connected to Google Drive",
+      "description": "Connected the CPL Resources tab to the shared notes folder, with an option to open the library directly in Google Drive.",
+      "publishedAt": "2026-12-16T13:38:00+05:30"
+    },
+    {
+      "type": "Feature",
+      "title": "CPL Resources tab",
+      "description": "Added a dedicated Resources area inside CPL so students can access study notes separately from practice questions.",
+      "publishedAt": "2026-12-16T13:18:18+05:30"
+    },
+    {
+      "type": "Improvement",
+      "title": "Captain Dhritaj acknowledgement",
+      "description": "Corrected the name in the acknowledgements and updated the wording to remove the title 'Sir'.",
+      "publishedAt": "2026-12-16T10:55:59+05:30"
+    },
+    {
+      "type": "Improvement",
+      "title": "Acknowledgement name corrected",
+      "description": "Updated the acknowledgement spelling to Captain Dhritaj.",
+      "publishedAt": "2026-12-16T10:55:29+05:30"
+    },
+    {
+      "type": "Improvement",
+      "title": "CPL subject artwork refreshed",
+      "description": "Added custom aviation illustrations for Air Regulations, Technical General, Technical Specific and RTR (A), matching the live subject-card artwork.",
+      "publishedAt": "2026-12-16T05:04:02+05:30"
+    },
+    {
+      "type": "Feature",
+      "title": "Six-subject CPL layout prepared",
+      "description": "Added the four remaining CPL subject cards: Air Regulations, Technical General, Technical Specific and RTR (A). The cards are marked in preparation until their question banks are ready.",
+      "publishedAt": "2026-12-16T05:00:30+05:30"
+    },
+    {
+      "type": "Content",
+      "title": "ATPL content status updated",
+      "description": "Clarified that all 10 supplementary ATPL subject banks are published, covering 1,550 practice questions, while independent subject-matter validation remains outstanding. RTR (A) is identified as written-preparation support.",
+      "publishedAt": "2026-12-16T04:56:20+05:30"
+    },
+    {
+      "type": "Improvement",
+      "title": "Sources and acknowledgements made visible",
+      "description": "Moved creator information, acknowledgements and question-bank source notes into a clearly visible section instead of leaving them hidden in a collapsed panel.",
+      "publishedAt": "2026-12-16T04:46:27+05:30"
+    },
+    {
+      "type": "Fix",
+      "title": "Welcome and level-switch transitions refined",
+      "description": "Reduced the delay after accepting the Terms and covered CPL/ATPL changes during transitions to prevent the previous screen flashing briefly.",
+      "publishedAt": "2026-12-16T04:51:57+05:30"
+    },
+    {
+      "type": "Legal",
+      "title": "Independent project ownership clarified",
+      "description": "Updated the Terms to explain that SkyLead is an independently created student practice resource and does not claim ownership of or affiliation with the SkyLead Global institute.",
+      "publishedAt": "2026-12-16T04:42:18+05:30"
+    },
+    {
+      "type": "Feature",
+      "title": "Welcome screen and Terms of Service",
+      "description": "Added a dedicated welcome screen and a Terms of Service acknowledgement gate before entering the practice website.",
+      "publishedAt": "2026-12-16T04:38:21+05:30"
+    },
+    {
+      "type": "Fix",
+      "title": "QR interaction stability",
+      "description": "Removed QR-related observer and click-listener behaviour that could repeatedly trigger animations and cause the page to crash when opening the QR view.",
+      "publishedAt": "2026-12-16T04:28:14+05:30"
+    },
+    {
+      "type": "Design",
+      "title": "Flight-deck interface redesign",
+      "description": "Introduced a stronger aviation-inspired interface across the hero, dashboard, question area, support section and footer, with distinct CPL cyan and ATPL warm colour identities.",
+      "publishedAt": "2026-12-16T04:21:33+05:30"
+    },
+    {
+      "type": "Improvement",
+      "title": "Interactive card depth",
+      "description": "Added more pronounced hover lift and pointer-aware artwork movement to subject cards, mode cards, question sets and dashboard panels, with reduced-motion support.",
+      "publishedAt": "2026-12-16T04:15:29+05:30"
+    },
+    {
+      "type": "Improvement",
+      "title": "CPL and ATPL cinematic transitions",
+      "description": "Added dedicated transitions for changing training levels, entering practice sessions and completing quizzes, while keeping the CPL and ATPL visual identities separate.",
+      "publishedAt": "2026-12-16T04:09:50+05:30"
+    },
+    {
+      "type": "Feature",
+      "title": "Full-site animation system",
+      "description": "Introduced coordinated entrance and reveal animations across the website, including dynamically appearing quiz content, feedback, results and support panels.",
+      "publishedAt": "2026-12-16T04:05:45+05:30"
+    },
+    {
+      "type": "Fix",
+      "title": "Screen entrance animation stability",
+      "description": "Hardened the screen-entry observer so dynamically shown screens animate more reliably.",
+      "publishedAt": "2026-12-16T04:05:24+05:30"
     }
   ]
 }
