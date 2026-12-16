@@ -92,8 +92,24 @@ try{
   await page.locator('#slPatchClose').click();await page.locator('#slReleaseTab').click();await page.locator('#slCheckUpdates').click();
   await page.locator('#slReleaseStatus').filter({hasText:'release manifest'}).waitFor({state:'visible',timeout:12000});
  });
+ await check('Mobile launch hub transparency and credit layout',async()=>{
+  for(const width of [320,360,390,430]){
+   await page.setViewportSize({width,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
+   await page.locator('.welcome-checkmark').click();await page.locator('#welcomeEnter').click();await page.locator('#launchHub').waitFor({state:'visible'});
+   const layout=await page.evaluate(()=>{
+    const panel=document.querySelector('.launch-hub .attribution-panel'),footer=document.querySelector('.launch-hub .site-footer');
+    const cards=[...document.querySelectorAll('.launch-hub .attribution-card')];
+    const bounds=el=>{const r=el.getBoundingClientRect();return {left:r.left,right:r.right,width:r.width,scroll:el.scrollWidth,client:el.clientWidth}};
+    return {viewport:document.documentElement.clientWidth,doc:document.documentElement.scrollWidth,panel:bounds(panel),footer:bounds(footer),cards:cards.map(bounds),cardCount:cards.length,visible:!!panel&&!!footer&&getComputedStyle(panel).display!=='none'};
+   });
+   if(layout.doc>layout.viewport+1)throw Error(width+'px viewport has horizontal page overflow');
+   if(!layout.visible||layout.cardCount!==3)throw Error(width+'px viewport: transparency panel or credit cards missing');
+   for(const [name,b] of [['panel',layout.panel],['footer',layout.footer],...layout.cards.map((b,i)=>['credit '+i,b])]){
+    if(b.left< -1||b.right>width+1||b.width<=0||b.scroll>b.client+2)throw Error(width+'px viewport: '+name+' clips or overflows ('+JSON.stringify(b)+')');
+   }
+  }
+ });
  await check('Mobile viewport has no horizontal overflow',async()=>{
-  await page.setViewportSize({width:390,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(300);
   const d=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
   if(d.scroll>d.width+1)throw Error('Horizontal overflow '+d.scroll+'px > '+d.width+'px');
  });
