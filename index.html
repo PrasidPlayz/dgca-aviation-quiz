@@ -1070,6 +1070,30 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 @media(max-width:900px){.subject-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.subject-cards{grid-template-columns:1fr}}
 
+
+/* CPL Resources workspace */
+.cpl-workspace-tabs{display:flex;gap:10px;margin:20px 0 22px;padding:7px;border:1px solid rgba(78,139,184,.25);border-radius:16px;background:rgba(7,18,31,.72)}
+.cpl-workspace-tab{position:relative;display:flex;align-items:center;gap:12px;flex:1;min-width:0;padding:12px 15px;text-align:left;border:1px solid transparent;border-radius:11px;background:transparent;color:#a9bdd0}
+.cpl-workspace-tab .tab-icon{width:38px;height:38px;display:grid;place-items:center;flex:0 0 38px;border-radius:11px;background:#122c43;color:#78d1ff;font-size:20px}
+.cpl-workspace-tab b,.cpl-workspace-tab small{display:block}.cpl-workspace-tab b{font-size:14px;color:#eaf5ff}.cpl-workspace-tab small{font-size:10px;color:#8da6bd;margin-top:2px;font-weight:500}
+.cpl-workspace-tab.is-active{border-color:#347fa9;background:linear-gradient(110deg,rgba(24,105,151,.28),rgba(13,34,53,.75));box-shadow:inset 0 1px rgba(255,255,255,.04),0 5px 18px #0002}
+.cpl-workspace-tab.is-active .tab-icon{background:linear-gradient(145deg,#176c9e,#174b70);color:#e2f7ff;box-shadow:0 0 18px #299bd333}
+.tab-count{margin-left:auto;padding:5px 8px;border:1px solid #294a63;border-radius:99px;color:#82cfff;font:800 9px ui-monospace,monospace;letter-spacing:.1em}
+.cpl-resources-view{min-height:420px;animation:resourceViewIn .42s cubic-bezier(.2,.75,.25,1) both}
+@keyframes resourceViewIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.resources-hero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;padding:clamp(24px,4vw,42px);border:1px solid #294762;border-radius:21px;background:radial-gradient(ellipse at 85% 30%,rgba(40,143,196,.2),transparent 35%),linear-gradient(125deg,#122a40,#0b1929 70%);}
+.resources-hero:after{content:"";position:absolute;right:12%;top:-120px;width:280px;height:280px;border:1px solid #55b9e322;border-radius:50%;box-shadow:0 0 0 28px #55b9e311,0 0 0 58px #55b9e30a;pointer-events:none}
+.resources-hero h2{margin:9px 0;font-size:clamp(34px,5vw,49px);letter-spacing:-.05em}.resources-hero h2 span{color:#69caff}.resources-hero p{max-width:590px;margin:0;color:#a9bdd0;line-height:1.7;font-size:14px}
+.resources-hero-mark{position:relative;z-index:1;display:grid;place-items:center;width:112px;height:126px;flex:0 0 112px;border:1px solid #4a9ac1;border-radius:15px 15px 24px 24px;background:linear-gradient(145deg,#1b5272,#10283e);color:#dff6ff;font:900 27px ui-monospace,monospace;box-shadow:0 12px 35px #0004,0 0 35px #2e9ac322;transform:rotate(5deg)}
+.resources-hero-mark:before{content:"";position:absolute;top:0;left:0;right:0;height:7px;border-radius:15px 15px 0 0;background:#5cc8f3}.resources-hero-mark span{font-size:8px;letter-spacing:.2em;color:#8bc9e7}
+.resources-toolbar{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:28px 2px 16px}.resources-kicker{font:800 9px ui-monospace,monospace;letter-spacing:.16em;color:#6fcaff}.resources-toolbar h3{margin:5px 0 2px;font-size:21px}.resources-toolbar p{margin:0;color:#91a9bf;font-size:12px}
+.resource-search{display:flex;align-items:center;gap:9px;width:min(100%,300px);padding:0 12px;border:1px solid #2b4963;border-radius:11px;background:#0b1a2a;color:#79cfff}.resource-search input{width:100%;min-width:0;padding:11px 0;border:0;outline:0;background:transparent;color:#edf7ff;font:inherit;font-size:12px}.resource-search input::placeholder{color:#718ba2}
+.cpl-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.resources-empty{grid-column:1/-1;display:grid;justify-items:center;text-align:center;padding:54px 22px;border:1px dashed #34536e;border-radius:18px;background:linear-gradient(145deg,rgba(16,38,58,.72),rgba(8,21,35,.78))}.empty-file{display:grid;place-items:center;width:58px;height:68px;border:1px solid #4385a8;border-radius:9px;background:linear-gradient(145deg,#1a4c69,#102b42);color:#aee7ff;font:900 12px ui-monospace,monospace;box-shadow:0 8px 25px #0003}.resources-empty h3{margin:18px 0 6px;font-size:18px}.resources-empty p{max-width:440px;margin:0;color:#9aafc4;font-size:13px;line-height:1.7}.resources-empty>span{margin-top:18px;color:#5e8ba9;font:800 9px ui-monospace,monospace;letter-spacing:.2em}
+.resource-card{display:flex;align-items:center;gap:14px;min-width:0;padding:17px;border:1px solid #29455e;border-radius:15px;background:linear-gradient(145deg,#12263a,#0b1928);transition:transform .2s,border-color .2s}.resource-card:hover{transform:translateY(-3px);border-color:#4a9ac1}.resource-file-icon{display:grid;place-items:center;width:46px;height:54px;flex:0 0 46px;border:1px solid #397b9f;border-radius:8px;background:#153c56;color:#bdeaff;font:900 10px ui-monospace,monospace}.resource-card-copy{min-width:0;flex:1}.resource-card-copy strong{display:block;color:#eaf5ff;font-size:14px}.resource-card-copy p{margin:4px 0;color:#91a9bf;font-size:11px;line-height:1.5}.resource-card-copy small{color:#6ebbe2;font-size:9px;font-weight:800;letter-spacing:.1em}.resource-open{flex:0 0 auto;text-decoration:none;color:#dff6ff;background:#176b99;border:1px solid #328db9;border-radius:9px;padding:9px 11px;font-size:11px;font-weight:800}.resource-open:hover{background:#2188b6}
+.resources-footnote{margin:18px 2px 0;color:#7890a6;font-size:11px;line-height:1.65}
+@media(max-width:650px){.cpl-workspace-tabs{gap:5px;padding:5px}.cpl-workspace-tab{gap:8px;padding:10px 8px}.cpl-workspace-tab .tab-icon{width:32px;height:32px;flex-basis:32px;font-size:17px}.cpl-workspace-tab b{font-size:12px}.cpl-workspace-tab small{font-size:9px}.tab-count{display:none}.resources-hero{padding:23px 19px}.resources-hero-mark{width:76px;height:90px;flex-basis:76px;font-size:20px}.resources-hero-mark span{font-size:7px}.resources-toolbar{align-items:stretch;flex-direction:column}.resource-search{width:100%}.cpl-resource-grid{grid-template-columns:1fr}.resources-empty{padding:42px 18px}}
+@media(prefers-reduced-motion:reduce){.cpl-resources-view{animation:none}.resource-card{transition:none}}
+
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1152,6 +1176,12 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 
 <section id="home" class="home-dashboard">
 <div id="cplDashboard">
+ <nav class="cpl-workspace-tabs" aria-label="CPL workspace">
+  <button type="button" class="cpl-workspace-tab is-active" data-cpl-tab="practice" aria-selected="true"><span class="tab-icon">✈</span><span><b>Practice</b><small>Question banks &amp; mock exams</small></span></button>
+  <button type="button" class="cpl-workspace-tab" data-cpl-tab="resources" aria-selected="false"><span class="tab-icon">▤</span><span><b>Resources</b><small>PDF notes &amp; study material</small></span><span class="tab-count">LIBRARY</span></button>
+ </nav>
+ <div id="cplPracticeView" class="cpl-workspace-view">
+
 
  <section class="panel hero home-hero">
   <div class="hero-copy">
@@ -1280,6 +1310,19 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 
 </div>
 
+
+ </div>
+ <section id="cplResourcesView" class="cpl-resources-view hidden" aria-labelledby="cplResourcesTitle">
+  <div class="resources-hero">
+   <div><div class="eyebrow">CPL · STUDY LIBRARY</div><h2 id="cplResourcesTitle">Resources<span>.</span></h2><p>Reference notes, study PDFs and useful material, gathered in one place for your CPL preparation.</p></div>
+   <div class="resources-hero-mark" aria-hidden="true">PDF<span>LIBRARY</span></div>
+  </div>
+  <div class="resources-toolbar"><div><span class="resources-kicker">THE LIBRARY</span><h3>Study material</h3><p id="cplResourceCount">No documents published yet</p></div><label class="resource-search"><span>⌕</span><input id="cplResourceSearch" type="search" placeholder="Search notes or subjects..." aria-label="Search resources"></label></div>
+  <div id="cplResourceGrid" class="cpl-resource-grid" aria-live="polite">
+   <div class="resources-empty"><div class="empty-file" aria-hidden="true">PDF</div><h3>Your study library is being prepared.</h3><p>CPL notes and reference PDFs will appear here, organised by subject. Check back when the first resources are published.</p><span> C P L &nbsp; / &nbsp; RESOURCES</span></div>
+  </div>
+  <p class="resources-footnote">Use these notes as supplementary study material. Always verify technical information against current authoritative publications and your instructor’s guidance.</p>
+ </section>
 <section id="atplDashboard" class="atpl-dashboard atpl-hidden" aria-label="ATPL training dashboard">
  <section class="atpl-hero">
   <div class="atpl-hero-copy"><div class="atpl-overline">SKYLEAD GLOBAL · ADVANCED FLIGHT TRAINING</div><h2>Think beyond<br><span>the cockpit.</span></h2><p>Build advanced airline-transport knowledge through demanding theory, operational scenarios and aircraft-specific study. Select a subject to plan your training path.</p></div>
@@ -1378,6 +1421,50 @@ document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',(
 function syncSubjectCards(){const v=$('subject').value;document.querySelectorAll('[data-card]').forEach(card=>{const active=card.dataset.card===v;card.classList.toggle('is-selected',active);card.setAttribute('aria-current',active?'true':'false')});$('selectedSubjectName').textContent=v==='meteorology'?'Aviation Meteorology':'General Navigation & Aviation Instruments';$('selectedSubjectMeta').textContent=v==='meteorology'?'9 sections · 200 questions':'10 sections · 200 questions'}
 document.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',()=>{$('subject').value=btn.dataset.subject;syncSubjectCards();clearInterval(timer);$('resume').classList.add('hidden');loadBank();$('launchTitle').textContent='Ready for takeoff?';$('launchPanel')?.scrollIntoView({behavior:'smooth',block:'center'})}));
 $('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',document.documentElement.dataset.level||'cpl','Returning to training dashboard');save('home');clearInterval(timer);$('quiz').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()));window.scrollTo(0,0)};$('resultsHome').onclick=async()=>{await skyleadTransition('FLIGHT DECK READY',document.documentElement.dataset.level||'cpl','Returning to training dashboard');$('results').classList.add('hidden');$('home').classList.remove('hidden');window.scrollTo(0,0)};$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>{begin(true);save('quiz')};$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=async()=>{await skyleadTransition('NEW FLIGHT PLAN',document.documentElement.dataset.level||'cpl','Preparing a fresh attempt');localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{const qr=$("supportQr"),button=$("showSupportQr"),open=qr.classList.toggle("show");button.textContent=open?"Hide QR code":"Show UPI QR code";button.setAttribute("aria-expanded",String(open));};syncSubjectCards();syncModeCards();initAtplChoices();init();
+/* CPL workspace tabs and resource library */
+(function(){
+ const tabs=[...document.querySelectorAll('[data-cpl-tab]')];
+ const practice=document.getElementById('cplPracticeView');
+ const resources=document.getElementById('cplResourcesView');
+ const search=document.getElementById('cplResourceSearch');
+ const grid=document.getElementById('cplResourceGrid');
+ const count=document.getElementById('cplResourceCount');
+ if(!tabs.length||!practice||!resources)return;
+ // Add PDF entries here as they are published in the repository's resources/cpl/ folder.
+ const documents=[];
+ function render(query=''){
+  const q=query.trim().toLowerCase();
+  const matches=documents.filter(doc=>[doc.title,doc.subject,doc.description].join(' ').toLowerCase().includes(q));
+  count.textContent=documents.length?documents.length+' resource'+(documents.length===1?'':'s')+' available': 'No documents published yet';
+  grid.innerHTML='';
+  if(!matches.length){
+   const empty=document.createElement('div');empty.className='resources-empty';
+   const icon=document.createElement('div');icon.className='empty-file';icon.textContent='PDF';
+   const heading=document.createElement('h3');heading.textContent=documents.length?'No matching notes found.':'Your study library is being prepared.';
+   const description=document.createElement('p');description.textContent=documents.length?'Try another title or subject.':'CPL notes and reference PDFs will appear here, organised by subject. Check back when the first resources are published.';
+   const label=document.createElement('span');label.textContent='CPL / RESOURCES';empty.append(icon,heading,description,label);grid.append(empty);return;
+  }
+  matches.forEach(doc=>{
+   const card=document.createElement('article');card.className='resource-card';
+   const icon=document.createElement('span');icon.className='resource-file-icon';icon.textContent='PDF';
+   const copy=document.createElement('div');copy.className='resource-card-copy';
+   const title=document.createElement('strong');title.textContent=doc.title;
+   const description=document.createElement('p');description.textContent=doc.description||'CPL reference notes';
+   const subject=document.createElement('small');subject.textContent=(doc.subject||'CPL').toUpperCase();copy.append(title,description,subject);
+   const link=document.createElement('a');link.className='resource-open';link.href=doc.file;link.target='_blank';link.rel='noopener noreferrer';link.textContent='OPEN PDF ↗';
+   card.append(icon,copy,link);grid.append(card);
+  });
+ }
+ function activate(name){
+  const showResources=name==='resources';practice.classList.toggle('hidden',showResources);resources.classList.toggle('hidden',!showResources);
+  tabs.forEach(tab=>{const active=tab.dataset.cplTab===name;tab.classList.toggle('is-active',active);tab.setAttribute('aria-selected',String(active));});
+  if(showResources){render(search?search.value:'');resources.scrollIntoView({behavior:'smooth',block:'start'});}
+ }
+ tabs.forEach(tab=>tab.addEventListener('click',()=>activate(tab.dataset.cplTab)));
+ if(search)search.addEventListener('input',()=>render(search.value));
+ render();
+})();
+
 
 /* SkyLead motion orchestration: viewport choreography + live quiz states */
 (function(){
