@@ -15,7 +15,8 @@ try{
   await page.locator('#openWelcomeTerms').click();
   if(!await page.locator('#welcomeTermsDialog').isVisible())throw Error('Terms modal did not open');
   await page.locator('#closeWelcomeTerms').click();
-  await page.locator('#welcomeTermsAccepted').check();
+  await page.locator('.welcome-checkmark').click();
+  if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Visible terms checkbox did not toggle');
   if(await page.locator('#welcomeEnter').isDisabled())throw Error('Enter did not unlock');
  });
  await check('Terms acceptance opens launch hub',async()=>{
