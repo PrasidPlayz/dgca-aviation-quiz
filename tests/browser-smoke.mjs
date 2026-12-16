@@ -26,6 +26,7 @@ try{
  });
  await check('CPL practice, feedback, finish and review',async()=>{
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
+   if((await page.locator('#home .dashboard-stats .dash-stat').first().locator('strong').innerText()).trim()!=='600')throw Error('CPL dashboard must display 600 practice questions');
   await page.locator('[data-subject="navigation"]').click();
   await page.locator('[data-mode="practice"]').click();
   await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
