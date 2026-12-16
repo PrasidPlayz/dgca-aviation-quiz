@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.7",
-  "publishedAt": "2026-12-16T16:35:00+05:30",
+  "version": "2026.12.16.8",
+  "publishedAt": "2026-12-16T16:45:00+05:30",
   "notes": [
+    {
+      "type": "Feature",
+      "publishedAt": "2026-12-16T16:45:00+05:30",
+      "title": "Subject-wise CPL resource folders",
+      "description": "Added direct Google Drive destinations for all six CPL subjects, using the supplied folder links and subject mapping, with a separate link to the master resources folder."
+    },
     {
       "type": "Bug fix",
       "publishedAt": "2026-12-16T16:35:00+05:30",
