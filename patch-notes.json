@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.3",
-  "publishedAt": "2026-12-16T14:04:15+05:30",
+  "version": "2026.12.16.4",
+  "publishedAt": "2026-12-16T14:15:00+05:30",
   "notes": [
+    {
+      "type": "Navigation",
+      "publishedAt": "2026-12-16T14:15:00+05:30",
+      "title": "Dedicated Home navigation inside quizzes",
+      "description": "Added a Home control to the top header during active quizzes and hid the CPL/ATPL switcher until the attempt is exited. Returning Home restores the current training-level dashboard."
+    },
     {
       "type": "Bug fix",
       "publishedAt": "2026-12-16T14:04:15+05:30",
