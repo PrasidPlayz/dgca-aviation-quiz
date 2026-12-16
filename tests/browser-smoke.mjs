@@ -92,6 +92,17 @@ try{
   await page.locator('#slPatchClose').click();await page.locator('#slReleaseTab').click();await page.locator('#slCheckUpdates').click();
   await page.locator('#slReleaseStatus').filter({hasText:'release manifest'}).waitFor({state:'visible',timeout:12000});
  });
+ await check('Official SkyLead links and takeoff aircraft alignment',async()=>{
+  await page.setViewportSize({width:390,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
+  const hrefs=await page.locator('a.about-btn').evaluateAll(nodes=>nodes.map(a=>a.href));
+  if(hrefs.length<3||hrefs.some(h=>h!=='https://www.skyleadglobal.com/'))throw Error('Official About links missing or incorrect: '+JSON.stringify(hrefs));
+  const mark=page.locator('.launch-mark svg');
+  if(await mark.count()!==1)throw Error('Takeoff aircraft SVG missing');
+  const box=await page.locator('.launch-mark').boundingBox(),plane=await mark.boundingBox();
+  if(!box||!plane)throw Error('Takeoff aircraft has no layout box');
+  const dx=Math.abs((plane.x+plane.width/2)-(box.x+box.width/2)),dy=Math.abs((plane.y+plane.height/2)-(box.y+box.height/2));
+  if(dx>1||dy>1)throw Error('Takeoff aircraft is off-centre: '+dx+'px, '+dy+'px');
+ });
  await check('Mobile launch hub transparency and credit layout',async()=>{
   for(const width of [320,360,390,430]){
    await page.setViewportSize({width,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
