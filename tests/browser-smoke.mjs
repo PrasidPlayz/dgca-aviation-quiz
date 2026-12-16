@@ -44,6 +44,16 @@ try{
   await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
   if(!(await page.locator('#count').innerText()).includes('200'))throw Error('CPL Meteorology bank did not load');
   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  for(const daily of ['dailyStartNav','dailyStartMet']){
+   await page.locator('#'+daily).click();
+   await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+   if(!(await page.locator('#count').innerText()).includes('of 1'))throw Error(daily+' did not launch a one-question daily attempt');
+   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  }
+  await page.locator('#showSupportQr').click();
+  if(!await page.locator('#supportQr').isVisible())throw Error('UPI QR did not open');
+  await page.locator('#showSupportQr').click();
+  if(await page.locator('#supportQr').isVisible())throw Error('UPI QR did not close');
  });
  await check('Launch hub and CPL resources',async()=>{
   await page.locator('#returnLaunchHub').click();await page.locator('#launchHub').waitFor({state:'visible'});
