@@ -1097,6 +1097,48 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 
 /* Google Drive resource library embed */
 .drive-open{white-space:nowrap}.drive-browser-shell{overflow:hidden;border:1px solid #294762;border-radius:17px;background:#0b1725;box-shadow:0 18px 45px #0003}.drive-browser-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid #29415a;background:linear-gradient(100deg,#12283c,#0d1c2c);color:#9dc5df;font:800 9px ui-monospace,monospace;letter-spacing:.12em}.drive-browser-top span{display:flex;align-items:center;gap:9px}.drive-browser-top i{width:7px;height:7px;border-radius:50%;background:#45d6a0;box-shadow:0 0 12px #45d6a0}.drive-browser-top small{color:#718da6;font:inherit}.drive-resource-frame{display:block;width:100%;height:650px;border:0;background:#fff}.drive-fallback{margin:0;padding:12px 16px;border-top:1px solid #29415a;color:#91a9bf;font-size:11px}.drive-fallback a{color:#78cfff;font-weight:750;text-decoration:none}.drive-fallback a:hover{text-decoration:underline}@media(max-width:650px){.resources-toolbar{align-items:flex-start;flex-direction:column}.drive-open{width:100%;justify-content:center}.drive-resource-frame{height:72vh;min-height:480px}.drive-browser-top{padding:11px 12px;font-size:8px}}
+
+/* Compact Release Centre side tab */
+.sl-release-tab{position:fixed;z-index:100001;right:0;top:56%;transform:translateY(-50%);width:43px;min-height:112px;padding:12px 7px;border:1px solid rgba(91,178,226,.55);border-right:0;border-radius:13px 0 0 13px;background:linear-gradient(180deg,rgba(20,57,83,.97),rgba(10,28,45,.98));color:#dff5ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;box-shadow:0 8px 28px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.07);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:9px;font-weight:850;letter-spacing:.12em;writing-mode:vertical-rl}
+.sl-release-tab:hover{transform:translateY(-50%) translateX(-3px);border-color:#76d2ff;background:linear-gradient(180deg,#1a5278,#102e49)}
+.sl-release-tab svg{width:17px;height:17px;flex:0 0 auto;writing-mode:initial}
+.sl-release-tab .sl-release-dot{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:#6dffbd;box-shadow:0 0 0 3px rgba(109,255,189,.13),0 0 12px #6dffbd}
+.sl-release-popover{position:fixed;z-index:100002;right:54px;top:56%;transform:translateY(-50%) translateX(8px);width:min(300px,calc(100vw - 78px));padding:16px;border:1px solid #31516d;border-radius:17px;background:linear-gradient(145deg,rgba(15,32,49,.98),rgba(8,19,31,.99));box-shadow:0 20px 60px rgba(0,0,0,.48);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s}
+.sl-release-popover.is-open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(-50%) translateX(0)}
+.sl-release-popover-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.sl-release-popover-head strong{font-size:13px;letter-spacing:.02em}
+.sl-release-popover-head button{width:30px;min-height:30px;padding:0;border-radius:9px;font-size:17px}
+.sl-release-popover p{margin:0 0 12px;color:#9eb5c9;font-size:12px;line-height:1.55}
+.sl-release-action{display:flex;align-items:center;gap:10px;width:100%;min-height:43px;margin-top:8px;padding:10px 12px;text-align:left;border:1px solid #29445e;border-radius:11px;background:rgba(18,42,63,.86);color:#e8f6ff;font-size:12px;font-weight:750}
+.sl-release-action:hover{border-color:#55b9ed;background:#173b57}
+.sl-release-action svg{width:16px;height:16px;color:#7bd2ff;flex:0 0 auto}
+.sl-release-status{min-height:18px;margin-top:11px;color:#85d9ff;font-size:11px;line-height:1.45}
+.sl-release-status.is-error{color:#ff9b9b}
+.sl-patch-overlay{position:fixed;z-index:100003;inset:0;display:grid;place-items:center;padding:20px;background:rgba(2,8,15,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.sl-patch-overlay[hidden]{display:none}
+.sl-patch-dialog{width:min(620px,100%);max-height:min(78vh,760px);overflow:auto;padding:clamp(19px,4vw,30px);border:1px solid #31516d;border-radius:22px;background:radial-gradient(ellipse at 90% 0%,rgba(38,129,180,.13),transparent 45%),linear-gradient(145deg,#122338,#091522);box-shadow:0 28px 90px rgba(0,0,0,.55);outline:none}
+.sl-patch-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;padding-bottom:18px;border-bottom:1px solid rgba(105,157,194,.2)}
+.sl-patch-kicker{margin:0 0 5px;color:#70caff;font-size:9px;font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+.sl-patch-head h2{margin:0;color:#f1f8ff;font-size:clamp(23px,4vw,30px);letter-spacing:-.035em}
+.sl-patch-head p:last-child{margin:6px 0 0;color:#9eb2c7;font-size:12px}
+.sl-patch-close{width:36px;min-height:36px;padding:0;flex:0 0 auto;border-radius:10px;font-size:19px}
+.sl-patch-list{display:grid;gap:12px;padding-top:17px}
+.sl-patch-entry{position:relative;padding:15px 16px 15px 18px;border:1px solid #263f59;border-radius:14px;background:rgba(7,18,30,.7)}
+.sl-patch-entry:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;border-radius:2px;background:#4bb9ef}
+.sl-patch-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.sl-patch-type{padding:3px 7px;border:1px solid #315c7b;border-radius:99px;color:#9bdcff;background:#102b40;font-size:9px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+.sl-patch-date{color:#829bb2;font-size:10px;font-variant-numeric:tabular-nums}
+.sl-patch-entry h3{margin:0 0 5px;color:#eff7ff;font-size:14px}
+.sl-patch-entry p{margin:0;color:#a8bbce;font-size:12px;line-height:1.65}
+.sl-patch-empty{padding:25px 10px;text-align:center;color:#9eb2c7;font-size:13px}
+@media(max-width:650px){
+ .sl-release-tab{width:37px;min-height:96px;top:57%;gap:7px;padding:10px 5px;font-size:8px}
+ .sl-release-tab svg{width:15px;height:15px}
+ .sl-release-popover{right:45px;top:57%;width:min(280px,calc(100vw - 60px));padding:13px}
+ .sl-patch-overlay{padding:10px}
+ .sl-patch-dialog{max-height:84vh;border-radius:18px;padding:18px}
+}
+@media(prefers-reduced-motion:reduce){.sl-release-tab,.sl-release-popover{transition:none}}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1618,5 +1660,131 @@ async function skyleadTransition(title,tone,phase,onCovered){
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',unlock,{once:true});
  });
+})();
+</script>
+<button class="sl-release-tab" id="slReleaseTab" type="button" aria-label="Open updates and patch notes" aria-expanded="false" aria-controls="slReleasePopover" title="Updates">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M4.8 9A8 8 0 0 1 18.4 6L20 7M4 17v-5h5"/><path d="M19.2 15A8 8 0 0 1 5.6 18L4 17"/></svg>
+ <span>UPDATES</span><i class="sl-release-dot" id="slReleaseDot" hidden></i>
+</button>
+<aside class="sl-release-popover" id="slReleasePopover" aria-label="SkyLead updates" aria-hidden="true">
+ <div class="sl-release-popover-head"><strong>SKYLEAD · RELEASES</strong><button type="button" id="slReleaseClose" aria-label="Close updates">×</button></div>
+ <p>Small improvements, fresh content and fixes, all in one place.</p>
+ <button class="sl-release-action" id="slCheckUpdates" type="button">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M4.8 9A8 8 0 0 1 18.4 6L20 7M4 17v-5h5"/><path d="M19.2 15A8 8 0 0 1 5.6 18L4 17"/></svg>
+  <span>Check for updates</span>
+ </button>
+ <button class="sl-release-action" id="slOpenPatchNotes" type="button">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg>
+  <span>View patch notes</span>
+ </button>
+ <div class="sl-release-status" id="slReleaseStatus" role="status" aria-live="polite"></div>
+</aside>
+<div class="sl-patch-overlay" id="slPatchOverlay" hidden>
+ <section class="sl-patch-dialog" role="dialog" aria-modal="true" aria-labelledby="slPatchTitle" tabindex="-1">
+  <div class="sl-patch-head">
+   <div><p class="sl-patch-kicker">FLIGHT DECK CHANGELOG</p><h2 id="slPatchTitle">Patch notes</h2><p>What’s new in SkyLead, with dates and times.</p></div>
+   <button class="sl-patch-close" id="slPatchClose" type="button" aria-label="Close patch notes">×</button>
+  </div>
+  <div class="sl-patch-list" id="slPatchList"><div class="sl-patch-empty">Loading release notes…</div></div>
+ </section>
+</div>
+<script>
+/* Static release checker. Update this version alongside patch-notes.json for each release. */
+(function(){
+ const CURRENT_VERSION='2026.12.16.1';
+ const tab=document.getElementById('slReleaseTab');
+ const pop=document.getElementById('slReleasePopover');
+ const dot=document.getElementById('slReleaseDot');
+ const status=document.getElementById('slReleaseStatus');
+ const check=document.getElementById('slCheckUpdates');
+ const patchButton=document.getElementById('slOpenPatchNotes');
+ const patchOverlay=document.getElementById('slPatchOverlay');
+ const patchList=document.getElementById('slPatchList');
+ const patchDialog=patchOverlay&&patchOverlay.querySelector('.sl-patch-dialog');
+ if(!tab||!pop||!status||!check||!patchOverlay||!patchList)return;
+ let releaseData=null;
+ const releaseUrl=new URL('patch-notes.json',document.baseURI);
+ function formatDate(value){
+  const date=new Date(value);
+  if(Number.isNaN(date.getTime()))return 'Date unavailable';
+  return new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,timeZone:'Asia/Kolkata'}).format(date)+' IST';
+ }
+ function setStatus(message,error){
+  status.textContent=message||'';
+  status.classList.toggle('is-error',!!error);
+ }
+ function showDot(show){dot.hidden=!show}
+ function openPopover(){
+  pop.classList.add('is-open');pop.setAttribute('aria-hidden','false');tab.setAttribute('aria-expanded','true');
+ }
+ function closePopover(){
+  pop.classList.remove('is-open');pop.setAttribute('aria-hidden','true');tab.setAttribute('aria-expanded','false');
+ }
+ async function loadRelease(force){
+  const url=new URL(releaseUrl.href);
+  if(force)url.searchParams.set('check',String(Date.now()));
+  const response=await fetch(url.href,{cache:'no-store',headers:{'Accept':'application/json'}});
+  if(!response.ok)throw new Error('Release information could not be reached.');
+  const data=await response.json();
+  if(!data||typeof data.version!=='string'||!Array.isArray(data.notes))throw new Error('Release information is invalid.');
+  releaseData=data;
+  const seen=localStorage.getItem('skylead-release-seen')||'';
+  showDot(data.version!==seen);
+  return data;
+ }
+ function renderPatchNotes(data){
+  patchList.replaceChildren();
+  const entries=[...data.notes].sort((a,b)=>new Date(b.publishedAt||data.publishedAt)-new Date(a.publishedAt||data.publishedAt));
+  if(!entries.length){const empty=document.createElement('div');empty.className='sl-patch-empty';empty.textContent='No patch notes have been published yet.';patchList.append(empty);return;}
+  entries.forEach(entry=>{
+   const card=document.createElement('article');card.className='sl-patch-entry';
+   const meta=document.createElement('div');meta.className='sl-patch-meta';
+   const type=document.createElement('span');type.className='sl-patch-type';type.textContent=String(entry.type||'Update');
+   const date=document.createElement('time');date.className='sl-patch-date';date.dateTime=entry.publishedAt||data.publishedAt;date.textContent=formatDate(entry.publishedAt||data.publishedAt);
+   const title=document.createElement('h3');title.textContent=String(entry.title||'Update');
+   const description=document.createElement('p');description.textContent=String(entry.description||'');
+   meta.append(type,date);card.append(meta,title,description);patchList.append(card);
+  });
+ }
+ async function openPatchNotes(){
+  closePopover();patchOverlay.hidden=false;document.body.style.overflow='hidden';
+  patchDialog&&patchDialog.focus();
+  try{const data=releaseData||await loadRelease(false);renderPatchNotes(data);localStorage.setItem('skylead-release-seen',data.version);showDot(false);}
+  catch(error){patchList.replaceChildren();const empty=document.createElement('div');empty.className='sl-patch-empty';empty.textContent='Patch notes are temporarily unavailable. Please try again later.';patchList.append(empty);}
+ }
+ function closePatchNotes(){
+  patchOverlay.hidden=true;document.body.style.overflow='';tab.focus();
+ }
+ tab.addEventListener('click',()=>pop.classList.contains('is-open')?closePopover():openPopover());
+ document.getElementById('slReleaseClose')?.addEventListener('click',closePopover);
+ patchButton.addEventListener('click',openPatchNotes);
+ document.getElementById('slPatchClose')?.addEventListener('click',closePatchNotes);
+ patchOverlay.addEventListener('click',event=>{if(event.target===patchOverlay)closePatchNotes()});
+ check.addEventListener('click',async()=>{
+  check.disabled=true;setStatus('Checking the latest published version…');
+  try{
+   const data=await loadRelease(true);
+   if(data.version!==CURRENT_VERSION){
+    setStatus('A newer release is available. Refresh to load it.');
+    check.querySelector('span').textContent='Refresh to latest version';
+    check.onclick=()=>location.reload();
+   }else{
+    setStatus('You’re up to date. You’re viewing the latest published version.');
+    check.querySelector('span').textContent='Check again';
+    check.onclick=()=>{check.onclick=null;check.querySelector('span').textContent='Check for updates';check.click()};
+   }
+  }catch(error){setStatus('Could not check right now. Check your connection and try again.',true);check.querySelector('span').textContent='Try again';}
+  finally{check.disabled=false}
+ });
+ document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'){
+   if(!patchOverlay.hidden)closePatchNotes();
+   else if(pop.classList.contains('is-open')){closePopover();tab.focus()}
+  }
+ });
+ document.addEventListener('click',event=>{
+  if(pop.classList.contains('is-open')&&!pop.contains(event.target)&&!tab.contains(event.target))closePopover();
+ });
+ loadRelease(false).catch(()=>{});
 })();
 </script></body></html>
