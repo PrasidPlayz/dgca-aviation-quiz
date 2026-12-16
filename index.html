@@ -1674,7 +1674,6 @@ async function skyleadTransition(title,tone,phase,onCovered){
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',unlock,{once:true});
  });
- const app=document.querySelector('main.wrap');
  const hub=document.getElementById('launchHub'),returnButton=document.getElementById('returnLaunchHub');
  const home=document.getElementById('home'),resources=document.getElementById('cplResourcesView'),results=document.getElementById('results'),quiz=document.getElementById('quiz');
  const quizHome=document.getElementById('headerQuizHome');
@@ -1747,7 +1746,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Static release checker. Update this version alongside patch-notes.json for each release. */
 (function(){
- const CURRENT_VERSION='2026.12.16.8';
+ const CURRENT_VERSION='2026.12.16.9';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
