@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.16.15",
+  "version": "2026.12.16.16",
   "publishedAt": "2026-12-16",
   "notes": [
     {
       "type": "Reliability",
       "publishedAt": "2026-12-16",
       "title": "Quiz recovery and update checks improved",
-      "description": "Saved attempts now wait until you enter Question Banks, remain resumable after returning to the launch hub, and resume correctly from ATPL subject cards. CPL/ATPL switching resets incompatible selections, and quiz launch stays disabled until the selected bank finishes loading. The update checker and question rendering have also been hardened."
+      "description": "Saved attempts now recover correctly, bank switching is isolated, and quiz launch waits for the selected bank to load. The dismissed welcome screen is now fully removed from hit-testing so it cannot block the launch hub. Update checks and question rendering are also hardened."
     },
     {
       "type": "Navigation",
