@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.16.19",
+  "version": "2026.12.16.20",
   "publishedAt": "2026-12-16",
   "notes": [
     {
@@ -36,7 +36,7 @@
       "type": "Question banks",
       "publishedAt": "2026-12-16",
       "title": "CPL and ATPL practice libraries",
-      "description": "Three CPL banks now provide 600 questions, including the new 200-question Technical General bank. Ten supplementary ATPL banks provide 1,550 questions, including three aircraft-specific sets. These are independent practice questions; instructor and subject-matter validation remains outstanding."
+      "description": "Three CPL banks now provide 600 questions, and the CPL dashboard total reflects all three live banks. Ten supplementary ATPL banks provide 1,550 questions, including three aircraft-specific sets. These are independent practice questions; instructor and subject-matter validation remains outstanding."
     },
     {
       "type": "Welcome",
