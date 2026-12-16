@@ -40,6 +40,10 @@ try{
   await page.locator('#reviewBtn').click();
   if(!await page.locator('#review').isVisible())throw Error('Review did not open');
   await page.locator('#resultsHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('[data-subject="meteorology"]').click();
+  await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  if(!(await page.locator('#count').innerText()).includes('200'))throw Error('CPL Meteorology bank did not load');
+  await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
  });
  await check('Launch hub and CPL resources',async()=>{
   await page.locator('#returnLaunchHub').click();await page.locator('#launchHub').waitFor({state:'visible'});
@@ -55,11 +59,19 @@ try{
   await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
   if(!(await page.locator('#count').innerText()).includes('200'))throw Error('ATPL 200-question bank not loaded');
   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  for(const subject of ['Aviation Meteorology','Air Regulations','Radio Aids & Instruments','Aircraft & Engines','Technical Performance','RTR (A)']){
+   await page.locator('[data-atpl-subject="'+subject+'"]').click();
+   await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+   if(!(await page.locator('#count').innerText()).includes('200'))throw Error(subject+' 200-question bank did not load');
+   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  }
   await page.locator('[data-atpl-subject="Technical Specific"]').click();
-  await page.locator('[data-aircraft="a320"]').click();
-  await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
-  if(!(await page.locator('#count').innerText()).includes('50'))throw Error('A320 50-question bank not loaded');
-  await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  for(const aircraft of ['a320','b737','atr72']){
+   await page.locator('[data-aircraft="'+aircraft+'"]').click();
+   await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+   if(!(await page.locator('#count').innerText()).includes('50'))throw Error(aircraft+' 50-question bank did not load');
+   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  }
   await page.locator('[data-level-choice="cpl"]').click();await page.waitForFunction(()=>document.documentElement.dataset.level==='cpl');
   if(await page.locator('#subject').inputValue()!=='navigation')throw Error('CPL did not reset ATPL selection');
  });
