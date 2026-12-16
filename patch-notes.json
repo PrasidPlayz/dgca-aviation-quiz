@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.16.16",
+  "version": "2026.12.16.17",
   "publishedAt": "2026-12-16",
   "notes": [
+    {
+      "type": "Mobile",
+      "publishedAt": "2026-12-16",
+      "title": "Mobile transparency and credit layout",
+      "description": "The launch-hub project information, creator credit, acknowledgement and source references now use a more robust narrow-screen layout."
+    },
     {
       "type": "Reliability",
       "publishedAt": "2026-12-16",
@@ -37,12 +43,6 @@
       "publishedAt": "2026-12-16",
       "title": "Flight-deck interface and animation system",
       "description": "The interface has a futuristic aviation direction, coordinated screen and quiz animations, responsive layouts, reduced-motion support, and distinct CPL cyan and ATPL warm colour identities."
-    },
-    {
-      "type": "Acknowledgements",
-      "publishedAt": "2026-12-16",
-      "title": "Sources and acknowledgements",
-      "description": "Creator information, question-bank source notes and the acknowledgement to Captain Dhritaj are presented openly on the launch hub."
     }
   ]
 }
