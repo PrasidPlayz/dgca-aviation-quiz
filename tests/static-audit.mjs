@@ -1,0 +1,98 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+const root = process.cwd();
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const errors = [];
+const pass = (name, detail = '') => console.log('PASS', name, detail);
+const fail = (name, detail = '') => errors.push({ name, detail });
+const banks = [
+'cpl-general-navigation-question-bank.json','cpl-aviation-meteorology-question-bank.json',
+'atpl-air-navigation-question-bank.json','atpl-aviation-meteorology-question-bank.json',
+'atpl-air-regulations-question-bank.json','atpl-radio-aids-and-instruments-question-bank.json',
+'atpl-aircraft-and-engines-question-bank.json','atpl-technical-performance-question-bank.json',
+'atpl-rtr-a-question-bank.json','atpl-specific-a320.json','atpl-specific-b737.json','atpl-specific-atr72.json'
+];
+const ids = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map(m => m[1]);
+const unique = values => [...new Set(values)];
+const duplicates = ids.filter((id, i) => ids.indexOf(id) !== i);
+if (duplicates.length) fail('Unique HTML IDs', unique(duplicates).join(', ')); else pass('Unique HTML IDs', ids.length + ' IDs');
+const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+for (let i=0;i<scripts.length;i++) {
+  try { new vm.Script(scripts[i][1], { filename: 'index.html:inline-script-' + (i+1) }); pass('JavaScript syntax ' + (i+1)); }
+  catch (error) { fail('JavaScript syntax ' + (i+1), error.message); }
+}
+const js = scripts.map(m => m[1]).join('\n');
+const refs = [
+ ...[...js.matchAll(/\$\(['"]([^'"]+)['"]\)/g)].map(m=>m[1]),
+ ...[...js.matchAll(/getElementById\(['"]([^'"]+)['"]\)/g)].map(m=>m[1])
+];
+const missingRefs = unique(refs.filter(id=>!ids.includes(id)));
+if(missingRefs.length) fail('Literal DOM references',missingRefs.join(', ')); else pass('Literal DOM references',unique(refs).length+' unique references');
+const anchors=[...html.matchAll(/href=["']#([^"']+)["']/g)].map(m=>m[1]);
+const missingAnchors=unique(anchors.filter(id=>!ids.includes(id)));
+if(missingAnchors.length)fail('Internal anchor targets',missingAnchors.join(', '));else pass('Internal anchor targets',anchors.length+' references');
+const localRefs=[...html.matchAll(/(?:fetch\(\s*['"]|(?:src|href)=["'])([^"'?#]+(?:\.json|\.webp|\.png|\.svg|\.jpg|\.jpeg|\.woff2?))/g)].map(m=>m[1]);
+const missingFiles=unique(localRefs.filter(file=>!fs.existsSync(path.join(root,file))));
+if(missingFiles.length)fail('Local asset references',missingFiles.join(', '));else pass('Local asset references',unique(localRefs).length+' unique files');
+
+let total=0,cpl=0,atpl=0;
+for(const file of banks){
+ const full=path.join(root,file);
+ if(!fs.existsSync(full)){fail('Question bank '+file,'File missing');continue;}
+ let bank;try{bank=JSON.parse(fs.readFileSync(full,'utf8'));}catch(e){fail('Question bank '+file,'Invalid JSON: '+e.message);continue;}
+ const qs=bank.questions;
+ if(!Array.isArray(qs)||!qs.length){fail('Question bank '+file,'questions must be a non-empty array');continue;}
+ total+=qs.length;if(file.startsWith('cpl-'))cpl+=qs.length;else atpl+=qs.length;
+ const problems=[],seen=new Set(),qids=new Set(qs.map(q=>q.id));
+ for(let i=0;i<qs.length;i++){
+  const q=qs[i],label='Q'+(q.id??i+1);
+  if(!Number.isInteger(q.id)||seen.has(q.id))problems.push(label+': missing/duplicate ID');seen.add(q.id);
+  if(q.id!==i+1)problems.push(label+': ID sequence gap');
+  if(typeof q.question!=='string'||!q.question.trim())problems.push(label+': empty question');
+  if(!Array.isArray(q.options)||q.options.length!==4)problems.push(label+': not four options');
+  else{const vals=q.options.map(o=>o.value);if(new Set(vals).size!==4)problems.push(label+': duplicate option keys');if(!vals.includes(q.answer))problems.push(label+': invalid answer key');if(q.options.some(o=>typeof o.label!=='string'||!o.label.trim()))problems.push(label+': empty option label');}
+  if(typeof q.explanation!=='string'||!q.explanation.trim())problems.push(label+': empty explanation');
+  if(!Number.isInteger(q.section))problems.push(label+': invalid section ID');
+ }
+ if(!Array.isArray(bank.sections)||!bank.sections.length)problems.push('No sections');
+ else{
+  for(const sec of bank.sections){
+   if(!Number.isInteger(sec.start)||!Number.isInteger(sec.end)||sec.end<sec.start){problems.push('Section '+sec.id+': invalid range');continue;}
+   const actual=qs.filter(q=>q.section===sec.id);
+   if(actual.length!==sec.end-sec.start+1)problems.push('Section '+sec.id+': range/count mismatch');
+   for(let id=sec.start;id<=sec.end;id++)if(!qids.has(id))problems.push('Section '+sec.id+': missing Q'+id);
+  }
+  for(const q of qs)if(!bank.sections.some(sec=>sec.id===q.section))problems.push('Q'+q.id+': unknown section');
+ }
+ if(problems.length)fail('Question bank '+file,problems.length+' issue(s): '+problems.slice(0,10).join('; '));
+ else pass('Question bank '+file,qs.length+' questions / '+bank.sections.length+' sections');
+}
+if(cpl!==400)fail('CPL total','Expected 400, found '+cpl);else pass('CPL total',String(cpl));
+if(atpl!==1550)fail('ATPL total','Expected 1550, found '+atpl);else pass('ATPL total',String(atpl));
+if(total!==1950)fail('Overall total','Expected 1950, found '+total);else pass('Overall total',String(total));
+try{
+ const index=JSON.parse(fs.readFileSync(path.join(root,'atpl-question-bank-index.json'),'utf8'));
+ for(const subject of index.subjects||[]){
+  if(!fs.existsSync(path.join(root,subject.file)))fail('ATPL index file',subject.label+': '+subject.file+' missing');
+  else{const b=JSON.parse(fs.readFileSync(path.join(root,subject.file),'utf8'));if(b.questions.length!==subject.completed||subject.completed!==subject.target)fail('ATPL index count',subject.label+' mismatch');}
+ }
+ if(index.subjects?.length!==10)fail('ATPL subject index','Expected 10, found '+index.subjects?.length);else pass('ATPL subject index','10 files and counts linked');
+}catch(e){fail('ATPL subject index',e.message);}
+try{
+ const patch=JSON.parse(fs.readFileSync(path.join(root,'patch-notes.json'),'utf8'));
+ const version=(js.match(/const CURRENT_VERSION=['"]([^'"]+)['"]/)||[])[1];
+ if(patch.version!==version)fail('Release version sync','HTML '+version+', notes '+patch.version);else pass('Release version sync',version);
+ if(!Array.isArray(patch.notes)||patch.notes.length>8)fail('Patch-note count','Expected <= 8, found '+patch.notes?.length);else pass('Patch-note count',patch.notes.length+' major entries');
+}catch(e){fail('Patch notes JSON',e.message);}
+for(const [name,needle] of [
+ ['Welcome gate','id="welcomeGate"'],['Terms acceptance','id="welcomeTermsAccepted"'],['Launch hub','id="launchHub"'],
+ ['Question Banks destination','id="openQuestionBanks"'],['Resources destination','id="openResources"'],
+ ['Reduced motion','prefers-reduced-motion:reduce']
+]){if(html.includes(needle))pass(name);else fail(name,'Required marker missing');}
+const resourceCards=[...html.matchAll(/class="resource-card" href="https:\/\/drive\.google\.com\/drive\/folders\/([^"]+)"/g)];
+if(resourceCards.length!==6)fail('CPL resource folders','Expected 6, found '+resourceCards.length);
+else if(new Set(resourceCards.map(m=>m[1])).size!==6)fail('CPL resource folders','Folder IDs duplicated');
+else pass('CPL resource folders','Six unique subject folders');
+if(errors.length){console.error('\n'+errors.length+' FAILED CHECK(S)');for(const e of errors)console.error('FAIL',e.name,e.detail);process.exitCode=1;}
+else console.log('\nALL STATIC QA CHECKS PASSED');
