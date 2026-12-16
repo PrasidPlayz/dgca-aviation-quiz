@@ -1664,17 +1664,43 @@ async function skyleadTransition(title,tone,phase,onCovered){
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',unlock,{once:true});
  });
+ const app=document.querySelector('main.wrap');
  const hub=document.getElementById('launchHub'),returnButton=document.getElementById('returnLaunchHub');
  const home=document.getElementById('home'),resources=document.getElementById('cplResourcesView'),results=document.getElementById('results'),quiz=document.getElementById('quiz');
+ const quizHome=document.getElementById('headerQuizHome');
+ function hideAllAppViews(){
+  home?.classList.add('hidden');
+  resources?.classList.add('hidden');
+  results?.classList.add('hidden');
+  quiz?.classList.add('hidden');
+  document.body.classList.remove('quiz-active','resource-active');
+  quizHome?.classList.add('hidden');
+ }
  function showHub(){
-  if(quiz&&!quiz.classList.contains('hidden')){save('home');clearInterval(timer);quiz.classList.add('hidden');document.body.classList.remove('quiz-active');document.getElementById('headerQuizHome')?.classList.add('hidden');}
-  home?.classList.add('hidden');resources?.classList.add('hidden');results?.classList.add('hidden');document.body.classList.remove('resource-active');
-  returnButton?.classList.add('hidden');app.setAttribute('inert','');app.classList.add('hidden');hub?.classList.remove('hidden');window.scrollTo(0,0);
+  if(quiz&&!quiz.classList.contains('hidden')){
+   save('quiz');
+   clearInterval(timer);
+  }
+  hideAllAppViews();
+  returnButton?.classList.add('hidden');
+  app?.setAttribute('inert','');
+  app?.classList.add('hidden');
+  hub?.classList.remove('hidden');
+  window.scrollTo(0,0);
  }
  function openApp(destination){
-  hub?.classList.add('hidden');app.classList.remove('hidden');app.removeAttribute('inert');returnButton?.classList.remove('hidden');
-  if(destination==='resources'){home?.classList.add('hidden');results?.classList.add('hidden');resources?.classList.remove('hidden');document.body.classList.add('resource-active');}
-  else{resources?.classList.add('hidden');home?.classList.remove('hidden');document.body.classList.remove('resource-active');window.skyleadResumeMotion?.();}
+  hideAllAppViews();
+  hub?.classList.add('hidden');
+  app?.classList.remove('hidden');
+  app?.removeAttribute('inert');
+  returnButton?.classList.remove('hidden');
+  if(destination==='resources'){
+   resources?.classList.remove('hidden');
+   document.body.classList.add('resource-active');
+  }else{
+   home?.classList.remove('hidden');
+   window.skyleadResumeMotion?.();
+  }
   window.scrollTo(0,0);
  }
  document.getElementById('openQuestionBanks')?.addEventListener('click',()=>openApp('banks'));
@@ -1711,7 +1737,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Static release checker. Update this version alongside patch-notes.json for each release. */
 (function(){
- const CURRENT_VERSION='2026.12.16.6';
+ const CURRENT_VERSION='2026.12.16.7';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
