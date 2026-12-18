@@ -32,6 +32,7 @@ android {
 }
 dependencies {
     implementation("androidx.webkit:webkit:1.18.0")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.83")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20250517")
 }
