@@ -1,6 +1,5 @@
 package com.skylead.aviation.security
 
-import android.net.Uri
 import org.json.JSONArray
 import org.json.JSONObject
 import java.net.URI
@@ -8,7 +7,6 @@ import java.nio.charset.StandardCharsets
 import java.security.KeyFactory
 import java.security.Signature
 import java.security.spec.X509EncodedKeySpec
-import java.util.Base64
 
 /**
  * Verifies a detached Ed25519 signature before parsing or trusting manifest payload JSON.
@@ -141,9 +139,27 @@ object SignedContentManifestVerifier {
         require(value.isNotEmpty() && value.matches(Regex("[A-Za-z0-9_-]+"))) {
             "Invalid base64url value"
         }
-        val decoded = Base64.getUrlDecoder().decode(value)
-        require(decoded.isNotEmpty() && decoded.size <= maxBytes) { "Decoded value size is invalid" }
-        return decoded
+        // Small URL-safe Base64 decoder avoids java.util.Base64's API 26 minimum.
+        val alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
+        val output = ByteArray((value.length * 3) / 4 + 3)
+        var accumulator = 0
+        var bitCount = 0
+        var outputSize = 0
+        for (character in value) {
+            val digit = alphabet.indexOf(character)
+            require(digit >= 0) { "Invalid base64url character" }
+            accumulator = (accumulator shl 6) or digit
+            bitCount += 6
+            if (bitCount >= 8) {
+                bitCount -= 8
+                output[outputSize++] = (accumulator shr bitCount).toByte()
+            }
+        }
+        if (bitCount > 0) {
+            require((accumulator and ((1 shl bitCount) - 1)) == 0) { "Non-canonical base64url encoding" }
+        }
+        require(outputSize in 1..maxBytes) { "Decoded value size is invalid" }
+        return output.copyOf(outputSize)
     }
 
     private fun requireExactKeys(json: JSONObject, expected: Set<String>) {
