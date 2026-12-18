@@ -89,8 +89,8 @@ class MainActivity : Activity() {
             ): Boolean {
                 val uri = request.url
                 if (uri.scheme == "https" && uri.host == APP_ASSET_HOST) return false
-                if (uri.scheme == "about" || uri.scheme == "data") return false
-                openExternal(uri)
+                if (uri.toString() == "about:blank") return false
+                if (uri.scheme in setOf("https", "http", "mailto")) openExternal(uri)
                 return true
             }
 
