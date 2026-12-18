@@ -41,13 +41,14 @@ class VerifiedContentInstaller(private val context: Context) {
         for (asset in selected) {
             val currentVersion = prefs.getLong(asset.id, 0L)
             if (asset.version < currentVersion) throw SecurityException("Content rollback rejected for ${asset.id}")
-            if (asset.version == currentVersion) {
-                skipped += asset.id
-                continue
-            }
 
             val suffix = if (asset.mimeType == "application/pdf") ".pdf" else ".json"
             val target = File(active, asset.id + suffix)
+            if (asset.version == currentVersion && target.isFile &&
+                sha256(target).equals(asset.sha256, ignoreCase = false)) {
+                skipped += asset.id
+                continue
+            }
             val temp = File(staging, asset.id + ".part")
             try {
                 download(asset, temp)
@@ -104,6 +105,19 @@ class VerifiedContentInstaller(private val context: Context) {
         } finally {
             connection.disconnect()
         }
+    }
+
+    private fun sha256(file: File): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        file.inputStream().buffered().use { input ->
+            val buffer = ByteArray(16 * 1024)
+            while (true) {
+                val read = input.read(buffer)
+                if (read < 0) break
+                digest.update(buffer, 0, read)
+            }
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
     }
 
     private fun validateDownloadedAsset(
