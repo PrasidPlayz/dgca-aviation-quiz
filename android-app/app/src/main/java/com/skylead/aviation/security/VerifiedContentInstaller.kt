@@ -1,6 +1,7 @@
 package com.skylead.aviation.security
 
 import android.content.Context
+import android.system.Os
 import org.json.JSONObject
 import java.io.BufferedInputStream
 import java.io.File
@@ -51,8 +52,8 @@ class VerifiedContentInstaller(private val context: Context) {
             try {
                 download(asset, temp)
                 validateDownloadedAsset(asset, temp)
-                if (target.exists() && !target.delete()) error("Unable to replace previous content")
-                check(temp.renameTo(target)) { "Unable to atomically activate downloaded content" }
+                // Atomic same-filesystem replacement preserves the previous file until commit.
+                Os.rename(temp.absolutePath, target.absolutePath)
                 check(prefs.edit().putLong(asset.id, asset.version).commit()) {
                     "Unable to persist installed content version"
                 }
