@@ -1,37 +1,45 @@
-# SkyLead Android App (Prototype)
+# SkyLead Android App
 
-This directory is the Android app workstream. It is intentionally isolated from the existing website and question banks.
+The Android app is being developed on `android/security-first-prototype`. It is isolated from the production website.
 
-## Product decisions
+## Product rules
 
-- **No accounts or login:** no registration, email/password, Google sign-in, authentication gate, profile or account page.
-- **Open straight into SkyLead:** launch directly to the CPL/ATPL home experience. Keep the path to practice short and obvious.
-- **Offline-first:** downloaded or bundled content and locally saved progress remain usable without an internet connection.
-- **Internet is optional:** use it only for optional content downloads and update checks. Never block app launch or access to already available content because the network is unavailable.
-- **Local progress:** save progress in app-private storage on the device. Do not sync it to a server. Explain that uninstalling the app or losing the device can lose local progress unless the learner exports a backup.
-- Preserve the existing SkyLead CPL/ATPL experience.
-- Download additional question banks individually or by subject when the learner chooses, rather than forcing every bank and PDF into the initial APK.
-- Check for signed content updates when online and safely retain the last known-good content if an update fails.
-- Distribute APKs through GitHub Releases.
+- No account, registration, login, Google sign-in, email/password, profile, authentication gate or account-backed sync.
+- Launch directly into SkyLead. Progress is saved locally on the device.
+- Core learning experience and all current CPL/ATPL question banks are packaged with the app so practice works without internet from first launch.
+- The first Android build intentionally blocks all app WebView network requests. This is a security-first offline foundation, not yet the online updater.
+- The existing SkyLead interface and question-bank JSON files are copied into `app/src/main/assets/site/`. The source website files on `main` are not modified.
+- The current bundle includes 13 question banks (2,150 questions), ATPL index, patch notes and aircraft artwork. Bundling all banks makes the initial APK larger than a selective-download build, but guarantees immediate offline access.
+- External links are handed to Android's browser. They are not loaded inside the app's privileged WebView.
 
-## Security rules
+## Android project
 
-1. Never add accounts, login providers, authentication gates, analytics identity or account-backed sync to this offline app.
-2. Never store signing keys, passwords, API secrets or private credentials in this repository.
-3. Never trust a content manifest until its Ed25519 signature is verified against a public key embedded in the app.
-4. Never accept arbitrary executable JavaScript, HTML, WebAssembly, native libraries or app code as a content update.
-5. Pin content downloads to explicitly allowed HTTPS hosts. Reject unexpected redirects and malformed paths.
-6. Verify file size, SHA-256, schema and bank structure before activating downloaded content.
-7. Download to a temporary file, validate completely, then atomically promote it. Keep the previous valid copy until promotion succeeds.
-8. Store private user data and cached content in app-private storage. Do not request broad storage access.
-9. Keep WebView debugging disabled in release builds and restrict navigation to trusted origins.
-10. Do not treat client-side anti-tamper checks as proof that a device or exam result is trustworthy.
-11. Online content update checks must be optional and must fail open to the last valid offline content, never to unverified content.
+- Native Kotlin Activity with AndroidX WebViewAssetLoader.
+- Local content is served from the HTTPS-style `appassets.androidplatform.net` origin, so relative JSON fetches and Web Storage work without `file://` access.
+- WebView debugging, file access, content access, mixed content and multiple windows are disabled.
+- Script-initiated network requests are denied. Cleartext traffic is disabled.
+- Android app data is excluded from platform backup. There is no cloud account or cloud progress store.
+- Release builds enable R8 shrinking/obfuscation. This raises reverse-engineering effort but is not unbreakable protection.
 
-## Important limitation
+## Build
 
-No app running on a device controlled by its owner can be made uncrackable. Obfuscation, encryption, integrity checks and root/tamper signals raise the effort required but cannot guarantee that a determined attacker cannot inspect locally available questions. Do not advertise offline exams or local scores as cheat-proof.
+Open the `android-app/` folder in Android Studio, or use Gradle 8.13 with JDK 17 and Android SDK platform 36:
 
-## Current status
+```bash
+gradle -p android-app assembleDebug
+```
 
-This is an architecture/bootstrap commit only. No APK has been built or published. No production website files have been changed. See SECURITY-ARCHITECTURE.md for the threat model and staged implementation plan.
+GitHub Actions builds a **debug-only test APK** and retains it as a short-lived workflow artifact. It is not a public release APK and must not be distributed as the final signed app.
+
+## Not implemented yet
+
+- Signed Ed25519 content manifest verification and safe, atomic content updates.
+- Optional online content/PDF downloads and selective bank installation.
+- Owner-controlled release keystore and signed release APK.
+- Device install/offline regression testing and tamper testing.
+
+Do not add network access to the WebView or accept remotely downloaded executable code to shortcut these missing pieces. The signed data-only updater must be implemented as a separate native component.
+
+## Security limitations
+
+No app on a device controlled by its owner can be made impossible to inspect or modify. Offline question content can eventually be extracted. Offline exam scores and timers are not cheat-proof. No APK is ready for public release yet.
