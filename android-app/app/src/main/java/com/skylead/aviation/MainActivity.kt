@@ -3,6 +3,8 @@ package com.skylead.aviation
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Intent
+import android.content.Context
+import java.io.File
 import android.graphics.Color
 import android.net.Uri
 import android.os.Bundle
@@ -22,8 +24,8 @@ import java.io.ByteArrayInputStream
 
 /**
  * Offline-first host for SkyLead's existing static quiz UI.
- * Only packaged assets are served in the privileged WebView. All script-initiated
- * network requests are denied until a signed, data-only updater is implemented.
+ * The privileged WebView serves packaged assets plus verified JSON question banks
+ * from app-private storage. All script-initiated network requests remain denied.
  * User-clicked external links are handed to Android's browser.
  */
 class MainActivity : Activity() {
@@ -41,6 +43,9 @@ class MainActivity : Activity() {
 
         assetLoader = WebViewAssetLoader.Builder()
             .setDomain(APP_ASSET_HOST)
+            // More-specific route wins: verified banks override the matching bundled JSON
+            // filename, while every other site asset falls back to the packaged APK copy.
+            .addPathHandler("/assets/site/", VerifiedContentPathHandler(this))
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
             .build()
 
@@ -114,6 +119,37 @@ class MainActivity : Activity() {
         ))
         if (savedInstanceState == null || webView.restoreState(savedInstanceState) == null) {
             webView.loadUrl("https://$APP_ASSET_HOST/assets/site/index.html")
+        }
+    }
+
+    /**
+     * Exposes only already-verified JSON bank files to the quiz's existing relative fetch()
+     * requests. No PDFs, arbitrary paths, HTML, scripts, or other downloaded files are served.
+     * A missing downloaded bank transparently falls back to the immutable APK asset.
+     */
+    private class VerifiedContentPathHandler(context: Context) : WebViewAssetLoader.PathHandler {
+        private val activeDirectory = File(context.filesDir, "verified-content/active")
+        private val bundledFallback = WebViewAssetLoader.AssetsPathHandler(context, "site")
+
+        override fun handle(path: String): WebResourceResponse? {
+            if (!path.matches(Regex("[a-z0-9][a-z0-9._-]{0,63}\\.json"))) {
+                return bundledFallback.handle(path)
+            }
+            val id = path.removeSuffix(".json")
+            val downloaded = File(activeDirectory, "$id.json")
+            if (!downloaded.isFile) return bundledFallback.handle(path)
+
+            return WebResourceResponse(
+                "application/json",
+                "UTF-8",
+                200,
+                "OK",
+                mapOf(
+                    "Cache-Control" to "no-store",
+                    "X-Content-Type-Options" to "nosniff"
+                ),
+                downloaded.inputStream()
+            )
         }
     }
 
