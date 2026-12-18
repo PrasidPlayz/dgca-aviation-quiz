@@ -33,7 +33,7 @@ GitHub Actions builds a **debug-only test APK** and retains it as a short-lived 
 
 ## Not implemented yet
 
-- Native Ed25519 manifest verification is implemented with strict envelope/payload validation and JVM tests. The app currently has no trusted production public key configured, no network updater, and no content installer. Provisioning a key and implementing safe, atomic downloads remain required.
+- Native Ed25519 manifest verification and a native data-only installer are implemented. The installer enforces HTTPS repository-scoped URLs, no redirects, bounded time/size, exact MIME/length, SHA-256, JSON question structure or PDF magic bytes, private app storage, per-asset monotonic versions and same-filesystem atomic replacement.\n- The installer is not yet connected to a production manifest endpoint. The trusted production public key is intentionally not configured, so online updates remain disabled until the owner provisions and verifies the public key and publishes a signed manifest. No private key belongs in Git or chat.
 - Optional online content/PDF downloads and selective bank installation.
 - Owner-controlled release keystore and signed release APK.
 - Device install/offline regression testing and tamper testing.
