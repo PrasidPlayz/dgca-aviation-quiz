@@ -7,7 +7,7 @@ The Android app is being developed on `android/security-first-prototype`. It is 
 - No account, registration, login, Google sign-in, email/password, profile, authentication gate or account-backed sync.
 - Launch directly into SkyLead. Progress is saved locally on the device.
 - Core learning experience and all current CPL/ATPL question banks are packaged with the app so practice works without internet from first launch.
-- The first Android build intentionally blocks all app WebView network requests. This is a security-first offline foundation, not yet the online updater.
+- The native updater has the Android INTERNET permission, but the privileged WebView remains offline-only. Network access is not granted to page JavaScript.
 - The existing SkyLead interface and question-bank JSON files are copied into `app/src/main/assets/site/`. The source website files on `main` are not modified.
 - The current bundle includes 13 question banks (2,150 questions), ATPL index, patch notes and aircraft artwork. Bundling all banks makes the initial APK larger than a selective-download build, but guarantees immediate offline access.
 - External links are handed to Android's browser. They are not loaded inside the app's privileged WebView.
