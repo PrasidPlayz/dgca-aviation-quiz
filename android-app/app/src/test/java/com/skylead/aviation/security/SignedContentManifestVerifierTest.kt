@@ -57,7 +57,7 @@ class SignedContentManifestVerifierTest {
 
     @Test fun rejectsTamperedPayload() {
         val signed = envelope(validPayload())
-        val altered = String(signed, StandardCharsets.UTF_8).replace("test-key-1", "test-key-2")
+        val altered = String(signed, StandardCharsets.UTF_8).replace("\"payload\":\"", "\"payload\":\"A")
         assertThrows(SecurityException::class.java) {
             SignedContentManifestVerifier.verify(altered.toByteArray(), keys, now)
         }
