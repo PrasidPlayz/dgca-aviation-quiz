@@ -29,11 +29,11 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 if(!html.includes('Content-Security-Policy'))failures.push('app HTML is missing restrictive Content Security Policy');
 const manifest=fs.readFileSync('android-app/app/src/main/AndroidManifest.xml','utf8');
 const kotlin=fs.readFileSync('android-app/app/src/main/java/com/skylead/aviation/MainActivity.kt','utf8');
-if(/android\.permission\.(INTERNET|READ_EXTERNAL_STORAGE|WRITE_EXTERNAL_STORAGE|MANAGE_EXTERNAL_STORAGE|READ_CONTACTS|ACCESS_FINE_LOCATION)/.test(manifest))failures.push('unexpected permission in offline baseline');
+const permissions=[...manifest.matchAll(/<uses-permission android:name=\"([^\"]+)\"/g)].map(m=>m[1]);\nconst allowedPermissions=['android.permission.INTERNET'];\nif(permissions.some(p=>!allowedPermissions.includes(p)))failures.push('unexpected permission in offline baseline: '+permissions.filter(p=>!allowedPermissions.includes(p)).join(', '));\nif(permissions.filter(p=>p==='android.permission.INTERNET').length>1)failures.push('duplicate INTERNET permission');
 for(const [name,needle] of [['debugging disabled','setWebContentsDebuggingEnabled(false)'],['file access disabled','allowFileAccess = false'],['content access disabled','allowContentAccess = false'],['universal file access disabled','allowUniversalAccessFromFileURLs = false'],['mixed content blocked','MIXED_CONTENT_NEVER_ALLOW'],['network requests blocked','Network is disabled in this offline build']]){
  if(!kotlin.includes(needle))failures.push(name+': invariant missing');
 }
 if(kotlin.includes('addJavascriptInterface'))failures.push('JavaScript bridge must not be registered');
 if(failures.length){console.error(failures.join('\n'));process.exit(1);}
 console.log('PASS offline audit: 13 banks, '+total+' questions, all local assets present.');
-console.log('PASS security audit: no network/storage permissions; WebView is local-only.');
+console.log('PASS security audit: only native INTERNET permission; WebView remains local-only and has no storage/device permissions.');
