@@ -75,7 +75,7 @@ class SignedContentManifestVerifierTest {
         val invalid = JSONObject(String(validPayload(), StandardCharsets.UTF_8))
         val asset = invalid.getJSONArray("assets").getJSONObject(0)
         asset.put("url", "https://evil.example/payload.json")
-        assertThrows(SecurityException::class.java) {
+        assertThrows(IllegalArgumentException::class.java) {
             SignedContentManifestVerifier.verify(envelope(invalid.toString().toByteArray()), keys, now)
         }
     }
