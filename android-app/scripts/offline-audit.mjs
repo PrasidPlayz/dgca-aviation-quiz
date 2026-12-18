@@ -25,6 +25,8 @@ for(const file of banks){
 if(total!==2150)failures.push('expected 2,150 questions, found '+total);
 for(const f of ['index.html','patch-notes.json','atpl-question-bank-index.json'])if(!fs.existsSync(path.join(root,f)))failures.push(f+': missing');
 for(const f of ['a320-tech-art.webp','atr72-tech-art.webp','b737-tech-art.webp'])if(!fs.existsSync(path.join(root,'assets/aircraft',f)))failures.push(f+': missing artwork');
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+if(!html.includes('Content-Security-Policy'))failures.push('app HTML is missing restrictive Content Security Policy');
 const manifest=fs.readFileSync('android-app/app/src/main/AndroidManifest.xml','utf8');
 const kotlin=fs.readFileSync('android-app/app/src/main/java/com/skylead/aviation/MainActivity.kt','utf8');
 if(/android\.permission\.(INTERNET|READ_EXTERNAL_STORAGE|WRITE_EXTERNAL_STORAGE|MANAGE_EXTERNAL_STORAGE|READ_CONTACTS|ACCESS_FINE_LOCATION)/.test(manifest))failures.push('unexpected permission in offline baseline');
