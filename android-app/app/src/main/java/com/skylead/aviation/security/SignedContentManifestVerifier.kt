@@ -4,9 +4,8 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.net.URI
 import java.nio.charset.StandardCharsets
-import java.security.KeyFactory
-import java.security.Signature
-import java.security.spec.X509EncodedKeySpec
+import org.bouncycastle.crypto.params.Ed25519PublicKeyParameters
+import org.bouncycastle.crypto.signers.Ed25519Signer
 
 /**
  * Verifies a detached Ed25519 signature before parsing or trusting manifest payload JSON.
@@ -61,12 +60,22 @@ object SignedContentManifestVerifier {
         val signatureBytes = decodeBase64Url(envelope.getString("signature"), 128)
         require(signatureBytes.size == 64) { "Invalid Ed25519 signature length" }
 
-        val publicKey = KeyFactory.getInstance("Ed25519")
-            .generatePublic(X509EncodedKeySpec(publicKeyBytes))
-        val verifier = Signature.getInstance("Ed25519")
-        verifier.initVerify(publicKey)
-        verifier.update(payloadBytes)
-        if (!verifier.verify(signatureBytes)) {
+        // Android's built-in Ed25519 JCA provider exists only from API 33. Use the
+        // lightweight Bouncy Castle verifier so the app's API 24+ devices are supported.
+        val spkiPrefix = byteArrayOf(
+            0x30, 0x2a, 0x30, 0x05, 0x06, 0x03, 0x2b, 0x65, 0x70, 0x03, 0x21, 0x00
+        )
+        require(publicKeyBytes.size == 44 &&
+            spkiPrefix.contentEquals(publicKeyBytes.copyOfRange(0, spkiPrefix.size))) {
+            "Invalid Ed25519 public key encoding"
+        }
+        val publicKey = Ed25519PublicKeyParameters(
+            publicKeyBytes.copyOfRange(spkiPrefix.size, publicKeyBytes.size), 0
+        )
+        val verifier = Ed25519Signer()
+        verifier.init(false, publicKey)
+        verifier.update(payloadBytes, 0, payloadBytes.size)
+        if (!verifier.verifySignature(signatureBytes)) {
             throw SecurityException("Manifest signature verification failed")
         }
 
