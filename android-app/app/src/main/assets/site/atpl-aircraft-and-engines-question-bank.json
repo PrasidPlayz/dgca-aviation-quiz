@@ -1,0 +1,5265 @@
+{
+  "title": "DGCA ATPL Aircraft & Engines (Technical General)",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "available",
+  "plannedQuestions": 200,
+  "questionsCompleted": 200,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E: Aircraft and Engines",
+    "General aircraft systems and principles; type-specific limitations excluded"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Principles of Flight",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Aircraft & Engine Technical General",
+      "start": 6,
+      "end": 80
+    },
+    {
+      "id": 3,
+      "title": "Piston Engines & Propellers",
+      "start": 81,
+      "end": 120
+    },
+    {
+      "id": 4,
+      "title": "Aircraft Systems & Structures",
+      "start": 121,
+      "end": 140
+    },
+    {
+      "id": 5,
+      "title": "Fuel, Piston Engine, Propeller & Lubrication Systems",
+      "start": 141,
+      "end": 160
+    },
+    {
+      "id": 6,
+      "title": "Gas Turbine Engine Operation, Indications & Fire Protection",
+      "start": 161,
+      "end": 180
+    },
+    {
+      "id": 7,
+      "title": "Electrical, Flight Controls, Hydraulic, Ice & Cabin Systems",
+      "start": 181,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What happens to the lift coefficient required to maintain level flight if aircraft weight increases while speed and configuration remain unchanged?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases"
+        },
+        {
+          "value": "B",
+          "label": "It decreases because the wing carries less load"
+        },
+        {
+          "value": "C",
+          "label": "It remains unchanged because speed is constant"
+        },
+        {
+          "value": "D",
+          "label": "It becomes zero when the centre of gravity is fixed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In steady level flight, lift must balance weight. If weight increases while speed, density and configuration remain unchanged, the wing must produce a higher lift coefficient, normally requiring a higher angle of attack."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What is the principal aerodynamic effect of extending a conventional trailing-edge flap?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It reduces camber and maximum lift"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates induced drag at every speed"
+        },
+        {
+          "value": "C",
+          "label": "It increases wing camber and usually increases both lift and drag"
+        },
+        {
+          "value": "D",
+          "label": "It changes only the aircraft's centre of gravity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A conventional trailing-edge flap increases wing camber and often effective wing area. This raises lift capability at a given angle of attack but also increases drag; the exact effect depends on flap design and setting."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "For a given aircraft configuration and weight, what happens to stall speed when load factor increases?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases directly in proportion to load factor"
+        },
+        {
+          "value": "B",
+          "label": "It increases with the square root of load factor"
+        },
+        {
+          "value": "C",
+          "label": "It decreases as load factor rises"
+        },
+        {
+          "value": "D",
+          "label": "It is independent of load factor"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In a coordinated level turn, required lift increases with load factor. Stall speed varies with the square root of load factor, assuming the same weight, configuration and conditions, so increasing load factor raises stall speed."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What is the primary cause of induced drag?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Skin friction alone creates induced drag"
+        },
+        {
+          "value": "B",
+          "label": "A stalled engine produces the wing's induced drag"
+        },
+        {
+          "value": "C",
+          "label": "The boundary layer becomes fully turbulent"
+        },
+        {
+          "value": "D",
+          "label": "The pressure difference around a finite wing produces trailing vortices and downwash"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pressure differences around a finite wing create trailing vortices and downwash. The lift vector is tilted rearwards, producing induced drag, which becomes especially significant at high lift coefficients and low speeds."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Principles of Flight",
+      "question": "What is the usual aerodynamic consequence of moving an aircraft's centre of gravity aft, within approved limits?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally reduces longitudinal static stability"
+        },
+        {
+          "value": "B",
+          "label": "It always increases longitudinal static stability"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on stability or trim"
+        },
+        {
+          "value": "D",
+          "label": "It moves the aerodynamic centre to the wing tip"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Moving the centre of gravity aft generally reduces the stabilising moment arm between the centre of gravity and tailplane, reducing longitudinal static stability. Exceeding the approved aft limit can make handling and recovery unsafe."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "In a basic gas turbine engine, what is the primary function of the compressor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To extract all energy from the exhaust before it leaves the engine"
+        },
+        {
+          "value": "B",
+          "label": "To meter fuel into the combustion chamber"
+        },
+        {
+          "value": "C",
+          "label": "To increase air pressure by mechanical compression"
+        },
+        {
+          "value": "D",
+          "label": "To reverse the direction of exhaust flow"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The compressor raises the pressure of incoming air before it enters the combustor. This supports efficient combustion and expansion through the turbine; compressor work is a major part of the engine's internal power requirement."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the main function of the turbine in a turbojet or turbofan core?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase inlet air pressure without consuming power"
+        },
+        {
+          "value": "B",
+          "label": "To drive the compressor and accessories by extracting energy from the gas stream"
+        },
+        {
+          "value": "C",
+          "label": "To meter fuel to the combustor"
+        },
+        {
+          "value": "D",
+          "label": "To cool the exhaust below ambient temperature"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The turbine extracts energy from the hot gas leaving the combustor. This energy drives the compressor and accessories, while remaining gas energy contributes to exhaust thrust."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of a combustor in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To compress the incoming air"
+        },
+        {
+          "value": "B",
+          "label": "To extract shaft power from the exhaust"
+        },
+        {
+          "value": "C",
+          "label": "To reduce gas temperature before the turbine"
+        },
+        {
+          "value": "D",
+          "label": "To burn fuel in compressed airflow and raise gas temperature"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The combustor mixes fuel with compressed air and burns it continuously. It raises gas temperature and energy while limiting pressure loss before the gas expands through the turbine and exhaust."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal purpose of a variable stator vane system in some axial compressors?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control airflow incidence and maintain compressor stability across operating conditions"
+        },
+        {
+          "value": "B",
+          "label": "To vary the engine's fuel grade automatically"
+        },
+        {
+          "value": "C",
+          "label": "To reverse the compressor rotor during descent"
+        },
+        {
+          "value": "D",
+          "label": "To regulate cabin pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Variable stator vanes change airflow angle into downstream compressor stages. This helps maintain suitable incidence and efficiency as engine speed and airflow change, reducing the risk of stall or surge."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is compressor surge?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A stable increase in compressor pressure ratio"
+        },
+        {
+          "value": "B",
+          "label": "A normal ignition sequence during engine start"
+        },
+        {
+          "value": "C",
+          "label": "An unstable compressor condition involving loss of normal pressure rise and possible flow reversal"
+        },
+        {
+          "value": "D",
+          "label": "A turbine overspeed caused only by propeller pitch"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Compressor surge is an unstable condition in which the compressor cannot sustain its required pressure rise and normal airflow. It may involve oscillating or reversed flow, bangs, vibration and parameter fluctuations."
+    },
+    {
+      "id": 11,
+      "section": 2,
+      "topic": "Electrical Systems",
+      "question": "What is the main function of a transformer in an aircraft AC electrical system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert hydraulic pressure into electrical energy"
+        },
+        {
+          "value": "B",
+          "label": "To change AC voltage levels by electromagnetic induction"
+        },
+        {
+          "value": "C",
+          "label": "To store DC energy chemically"
+        },
+        {
+          "value": "D",
+          "label": "To distribute fuel between engine feed lines"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A transformer transfers energy between AC circuits through electromagnetic induction and changes voltage and current according to its turns ratio. A conventional transformer requires changing magnetic flux and does not directly transform steady DC."
+    },
+    {
+      "id": 12,
+      "section": 2,
+      "topic": "Electrical Systems",
+      "question": "What is the purpose of a rectifier?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert DC into variable-frequency AC"
+        },
+        {
+          "value": "B",
+          "label": "To increase the frequency of an AC supply"
+        },
+        {
+          "value": "C",
+          "label": "To isolate a hydraulic leak"
+        },
+        {
+          "value": "D",
+          "label": "To convert alternating current into direct current"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A rectifier converts alternating current into direct current, commonly using semiconductor devices. Aircraft transformer-rectifier units supply DC buses from AC generation, with regulation and filtering as required."
+    },
+    {
+      "id": 13,
+      "section": 2,
+      "topic": "Electrical Systems",
+      "question": "Why are aircraft electrical buses divided into sections?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To distribute power and permit isolation of faulty circuits or loads"
+        },
+        {
+          "value": "B",
+          "label": "To increase the voltage of every connected generator"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate the need for circuit protection"
+        },
+        {
+          "value": "D",
+          "label": "To convert all AC loads into mechanical loads"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Electrical buses distribute power and allow faulty sections or loads to be isolated. Essential buses can preserve power to critical equipment after certain failures, while circuit protection limits damage."
+    },
+    {
+      "id": 14,
+      "section": 2,
+      "topic": "Hydraulic Systems",
+      "question": "Why are hydraulic systems widely used for high-force aircraft actuation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hydraulic fluid is lighter than air under all conditions"
+        },
+        {
+          "value": "B",
+          "label": "Hydraulic pressure is generated without a pump or other source"
+        },
+        {
+          "value": "C",
+          "label": "Hydraulic fluid transmits large forces through compact actuators because it is relatively incompressible"
+        },
+        {
+          "value": "D",
+          "label": "Hydraulic systems do not require seals or valves"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hydraulic systems transmit force through pressurised fluid. Because hydraulic fluid is relatively incompressible, high forces can be produced with compact actuators and precise control, but pumps, reservoirs, filters and valves are required."
+    },
+    {
+      "id": 15,
+      "section": 2,
+      "topic": "Hydraulic Systems",
+      "question": "What is the purpose of an accumulator in a hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove all contaminants from hydraulic fluid"
+        },
+        {
+          "value": "B",
+          "label": "To store energy in pressurised fluid and help damp pressure fluctuations"
+        },
+        {
+          "value": "C",
+          "label": "To convert hydraulic pressure directly into electrical frequency"
+        },
+        {
+          "value": "D",
+          "label": "To prevent any pressure rise in the system"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A hydraulic accumulator stores energy by holding fluid under pressure against a gas charge, spring or other mechanism. It can supplement pump output, damp pressure pulsations and provide limited reserve operation depending on design."
+    },
+    {
+      "id": 16,
+      "section": 2,
+      "topic": "Aircraft Structures",
+      "question": "What is the primary purpose of a fail-safe structural design philosophy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To guarantee that fatigue cracks cannot form"
+        },
+        {
+          "value": "B",
+          "label": "To make every structural component infinitely strong"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate the need for inspection"
+        },
+        {
+          "value": "D",
+          "label": "To prevent a local structural failure from immediately causing catastrophic failure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fail-safe design seeks to prevent local structural failure from immediately causing catastrophic loss. Alternate load paths or load redistribution may be used, but inspection and maintenance remain essential."
+    },
+    {
+      "id": 17,
+      "section": 2,
+      "topic": "Aircraft Structures",
+      "question": "What is metal fatigue?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Progressive material damage caused by repeated or fluctuating stress cycles"
+        },
+        {
+          "value": "B",
+          "label": "A single overload that always causes immediate fracture"
+        },
+        {
+          "value": "C",
+          "label": "A reversible elastic deformation with no material damage"
+        },
+        {
+          "value": "D",
+          "label": "A corrosion process caused only by water"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fatigue is progressive material damage caused by repeated or fluctuating stresses. Cracks can initiate and grow even when individual stress cycles are below ultimate strength, making inspection and life management essential."
+    },
+    {
+      "id": 18,
+      "section": 2,
+      "topic": "Pressurisation & Environmental Control",
+      "question": "What is the main purpose of cabin pressurisation in high-altitude flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To keep the cabin at outside ambient pressure at all altitudes"
+        },
+        {
+          "value": "B",
+          "label": "To provide oxygen without controlling cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To maintain cabin pressure at a suitable level for occupants within system limits"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for cabin ventilation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cabin pressurisation maintains a controlled cabin altitude by regulating air inflow and outflow. It permits flight at altitudes where outside pressure is too low for normal occupant function, within system and structural limits."
+    },
+    {
+      "id": 19,
+      "section": 2,
+      "topic": "Pressurisation & Environmental Control",
+      "question": "What does cabin differential pressure represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between cabin temperature and outside temperature"
+        },
+        {
+          "value": "B",
+          "label": "The difference between cabin pressure and outside ambient pressure"
+        },
+        {
+          "value": "C",
+          "label": "The pressure difference between two hydraulic reservoirs"
+        },
+        {
+          "value": "D",
+          "label": "The difference between cabin altitude and aircraft altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cabin differential pressure is the pressure inside the pressurised fuselage minus outside ambient pressure. It is a key structural limit because the fuselage must withstand the resulting pressure load."
+    },
+    {
+      "id": 20,
+      "section": 2,
+      "topic": "Ice & Rain Protection",
+      "question": "Why is ice accretion on an aircraft wing hazardous?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice always improves laminar flow and raises maximum lift"
+        },
+        {
+          "value": "B",
+          "label": "Ice affects only the aircraft's paint finish"
+        },
+        {
+          "value": "C",
+          "label": "Ice reduces drag without affecting stall characteristics"
+        },
+        {
+          "value": "D",
+          "label": "Ice can disrupt airflow, increase drag and weight, and reduce maximum lift"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ice changes wing shape and surface roughness. It can cause earlier flow separation, increase drag and weight, reduce lift and raise stall speed, so approved detection and protection procedures must be followed."
+    },
+    {
+      "id": 21,
+      "section": 2,
+      "topic": "Piston Engines",
+      "question": "In a four-stroke piston engine, during which stroke is the fuel-air charge compressed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compression stroke"
+        },
+        {
+          "value": "B",
+          "label": "Power stroke"
+        },
+        {
+          "value": "C",
+          "label": "Exhaust stroke"
+        },
+        {
+          "value": "D",
+          "label": "Intake stroke"
+        }
+      ],
+      "answer": "A",
+      "explanation": "During the compression stroke, the piston moves toward top dead centre with the valves closed, compressing the charge before ignition. The four strokes are intake, compression, power and exhaust, completed over two crankshaft revolutions in a conventional four-stroke engine."
+    },
+    {
+      "id": 22,
+      "section": 2,
+      "topic": "Piston Engines",
+      "question": "What is detonation in a spark-ignition piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignition of the charge before the spark occurs"
+        },
+        {
+          "value": "B",
+          "label": "Normal flame propagation across the combustion chamber"
+        },
+        {
+          "value": "C",
+          "label": "Abnormal rapid combustion of the unburned end-gas after normal ignition, producing pressure waves"
+        },
+        {
+          "value": "D",
+          "label": "A failure of the exhaust valve to open"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Detonation is abnormal combustion in which the remaining unburned end-gas auto-ignites after normal spark initiation. It creates rapid pressure rises and shock waves that can damage engine components. It differs from pre-ignition, where the charge ignites before the scheduled spark."
+    },
+    {
+      "id": 23,
+      "section": 2,
+      "topic": "Piston Engines",
+      "question": "What is pre-ignition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Normal combustion after the spark plug fires"
+        },
+        {
+          "value": "B",
+          "label": "Ignition of the charge before the scheduled spark, often from a hot spot"
+        },
+        {
+          "value": "C",
+          "label": "A delay in exhaust valve opening"
+        },
+        {
+          "value": "D",
+          "label": "Fuel vapour forming in the tank"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pre-ignition occurs when the fuel-air charge ignites before the scheduled spark, often due to an overheated component or deposit acting as an ignition source. It can cause severe overheating and damage and may lead to detonation."
+    },
+    {
+      "id": 24,
+      "section": 2,
+      "topic": "Piston Engines",
+      "question": "What is the main purpose of a turbocharger on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce the compression ratio to zero"
+        },
+        {
+          "value": "B",
+          "label": "To cool engine oil by ram air"
+        },
+        {
+          "value": "C",
+          "label": "To drive the propeller directly"
+        },
+        {
+          "value": "D",
+          "label": "To use exhaust-gas energy to drive a compressor that increases intake air pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A turbocharger uses energy from exhaust gases to drive a turbine connected to a compressor. The compressor raises intake manifold pressure, allowing the engine to maintain power at higher altitudes than a naturally aspirated engine, within its operating limits."
+    },
+    {
+      "id": 25,
+      "section": 2,
+      "topic": "Propellers",
+      "question": "What is the purpose of a constant-speed propeller governor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To adjust blade pitch to maintain the selected engine/propeller RPM"
+        },
+        {
+          "value": "B",
+          "label": "To keep the aircraft at a constant groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "To control cabin pressure"
+        },
+        {
+          "value": "D",
+          "label": "To regulate fuel temperature"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A constant-speed propeller governor senses RPM and adjusts blade angle to maintain the selected speed. When RPM tends to increase, the governor typically commands a coarser blade angle; when RPM tends to decrease, it commands a finer angle, within system limits."
+    },
+    {
+      "id": 26,
+      "section": 2,
+      "topic": "Propellers",
+      "question": "What is the aerodynamic purpose of feathering a propeller?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase propeller thrust at idle"
+        },
+        {
+          "value": "B",
+          "label": "To reverse the engine rotation"
+        },
+        {
+          "value": "C",
+          "label": "To align the blades more nearly with the airflow and reduce drag after an engine failure"
+        },
+        {
+          "value": "D",
+          "label": "To increase blade camber for take-off"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Feathering turns the propeller blades to a high-pitch position that presents minimal frontal area to the airflow. This reduces drag from a windmilling propeller after an engine failure. The procedure and feathering system vary by aircraft."
+    },
+    {
+      "id": 27,
+      "section": 2,
+      "topic": "Fuel Systems",
+      "question": "Why is water contamination in aviation fuel hazardous?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Water increases the fuel's energy content"
+        },
+        {
+          "value": "B",
+          "label": "Water can freeze, obstruct filters or lines, and interrupt fuel delivery"
+        },
+        {
+          "value": "C",
+          "label": "Water improves combustion stability"
+        },
+        {
+          "value": "D",
+          "label": "Water prevents microbial growth in all tanks"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Water contamination can freeze at low temperatures and obstruct filters or fuel lines, interrupting fuel flow. Water can also contribute to corrosion and microbial growth in some fuel systems. Fuel sampling, drainage and approved handling procedures help manage contamination."
+    },
+    {
+      "id": 28,
+      "section": 2,
+      "topic": "Fuel Systems",
+      "question": "What is the purpose of a fuel crossfeed system in a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transfer hydraulic fluid between systems"
+        },
+        {
+          "value": "B",
+          "label": "To increase fuel octane rating"
+        },
+        {
+          "value": "C",
+          "label": "To drain all tanks simultaneously"
+        },
+        {
+          "value": "D",
+          "label": "To allow fuel from one tank or system to supply an engine normally fed from another side, as designed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A crossfeed system allows fuel to be supplied to an engine from a different tank or feed system when the aircraft design permits. It can support fuel balancing and abnormal operations, but valve configuration and limitations are aircraft-specific."
+    },
+    {
+      "id": 29,
+      "section": 2,
+      "topic": "Fuel Systems",
+      "question": "What is the main purpose of an engine-driven fuel pump?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To supply fuel at the pressure and flow required by the engine fuel system"
+        },
+        {
+          "value": "B",
+          "label": "To increase the aircraft's electrical frequency"
+        },
+        {
+          "value": "C",
+          "label": "To cool the landing gear brakes"
+        },
+        {
+          "value": "D",
+          "label": "To measure fuel density directly"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An engine-driven fuel pump provides fuel at the pressure and flow required by the engine fuel-control system. Many aircraft also have electrically driven boost or auxiliary pumps for starting, backup, priming or other specified functions."
+    },
+    {
+      "id": 30,
+      "section": 2,
+      "topic": "Lubrication Systems",
+      "question": "Which is a primary function of engine lubricating oil?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase combustion chamber pressure"
+        },
+        {
+          "value": "B",
+          "label": "Replace the need for engine cooling"
+        },
+        {
+          "value": "C",
+          "label": "Reduce friction and wear while helping remove heat and contaminants"
+        },
+        {
+          "value": "D",
+          "label": "Control propeller blade angle directly"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Lubricating oil forms a film between moving parts to reduce friction and wear. It also carries heat away, helps suspend contaminants for filtration, provides corrosion protection and may contribute to sealing in some engine designs."
+    },
+    {
+      "id": 31,
+      "section": 2,
+      "topic": "Lubrication Systems",
+      "question": "What should a pilot consider when an abnormal low oil-pressure indication occurs?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Assume it is harmless if oil temperature is normal"
+        },
+        {
+          "value": "B",
+          "label": "Treat it as a potentially serious condition and follow the aircraft's checklist and limitations"
+        },
+        {
+          "value": "C",
+          "label": "Increase power to restore pressure without reference to procedure"
+        },
+        {
+          "value": "D",
+          "label": "Ignore it until the next scheduled inspection"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Low oil pressure can indicate loss of lubrication supply or a system fault and may lead to rapid engine damage. The crew should verify indications as appropriate and follow the aircraft flight manual or checklist, considering associated oil temperature and other parameters."
+    },
+    {
+      "id": 32,
+      "section": 2,
+      "topic": "Fire Protection",
+      "question": "What is the purpose of an aircraft engine fire detection system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To extinguish every fire automatically in all installations"
+        },
+        {
+          "value": "B",
+          "label": "To control fuel quantity"
+        },
+        {
+          "value": "C",
+          "label": "To monitor cabin oxygen pressure"
+        },
+        {
+          "value": "D",
+          "label": "To detect conditions indicative of fire or overheat and alert the crew"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A fire detection system senses temperature or other fire-related conditions in protected zones and provides cockpit warning. Detection and extinguishing are separate functions; the crew must carry out the aircraft-specific checklist and verify the correct system response."
+    },
+    {
+      "id": 33,
+      "section": 2,
+      "topic": "Fire Protection",
+      "question": "Why must the correct fire-extinguishing agent and procedure be used for a particular aircraft installation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Agent effectiveness, material compatibility and system design differ by hazard and installation"
+        },
+        {
+          "value": "B",
+          "label": "All agents are interchangeable in every aircraft"
+        },
+        {
+          "value": "C",
+          "label": "The agent is selected only by cabin temperature"
+        },
+        {
+          "value": "D",
+          "label": "The same procedure applies to every engine type"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fire-extinguishing agents and distribution systems are selected for particular hazards and installations. Effectiveness, material compatibility, toxicity, environmental constraints and aircraft design all matter. Flight crew should use the approved procedure and not substitute agents or techniques."
+    },
+    {
+      "id": 34,
+      "section": 2,
+      "topic": "Oxygen & Pressurisation",
+      "question": "What is the main purpose of supplemental oxygen for flight crew at altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase cabin pressure mechanically"
+        },
+        {
+          "value": "B",
+          "label": "To cool the flight deck"
+        },
+        {
+          "value": "C",
+          "label": "To maintain adequate oxygenation when ambient pressure is insufficient"
+        },
+        {
+          "value": "D",
+          "label": "To replace the aircraft's pressurisation controller"
+        }
+      ],
+      "answer": "C",
+      "explanation": "As altitude increases, ambient pressure and oxygen partial pressure decrease. Supplemental oxygen helps maintain adequate oxygenation and cognitive function when cabin altitude or operating conditions require it. The applicable use requirements and equipment procedures depend on regulation and aircraft fit."
+    },
+    {
+      "id": 35,
+      "section": 2,
+      "topic": "Oxygen & Pressurisation",
+      "question": "What is a rapid decompression?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A slow increase in cabin pressure during climb"
+        },
+        {
+          "value": "B",
+          "label": "A rapid loss of cabin pressure that causes cabin altitude to rise quickly"
+        },
+        {
+          "value": "C",
+          "label": "A normal cabin pressure schedule change"
+        },
+        {
+          "value": "D",
+          "label": "A reduction in outside air temperature only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rapid decompression is a sudden loss of cabin pressure, causing cabin altitude to rise quickly. It may be accompanied by noise, fogging, temperature change and structural effects. Immediate crew actions are governed by the aircraft checklist, including oxygen use and emergency descent where required."
+    },
+    {
+      "id": 36,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "What is the primary function of a trim system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace the primary flight controls"
+        },
+        {
+          "value": "B",
+          "label": "To increase engine thrust"
+        },
+        {
+          "value": "C",
+          "label": "To control cabin temperature"
+        },
+        {
+          "value": "D",
+          "label": "To relieve sustained control forces by adjusting the aerodynamic balance of the aircraft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A trim system reduces the control force the pilot must maintain by adjusting an aerodynamic trim surface or control system reference. It does not replace the primary flight controls and must be used in accordance with the aircraft's procedures and limitations."
+    },
+    {
+      "id": 37,
+      "section": 2,
+      "topic": "Flight Controls",
+      "question": "What is a common function of spoilers on an aircraft wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce lift and increase drag when deployed"
+        },
+        {
+          "value": "B",
+          "label": "To increase lift without increasing drag"
+        },
+        {
+          "value": "C",
+          "label": "To control fuel pressure"
+        },
+        {
+          "value": "D",
+          "label": "To provide yaw stability only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Spoilers disrupt airflow over the wing, reducing lift and increasing drag. Depending on aircraft design, they may be used as speed brakes in flight, assist roll control, and deploy on landing to dump lift and improve wheel braking effectiveness."
+    },
+    {
+      "id": 38,
+      "section": 2,
+      "topic": "Landing Gear & Brakes",
+      "question": "What is the purpose of a landing gear squat switch or air-ground sensor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure tyre pressure during flight"
+        },
+        {
+          "value": "B",
+          "label": "To control the aircraft's magnetic compass"
+        },
+        {
+          "value": "C",
+          "label": "To provide an indication of whether the aircraft is on the ground or airborne for system logic"
+        },
+        {
+          "value": "D",
+          "label": "To determine runway slope"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Air-ground sensing provides the aircraft systems with information about whether the aircraft is on the ground or airborne. It may influence functions such as thrust reverser logic, landing gear warnings, flight control modes and other interlocks, depending on the aircraft."
+    },
+    {
+      "id": 39,
+      "section": 2,
+      "topic": "Landing Gear & Brakes",
+      "question": "What is the purpose of an anti-skid braking system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase brake pressure continuously regardless of wheel speed"
+        },
+        {
+          "value": "B",
+          "label": "To reduce wheel locking and optimise braking while maintaining directional control"
+        },
+        {
+          "value": "C",
+          "label": "To replace the parking brake"
+        },
+        {
+          "value": "D",
+          "label": "To extend the landing gear automatically"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An anti-skid system monitors wheel deceleration or slip and modulates brake pressure to reduce the likelihood of wheel lock. This helps preserve tyre/runway friction, braking effectiveness and directional control. System logic and limitations vary by aircraft."
+    },
+    {
+      "id": 40,
+      "section": 2,
+      "topic": "Ice & Environmental Systems",
+      "question": "What is the difference between anti-icing and de-icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Anti-icing removes ice only after landing; de-icing prevents all cloud formation"
+        },
+        {
+          "value": "B",
+          "label": "They are identical terms for every aircraft system"
+        },
+        {
+          "value": "C",
+          "label": "De-icing is used only for windscreen heating"
+        },
+        {
+          "value": "D",
+          "label": "Anti-icing prevents or limits ice accretion; de-icing removes ice after it has formed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Anti-icing systems are intended to prevent or limit ice accretion on protected surfaces, while de-icing systems remove ice after it has accumulated. Some systems have combined capabilities. The aircraft manual defines the correct use, limitations and operating procedures."
+    },
+    {
+      "id": 41,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What does bypass ratio compare in a turbofan engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The mass flow of bypass air with the mass flow through the engine core"
+        },
+        {
+          "value": "B",
+          "label": "Fuel flow with oil flow"
+        },
+        {
+          "value": "C",
+          "label": "Turbine pressure with compressor pressure"
+        },
+        {
+          "value": "D",
+          "label": "Exhaust temperature with inlet temperature"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bypass ratio is the ratio of mass flow that bypasses the core to mass flow through the core. It is a defining feature of turbofan architecture."
+    },
+    {
+      "id": 42,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the main purpose of the bypass duct in a high-bypass turbofan?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To route all fan air through the combustor"
+        },
+        {
+          "value": "B",
+          "label": "To provide hydraulic pressure for flight controls"
+        },
+        {
+          "value": "C",
+          "label": "To guide fan air around the core so it contributes to propulsive thrust"
+        },
+        {
+          "value": "D",
+          "label": "To prevent the fan from producing thrust"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A large proportion of air in a high-bypass turbofan avoids the core. Accelerating this bypass flow provides a substantial share of thrust efficiently."
+    },
+    {
+      "id": 43,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the function of stator vanes in an axial compressor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To rotate the compressor shaft electrically"
+        },
+        {
+          "value": "B",
+          "label": "To diffuse and redirect airflow toward the next rotor stage at a suitable angle"
+        },
+        {
+          "value": "C",
+          "label": "To ignite the fuel-air mixture"
+        },
+        {
+          "value": "D",
+          "label": "To seal the engine exhaust nozzle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Stator vanes are stationary blade rows that turn and diffuse the airflow between rotor stages, helping establish suitable incidence and pressure rise."
+    },
+    {
+      "id": 44,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why are multiple compressor stages used in an axial-flow engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because one stage cannot move air"
+        },
+        {
+          "value": "B",
+          "label": "To reduce total pressure to ambient"
+        },
+        {
+          "value": "C",
+          "label": "So each stage can burn a separate fuel charge"
+        },
+        {
+          "value": "D",
+          "label": "To achieve a large overall pressure rise through successive stages"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An axial compressor builds pressure ratio across successive rotor and stator stages. Distributing the work helps manage aerodynamic loading and efficiency."
+    },
+    {
+      "id": 45,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of compressor bleed valves on some engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To improve compressor stability during starting and selected low-speed conditions"
+        },
+        {
+          "value": "B",
+          "label": "To inject oil into the combustor"
+        },
+        {
+          "value": "C",
+          "label": "To pressurise the cabin by venting the fuselage"
+        },
+        {
+          "value": "D",
+          "label": "To reverse airflow through the engine"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bleed valves unload selected compressor stages at low speeds, improving surge margin during start and transients. Their logic is engine-specific."
+    },
+    {
+      "id": 46,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is meant by an engine spool?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A removable fuel tank in the nacelle"
+        },
+        {
+          "value": "B",
+          "label": "An electrical bus for igniters"
+        },
+        {
+          "value": "C",
+          "label": "A compressor and turbine assembly mechanically connected by a common shaft"
+        },
+        {
+          "value": "D",
+          "label": "A fixed nozzle that changes exhaust direction"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A spool is a compressor-turbine group connected by a shaft. Multi-spool engines allow different compressor groups to operate at different speeds."
+    },
+    {
+      "id": 47,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why are turbine blades cooled internally on many modern engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool fuel before it enters the tanks"
+        },
+        {
+          "value": "B",
+          "label": "To limit blade metal temperature under very hot gas-flow conditions"
+        },
+        {
+          "value": "C",
+          "label": "To increase blade mass during operation"
+        },
+        {
+          "value": "D",
+          "label": "To prevent the compressor from rotating"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cooling air routed through blade passages reduces metal temperature and helps protect turbine components from thermal stress and material degradation."
+    },
+    {
+      "id": 48,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal role of a turbojet exhaust nozzle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To compress inlet air before the compressor"
+        },
+        {
+          "value": "B",
+          "label": "To meter fuel into the combustor"
+        },
+        {
+          "value": "C",
+          "label": "To drive hydraulic pumps directly"
+        },
+        {
+          "value": "D",
+          "label": "To expand and accelerate exhaust gas, contributing to net thrust"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The nozzle converts available gas pressure and thermal energy into exhaust velocity. The resulting momentum change contributes to engine thrust."
+    },
+    {
+      "id": 49,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is meant by net thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gross thrust adjusted for the momentum of the incoming air and fuel flow"
+        },
+        {
+          "value": "B",
+          "label": "Gross thrust plus the aircraft's weight"
+        },
+        {
+          "value": "C",
+          "label": "Shaft power delivered to the accessory gearbox"
+        },
+        {
+          "value": "D",
+          "label": "Force produced by the landing gear during braking"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Net thrust accounts for incoming-air momentum as well as outgoing exhaust and fuel. It represents the useful propulsive force produced by the engine."
+    },
+    {
+      "id": 50,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "How can compressor fouling affect engine performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases compressor efficiency"
+        },
+        {
+          "value": "B",
+          "label": "It raises the fuel's heating value"
+        },
+        {
+          "value": "C",
+          "label": "It can disturb blade aerodynamics and reduce compressor efficiency or airflow"
+        },
+        {
+          "value": "D",
+          "label": "It prevents all compressor stall conditions"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Deposits change blade surface roughness and profile. This can reduce airflow and pressure ratio, increase fuel consumption for a given thrust, and raise temperatures."
+    },
+    {
+      "id": 51,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of inlet guide vanes where fitted?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate the cabin outflow valve"
+        },
+        {
+          "value": "B",
+          "label": "To condition airflow entering the compressor by setting its direction and swirl"
+        },
+        {
+          "value": "C",
+          "label": "To direct hydraulic fluid to the nose gear"
+        },
+        {
+          "value": "D",
+          "label": "To measure exhaust oxygen content"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Inlet guide vanes establish a suitable airflow pattern at the first compressor rotor. Their configuration varies with engine design."
+    },
+    {
+      "id": 52,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What can foreign-object damage to a fan or compressor blade cause?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An automatic improvement in pressure ratio"
+        },
+        {
+          "value": "B",
+          "label": "A guaranteed reduction in exhaust temperature"
+        },
+        {
+          "value": "C",
+          "label": "No effect unless the blade separates"
+        },
+        {
+          "value": "D",
+          "label": "Disturbed airflow, vibration, reduced performance or further mechanical damage"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Blade damage can disturb aerodynamic loading and create imbalance or stress concentrations. Inspection and dispatch decisions use approved maintenance criteria."
+    },
+    {
+      "id": 53,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why does high ambient temperature generally reduce available turbine-engine thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lower air density reduces inlet mass flow and available engine performance"
+        },
+        {
+          "value": "B",
+          "label": "Hot air always increases inlet mass flow"
+        },
+        {
+          "value": "C",
+          "label": "High temperature eliminates compressor work"
+        },
+        {
+          "value": "D",
+          "label": "Ambient temperature has no effect on engine performance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "High temperature and pressure altitude reduce inlet density. Lower mass airflow and engine limits generally reduce available thrust; actual effects require engine data."
+    },
+    {
+      "id": 54,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of a variable-area exhaust nozzle on engines designed with one?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control fuel quantity in wing tanks"
+        },
+        {
+          "value": "B",
+          "label": "To change landing gear geometry"
+        },
+        {
+          "value": "C",
+          "label": "To adjust nozzle throat area for different engine operating conditions"
+        },
+        {
+          "value": "D",
+          "label": "To regulate passenger oxygen flow"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Variable nozzle geometry helps match engine pressure and flow conditions across operating regimes. It is not fitted to every turbine engine."
+    },
+    {
+      "id": 55,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of a thrust reverser?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase forward thrust during cruise"
+        },
+        {
+          "value": "B",
+          "label": "To redirect propulsive flow and produce a decelerating force"
+        },
+        {
+          "value": "C",
+          "label": "To stop the compressor after shutdown"
+        },
+        {
+          "value": "D",
+          "label": "To replace wheel brakes in all conditions"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A thrust reverser redirects engine flow to assist deceleration. It supplements wheel braking and is subject to aircraft-specific deployment limitations."
+    },
+    {
+      "id": 56,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why are thrust reverser interlocks important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They ensure reversers deploy whenever the aircraft turns"
+        },
+        {
+          "value": "B",
+          "label": "They make reverse thrust available in every flight phase"
+        },
+        {
+          "value": "C",
+          "label": "They bypass engine control protections"
+        },
+        {
+          "value": "D",
+          "label": "They help prevent unintended deployment outside permitted conditions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Interlocks reduce the risk of inadvertent deployment. Arming, deployment and stow logic are defined by the aircraft design and approved procedures."
+    },
+    {
+      "id": 57,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What does flat-rating describe for a turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A specified thrust or power rating maintained across a defined temperature range until a limit is reached"
+        },
+        {
+          "value": "B",
+          "label": "Identical thrust at every altitude and temperature"
+        },
+        {
+          "value": "C",
+          "label": "Operation only while the aircraft is level"
+        },
+        {
+          "value": "D",
+          "label": "A fixed fuel flow regardless of thrust demand"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Flat-rating limits engine output so a specified rating is available across a range of ambient temperatures until the limiting condition is reached."
+    },
+    {
+      "id": 58,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is fuel atomisation important in a turbine combustor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It prevents fuel from mixing with air"
+        },
+        {
+          "value": "B",
+          "label": "It converts fuel into hydraulic pressure"
+        },
+        {
+          "value": "C",
+          "label": "It promotes droplet evaporation and mixing with air for stable combustion"
+        },
+        {
+          "value": "D",
+          "label": "It removes the need for ignition during starting"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Atomisation increases fuel surface area and supports evaporation and mixing in the combustor, helping produce efficient and stable combustion."
+    },
+    {
+      "id": 59,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the function of a combustor liner?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To form the main compressor shaft bearing"
+        },
+        {
+          "value": "B",
+          "label": "To contain and shape combustion while admitting cooling and dilution air"
+        },
+        {
+          "value": "C",
+          "label": "To store usable aircraft fuel"
+        },
+        {
+          "value": "D",
+          "label": "To direct cabin air to passenger masks"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The liner contains the flame and admits air for combustion, cooling and dilution. It must withstand severe thermal cycling."
+    },
+    {
+      "id": 60,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is ignition energy normally required during a turbine engine start?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drive the compressor throughout the entire flight"
+        },
+        {
+          "value": "B",
+          "label": "To cool turbine blades during cruise"
+        },
+        {
+          "value": "C",
+          "label": "To operate the fuel quantity transmitter"
+        },
+        {
+          "value": "D",
+          "label": "To initiate combustion until a self-sustaining flame is established"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Igniters provide the energy to light the fuel-air mixture during starting and selected relight conditions. Continuous ignition use depends on the engine and procedure."
+    },
+    {
+      "id": 61,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the main function of a fuel control unit or electronic engine control?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To meter fuel and regulate engine operation using sensed conditions and thrust demand"
+        },
+        {
+          "value": "B",
+          "label": "To control only cabin temperature"
+        },
+        {
+          "value": "C",
+          "label": "To distribute power to cabin sockets"
+        },
+        {
+          "value": "D",
+          "label": "To set the aircraft centre of gravity"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fuel-control systems meter fuel to achieve demanded thrust or power while respecting engine limits. Electronic control architecture varies by engine."
+    },
+    {
+      "id": 62,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is exhaust gas temperature or an equivalent turbine temperature monitored?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It directly measures cabin altitude"
+        },
+        {
+          "value": "B",
+          "label": "It replaces all fuel-flow and speed indications"
+        },
+        {
+          "value": "C",
+          "label": "It indicates thermal loading and helps monitor engine operating condition"
+        },
+        {
+          "value": "D",
+          "label": "It measures landing gear tyre temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Turbine temperature indications help monitor thermal condition. Measurement stations, limits and terminology differ by engine design."
+    },
+    {
+      "id": 63,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the function of an accessory gearbox?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To store compressed air for cabin pressurisation only"
+        },
+        {
+          "value": "B",
+          "label": "To transmit engine shaft power to accessories such as pumps and generators"
+        },
+        {
+          "value": "C",
+          "label": "To connect ailerons to the rudder"
+        },
+        {
+          "value": "D",
+          "label": "To control flap position directly"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The accessory gearbox uses engine drive to power components such as fuel pumps, oil pumps and generators, depending on the installation."
+    },
+    {
+      "id": 64,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What can cause an abnormal temperature rise during an engine start?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A low cabin temperature"
+        },
+        {
+          "value": "B",
+          "label": "A feathered propeller before start"
+        },
+        {
+          "value": "C",
+          "label": "A full hydraulic reservoir"
+        },
+        {
+          "value": "D",
+          "label": "Inadequate starter speed or airflow, or abnormal fuel scheduling"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hot or abnormal starts can result from starter, airflow, fuel or ignition problems. Crews must follow the engine-specific start-abort procedure."
+    },
+    {
+      "id": 65,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is a hung start?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A start in which engine speed stabilises below the expected self-sustaining idle speed"
+        },
+        {
+          "value": "B",
+          "label": "A start in which engine speed immediately exceeds its limit"
+        },
+        {
+          "value": "C",
+          "label": "A start performed only in flight"
+        },
+        {
+          "value": "D",
+          "label": "A start with completely empty fuel tanks"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A hung start occurs when the engine fails to accelerate to normal idle. Causes include inadequate starter energy, airflow or fuel scheduling."
+    },
+    {
+      "id": 66,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of a scavenge pump in a dry-sump lubrication system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To inject fuel into the combustion chamber"
+        },
+        {
+          "value": "B",
+          "label": "To increase cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To return oil from engine sumps or bearing compartments to the oil tank"
+        },
+        {
+          "value": "D",
+          "label": "To supply hydraulic pressure to flight controls"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Scavenge pumps remove oil from sumps and return it to the tank. Dry-sump systems store oil separately from the engine sump."
+    },
+    {
+      "id": 67,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is a magnetic chip detector used in some engine oil systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure fuel density"
+        },
+        {
+          "value": "B",
+          "label": "To collect ferrous particles that may indicate abnormal component wear"
+        },
+        {
+          "value": "C",
+          "label": "To prevent oil temperature changes"
+        },
+        {
+          "value": "D",
+          "label": "To detect cabin water vapour"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A magnetic chip detector attracts ferrous debris carried by oil. Inspection can help identify abnormal wear under the maintenance procedure."
+    },
+    {
+      "id": 68,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of an oil-filter bypass valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To stop all oil flow whenever the filter is dirty"
+        },
+        {
+          "value": "B",
+          "label": "To divert fuel into the lubrication system"
+        },
+        {
+          "value": "C",
+          "label": "To reduce engine RPM during take-off"
+        },
+        {
+          "value": "D",
+          "label": "To preserve oil flow if filter restriction becomes excessive, according to system design"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A bypass valve may open at a specified differential pressure to maintain oil supply, although unfiltered oil may then circulate. Indications are design-specific."
+    },
+    {
+      "id": 69,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why may fuel temperature be monitored on turbine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It can approach limits affecting fuel-system operation or heat-sink capability"
+        },
+        {
+          "value": "B",
+          "label": "It determines magnetic variation"
+        },
+        {
+          "value": "C",
+          "label": "It directly sets cabin differential pressure"
+        },
+        {
+          "value": "D",
+          "label": "It is unrelated to aircraft systems"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fuel temperature may matter for freezing margins, system limits and heat exchange with oil or other fluids. Limits and actions come from approved documentation."
+    },
+    {
+      "id": 70,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is a common purpose of a fuel-oil heat exchanger?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To mix fuel and oil for combustion"
+        },
+        {
+          "value": "B",
+          "label": "To remove all water from fuel tanks"
+        },
+        {
+          "value": "C",
+          "label": "To transfer heat between fuel and oil, often warming fuel while cooling oil"
+        },
+        {
+          "value": "D",
+          "label": "To pressurise the cabin"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A fuel-oil heat exchanger transfers thermal energy between fluids. Its exact design and operational role vary by engine."
+    },
+    {
+      "id": 71,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why may a dry-motoring procedure be required after an unsuccessful start?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel remaining in the combustor"
+        },
+        {
+          "value": "B",
+          "label": "To ventilate the engine and clear residual fuel or vapour as prescribed"
+        },
+        {
+          "value": "C",
+          "label": "To feather the propeller automatically"
+        },
+        {
+          "value": "D",
+          "label": "To reset the navigation database"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A prescribed motoring cycle can clear residual fuel or vapour before another start attempt. It must follow the applicable engine procedure."
+    },
+    {
+      "id": 72,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of engine inlet anti-ice?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase ice accretion for easier detection"
+        },
+        {
+          "value": "B",
+          "label": "To cool the compressor below freezing"
+        },
+        {
+          "value": "C",
+          "label": "To reduce engine oil pressure"
+        },
+        {
+          "value": "D",
+          "label": "To prevent or limit ice that could restrict airflow or damage engine components"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Inlet anti-ice protects vulnerable areas from ice accretion. Heating method, operation and limitations depend on engine design."
+    },
+    {
+      "id": 73,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "How can compressor bleed extraction affect thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It diverts compressor air and changes engine flow and energy balance"
+        },
+        {
+          "value": "B",
+          "label": "It adds mass to the fuel tanks"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for a compressor"
+        },
+        {
+          "value": "D",
+          "label": "It always increases thrust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bleed air serves aircraft or engine systems but changes the engine operating balance and can reduce available thrust or alter parameters."
+    },
+    {
+      "id": 74,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the function of a starter-generator where installed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It controls propeller blade pitch directly"
+        },
+        {
+          "value": "B",
+          "label": "It pressurises the hydraulic reservoir without a drive source"
+        },
+        {
+          "value": "C",
+          "label": "It can motor the engine for starting and generate electrical power when driven"
+        },
+        {
+          "value": "D",
+          "label": "It measures cabin altitude"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A starter-generator combines starting and generating functions. Its contactors, control logic and limits are installation-specific."
+    },
+    {
+      "id": 75,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal function of an igniter plug?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure exhaust gas temperature"
+        },
+        {
+          "value": "B",
+          "label": "To produce a high-energy spark that ignites the fuel-air mixture"
+        },
+        {
+          "value": "C",
+          "label": "To atomise fuel mechanically"
+        },
+        {
+          "value": "D",
+          "label": "To regulate variable stator vanes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Igniter plugs deliver high-energy electrical discharges during starting and selected relight conditions. Number and operating logic depend on the engine."
+    },
+    {
+      "id": 76,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why are turbine blades made from high-temperature alloys?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To melt at normal operating temperature"
+        },
+        {
+          "value": "B",
+          "label": "To conduct electricity to the ignition system"
+        },
+        {
+          "value": "C",
+          "label": "To absorb fuel before combustion"
+        },
+        {
+          "value": "D",
+          "label": "To retain strength and resist creep, oxidation and thermal fatigue"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Turbine blades face high thermal and mechanical stresses. Special alloys and cooling methods help resist creep, oxidation and thermal fatigue."
+    },
+    {
+      "id": 77,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is creep in a turbine component?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Time-dependent permanent deformation under sustained stress at elevated temperature"
+        },
+        {
+          "value": "B",
+          "label": "A temporary elastic deflection that disappears after unloading"
+        },
+        {
+          "value": "C",
+          "label": "A rapid increase in compressor pressure ratio"
+        },
+        {
+          "value": "D",
+          "label": "Fuel contamination caused by water"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Creep is gradual deformation under sustained load, particularly at high temperature. Turbine components are designed and life-managed for this behaviour."
+    },
+    {
+      "id": 78,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of turbine blade-tip clearance control?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To store engine oil under pressure"
+        },
+        {
+          "value": "B",
+          "label": "To increase wing aspect ratio"
+        },
+        {
+          "value": "C",
+          "label": "To limit gas leakage over blade tips and preserve turbine efficiency"
+        },
+        {
+          "value": "D",
+          "label": "To direct cabin air into the passenger compartment"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tip clearance management reduces leakage over rotating blade tips. Shroud and casing arrangements differ among engine designs."
+    },
+    {
+      "id": 79,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is compressor stall margin important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It defines maximum cabin altitude"
+        },
+        {
+          "value": "B",
+          "label": "It provides operating separation from unstable compressor airflow"
+        },
+        {
+          "value": "C",
+          "label": "It measures runway friction"
+        },
+        {
+          "value": "D",
+          "label": "It determines unusable fuel quantity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Stall margin is the separation from compressor instability. Adequate margin is needed during acceleration, deceleration and changing flight conditions."
+    },
+    {
+      "id": 80,
+      "section": 2,
+      "topic": "Gas Turbine Engines",
+      "question": "What can engine vibration monitoring reveal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cabin humidity"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft navigation track"
+        },
+        {
+          "value": "C",
+          "label": "The need to remove all temperature sensors"
+        },
+        {
+          "value": "D",
+          "label": "Abnormal vibration trends that may indicate imbalance or component damage"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Vibration monitoring can reveal imbalance, bearing or blade problems. Thresholds and required crew or maintenance actions are manufacturer-defined."
+    },
+    {
+      "id": 81,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "In a four-stroke piston engine, how many crankshaft revolutions complete one operating cycle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One crankshaft revolution"
+        },
+        {
+          "value": "B",
+          "label": "Two crankshaft revolutions"
+        },
+        {
+          "value": "C",
+          "label": "Four crankshaft revolutions"
+        },
+        {
+          "value": "D",
+          "label": "Half a crankshaft revolution"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A four-stroke cycle comprises intake, compression, power and exhaust. Each stroke occupies half a crankshaft revolution, so the complete cycle takes two revolutions."
+    },
+    {
+      "id": 82,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "During which stroke does a conventional spark-ignition piston engine compress the charge?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Power stroke"
+        },
+        {
+          "value": "B",
+          "label": "Exhaust stroke"
+        },
+        {
+          "value": "C",
+          "label": "Intake stroke"
+        },
+        {
+          "value": "D",
+          "label": "Compression stroke"
+        }
+      ],
+      "answer": "D",
+      "explanation": "During compression, the piston moves toward top dead centre with the valves closed, raising charge pressure and temperature before ignition."
+    },
+    {
+      "id": 83,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the principal function of the crankshaft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert reciprocating piston motion into rotary output"
+        },
+        {
+          "value": "B",
+          "label": "To meter fuel into each cylinder"
+        },
+        {
+          "value": "C",
+          "label": "To open the intake valve using electrical power"
+        },
+        {
+          "value": "D",
+          "label": "To cool the cylinder head with ram air"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Connecting rods transmit piston force to the crankshaft, which converts reciprocating motion into rotary torque delivered to the propeller or accessory drive."
+    },
+    {
+      "id": 84,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of a connecting rod in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate ignition timing electronically"
+        },
+        {
+          "value": "B",
+          "label": "To control fuel pressure in the carburettor"
+        },
+        {
+          "value": "C",
+          "label": "To transmit force between the piston and crankshaft"
+        },
+        {
+          "value": "D",
+          "label": "To drive the magneto directly from the propeller hub"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The connecting rod links the piston to the crankshaft and transmits combustion and inertia loads while allowing reciprocating and rotary motion."
+    },
+    {
+      "id": 85,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of piston rings?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel octane rating"
+        },
+        {
+          "value": "B",
+          "label": "To seal combustion gases, control oil and transfer heat to the cylinder wall"
+        },
+        {
+          "value": "C",
+          "label": "To set ignition timing"
+        },
+        {
+          "value": "D",
+          "label": "To control propeller blade angle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Compression rings limit gas leakage, while oil-control rings regulate lubricant on the cylinder wall. Rings also conduct heat from the piston to the cylinder."
+    },
+    {
+      "id": 86,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of the camshaft in a conventional four-stroke engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase the compression ratio during climb"
+        },
+        {
+          "value": "B",
+          "label": "To control the aircraft's fuel crossfeed valve"
+        },
+        {
+          "value": "C",
+          "label": "To convert AC power into DC"
+        },
+        {
+          "value": "D",
+          "label": "To operate the valves in the required timing sequence"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The camshaft operates intake and exhaust valves in synchronisation with crankshaft rotation. Valve timing is essential to the four-stroke cycle."
+    },
+    {
+      "id": 87,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is valve overlap?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A period near the end of exhaust and start of intake when both valves are open"
+        },
+        {
+          "value": "B",
+          "label": "A period when both valves remain closed during compression"
+        },
+        {
+          "value": "C",
+          "label": "The difference between intake and exhaust manifold pressure"
+        },
+        {
+          "value": "D",
+          "label": "A condition in which the piston contacts both valves"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Valve overlap occurs around the transition from exhaust to intake. It can improve cylinder scavenging and volumetric efficiency at appropriate engine speeds."
+    },
+    {
+      "id": 88,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of a magneto in a piston-engine ignition system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure cylinder head temperature"
+        },
+        {
+          "value": "B",
+          "label": "To pressurise the fuel tanks"
+        },
+        {
+          "value": "C",
+          "label": "To generate high-voltage ignition energy independently of the aircraft electrical supply"
+        },
+        {
+          "value": "D",
+          "label": "To regulate the propeller governor"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A magneto is an engine-driven self-contained ignition source. This independence allows the engine to continue operating if the aircraft electrical system fails, subject to system condition."
+    },
+    {
+      "id": 89,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why are two independent ignition systems commonly fitted to aircraft piston engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To double the engine's compression ratio"
+        },
+        {
+          "value": "B",
+          "label": "To improve combustion reliability and provide redundancy"
+        },
+        {
+          "value": "C",
+          "label": "To permit use of any fuel grade"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for mixture control"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dual ignition improves reliability and generally promotes more complete, even combustion through two spark plugs per cylinder in typical installations."
+    },
+    {
+      "id": 90,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What does a magneto drop check assess during an engine run-up?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The calibration of the fuel quantity gauge"
+        },
+        {
+          "value": "B",
+          "label": "The maximum landing mass"
+        },
+        {
+          "value": "C",
+          "label": "The operation of the cabin outflow valve"
+        },
+        {
+          "value": "D",
+          "label": "The operation of each ignition circuit and the effect of selecting it off"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The check compares engine operation on both magnetos and each selected circuit. Excessive or abnormal RPM drop may indicate ignition or plug problems; limits are aircraft-specific."
+    },
+    {
+      "id": 91,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is carburettor icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice formation that restricts airflow or fuel metering in the carburettor"
+        },
+        {
+          "value": "B",
+          "label": "Ice forming only on the propeller spinner"
+        },
+        {
+          "value": "C",
+          "label": "Fuel freezing only inside the wing tanks"
+        },
+        {
+          "value": "D",
+          "label": "Ice forming on the magneto distributor"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Carburettor icing can occur when pressure reduction and fuel vaporisation lower local temperature enough for moisture to freeze. It can occur even when outside air temperature is above freezing."
+    },
+    {
+      "id": 92,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why can carburettor icing occur in relatively warm, humid air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fuel becomes colder than the atmosphere because it is stored in the wing"
+        },
+        {
+          "value": "B",
+          "label": "The engine oil freezes at normal operating temperature"
+        },
+        {
+          "value": "C",
+          "label": "Pressure reduction and fuel vaporisation can cool the carburettor below freezing"
+        },
+        {
+          "value": "D",
+          "label": "The exhaust gas reverses direction"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Venturi pressure reduction and fuel evaporation cause cooling. In humid conditions, ice can accumulate on the throttle or venturi and restrict airflow."
+    },
+    {
+      "id": 93,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of carburettor heat on an aircraft equipped with it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel octane rating"
+        },
+        {
+          "value": "B",
+          "label": "To supply heated air to reduce or remove carburettor ice"
+        },
+        {
+          "value": "C",
+          "label": "To cool the cylinder head during take-off"
+        },
+        {
+          "value": "D",
+          "label": "To increase the engine's compression ratio"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Carburettor heat directs warmer air into the induction system. It is used according to the aircraft handbook because it can affect power and mixture strength."
+    },
+    {
+      "id": 94,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of an alternate air source in a piston-engine induction system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide a second exhaust outlet"
+        },
+        {
+          "value": "B",
+          "label": "To cool the engine oil tank"
+        },
+        {
+          "value": "C",
+          "label": "To control the propeller governor"
+        },
+        {
+          "value": "D",
+          "label": "To provide an alternative intake path if the normal air inlet is obstructed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An alternate air source can maintain induction airflow if the normal inlet or filter is blocked. The source and selection method vary by aircraft."
+    },
+    {
+      "id": 95,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is volumetric efficiency in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The effectiveness with which the cylinder is filled with fresh charge compared with its displacement volume"
+        },
+        {
+          "value": "B",
+          "label": "The ratio of oil mass to fuel mass"
+        },
+        {
+          "value": "C",
+          "label": "The percentage of electrical energy converted to heat"
+        },
+        {
+          "value": "D",
+          "label": "The ratio of propeller diameter to blade chord"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Volumetric efficiency describes how effectively the cylinder fills with fresh charge. It is influenced by induction and exhaust flow, valve timing, engine speed and pressure conditions."
+    },
+    {
+      "id": 96,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is detonation in a spark-ignition engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignition of the charge before the scheduled spark from a hot spot"
+        },
+        {
+          "value": "B",
+          "label": "Normal flame propagation from the spark plug"
+        },
+        {
+          "value": "C",
+          "label": "Auto-ignition of the remaining end-gas after normal spark initiation, producing rapid pressure waves"
+        },
+        {
+          "value": "D",
+          "label": "A failure of the exhaust valve to open"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Detonation is abnormal combustion of the end-gas after normal ignition begins. It produces rapid pressure oscillations and can cause severe thermal and mechanical damage."
+    },
+    {
+      "id": 97,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Which condition characterises pre-ignition in a spark-ignition piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Auto-ignition of end-gas after normal combustion begins"
+        },
+        {
+          "value": "B",
+          "label": "Ignition of the charge before the scheduled spark, often caused by a hot spot"
+        },
+        {
+          "value": "C",
+          "label": "A normal ignition event at the correct timing"
+        },
+        {
+          "value": "D",
+          "label": "A delay in fuel delivery after the exhaust stroke"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pre-ignition occurs when a hot component or deposit ignites the charge before the scheduled spark. It can cause severe overheating and may lead to detonation."
+    },
+    {
+      "id": 98,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why can an excessively lean mixture cause high cylinder-head temperature in some operating conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always lowers combustion temperature to ambient"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates combustion in every cylinder"
+        },
+        {
+          "value": "C",
+          "label": "It increases the cooling effect of fuel in all cases"
+        },
+        {
+          "value": "D",
+          "label": "Reduced evaporative cooling and altered combustion conditions can raise component temperatures"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mixture effects depend on engine design and power setting. Leaning can raise temperatures in some ranges, so pilots must use the approved mixture procedures and limits."
+    },
+    {
+      "id": 99,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the primary purpose of mixture control on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To adjust the fuel-air ratio supplied to the cylinders"
+        },
+        {
+          "value": "B",
+          "label": "To set the ignition magneto timing"
+        },
+        {
+          "value": "C",
+          "label": "To control the propeller governor speed"
+        },
+        {
+          "value": "D",
+          "label": "To adjust hydraulic system pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mixture control changes fuel metering relative to inducted air. Correct use supports performance, fuel economy and temperature management within the engine's approved operating envelope."
+    },
+    {
+      "id": 100,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why is fuel density relevant when determining the mass of aviation fuel loaded?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel density determines the aircraft's magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "Fuel density is identical for all fuels and temperatures"
+        },
+        {
+          "value": "C",
+          "label": "A given fuel volume has a mass that varies with density and temperature"
+        },
+        {
+          "value": "D",
+          "label": "Fuel density changes the runway slope"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel mass is volume multiplied by density. Density varies with fuel type and temperature, so accurate mass calculations require the correct density basis."
+    },
+    {
+      "id": 101,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of a turbocharger on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drive the propeller directly from the exhaust"
+        },
+        {
+          "value": "B",
+          "label": "To use exhaust energy to drive a compressor that raises induction-air pressure"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the compression ratio to zero"
+        },
+        {
+          "value": "D",
+          "label": "To cool engine oil using fuel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A turbocharger uses an exhaust-driven turbine to drive a compressor. Increasing induction pressure helps maintain power as ambient pressure falls with altitude, within limits."
+    },
+    {
+      "id": 102,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the main difference between a turbocharger and a mechanically driven supercharger?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A turbocharger uses battery power while a supercharger uses ram air"
+        },
+        {
+          "value": "B",
+          "label": "A supercharger is fitted only to turbine engines"
+        },
+        {
+          "value": "C",
+          "label": "A turbocharger does not compress induction air"
+        },
+        {
+          "value": "D",
+          "label": "A turbocharger is driven by exhaust gas; a supercharger is mechanically driven by the engine"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Both compress induction air, but their driving source differs. A turbocharger uses exhaust energy, whereas a mechanically driven supercharger takes power from the engine."
+    },
+    {
+      "id": 103,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of an intercooler in a boosted induction system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool compressed induction air and increase its density"
+        },
+        {
+          "value": "B",
+          "label": "To heat the fuel before the carburettor"
+        },
+        {
+          "value": "C",
+          "label": "To cool engine oil by spraying it into the exhaust"
+        },
+        {
+          "value": "D",
+          "label": "To reduce propeller blade pitch"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Compression heats the induction air. An intercooler removes some of this heat, increasing charge density and helping manage detonation and temperature margins."
+    },
+    {
+      "id": 104,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why must a turbocharged engine's wastegate be controlled?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drain oil from the sump"
+        },
+        {
+          "value": "B",
+          "label": "To select the aircraft's alternate static source"
+        },
+        {
+          "value": "C",
+          "label": "To regulate exhaust gas flow through the turbine and control boost pressure"
+        },
+        {
+          "value": "D",
+          "label": "To control the cabin pressure schedule"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The wastegate controls how much exhaust gas drives the turbocharger turbine. Its regulation helps maintain the commanded manifold pressure within system limits."
+    },
+    {
+      "id": 105,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of a dry-sump lubrication system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To operate without any oil reservoir"
+        },
+        {
+          "value": "B",
+          "label": "To store oil in a separate tank and scavenge it from the engine sump"
+        },
+        {
+          "value": "C",
+          "label": "To use fuel as the primary lubricant"
+        },
+        {
+          "value": "D",
+          "label": "To keep all oil permanently inside the crankcase"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A dry-sump system stores oil in a separate tank. Pressure pumps supply lubrication and scavenge pumps return oil from the engine, supporting reliable lubrication in varied attitudes and installations."
+    },
+    {
+      "id": 106,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of an oil cooler?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase oil contamination"
+        },
+        {
+          "value": "B",
+          "label": "To raise fuel pressure"
+        },
+        {
+          "value": "C",
+          "label": "To prevent the oil pump from operating"
+        },
+        {
+          "value": "D",
+          "label": "To transfer heat from the lubricating oil to a cooling medium"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An oil cooler rejects heat from the lubricant to maintain temperature within the approved range. Cooling arrangements may use air or a fluid heat exchanger."
+    },
+    {
+      "id": 107,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "Why is oil viscosity important in an engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It affects the oil film, flow through clearances and lubrication across temperature ranges"
+        },
+        {
+          "value": "B",
+          "label": "It determines the octane rating of the fuel"
+        },
+        {
+          "value": "C",
+          "label": "It sets the magneto firing order"
+        },
+        {
+          "value": "D",
+          "label": "It controls the aircraft's tyre pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Viscosity influences lubrication film strength and the ability of oil to flow through the system. Correct grade and temperature limits are specified by the engine manufacturer."
+    },
+    {
+      "id": 108,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the function of an oil pressure relief valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel flow during take-off"
+        },
+        {
+          "value": "B",
+          "label": "To stop the propeller from feathering"
+        },
+        {
+          "value": "C",
+          "label": "To limit system pressure by bypassing or regulating excess pump output"
+        },
+        {
+          "value": "D",
+          "label": "To vent cabin pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The relief valve prevents excessive oil pressure by controlling pump discharge pressure. Its setting and operation are engine-specific."
+    },
+    {
+      "id": 109,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What can a blocked oil filter indicate or cause?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An automatic increase in fuel octane"
+        },
+        {
+          "value": "B",
+          "label": "Increased differential pressure and possible filter bypass, depending on design"
+        },
+        {
+          "value": "C",
+          "label": "A reduction in cylinder compression"
+        },
+        {
+          "value": "D",
+          "label": "An increase in propeller blade area"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A blocked filter raises differential pressure. Some systems open a bypass to preserve oil flow, so the indication and maintenance action must follow the engine documentation."
+    },
+    {
+      "id": 110,
+      "section": 3,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of cylinder cooling fins on an air-cooled piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase combustion chamber volume"
+        },
+        {
+          "value": "B",
+          "label": "To reduce the crankshaft's rotational speed"
+        },
+        {
+          "value": "C",
+          "label": "To provide a path for fuel injection"
+        },
+        {
+          "value": "D",
+          "label": "To increase surface area for heat transfer to the cooling air"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cooling fins increase the exposed surface area of the cylinder and head, improving heat transfer to the airflow. Baffles and cowl design guide cooling air."
+    },
+    {
+      "id": 111,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the function of cowl flaps on some air-cooled piston aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate cooling-air flow through the engine compartment"
+        },
+        {
+          "value": "B",
+          "label": "To control the aircraft's cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To change propeller blade pitch"
+        },
+        {
+          "value": "D",
+          "label": "To adjust the fuel octane rating"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cowl flaps alter the exit area for cooling air and therefore influence airflow through the engine compartment. Their use balances cooling needs and drag."
+    },
+    {
+      "id": 112,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "Which task is performed by the governor of a constant-speed propeller?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain a constant aircraft groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "To change blade pitch to maintain the selected propeller RPM"
+        },
+        {
+          "value": "D",
+          "label": "To regulate fuel temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The governor senses RPM and adjusts blade angle to maintain the selected speed. It changes blade pitch in response to load and airspeed variations."
+    },
+    {
+      "id": 113,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What happens when a constant-speed propeller governor commands a coarser blade angle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Blade angle decreases to the fine-pitch stop"
+        },
+        {
+          "value": "B",
+          "label": "Blade angle increases, generally increasing aerodynamic load on the propeller"
+        },
+        {
+          "value": "C",
+          "label": "The propeller stops rotating immediately"
+        },
+        {
+          "value": "D",
+          "label": "The engine's compression ratio increases"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Coarser pitch increases blade angle and normally increases the torque absorbed by the propeller at a given RPM. Exact governor response depends on the system."
+    },
+    {
+      "id": 114,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the aerodynamic purpose of feathering a propeller after an engine failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase thrust from the failed engine"
+        },
+        {
+          "value": "B",
+          "label": "To reverse the engine's direction of rotation"
+        },
+        {
+          "value": "C",
+          "label": "To increase blade camber for climb"
+        },
+        {
+          "value": "D",
+          "label": "To align the blades more nearly with the airflow and reduce windmilling drag"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Feathering moves the blades toward a high-pitch position that reduces their drag when the engine is not producing power. The system and procedure vary by aircraft."
+    },
+    {
+      "id": 115,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a propeller synchronising system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce differences in rotational speed between propellers"
+        },
+        {
+          "value": "B",
+          "label": "To equalise fuel quantity in the wing tanks"
+        },
+        {
+          "value": "C",
+          "label": "To control the aircraft's pitch trim"
+        },
+        {
+          "value": "D",
+          "label": "To maintain constant cabin altitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Synchronising systems adjust one propeller's RPM to match another. This can reduce beat noise and vibration; synchrophasing may also control relative blade phase."
+    },
+    {
+      "id": 116,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "Why is propeller efficiency affected by aircraft airspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The blade chord changes automatically with altitude"
+        },
+        {
+          "value": "B",
+          "label": "Fuel density sets propeller efficiency directly"
+        },
+        {
+          "value": "C",
+          "label": "The blade's relative airflow and advance ratio change with forward speed"
+        },
+        {
+          "value": "D",
+          "label": "Propeller efficiency is constant at all airspeeds"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The relative velocity and inflow angle at each blade section change with forward speed and RPM. Propeller efficiency therefore varies with operating condition and blade pitch."
+    },
+    {
+      "id": 117,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a propeller overspeed governor or governing function?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase RPM without limit"
+        },
+        {
+          "value": "B",
+          "label": "To prevent RPM exceeding the selected or permitted value by adjusting blade pitch"
+        },
+        {
+          "value": "C",
+          "label": "To control engine oil temperature only"
+        },
+        {
+          "value": "D",
+          "label": "To extend the landing gear"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The governor adjusts blade angle to maintain RPM and helps prevent overspeed. Independent overspeed protection may also be provided depending on the installation."
+    },
+    {
+      "id": 118,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is a feathering pump or accumulator intended to support in some propeller systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel transfer between wing tanks"
+        },
+        {
+          "value": "B",
+          "label": "Operation of the cabin outflow valve"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's emergency lighting"
+        },
+        {
+          "value": "D",
+          "label": "Movement of the blades toward feather when normal engine-driven pressure is unavailable"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Some systems provide stored hydraulic energy or an electric pump to support feathering after an engine failure. Exact architecture is propeller-specific."
+    },
+    {
+      "id": 119,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "What is the purpose of a propeller de-icing system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove or shed ice from propeller blades to preserve aerodynamic performance"
+        },
+        {
+          "value": "B",
+          "label": "To heat the engine oil sump"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all icing on the aircraft fuselage"
+        },
+        {
+          "value": "D",
+          "label": "To control propeller RPM during taxi"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Propeller ice changes blade shape, increases vibration and reduces thrust. De-icing systems use approved methods such as electrical heating or fluid delivery."
+    },
+    {
+      "id": 120,
+      "section": 3,
+      "topic": "Propellers",
+      "question": "Why should propeller blade damage be assessed using approved limits?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Any blade damage is harmless below cruise power"
+        },
+        {
+          "value": "B",
+          "label": "A blade can be reshaped by hand without inspection"
+        },
+        {
+          "value": "C",
+          "label": "Small defects can create stress concentrations and affect balance or structural integrity"
+        },
+        {
+          "value": "D",
+          "label": "Blade damage affects only cabin noise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Blade defects can concentrate stress, disturb balance and progress under centrifugal and aerodynamic loads. Inspection, repair and serviceability limits come from approved data."
+    },
+    {
+      "id": 121,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "Which structural member primarily carries bending loads along the span of a conventional wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The wing spar"
+        },
+        {
+          "value": "B",
+          "label": "The wing rib"
+        },
+        {
+          "value": "C",
+          "label": "The wing skin alone"
+        },
+        {
+          "value": "D",
+          "label": "The wing tip fairing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The wing spar is a principal longitudinal structural member and carries major bending loads. Ribs maintain the aerofoil shape and transfer aerodynamic loads to the spars and skin."
+    },
+    {
+      "id": 122,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the principal function of wing ribs?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To carry all torsional loads without assistance"
+        },
+        {
+          "value": "B",
+          "label": "To maintain the aerofoil section and support the wing skin"
+        },
+        {
+          "value": "C",
+          "label": "To replace the wing spars"
+        },
+        {
+          "value": "D",
+          "label": "To provide a fuel-tight tank boundary"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ribs preserve the wing's aerofoil profile, support the skin and help transfer aerodynamic pressure loads to the main structural members."
+    },
+    {
+      "id": 123,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "In a stressed-skin structure, what is the role of the skin?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It serves only as a weather seal"
+        },
+        {
+          "value": "B",
+          "label": "It carries no load after assembly"
+        },
+        {
+          "value": "C",
+          "label": "It contributes to carrying structural loads"
+        },
+        {
+          "value": "D",
+          "label": "It prevents all aerodynamic deformation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In stressed-skin construction, the skin is not merely a covering. It participates in carrying shear, tension and compression loads, working with frames, stringers and other members."
+    },
+    {
+      "id": 124,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the primary purpose of a fuselage frame or former?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To act as the primary longitudinal tension member"
+        },
+        {
+          "value": "B",
+          "label": "To provide a fuel-tight barrier"
+        },
+        {
+          "value": "C",
+          "label": "To support only the cabin floor"
+        },
+        {
+          "value": "D",
+          "label": "To maintain cross-sectional shape and distribute local loads"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Frames and formers help maintain the fuselage cross-section, support the skin and distribute loads. Longerons and stringers provide longitudinal strength."
+    },
+    {
+      "id": 125,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "Which type of stress is associated with a member being pulled apart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tension"
+        },
+        {
+          "value": "B",
+          "label": "Compression"
+        },
+        {
+          "value": "C",
+          "label": "Shear"
+        },
+        {
+          "value": "D",
+          "label": "Torsion"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tension is a pulling load that tends to elongate a member. Compression tends to shorten it, while shear acts parallel to a cross-section."
+    },
+    {
+      "id": 126,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the main concern with fatigue cracking in an aircraft structure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A single overload always causes immediate fracture"
+        },
+        {
+          "value": "B",
+          "label": "Repeated cyclic loading can cause crack initiation and growth"
+        },
+        {
+          "value": "C",
+          "label": "It occurs only in composite materials"
+        },
+        {
+          "value": "D",
+          "label": "It is unrelated to load history"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fatigue damage can develop under repeated loading, sometimes below the material's static strength. Inspection and approved repair limits are therefore essential."
+    },
+    {
+      "id": 127,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "Why are dissimilar metals treated carefully in aircraft construction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They always have identical corrosion rates"
+        },
+        {
+          "value": "B",
+          "label": "They cannot conduct electricity"
+        },
+        {
+          "value": "C",
+          "label": "They can form a galvanic couple in the presence of an electrolyte"
+        },
+        {
+          "value": "D",
+          "label": "They eliminate the need for protective coatings"
+        }
+      ],
+      "answer": "C",
+      "explanation": "When dissimilar metals are electrically connected in an electrolyte, galvanic corrosion may occur. Material selection, isolation, coatings and approved maintenance practices reduce the risk."
+    },
+    {
+      "id": 128,
+      "section": 4,
+      "topic": "Aircraft Structures",
+      "question": "What is the purpose of a firewall in an aircraft engine installation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To absorb engine vibration"
+        },
+        {
+          "value": "B",
+          "label": "To provide a structural mounting point only"
+        },
+        {
+          "value": "C",
+          "label": "To reduce exhaust noise"
+        },
+        {
+          "value": "D",
+          "label": "To resist fire penetration and separate the engine compartment from other areas"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A firewall is designed to resist flame and hot-gas penetration for a specified period and helps protect occupied or vulnerable areas. Penetrations and fittings must retain the required fire protection."
+    },
+    {
+      "id": 129,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the principal function of an aircraft hydraulic accumulator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To store hydraulic energy under pressure"
+        },
+        {
+          "value": "B",
+          "label": "To measure fuel temperature"
+        },
+        {
+          "value": "C",
+          "label": "To remove water from the fuel"
+        },
+        {
+          "value": "D",
+          "label": "To regulate cabin pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An accumulator stores energy by compressing gas or another resilient medium as hydraulic fluid enters. It can help damp pressure pulsations and provide a limited reserve of fluid under pressure."
+    },
+    {
+      "id": 130,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of a hydraulic system filter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel octane"
+        },
+        {
+          "value": "B",
+          "label": "To remove contaminants from hydraulic fluid"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all fuel evaporation"
+        },
+        {
+          "value": "D",
+          "label": "To measure tank quantity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Filters capture particles that could damage pumps, valves and actuators. Correct filter condition and bypass indications are important maintenance considerations."
+    },
+    {
+      "id": 131,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the main purpose of a pressure-relief valve in a hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase pump speed"
+        },
+        {
+          "value": "B",
+          "label": "To reduce fluid viscosity"
+        },
+        {
+          "value": "C",
+          "label": "To limit system pressure to a designed value"
+        },
+        {
+          "value": "D",
+          "label": "To filter hydraulic fluid"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pressure-relief valve opens when pressure reaches its set threshold, diverting fluid to prevent excessive system pressure. Its setting and maintenance are controlled by approved data."
+    },
+    {
+      "id": 132,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "Why are aircraft electrical circuits protected by circuit breakers or fuses?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase normal operating current"
+        },
+        {
+          "value": "B",
+          "label": "To provide a manual hydraulic backup"
+        },
+        {
+          "value": "C",
+          "label": "To regulate bus voltage"
+        },
+        {
+          "value": "D",
+          "label": "To interrupt excessive current and reduce the risk of wiring damage or fire"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Overcurrent protection disconnects a circuit when current exceeds a defined limit. Protection devices must be correctly rated and operated in accordance with the aircraft's procedures."
+    },
+    {
+      "id": 133,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of bonding in aircraft electrical installations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide electrical continuity and reduce potential differences between components"
+        },
+        {
+          "value": "B",
+          "label": "To increase static friction"
+        },
+        {
+          "value": "C",
+          "label": "To prevent all lightning strikes"
+        },
+        {
+          "value": "D",
+          "label": "To replace circuit protection"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bonding provides a low-resistance electrical path between conductive parts. It helps control static charge, reduce electrical interference and support lightning protection."
+    },
+    {
+      "id": 134,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the primary purpose of an aircraft fuel boost pump?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To return unused fuel to the tank only"
+        },
+        {
+          "value": "B",
+          "label": "To provide positive fuel pressure to the downstream fuel system"
+        },
+        {
+          "value": "C",
+          "label": "To measure fuel density"
+        },
+        {
+          "value": "D",
+          "label": "To cool the cabin"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A boost pump supplies fuel under pressure to help prevent vapour formation and maintain feed to engine-driven pumps or other downstream components, depending on system design."
+    },
+    {
+      "id": 135,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "Why are fuel tank vents required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain a constant fuel temperature"
+        },
+        {
+          "value": "B",
+          "label": "To separate fuel from hydraulic fluid"
+        },
+        {
+          "value": "C",
+          "label": "To allow air to enter or leave as fuel quantity and temperature change"
+        },
+        {
+          "value": "D",
+          "label": "To prevent fuel expansion"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tank venting prevents damaging pressure or vacuum differentials as fuel is consumed, replenished or changes temperature. Vent design also addresses fuel loss and contamination risks."
+    },
+    {
+      "id": 136,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of a fuel crossfeed system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transfer fuel between all tanks automatically"
+        },
+        {
+          "value": "B",
+          "label": "To balance aircraft electrical loads"
+        },
+        {
+          "value": "C",
+          "label": "To isolate the hydraulic systems"
+        },
+        {
+          "value": "D",
+          "label": "To permit fuel from one tank system to supply an engine normally fed by another side"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Crossfeed arrangements can provide operational flexibility and help manage fuel supply or balance. The exact permitted use and valve sequence are aircraft-specific and must follow the AFM/FCOM."
+    },
+    {
+      "id": 137,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the primary function of an aircraft cabin pressurisation outflow valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate the discharge of cabin air and thereby control cabin pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control the rate of air entering the cabin only"
+        },
+        {
+          "value": "C",
+          "label": "To measure cabin oxygen concentration"
+        },
+        {
+          "value": "D",
+          "label": "To maintain engine oil pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The outflow valve meters air leaving the pressurised fuselage. Together with the inflow of conditioned bleed or conditioned air, it controls cabin pressure according to the pressurisation schedule."
+    },
+    {
+      "id": 138,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of an aircraft environmental control system (ECS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide thrust augmentation"
+        },
+        {
+          "value": "B",
+          "label": "To manage cabin air conditioning, ventilation and related environmental functions"
+        },
+        {
+          "value": "C",
+          "label": "To control engine compressor speed"
+        },
+        {
+          "value": "D",
+          "label": "To operate the landing gear"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ECS provides functions such as temperature control, ventilation and, where applicable, pressurisation support. Its architecture varies between aircraft types."
+    },
+    {
+      "id": 139,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "What is the purpose of an engine fire detection loop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To extinguish a fire automatically in every installation"
+        },
+        {
+          "value": "B",
+          "label": "To detect smoke in passenger cabins only"
+        },
+        {
+          "value": "C",
+          "label": "To sense conditions associated with an engine fire or overheat and provide an alert"
+        },
+        {
+          "value": "D",
+          "label": "To monitor fuel quantity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fire detection systems monitor a designated zone for abnormal heat or fire conditions and provide cockpit warnings. Detection and extinguishing arrangements differ by aircraft."
+    },
+    {
+      "id": 140,
+      "section": 4,
+      "topic": "Aircraft Systems",
+      "question": "Why are emergency oxygen systems provided in pressurised transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain cabin temperature only"
+        },
+        {
+          "value": "B",
+          "label": "To replace crew oxygen equipment"
+        },
+        {
+          "value": "C",
+          "label": "To provide engine starting air"
+        },
+        {
+          "value": "D",
+          "label": "To provide breathable oxygen when cabin altitude or another emergency makes it necessary"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Emergency oxygen supports occupants if cabin pressure is lost or another condition requires supplemental oxygen. The system type, duration and deployment logic are aircraft-specific."
+    },
+    {
+      "id": 141,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "Why is a fuel tank sump drain fitted at a low point?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To collect and remove water or sediment"
+        },
+        {
+          "value": "B",
+          "label": "To increase fuel octane"
+        },
+        {
+          "value": "C",
+          "label": "To pressurise the cabin"
+        },
+        {
+          "value": "D",
+          "label": "To measure engine RPM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Water and sediment settle at low points. Sampling and draining under approved procedures helps prevent contamination reaching the engine."
+    },
+    {
+      "id": 142,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What condition does a fuel tank vent system primarily prevent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Excessive pressure or vacuum within the tank"
+        },
+        {
+          "value": "B",
+          "label": "To keep the tank completely sealed"
+        },
+        {
+          "value": "C",
+          "label": "To increase fuel density"
+        },
+        {
+          "value": "D",
+          "label": "To prevent fuel quantity indication"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Venting allows air to enter or leave as fuel is consumed or changes volume, limiting pressure differentials."
+    },
+    {
+      "id": 143,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What information is provided by a fuel quantity indicating system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel shutoff valve position"
+        },
+        {
+          "value": "B",
+          "label": "An indication of usable fuel remaining"
+        },
+        {
+          "value": "C",
+          "label": "Fuel pressure at the injector only"
+        },
+        {
+          "value": "D",
+          "label": "Engine oil quantity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel quantity indication supports fuel management. Sensor principles and unusable-fuel treatment vary by installation."
+    },
+    {
+      "id": 144,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What is the intended effect of a fuel heater in an installation designed with one?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reducing compression ratio"
+        },
+        {
+          "value": "B",
+          "label": "Raising tank pressure"
+        },
+        {
+          "value": "C",
+          "label": "Reducing the risk of fuel icing by adding heat"
+        },
+        {
+          "value": "D",
+          "label": "Increasing fuel volatility"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel heaters may use engine oil, recirculated fuel or electrical energy. Procedures and limitations are aircraft-specific."
+    },
+    {
+      "id": 145,
+      "section": 5,
+      "topic": "Fuel Systems",
+      "question": "What is the function of a fuel shutoff valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To isolate fuel flow to a designated part of the system"
+        },
+        {
+          "value": "B",
+          "label": "To increase fuel flow automatically"
+        },
+        {
+          "value": "C",
+          "label": "To transfer fuel between all tanks"
+        },
+        {
+          "value": "D",
+          "label": "To regulate fuel temperature only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A shutoff valve isolates fuel supply for defined purposes such as fire protection or maintenance."
+    },
+    {
+      "id": 146,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "How does a magneto supply ignition energy in a conventional piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generates electrical energy through engine-driven rotation"
+        },
+        {
+          "value": "B",
+          "label": "It stores battery energy"
+        },
+        {
+          "value": "C",
+          "label": "It operates the starter continuously"
+        },
+        {
+          "value": "D",
+          "label": "It measures ignition timing only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A magneto is a self-contained engine-driven ignition source, independent of the aircraft battery or alternator."
+    },
+    {
+      "id": 147,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What is the principal safety benefit of dual ignition in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases tank capacity"
+        },
+        {
+          "value": "B",
+          "label": "It provides redundancy if one ignition system fails"
+        },
+        {
+          "value": "C",
+          "label": "It reduces the number of spark plugs"
+        },
+        {
+          "value": "D",
+          "label": "It supplies hydraulic pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Two independent ignition systems improve reliability and combustion. Failure of one does not normally remove all ignition."
+    },
+    {
+      "id": 148,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What starting benefit can an impulse coupling provide on a magneto?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It prevents magneto rotation"
+        },
+        {
+          "value": "B",
+          "label": "It operates the propeller governor"
+        },
+        {
+          "value": "C",
+          "label": "A stronger spark at low cranking speed with retarded ignition timing"
+        },
+        {
+          "value": "D",
+          "label": "It advances ignition at all speeds"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An impulse coupling temporarily stores and releases energy to increase magneto speed at low cranking RPM and retard ignition for starting."
+    },
+    {
+      "id": 149,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What is a likely effect of operating a piston engine with an excessively rich mixture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reduced combustion efficiency and possible rough running"
+        },
+        {
+          "value": "B",
+          "label": "Guaranteed complete combustion"
+        },
+        {
+          "value": "C",
+          "label": "Elimination of ignition timing"
+        },
+        {
+          "value": "D",
+          "label": "Always increased maximum power"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An excessively rich mixture can cause incomplete combustion, roughness and increased fuel consumption."
+    },
+    {
+      "id": 150,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "What does the float mechanism in a carburettor regulate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fuel level in the float chamber"
+        },
+        {
+          "value": "B",
+          "label": "It cools the fuel"
+        },
+        {
+          "value": "C",
+          "label": "It separates oil from fuel"
+        },
+        {
+          "value": "D",
+          "label": "It measures fuel octane"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The float and needle valve maintain a relatively constant fuel level for metering."
+    },
+    {
+      "id": 151,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "Why can carburettor icing occur when outside air temperature is above 0°C?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Excessive oil temperature"
+        },
+        {
+          "value": "B",
+          "label": "Fuel vaporisation and pressure reduction can cool the venturi below freezing"
+        },
+        {
+          "value": "C",
+          "label": "High ambient pressure alone"
+        },
+        {
+          "value": "D",
+          "label": "Electrical arcing in the cockpit"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel vaporisation absorbs heat and pressure falls through the venturi, potentially lowering temperature enough for ice to form."
+    },
+    {
+      "id": 152,
+      "section": 5,
+      "topic": "Piston Engines",
+      "question": "When propeller RPM tends to rise above its selected value, what does a constant-speed governor generally command?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No change in blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Reverse propeller rotation"
+        },
+        {
+          "value": "C",
+          "label": "An increase in blade pitch to bring RPM down"
+        },
+        {
+          "value": "D",
+          "label": "A reduction in blade pitch"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The governor senses RPM and adjusts blade angle. When RPM rises above the selected value, it generally coarsens blade pitch."
+    },
+    {
+      "id": 153,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "What is the aerodynamic meaning of selecting a coarser propeller pitch?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increasing the blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Decreasing blade angle"
+        },
+        {
+          "value": "C",
+          "label": "Keeping blade angle fixed"
+        },
+        {
+          "value": "D",
+          "label": "Reversing direction of rotation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A coarser pitch has a greater blade angle. Its effect on thrust and RPM depends on airspeed and engine power."
+    },
+    {
+      "id": 154,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "Why is a failed engine's propeller feathered on aircraft equipped with a feathering system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce drag by aligning the blades more nearly with the airflow"
+        },
+        {
+          "value": "B",
+          "label": "To increase drag"
+        },
+        {
+          "value": "C",
+          "label": "To increase RPM after shutdown"
+        },
+        {
+          "value": "D",
+          "label": "To drive the starter"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Feathering reduces drag from a windmilling propeller. The system and approved procedure are aircraft-specific."
+    },
+    {
+      "id": 155,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "What is checked during propeller blade tracking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Propeller diameter only"
+        },
+        {
+          "value": "B",
+          "label": "Whether blade tips follow a common plane of rotation"
+        },
+        {
+          "value": "C",
+          "label": "Blade material composition"
+        },
+        {
+          "value": "D",
+          "label": "Spinner paint finish"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Blade tracking checks whether blades follow a common rotational plane. Incorrect tracking can contribute to vibration."
+    },
+    {
+      "id": 156,
+      "section": 5,
+      "topic": "Propellers",
+      "question": "What is the primary aerodynamic purpose of a propeller spinner?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool engine oil"
+        },
+        {
+          "value": "B",
+          "label": "To measure propeller RPM"
+        },
+        {
+          "value": "C",
+          "label": "To streamline the propeller hub area"
+        },
+        {
+          "value": "D",
+          "label": "To increase blade mass"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A spinner provides a smooth aerodynamic transition around the hub and can reduce drag."
+    },
+    {
+      "id": 157,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "Why does an aircraft engine use an oil cooler?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove heat from the lubricating oil"
+        },
+        {
+          "value": "B",
+          "label": "To increase oil viscosity without limit"
+        },
+        {
+          "value": "C",
+          "label": "To remove every wear particle"
+        },
+        {
+          "value": "D",
+          "label": "To raise fuel pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Oil absorbs heat from engine components. The cooler transfers some heat to air or another medium."
+    },
+    {
+      "id": 158,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "What is the purpose of an oil pressure regulating valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control lubrication-system pressure within its designed range"
+        },
+        {
+          "value": "B",
+          "label": "To measure oil temperature only"
+        },
+        {
+          "value": "C",
+          "label": "To increase oil temperature"
+        },
+        {
+          "value": "D",
+          "label": "To direct oil into fuel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The regulating valve controls pressure by diverting or bypassing oil as designed, protecting components."
+    },
+    {
+      "id": 159,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "Under what condition may an oil filter bypass valve open?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase filter restriction"
+        },
+        {
+          "value": "B",
+          "label": "When restriction across the filter becomes excessive"
+        },
+        {
+          "value": "C",
+          "label": "To prevent oil from entering the engine"
+        },
+        {
+          "value": "D",
+          "label": "To reduce oil quantity indication"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A bypass valve can preserve oil flow if filter differential pressure becomes too high, although unfiltered oil may circulate."
+    },
+    {
+      "id": 160,
+      "section": 5,
+      "topic": "Engine Lubrication",
+      "question": "What can trend monitoring of engine oil samples help identify?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It replaces borescope inspection"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees remaining engine life"
+        },
+        {
+          "value": "C",
+          "label": "Abnormal wear metals or contamination"
+        },
+        {
+          "value": "D",
+          "label": "Cylinder compression directly"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Oil analysis can reveal trends in wear metals, contaminants or oil condition, but does not replace inspections."
+    },
+    {
+      "id": 161,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the primary function of the compressor in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To raise the pressure of the incoming air before combustion"
+        },
+        {
+          "value": "B",
+          "label": "To extract all energy from the exhaust"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the mass flow to zero"
+        },
+        {
+          "value": "D",
+          "label": "To cool the fuel tank"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The compressor raises the pressure of incoming air so combustion can occur efficiently. It is driven by the turbine through a shaft."
+    },
+    {
+      "id": 162,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is compressor stall or surge potentially damaging to a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases thrust smoothly"
+        },
+        {
+          "value": "B",
+          "label": "It can cause unstable airflow, pressure fluctuations and abnormal mechanical loads"
+        },
+        {
+          "value": "C",
+          "label": "It prevents all turbine temperature rise"
+        },
+        {
+          "value": "D",
+          "label": "It only affects cabin pressurisation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Compressor instability can produce severe pressure fluctuations, vibration, loss of thrust and high mechanical or thermal loads."
+    },
+    {
+      "id": 163,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal function of the turbine section?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To atomise fuel in the tanks"
+        },
+        {
+          "value": "B",
+          "label": "To provide cabin oxygen"
+        },
+        {
+          "value": "C",
+          "label": "To extract energy from hot gas to drive the compressor and accessories"
+        },
+        {
+          "value": "D",
+          "label": "To measure exhaust gas temperature only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The turbine extracts energy from the hot gas stream to drive the compressor and, depending on design, accessories or a propeller/fan."
+    },
+    {
+      "id": 164,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of the combustion chamber in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce compressor pressure to ambient"
+        },
+        {
+          "value": "B",
+          "label": "To cool the lubricating oil"
+        },
+        {
+          "value": "C",
+          "label": "To store fuel for starting"
+        },
+        {
+          "value": "D",
+          "label": "To mix fuel with compressed air and release heat through controlled combustion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The combustion chamber mixes fuel with compressed air and burns it in a controlled, continuous process, raising gas temperature and energy."
+    },
+    {
+      "id": 165,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is meant by a spool in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A mechanically connected compressor and turbine assembly rotating on a common shaft"
+        },
+        {
+          "value": "B",
+          "label": "A fuel tank compartment"
+        },
+        {
+          "value": "C",
+          "label": "A separate cabin air duct"
+        },
+        {
+          "value": "D",
+          "label": "A fixed exhaust nozzle only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A spool is a rotating assembly of compressor stages and their driving turbine stages on a common shaft. Multi-spool engines have more than one."
+    },
+    {
+      "id": 166,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is a two-spool engine able to operate its compressor sections at different speeds?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The compressor sections are driven by the aircraft wheels"
+        },
+        {
+          "value": "B",
+          "label": "Each spool has its own mechanically independent shaft and turbine drive"
+        },
+        {
+          "value": "C",
+          "label": "Both spools are locked to the same fixed speed"
+        },
+        {
+          "value": "D",
+          "label": "The fuel pump controls each compressor blade directly"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Separate shafts allow the low- and high-pressure compressor/turbine assemblies to rotate at different speeds suited to their aerodynamic operating conditions."
+    },
+    {
+      "id": 167,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of variable stator vanes in an axial compressor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel tank pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control the landing gear"
+        },
+        {
+          "value": "C",
+          "label": "To adjust airflow direction and incidence to improve compressor operation over a range of speeds"
+        },
+        {
+          "value": "D",
+          "label": "To measure turbine blade temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Variable stator vanes alter airflow angle entering downstream rotor stages, helping maintain suitable incidence and compressor stability across operating conditions."
+    },
+    {
+      "id": 168,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the principal purpose of an engine fuel control unit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate cabin oxygen"
+        },
+        {
+          "value": "B",
+          "label": "To control hydraulic brake pressure"
+        },
+        {
+          "value": "C",
+          "label": "To determine runway friction"
+        },
+        {
+          "value": "D",
+          "label": "To meter fuel to the engine in response to operating demands and limits"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel control schedules fuel flow in response to relevant engine and control inputs while respecting operating limits. The architecture varies by engine."
+    },
+    {
+      "id": 169,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What does the term EGT refer to in gas turbine engine monitoring?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Exhaust gas temperature"
+        },
+        {
+          "value": "B",
+          "label": "Engine gearbox torque"
+        },
+        {
+          "value": "C",
+          "label": "Electrical generator transfer"
+        },
+        {
+          "value": "D",
+          "label": "Emergency ground thrust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "EGT is a measured exhaust gas temperature used as an important indication of engine thermal condition. Probe location and limits are engine-specific."
+    },
+    {
+      "id": 170,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "Why is turbine blade cooling used in many gas turbine engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase fuel viscosity"
+        },
+        {
+          "value": "B",
+          "label": "To keep blade material temperatures within acceptable limits despite very hot gas"
+        },
+        {
+          "value": "C",
+          "label": "To prevent compressor rotation"
+        },
+        {
+          "value": "D",
+          "label": "To reduce the engine bypass ratio to zero"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cooling air, often taken from compressor stages, protects turbine components from high gas temperatures. Cooling design is engine-specific."
+    },
+    {
+      "id": 171,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of an engine accessory gearbox?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase wing lift"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin outflow valves only"
+        },
+        {
+          "value": "C",
+          "label": "To drive engine accessories from the engine shaft"
+        },
+        {
+          "value": "D",
+          "label": "To provide propeller feathering on every aircraft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The accessory gearbox transmits mechanical power to equipment such as pumps and generators. The driven accessories depend on the engine design."
+    },
+    {
+      "id": 172,
+      "section": 6,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the purpose of an engine starter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain cruise thrust"
+        },
+        {
+          "value": "B",
+          "label": "To regulate turbine blade clearance in flight"
+        },
+        {
+          "value": "C",
+          "label": "To measure fuel density"
+        },
+        {
+          "value": "D",
+          "label": "To rotate the engine to a speed at which it can become self-sustaining"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The starter accelerates the engine during start so that airflow and rotation are sufficient for ignition and acceleration to self-sustaining operation."
+    },
+    {
+      "id": 173,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What does an engine oil pressure indication primarily show?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure of lubricating oil in the monitored system"
+        },
+        {
+          "value": "B",
+          "label": "The quantity of oil remaining in the tank"
+        },
+        {
+          "value": "C",
+          "label": "The temperature of the turbine blades"
+        },
+        {
+          "value": "D",
+          "label": "The amount of fuel in the collector tank"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Oil pressure indication monitors pressure in the lubrication system. It is distinct from oil quantity and temperature indications."
+    },
+    {
+      "id": 174,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What is the purpose of a tachometer on a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate cylinder head temperature"
+        },
+        {
+          "value": "B",
+          "label": "To indicate engine rotational speed"
+        },
+        {
+          "value": "C",
+          "label": "To measure manifold pressure"
+        },
+        {
+          "value": "D",
+          "label": "To measure fuel tank pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A tachometer indicates rotational speed, commonly in revolutions per minute. It does not directly indicate engine power."
+    },
+    {
+      "id": 175,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What does manifold pressure indicate in a normally aspirated piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure in the engine oil gallery"
+        },
+        {
+          "value": "B",
+          "label": "The pressure inside the fuel tank"
+        },
+        {
+          "value": "C",
+          "label": "The absolute pressure in the induction manifold"
+        },
+        {
+          "value": "D",
+          "label": "The exhaust gas temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Manifold pressure indicates induction-system pressure. In a normally aspirated engine it is influenced by throttle setting, engine speed and ambient pressure."
+    },
+    {
+      "id": 176,
+      "section": 6,
+      "topic": "Engine Indications",
+      "question": "What is the purpose of a cylinder head temperature (CHT) indication?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure exhaust thrust"
+        },
+        {
+          "value": "B",
+          "label": "To show fuel pressure at the carburettor"
+        },
+        {
+          "value": "C",
+          "label": "To indicate propeller blade angle"
+        },
+        {
+          "value": "D",
+          "label": "To monitor the temperature of the cylinder head at the sensor location"
+        }
+      ],
+      "answer": "D",
+      "explanation": "CHT monitoring helps detect excessive cylinder thermal loading. The allowable range and sensor location are engine-specific."
+    },
+    {
+      "id": 177,
+      "section": 6,
+      "topic": "Engine Starting",
+      "question": "Why is adequate starter duty-cycle control important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent overheating or damage to the starter and associated components"
+        },
+        {
+          "value": "B",
+          "label": "To increase the engine's maximum continuous thrust"
+        },
+        {
+          "value": "C",
+          "label": "To keep the fuel tanks pressurised"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for ignition"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Starter motors are designed for limited engagement periods and cooling intervals. Exceeding approved duty cycles can cause overheating or damage."
+    },
+    {
+      "id": 178,
+      "section": 6,
+      "topic": "Engine Starting",
+      "question": "Why is an engine motored without fuel or ignition during certain maintenance or abnormal procedures?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To achieve maximum take-off thrust"
+        },
+        {
+          "value": "B",
+          "label": "To rotate the engine and move air or clear residual fuel without normal combustion"
+        },
+        {
+          "value": "C",
+          "label": "To increase turbine inlet temperature"
+        },
+        {
+          "value": "D",
+          "label": "To pressurise the passenger cabin"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Motoring can ventilate the engine, clear residual fuel or assist specific procedures without normal combustion. It must follow approved instructions."
+    },
+    {
+      "id": 179,
+      "section": 6,
+      "topic": "Engine Fire Protection",
+      "question": "What is the purpose of an engine fire handle or fire switch on installations equipped with one?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine thrust automatically"
+        },
+        {
+          "value": "B",
+          "label": "To open all fuel crossfeed valves"
+        },
+        {
+          "value": "C",
+          "label": "To initiate specified fire actions such as isolating selected services and enabling extinguishing"
+        },
+        {
+          "value": "D",
+          "label": "To reset the flight data recorder"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A fire handle or switch may command fuel, hydraulic, pneumatic or electrical isolation and enable extinguisher discharge. Exact actions vary by aircraft."
+    },
+    {
+      "id": 180,
+      "section": 6,
+      "topic": "Engine Fire Protection",
+      "question": "Why must an extinguishing agent bottle have its pressure and condition monitored?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine oil pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin altitude"
+        },
+        {
+          "value": "C",
+          "label": "To measure engine vibration"
+        },
+        {
+          "value": "D",
+          "label": "To help ensure the agent is available for discharge when required"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bottle pressure and condition monitoring helps confirm readiness and identify leakage or faults. Servicing and limits follow approved maintenance data."
+    },
+    {
+      "id": 181,
+      "section": 7,
+      "topic": "Landing Gear",
+      "question": "What is the purpose of a mechanical downlock on a retractable landing gear?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To help secure the gear in the extended position against inadvertent collapse"
+        },
+        {
+          "value": "B",
+          "label": "To increase wheel braking pressure"
+        },
+        {
+          "value": "C",
+          "label": "To prevent nose-wheel steering"
+        },
+        {
+          "value": "D",
+          "label": "To control cabin pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A downlock mechanically secures the landing gear in the extended position. The locking design and indications are aircraft-specific."
+    },
+    {
+      "id": 182,
+      "section": 7,
+      "topic": "Landing Gear",
+      "question": "What is the purpose of an emergency landing-gear extension system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To retract the landing gear automatically after touchdown"
+        },
+        {
+          "value": "B",
+          "label": "To provide an alternative means of extending the landing gear if the normal system is unavailable"
+        },
+        {
+          "value": "C",
+          "label": "To increase normal extension speed in every flight"
+        },
+        {
+          "value": "D",
+          "label": "To operate wheel brakes without hydraulic pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Emergency extension systems provide an alternate means of extending the gear after a normal-system failure. Method and limitations are aircraft-specific."
+    },
+    {
+      "id": 183,
+      "section": 7,
+      "topic": "Landing Gear",
+      "question": "What is the purpose of a nose-wheel steering system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control yaw in cruise flight"
+        },
+        {
+          "value": "B",
+          "label": "To extend the main landing gear"
+        },
+        {
+          "value": "C",
+          "label": "To control the aircraft's direction during ground manoeuvring"
+        },
+        {
+          "value": "D",
+          "label": "To regulate anti-skid pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nose-wheel steering provides directional control during taxi and other ground operations. Its steering limits and control method depend on aircraft design."
+    },
+    {
+      "id": 184,
+      "section": 7,
+      "topic": "Landing Gear",
+      "question": "Why must aircraft tyre pressure and condition be maintained within approved limits?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine thrust"
+        },
+        {
+          "value": "B",
+          "label": "To reduce cabin differential pressure"
+        },
+        {
+          "value": "C",
+          "label": "To change the aircraft's centre of gravity"
+        },
+        {
+          "value": "D",
+          "label": "To ensure the tyre can safely carry loads and operate within its design limits"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tyre condition and inflation affect load capacity, heat generation, handling and braking. Limits and inspection criteria are specified by approved aircraft data."
+    },
+    {
+      "id": 185,
+      "section": 7,
+      "topic": "Pneumatic Systems",
+      "question": "What is a common source of pneumatic power on many conventional turbine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compressed air extracted from an engine compressor"
+        },
+        {
+          "value": "B",
+          "label": "Hydraulic return fluid"
+        },
+        {
+          "value": "C",
+          "label": "Fuel tank vent pressure"
+        },
+        {
+          "value": "D",
+          "label": "Cabin oxygen cylinders"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Many turbine aircraft use compressor bleed air for air conditioning, pressurisation, anti-icing or engine starting. Other architectures also exist."
+    },
+    {
+      "id": 186,
+      "section": 7,
+      "topic": "Pneumatic Systems",
+      "question": "What is the purpose of a pressure-regulating valve in a pneumatic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase upstream pressure without limit"
+        },
+        {
+          "value": "B",
+          "label": "To control downstream pressure within a required range"
+        },
+        {
+          "value": "C",
+          "label": "To measure fuel quantity"
+        },
+        {
+          "value": "D",
+          "label": "To operate the aircraft battery"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A pressure-regulating valve controls downstream pressure despite changes in supply conditions, protecting equipment and maintaining suitable pressure."
+    },
+    {
+      "id": 187,
+      "section": 7,
+      "topic": "Air Conditioning",
+      "question": "What is the purpose of ram-air ventilation in an aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To pressurise the hydraulic reservoir"
+        },
+        {
+          "value": "B",
+          "label": "To provide ignition energy to the engines"
+        },
+        {
+          "value": "C",
+          "label": "To use outside airflow for ventilation or cooling when the system design permits"
+        },
+        {
+          "value": "D",
+          "label": "To increase fuel tank pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ram air can provide ventilation or cooling, including in certain abnormal or ground conditions, depending on system design and limitations."
+    },
+    {
+      "id": 188,
+      "section": 7,
+      "topic": "Air Conditioning",
+      "question": "What is the principal function of an air-cycle machine in an aircraft air-conditioning system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert DC electrical power into AC"
+        },
+        {
+          "value": "B",
+          "label": "To regulate fuel flow to the engines"
+        },
+        {
+          "value": "C",
+          "label": "To operate landing-gear uplocks"
+        },
+        {
+          "value": "D",
+          "label": "To condition compressed air by using expansion and heat-exchange processes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Air-cycle systems use compression, heat exchange and expansion processes to condition air. The exact pack arrangement varies by aircraft."
+    },
+    {
+      "id": 189,
+      "section": 7,
+      "topic": "Pressurisation",
+      "question": "Which two pressures are compared to determine fuselage cabin differential pressure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cabin pressure and the surrounding ambient pressure"
+        },
+        {
+          "value": "B",
+          "label": "Cabin temperature and outside temperature"
+        },
+        {
+          "value": "C",
+          "label": "Cabin climb rate and aircraft vertical speed"
+        },
+        {
+          "value": "D",
+          "label": "Oxygen bottle pressure and cabin pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Differential pressure is the pressure difference across the aircraft pressure vessel. Structural limits and cabin schedules are aircraft-specific."
+    },
+    {
+      "id": 190,
+      "section": 7,
+      "topic": "Pressurisation",
+      "question": "What is a likely consequence of rapid decompression at altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An immediate increase in cabin oxygen concentration"
+        },
+        {
+          "value": "B",
+          "label": "A rapid increase in cabin altitude requiring prompt crew response"
+        },
+        {
+          "value": "C",
+          "label": "A reduction in aircraft true airspeed to zero"
+        },
+        {
+          "value": "D",
+          "label": "An automatic increase in engine oil pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rapid decompression causes cabin pressure to fall quickly and cabin altitude to rise. The crew must follow approved emergency procedures."
+    },
+    {
+      "id": 191,
+      "section": 7,
+      "topic": "Ice & Rain Protection",
+      "question": "What is the purpose of a windshield rain-repellent system where installed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent ice formation on engine fan blades"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin humidity"
+        },
+        {
+          "value": "C",
+          "label": "To help clear water from the windshield and improve visibility"
+        },
+        {
+          "value": "D",
+          "label": "To increase windshield structural strength"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Rain-repellent systems help water shed from the windshield to preserve visibility. Approved fluid types and application procedures are installation-specific."
+    },
+    {
+      "id": 192,
+      "section": 7,
+      "topic": "Fuel Systems",
+      "question": "What distinguishes a gravity-feed fuel system from a pressure-feed system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gravity feed uses compressed air from the engine"
+        },
+        {
+          "value": "B",
+          "label": "Pressure feed relies only on the tank being above the engine"
+        },
+        {
+          "value": "C",
+          "label": "There is no functional difference"
+        },
+        {
+          "value": "D",
+          "label": "Gravity feed relies on fuel head, while pressure feed uses pumps to deliver fuel under pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Gravity-feed systems use the height of the fuel supply to provide flow, while pressure-feed systems use pumps to ensure delivery under required conditions."
+    },
+    {
+      "id": 193,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "According to Ohm's law, what happens to current if voltage is constant and circuit resistance is doubled?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Current is reduced to half"
+        },
+        {
+          "value": "B",
+          "label": "Current is doubled"
+        },
+        {
+          "value": "C",
+          "label": "Current remains unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Current becomes zero in every case"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ohm's law states I = V/R. With constant voltage, doubling resistance halves current."
+    },
+    {
+      "id": 194,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "What is a key distinction between direct current (DC) and alternating current (AC)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "DC always has a higher voltage than AC"
+        },
+        {
+          "value": "B",
+          "label": "DC has a unidirectional current flow, while AC periodically reverses direction"
+        },
+        {
+          "value": "C",
+          "label": "AC cannot be transformed to another voltage"
+        },
+        {
+          "value": "D",
+          "label": "DC is produced only by rotating generators"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DC flows in one direction, while AC reverses direction periodically. Aircraft may use both types of electrical distribution."
+    },
+    {
+      "id": 195,
+      "section": 7,
+      "topic": "Electrical Systems",
+      "question": "Why must aircraft batteries be handled and maintained according to their specific instructions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All battery types are harmless when disconnected"
+        },
+        {
+          "value": "B",
+          "label": "Batteries cannot be damaged by overcharging"
+        },
+        {
+          "value": "C",
+          "label": "Battery chemistry and charging conditions can create heat, gas, leakage or fire hazards"
+        },
+        {
+          "value": "D",
+          "label": "Battery condition has no effect on emergency electrical supply"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Different battery chemistries have specific charging, ventilation, handling and fire precautions. Maintenance must follow approved instructions."
+    },
+    {
+      "id": 196,
+      "section": 7,
+      "topic": "Piston Engines",
+      "question": "In a conventional four-stroke piston engine, which sequence correctly describes the cycle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compression, induction, exhaust, power"
+        },
+        {
+          "value": "B",
+          "label": "Power, exhaust, induction, compression"
+        },
+        {
+          "value": "C",
+          "label": "Induction, power, exhaust, compression"
+        },
+        {
+          "value": "D",
+          "label": "Induction, compression, power, exhaust"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The four strokes are induction, compression, power and exhaust. One complete cycle takes two crankshaft revolutions."
+    },
+    {
+      "id": 197,
+      "section": 7,
+      "topic": "Piston Engines",
+      "question": "What is the purpose of cowl flaps on some air-cooled piston-engine installations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate cooling airflow through the engine compartment"
+        },
+        {
+          "value": "B",
+          "label": "To regulate fuel pressure"
+        },
+        {
+          "value": "C",
+          "label": "To control propeller blade pitch"
+        },
+        {
+          "value": "D",
+          "label": "To change ignition timing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cowl flaps vary cooling airflow through the engine compartment. Their use affects engine temperatures and drag and must follow operating guidance."
+    },
+    {
+      "id": 198,
+      "section": 7,
+      "topic": "Piston Engines",
+      "question": "What is the primary characteristic of detonation in a spark-ignition piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The charge is ignited before the spark occurs"
+        },
+        {
+          "value": "B",
+          "label": "End-gas auto-ignition causes rapid, abnormal pressure rise after normal ignition has begun"
+        },
+        {
+          "value": "C",
+          "label": "The fuel fails to vaporise in the carburettor"
+        },
+        {
+          "value": "D",
+          "label": "The exhaust valve opens too early"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Detonation is abnormal combustion in which the remaining unburned end-gas auto-ignites after the normal flame front has started, producing damaging pressure waves."
+    },
+    {
+      "id": 199,
+      "section": 7,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the main difference between a turboprop and a turbojet?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A turboprop has no compressor"
+        },
+        {
+          "value": "B",
+          "label": "A turbojet has no combustion chamber"
+        },
+        {
+          "value": "C",
+          "label": "A turboprop extracts substantial turbine power to drive a propeller, while a turbojet produces most thrust from its exhaust jet"
+        },
+        {
+          "value": "D",
+          "label": "A turboprop uses piston cylinders to produce shaft power"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A turboprop uses a turbine to drive a propeller, producing a large share of thrust through the propeller. A turbojet derives thrust primarily from the exhaust jet."
+    },
+    {
+      "id": 200,
+      "section": 7,
+      "topic": "Gas Turbine Engines",
+      "question": "What is the function of the diffuser section in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase airflow velocity to sonic speed before the compressor"
+        },
+        {
+          "value": "B",
+          "label": "To atomise fuel in the tank"
+        },
+        {
+          "value": "C",
+          "label": "To cool turbine blades using oil"
+        },
+        {
+          "value": "D",
+          "label": "To reduce airflow velocity and increase static pressure before combustion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The diffuser slows compressed air and converts some kinetic energy into static pressure before it enters the combustion chamber."
+    }
+  ],
+  "notes": [
+    "Original independent practice questions aligned to DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix E. These are not official DGCA examination questions.",
+    "General technical knowledge only. Aircraft-specific limitations, memory items, system logic, performance numbers and procedures must come from approved manuals for the exact aircraft and modification standard.",
+    "Starter bank review found answer-key mismatches and unusable distractors in questions 1-20, and answer-key mismatches in questions 21-40. All 40 were realigned; the bank is being expanded and remains in progress.",
+    "Source basis: DGCA CAR Appendix E; FAA Aviation Maintenance Technician Handbook—Airframe FAA-H-8083-31B (2023); FAA Aviation Maintenance Technician Handbook—Powerplant FAA-H-8083-32B (2023); FAA Pilot's Handbook of Aeronautical Knowledge FAA-H-8083-25C."
+  ],
+  "contentReviewStatus": "content_review_required; structural checks pass but topic distribution and coverage need SME review"
+}

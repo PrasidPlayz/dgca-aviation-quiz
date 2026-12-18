@@ -1,0 +1,5114 @@
+{
+  "title": "DGCA ATPL Air Navigation",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "available",
+  "plannedQuestions": 200,
+  "questionsCompleted": 200,
+  "sourceBasis": "Original questions mapped to DGCA CAR Section 7, Series B, Part VI, Issue III (16 June 2011), Appendix A. Reviewed against the DGCA Pariksha ATPL reference-book list and publicly accessible sample questions/topic structures from commercial DGCA Air Navigation practice banks (including Ready Aviator and Wrexa Edge). Questions are original practice material, not official DGCA examination questions or reproduced papers.",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Earth, Time & Navigation Geometry",
+      "start": 1,
+      "end": 17
+    },
+    {
+      "id": 2,
+      "title": "Magnetism & Compasses",
+      "start": 18,
+      "end": 31
+    },
+    {
+      "id": 3,
+      "title": "Charts, Projections & Geodesy",
+      "start": 32,
+      "end": 59
+    },
+    {
+      "id": 4,
+      "title": "Dead Reckoning & Wind Triangle",
+      "start": 60,
+      "end": 81
+    },
+    {
+      "id": 5,
+      "title": "Altimetry, Time & Distance Calculations",
+      "start": 82,
+      "end": 100
+    },
+    {
+      "id": 6,
+      "title": "In-flight Navigation, Fixes & Monitoring",
+      "start": 101,
+      "end": 119
+    },
+    {
+      "id": 7,
+      "title": "Mass, Balance & Centre of Gravity",
+      "start": 120,
+      "end": 139
+    },
+    {
+      "id": 8,
+      "title": "Aircraft Performance",
+      "start": 140,
+      "end": 169
+    },
+    {
+      "id": 9,
+      "title": "Flight Planning, Fuel & Monitoring",
+      "start": 170,
+      "end": 189
+    },
+    {
+      "id": 10,
+      "title": "EFIS, FMS, GPWS & TCAS",
+      "start": 190,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "Which geometric condition defines a great circle on the Earth?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A plane that passes through the Earth's centre and intersects the spherical surface"
+        },
+        {
+          "value": "B",
+          "label": "A plane tangent to the Earth's surface at one point"
+        },
+        {
+          "value": "C",
+          "label": "Any circle whose centre lies on the equator"
+        },
+        {
+          "value": "D",
+          "label": "A line that crosses every meridian at 90 degrees"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A great circle is the largest possible circle on a sphere because its plane passes through the sphere's centre. Its arc gives the shortest surface route between two points, subject to the route being flown over the sphere. The equator and all meridians are great circles; most other parallels of latitude are small circles."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "An aircraft follows a rhumb line between two points. Which property is maintained throughout the route?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft follows the shortest possible path on the globe"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft remains at a constant latitude"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft maintains a constant true track angle relative to each meridian"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft follows a great circle except at the equator"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A rhumb line, or loxodrome, cuts all meridians at the same angle. It therefore maintains a constant true course, although it is generally longer than the great-circle route. On a Mercator chart it appears as a straight line."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "Two meridians are separated by 10° of longitude at a mean latitude of 60° N. Approximately how much do they converge over that longitude interval?",
+      "options": [
+        {
+          "value": "C",
+          "label": "8.66°"
+        },
+        {
+          "value": "B",
+          "label": "10.00°"
+        },
+        {
+          "value": "D",
+          "label": "5.00°"
+        },
+        {
+          "value": "A",
+          "label": "17.32°"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Meridians converge towards the poles. The approximate convergence angle is Δlongitude × sin(mean latitude). Here, 10° × sin 60° = 10 × 0.866 = 8.66°. This approximation is useful for navigation calculations over a defined latitude band."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "At a location 30° west of Greenwich, what is the local mean time when UTC is 1200?",
+      "options": [
+        {
+          "value": "D",
+          "label": "1400"
+        },
+        {
+          "value": "B",
+          "label": "1200"
+        },
+        {
+          "value": "C",
+          "label": "0800"
+        },
+        {
+          "value": "A",
+          "label": "1000"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Local mean time changes by four minutes per degree of longitude; locations west of Greenwich are behind UTC. Thirty degrees west corresponds to 120 minutes behind Greenwich. Therefore, LMT is 1000 when UTC is 1200."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Time & Celestial Navigation",
+      "question": "What does the equation of time describe in solar navigation?",
+      "options": [
+        {
+          "value": "B",
+          "label": "The difference between apparent solar time and mean solar time"
+        },
+        {
+          "value": "A",
+          "label": "The difference between UTC and standard time at every longitude"
+        },
+        {
+          "value": "C",
+          "label": "The time required for the Sun to cross one degree of longitude"
+        },
+        {
+          "value": "D",
+          "label": "The difference between sunrise and civil twilight"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The equation of time is the difference between apparent solar time, measured from the actual Sun, and mean solar time, measured from a fictitious mean Sun moving uniformly. It varies through the year because of the Earth's orbital eccentricity and axial tilt. It is distinct from longitude-based LMT and UTC conversions."
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "topic": "Time & Celestial Navigation",
+      "question": "Why is UTC used as the standard time reference in international aviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always the same as local mean time"
+        },
+        {
+          "value": "B",
+          "label": "It changes with aircraft heading"
+        },
+        {
+          "value": "D",
+          "label": "It eliminates the need for flight plan time entries"
+        },
+        {
+          "value": "C",
+          "label": "It provides a common time reference independent of local time zones"
+        }
+      ],
+      "answer": "C",
+      "explanation": "UTC provides a common, internationally coordinated time reference for aviation operations, weather products, flight plans and ATS communications. Using one standard reduces confusion caused by local time zones and daylight-saving arrangements."
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "question": "Which statement best describes a small circle on a spherical Earth?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Its plane always passes through the Earth's centre"
+        },
+        {
+          "value": "B",
+          "label": "It is necessarily a line of constant longitude"
+        },
+        {
+          "value": "C",
+          "label": "It is the shortest path between any two points on the Earth"
+        },
+        {
+          "value": "D",
+          "label": "Its plane does not pass through the Earth's centre"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A small circle is formed by the intersection of a sphere with a plane that does not pass through the sphere's centre. Most parallels of latitude are small circles; the equator is the special parallel that is also a great circle."
+    },
+    {
+      "id": 8,
+      "section": 1,
+      "question": "An aircraft departs at 0935 UTC and the planned flight time is 2 hours 48 minutes. What is the ETA in UTC, ignoring any time-zone conversion?",
+      "options": [
+        {
+          "value": "B",
+          "label": "1223 UTC"
+        },
+        {
+          "value": "D",
+          "label": "1213 UTC"
+        },
+        {
+          "value": "C",
+          "label": "1233 UTC"
+        },
+        {
+          "value": "A",
+          "label": "1243 UTC"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Adding 2 hours gives 1135 UTC, and adding a further 48 minutes gives 1223 UTC. For flight planning, retain UTC consistently unless a local-time conversion is specifically required."
+    },
+    {
+      "id": 9,
+      "section": 1,
+      "question": "A pilot is converting a distance measured in statute miles to nautical miles. Which approximate conversion is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 NM = 1.5 statute miles"
+        },
+        {
+          "value": "D",
+          "label": "1 statute mile = 1.5 NM"
+        },
+        {
+          "value": "C",
+          "label": "1 NM = 2 statute miles"
+        },
+        {
+          "value": "B",
+          "label": "1 NM = 1.15 statute miles"
+        }
+      ],
+      "answer": "B",
+      "explanation": "One nautical mile is approximately 1.1508 statute miles. Conversely, one statute mile is about 0.869 nautical miles. Use the conversion appropriate to the units given and avoid reversing the ratio."
+    },
+    {
+      "id": 10,
+      "section": 1,
+      "question": "At latitude 45°N, approximately how many nautical miles correspond to one minute of longitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.000 NM"
+        },
+        {
+          "value": "B",
+          "label": "0.500 NM"
+        },
+        {
+          "value": "C",
+          "label": "1.414 NM"
+        },
+        {
+          "value": "D",
+          "label": "0.707 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The east-west distance represented by one minute of longitude is approximately cos(latitude) NM. At 45°, cos 45° is about 0.707."
+    },
+    {
+      "id": 11,
+      "section": 1,
+      "question": "What is the approximate distance represented by one degree of latitude?",
+      "options": [
+        {
+          "value": "D",
+          "label": "60 NM"
+        },
+        {
+          "value": "A",
+          "label": "30 NM"
+        },
+        {
+          "value": "C",
+          "label": "90 NM"
+        },
+        {
+          "value": "B",
+          "label": "100 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "One minute of latitude is approximately one nautical mile, so one degree is approximately 60 NM."
+    },
+    {
+      "id": 12,
+      "section": 1,
+      "topic": "Time & Celestial Navigation",
+      "question": "What primarily causes the Sun's apparent annual change in declination?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Earth's daily rotation alone"
+        },
+        {
+          "value": "B",
+          "label": "Changes in the Earth's magnetic field"
+        },
+        {
+          "value": "C",
+          "label": "The Earth's axial tilt combined with its revolution around the Sun"
+        },
+        {
+          "value": "D",
+          "label": "The Moon's orbit around the Earth"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Earth's axis is tilted relative to its orbital plane. As the Earth revolves around the Sun, the Sun's apparent declination changes through the year, producing the seasonal cycle. Daily rotation causes the apparent daily movement of the Sun across the sky."
+    },
+    {
+      "id": 13,
+      "section": 1,
+      "topic": "Time & Celestial Navigation",
+      "question": "What is the International Date Line primarily associated with?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A change in magnetic compass deviation"
+        },
+        {
+          "value": "C",
+          "label": "A fixed change in pressure altitude"
+        },
+        {
+          "value": "B",
+          "label": "A change of calendar date when crossing the line, subject to local arrangements"
+        },
+        {
+          "value": "D",
+          "label": "A boundary where all aircraft must change heading"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The International Date Line is an agreed convention, roughly following 180 degrees longitude, where the calendar date changes. Its course deviates from the meridian to avoid dividing countries and island groups. Crossing it changes the date, not the physical time progression."
+    },
+    {
+      "id": 14,
+      "section": 1,
+      "topic": "Spherical Trigonometry",
+      "question": "Which relationship is commonly used to calculate the great-circle distance from the spherical law of cosines?",
+      "options": [
+        {
+          "value": "D",
+          "label": "d = Δλ × cos φ"
+        },
+        {
+          "value": "B",
+          "label": "cos d = sin φ1 sin φ2 + cos φ1 cos φ2 cos Δλ"
+        },
+        {
+          "value": "C",
+          "label": "tan d = sin φ1 / sin φ2"
+        },
+        {
+          "value": "A",
+          "label": "d = 60 × Δλ regardless of latitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The spherical law of cosines relates the central angle between two positions to their latitudes and difference in longitude. Great-circle distance is then the central angle expressed in angular units and converted using the chosen Earth-radius or nautical-mile convention."
+    },
+    {
+      "id": 15,
+      "section": 1,
+      "question": "What is the principal effect of meridian convergence when comparing true directions at two separated positions?",
+      "options": [
+        {
+          "value": "D",
+          "label": "True north is identical in direction at every point"
+        },
+        {
+          "value": "C",
+          "label": "The local true meridians are not parallel, so their directions differ"
+        },
+        {
+          "value": "A",
+          "label": "Magnetic variation changes by the same amount"
+        },
+        {
+          "value": "B",
+          "label": "A rhumb line becomes a great circle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Meridians converge towards the poles. Consequently, local true north directions at two different positions are not parallel. This matters when transferring bearings or tracks between positions, particularly over long east-west distances."
+    },
+    {
+      "id": 16,
+      "section": 1,
+      "question": "Which statement about a great-circle route in the Northern Hemisphere is generally correct?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It is always a straight line on a Mercator chart"
+        },
+        {
+          "value": "A",
+          "label": "It tends to bend towards the pole on a conventional Mercator chart"
+        },
+        {
+          "value": "B",
+          "label": "It always follows a parallel of latitude"
+        },
+        {
+          "value": "C",
+          "label": "It maintains constant true direction"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Except for the equator and meridians, a great circle generally appears curved on a Mercator chart and reaches higher latitudes than the corresponding rhumb line."
+    },
+    {
+      "id": 17,
+      "section": 1,
+      "topic": "Spherical Trigonometry",
+      "question": "In a spherical triangle used for navigation, what does the sum of the three interior angles generally do compared with 180 degrees?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always exactly 180 degrees"
+        },
+        {
+          "value": "B",
+          "label": "It is greater than 180 degrees"
+        },
+        {
+          "value": "C",
+          "label": "It is always less than 90 degrees"
+        },
+        {
+          "value": "D",
+          "label": "It is independent of the triangle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A spherical triangle has an angle sum greater than 180°. The spherical excess is related to the triangle's area on the sphere; a plane triangle's angle sum is 180°."
+    },
+    {
+      "id": 18,
+      "section": 2,
+      "question": "What does an isogonal line join on an aeronautical chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Positions having equal grid convergence"
+        },
+        {
+          "value": "B",
+          "label": "Positions having equal magnetic dip"
+        },
+        {
+          "value": "C",
+          "label": "Positions having equal grivation"
+        },
+        {
+          "value": "D",
+          "label": "Positions having equal magnetic variation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An isogonal joins positions of equal magnetic variation for a specified epoch. It differs from an isogriv, which joins positions of equal grivation, the angular difference between grid north and magnetic north."
+    },
+    {
+      "id": 19,
+      "section": 2,
+      "question": "As an aircraft moves from mid-latitudes towards the magnetic North Pole, what generally happens to the Earth's magnetic-field components?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic dip decreases and horizontal force increases"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic dip increases and horizontal force decreases"
+        },
+        {
+          "value": "B",
+          "label": "Both magnetic dip and horizontal force increase"
+        },
+        {
+          "value": "D",
+          "label": "Both magnetic dip and horizontal force remain constant"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Earth's magnetic field becomes increasingly vertical towards a magnetic pole. Magnetic dip therefore increases, while the horizontal component that provides directive force to a magnetic compass decreases. Near a magnetic pole, a direct-reading compass becomes unreliable because its horizontal directive force is very small."
+    },
+    {
+      "id": 20,
+      "section": 2,
+      "question": "Which statement best distinguishes magnetic variation from compass deviation?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Variation is caused by aircraft electrical equipment; deviation is the Earth's charted magnetic angle"
+        },
+        {
+          "value": "A",
+          "label": "Variation is the angular difference between true north and magnetic north; deviation is compass error caused by magnetic influences in or near the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Variation changes with aircraft heading; deviation is constant worldwide"
+        },
+        {
+          "value": "B",
+          "label": "Variation is the difference between compass and gyro heading only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Variation is the angular difference between true north and magnetic north at a location, arising from the Earth's magnetic field. Deviation is the compass error caused by the aircraft's own magnetic fields and nearby magnetic influences. Deviation can vary with heading and aircraft configuration."
+    },
+    {
+      "id": 21,
+      "section": 2,
+      "question": "In the Northern Hemisphere, a magnetic compass is turned through north. What characteristic turning error is normally observed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The compass leads the turn through north"
+        },
+        {
+          "value": "D",
+          "label": "The compass remains aligned with the aircraft's actual heading"
+        },
+        {
+          "value": "B",
+          "label": "The compass indicates a turn in the opposite direction"
+        },
+        {
+          "value": "C",
+          "label": "The compass tends to lag when turning through north and lead when turning through south"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In the Northern Hemisphere, magnetic dip produces turning errors: the compass tends to lag during turns through north and lead during turns through south. The mnemonic UNOS is commonly used: undershoot north, overshoot south. The exact correction depends on the compass and operating conditions."
+    },
+    {
+      "id": 22,
+      "section": 2,
+      "question": "What is the principal purpose of a compass swing and adjustment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To align the aircraft's magnetic compass with the gyro heading at every latitude"
+        },
+        {
+          "value": "C",
+          "label": "To remove the Earth's magnetic variation from the compass"
+        },
+        {
+          "value": "B",
+          "label": "To determine and minimise residual deviation on the aircraft's magnetic compass"
+        },
+        {
+          "value": "D",
+          "label": "To calibrate the pitot-static system"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A compass swing measures compass deviation on a series of headings. Adjustment of the compensating magnets reduces the residual deviation, which is then recorded on a deviation card. It does not remove local magnetic variation, which is a property of the Earth's field."
+    },
+    {
+      "id": 23,
+      "section": 2,
+      "topic": "Magnetism & Compasses",
+      "question": "What is compass deviation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The angular difference between true north and magnetic north"
+        },
+        {
+          "value": "C",
+          "label": "The angular difference between magnetic north and the direction indicated by the aircraft compass due to local magnetic influences"
+        },
+        {
+          "value": "D",
+          "label": "The angle between track and heading due to wind"
+        },
+        {
+          "value": "B",
+          "label": "The error caused only by incorrect QNH"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Compass deviation is the error caused by magnetic fields within or near the aircraft, including electrical equipment and aircraft structure. It varies with aircraft heading and may be affected by changes in configuration or electrical loads. Variation is the difference between true and magnetic north."
+    },
+    {
+      "id": 24,
+      "section": 2,
+      "topic": "Magnetism & Compasses",
+      "question": "What is magnetic variation?",
+      "options": [
+        {
+          "value": "D",
+          "label": "The angular difference between true north and magnetic north at a location"
+        },
+        {
+          "value": "B",
+          "label": "The angular difference between compass north and magnetic north"
+        },
+        {
+          "value": "A",
+          "label": "The difference between heading and track"
+        },
+        {
+          "value": "C",
+          "label": "The difference between indicated and true airspeed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Magnetic variation, also called declination, is the angle between true north and magnetic north at a location. It is shown on aeronautical charts by isogonic lines and changes with geographical position and time."
+    },
+    {
+      "id": 25,
+      "section": 2,
+      "topic": "Magnetism & Compasses",
+      "question": "What is a principal advantage of a remote-indicating magnetic compass system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It eliminates the Earth's magnetic variation"
+        },
+        {
+          "value": "D",
+          "label": "It requires no electrical or mechanical components"
+        },
+        {
+          "value": "B",
+          "label": "The sensing element can be located away from much cockpit magnetic interference and can supply remote displays"
+        },
+        {
+          "value": "C",
+          "label": "It provides true heading without any alignment or correction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A remote-indicating system can place its magnetic sensor in a more suitable location and transmit heading information to one or more displays. It can reduce local cockpit interference, but it remains dependent on system integrity and may require electrical power."
+    },
+    {
+      "id": 26,
+      "section": 2,
+      "topic": "Magnetism & Compasses",
+      "question": "What is acceleration error on a magnetic compass in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Acceleration always causes an apparent turn toward south"
+        },
+        {
+          "value": "C",
+          "label": "It occurs only when turning through north"
+        },
+        {
+          "value": "B",
+          "label": "On an east or west heading, acceleration tends to cause an apparent turn toward north and deceleration toward south"
+        },
+        {
+          "value": "D",
+          "label": "It is caused by wind correction angle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In the Northern Hemisphere, the direct-reading magnetic compass exhibits acceleration error on east-west headings. Acceleration tends to produce an apparent indication toward north, while deceleration tends toward south. The mnemonic ANDS is commonly used: Accelerate North, Decelerate South."
+    },
+    {
+      "id": 27,
+      "section": 2,
+      "question": "Which is a useful pre-flight serviceability check for a direct-reading magnetic compass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Check that the card moves freely, the fluid is clear and free of bubbles, the unit is secure and the illumination works"
+        },
+        {
+          "value": "B",
+          "label": "Check that the compass indicates true north at every location"
+        },
+        {
+          "value": "C",
+          "label": "Check that the compass automatically follows the aircraft's GNSS track"
+        },
+        {
+          "value": "D",
+          "label": "Check that the compass card is locked before flight"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A basic serviceability inspection checks free card movement, clear fluid without significant bubbles, secure mounting, legible markings and functioning illumination where fitted. Follow the aircraft checklist and maintenance instructions; this does not replace a compass swing."
+    },
+    {
+      "id": 28,
+      "section": 2,
+      "question": "What is the purpose of a compass deviation card?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To list magnetic variation at every world airport"
+        },
+        {
+          "value": "B",
+          "label": "To provide the aircraft's current pressure altitude"
+        },
+        {
+          "value": "D",
+          "label": "To show the maximum permitted bank angle"
+        },
+        {
+          "value": "C",
+          "label": "To show compass deviation corrections for specified headings"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A deviation card records the residual compass error for specified headings after compensation. Pilots use it to convert between compass and magnetic directions as applicable. Local magnetic variation is a separate geographical quantity."
+    },
+    {
+      "id": 29,
+      "section": 2,
+      "question": "A pilot wishes to convert a true track to a magnetic track. Which relationship is used?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Magnetic track equals true track plus deviation only"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic track equals true track plus compass error"
+        },
+        {
+          "value": "A",
+          "label": "Magnetic track is obtained by applying local magnetic variation to true track"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic track is always the reciprocal of true track"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Magnetic variation is the angular difference between true north and magnetic north. Apply the local variation with the correct east/west sign convention to convert between true and magnetic directions. Compass deviation is a separate correction between magnetic and compass directions."
+    },
+    {
+      "id": 30,
+      "section": 2,
+      "question": "If the local magnetic variation is 8°W, what is the magnetic direction corresponding to a true direction of 100°T?",
+      "options": [
+        {
+          "value": "A",
+          "label": "092°M"
+        },
+        {
+          "value": "B",
+          "label": "106°M"
+        },
+        {
+          "value": "C",
+          "label": "100°M"
+        },
+        {
+          "value": "D",
+          "label": "108°M"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For conversion from true to magnetic, apply variation with the conventional east/west rule: west variation is added when converting true to magnetic. Thus 100°T + 8°W = 108°M. Deviation is then applied separately if a compass heading is required."
+    },
+    {
+      "id": 31,
+      "section": 2,
+      "question": "Which statement correctly distinguishes hard-iron and soft-iron aircraft magnetism?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hard iron is induced only by latitude; soft iron is permanent magnetism"
+        },
+        {
+          "value": "B",
+          "label": "Both are forms of magnetic variation caused by the Earth's poles"
+        },
+        {
+          "value": "D",
+          "label": "Hard iron is permanent magnetism; soft iron is induced magnetism that depends on the Earth's magnetic field and aircraft orientation"
+        },
+        {
+          "value": "C",
+          "label": "Soft iron exists only in the compass card and hard iron only in the compass bowl"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hard-iron effects arise from permanent magnetism in aircraft structure or components. Soft-iron effects are induced in ferromagnetic material by the Earth's field and vary with orientation. Both contribute to compass deviation."
+    },
+    {
+      "id": 32,
+      "section": 3,
+      "topic": "Charts & Projections",
+      "question": "Why is a Lambert conformal conic chart often useful for mid-latitude aeronautical navigation?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It preserves all areas exactly"
+        },
+        {
+          "value": "B",
+          "label": "It makes every great circle a straight line"
+        },
+        {
+          "value": "A",
+          "label": "It has no scale variation at any latitude"
+        },
+        {
+          "value": "C",
+          "label": "It preserves local angles and can represent routes in mid-latitudes with relatively low distortion"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Lambert conformal conic projection preserves local angles and is useful for aeronautical charts covering mid-latitude regions. Great circles may appear nearly straight over limited areas, but scale and shape distortion still vary with position and chart design."
+    },
+    {
+      "id": 33,
+      "section": 3,
+      "topic": "Chart Use",
+      "question": "Why must chart users consider projection and scale when measuring long distances?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Projection distortion and scale variation can affect measured directions and distances"
+        },
+        {
+          "value": "C",
+          "label": "All chart projections preserve every distance and direction"
+        },
+        {
+          "value": "A",
+          "label": "Scale is constant on every aeronautical chart"
+        },
+        {
+          "value": "D",
+          "label": "The chart projection affects only colour and symbols"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Map projections transform the curved Earth onto a flat surface, introducing distortions in shape, area, direction or distance. Scale may vary across the chart, so pilots must use the chart's scale and appropriate plotting methods for the projection and region."
+    },
+    {
+      "id": 34,
+      "section": 3,
+      "question": "Which error is most likely if a pilot reads a chart distance using a scale intended for a different chart projection or scale?",
+      "options": [
+        {
+          "value": "D",
+          "label": "A change in magnetic dip"
+        },
+        {
+          "value": "B",
+          "label": "A change in compass deviation"
+        },
+        {
+          "value": "C",
+          "label": "A change in magnetic variation"
+        },
+        {
+          "value": "A",
+          "label": "A systematic distance measurement error"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A chart scale is valid only for the chart and scale for which it is provided. Using an unrelated scale produces a systematic distance error, which can then affect groundspeed, ETA and fuel calculations."
+    },
+    {
+      "id": 35,
+      "section": 3,
+      "question": "What does the term 'datum' identify in the context of charted geographical coordinates?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's pressure reference"
+        },
+        {
+          "value": "B",
+          "label": "The magnetic reference direction"
+        },
+        {
+          "value": "D",
+          "label": "The reference ellipsoid and origin used to define positions"
+        },
+        {
+          "value": "C",
+          "label": "The chart's contour interval"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A geodetic datum defines the reference framework used to express geographic coordinates, including an ellipsoid and its relationship to the Earth. Coordinates from different datums can differ, so the datum must be understood when plotting or transferring positions."
+    },
+    {
+      "id": 36,
+      "section": 3,
+      "question": "What is the main reason for using a common geodetic reference system such as WGS 84 in global navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It eliminates all navigation errors"
+        },
+        {
+          "value": "B",
+          "label": "It makes magnetic variation zero"
+        },
+        {
+          "value": "C",
+          "label": "It ensures every chart projection has identical scale"
+        },
+        {
+          "value": "D",
+          "label": "It provides a consistent global reference for positions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A common geodetic reference system allows positions from different navigation databases, charts and satellite navigation systems to be compared consistently. It does not remove measurement, charting or navigation errors, but it reduces discrepancies caused by incompatible reference frames."
+    },
+    {
+      "id": 37,
+      "section": 3,
+      "question": "What does a track line on an aeronautical chart represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The boundary of controlled airspace"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's intended or actual path over the ground"
+        },
+        {
+          "value": "C",
+          "label": "A line joining positions of equal magnetic variation"
+        },
+        {
+          "value": "D",
+          "label": "A line joining points of equal pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A track line represents the aircraft's path over the Earth's surface, normally expressed as a direction relative to true, magnetic or grid north as appropriate. It is distinct from heading, which is the direction in which the aircraft's nose points."
+    },
+    {
+      "id": 38,
+      "section": 3,
+      "question": "Which chart feature is most useful for identifying terrain elevation at a specific point between labelled spot heights?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Contour lines"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic isogonic lines"
+        },
+        {
+          "value": "A",
+          "label": "Rhumb lines"
+        },
+        {
+          "value": "C",
+          "label": "Grid convergence lines"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Contour lines join points of equal elevation and allow a pilot to interpret the shape and relative height of terrain. The contour interval and chart datum must be considered; contours do not by themselves provide obstacle clearance assurance."
+    },
+    {
+      "id": 39,
+      "section": 3,
+      "question": "What is the purpose of a chart's legend?",
+      "options": [
+        {
+          "value": "D",
+          "label": "To state the aircraft's minimum safe altitude"
+        },
+        {
+          "value": "A",
+          "label": "To explain the symbols, colours and conventions used on the chart"
+        },
+        {
+          "value": "C",
+          "label": "To provide the current magnetic deviation of the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "To replace the chart's scale and datum information"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The legend explains chart symbology, colours, abbreviations and other conventions. Pilots must also check the chart title, edition, effective date, scale, datum and notes because the legend alone does not establish currency or suitability."
+    },
+    {
+      "id": 40,
+      "section": 3,
+      "question": "A position is plotted using latitude and longitude from a source referenced to a different datum than the chart. What is the appropriate action?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Assume the difference is negligible at all locations"
+        },
+        {
+          "value": "D",
+          "label": "Apply magnetic deviation to the plotted position"
+        },
+        {
+          "value": "C",
+          "label": "Verify the datum and use an approved transformation or matching reference data"
+        },
+        {
+          "value": "B",
+          "label": "Change the plotted longitude by one minute"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Coordinates referenced to different datums may not coincide exactly. The pilot or planner should verify the reference systems and use approved transformation or matching chart/database data. An arbitrary coordinate adjustment is unsafe."
+    },
+    {
+      "id": 41,
+      "section": 3,
+      "question": "What is the main operational reason for checking the validity period of aeronautical charts and navigation data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the chart uses a conformal projection"
+        },
+        {
+          "value": "B",
+          "label": "To confirm that magnetic variation is zero"
+        },
+        {
+          "value": "D",
+          "label": "To reduce the risk of using obsolete route, obstacle, airspace or procedure information"
+        },
+        {
+          "value": "C",
+          "label": "To ensure all distances are expressed in statute miles"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Aeronautical information changes. Out-of-date charts or databases may omit amended airspace, navigation facilities, obstacles, routes or procedures. Crews must use current approved information and comply with the applicable update and database-validation procedures."
+    },
+    {
+      "id": 42,
+      "section": 3,
+      "question": "Which reference surface is the basis for geodetic latitude and longitude?",
+      "options": [
+        {
+          "value": "D",
+          "label": "The local terrain surface"
+        },
+        {
+          "value": "B",
+          "label": "The geoid alone"
+        },
+        {
+          "value": "A",
+          "label": "A reference ellipsoid"
+        },
+        {
+          "value": "C",
+          "label": "The magnetic field"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Geodetic coordinates are defined relative to a reference ellipsoid. The geoid is an equipotential gravity surface used in height definitions, while terrain is irregular."
+    },
+    {
+      "id": 43,
+      "section": 3,
+      "question": "What does a chart's graticule represent?",
+      "options": [
+        {
+          "value": "C",
+          "label": "The magnetic deviation card"
+        },
+        {
+          "value": "A",
+          "label": "The network of meridians and parallels"
+        },
+        {
+          "value": "B",
+          "label": "The terrain contour interval"
+        },
+        {
+          "value": "D",
+          "label": "The airspace classification boundaries only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A graticule is the network of meridians and parallels used to identify geographic coordinates."
+    },
+    {
+      "id": 44,
+      "section": 3,
+      "question": "Which projection is particularly useful for plotting a constant true-track route as a straight line?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Mercator"
+        },
+        {
+          "value": "B",
+          "label": "Lambert Conformal Conic"
+        },
+        {
+          "value": "C",
+          "label": "Polar Stereographic"
+        },
+        {
+          "value": "A",
+          "label": "Transverse Mercator"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A Mercator projection represents rhumb lines as straight lines, which makes constant-track plotting convenient. Its scale increases with latitude and the poles cannot be represented. Great circles generally appear curved except for the equator and meridians."
+    },
+    {
+      "id": 45,
+      "section": 3,
+      "question": "Which description best fits a polar stereographic chart used for high-latitude navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is an equal-area projection with all meridians parallel"
+        },
+        {
+          "value": "B",
+          "label": "It represents every great circle as a straight line"
+        },
+        {
+          "value": "D",
+          "label": "It is designed only for equatorial regions and has no polar distortion"
+        },
+        {
+          "value": "C",
+          "label": "It is conformal, with meridians represented as radial lines and parallels as concentric circles"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Polar stereographic projection is useful for polar and high-latitude charts. Meridians radiate from the pole and parallels form concentric circles. It is conformal, but scale distortion increases away from its point or standard circle of true scale."
+    },
+    {
+      "id": 46,
+      "section": 3,
+      "topic": "Charts & Projections",
+      "question": "What is a typical application of the Transverse Mercator projection?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mapping the entire world with no scale distortion"
+        },
+        {
+          "value": "C",
+          "label": "Mapping a relatively narrow region extending mainly north-south around a central meridian"
+        },
+        {
+          "value": "B",
+          "label": "Displaying every rhumb line as a curved line"
+        },
+        {
+          "value": "D",
+          "label": "Mapping only the polar regions with the pole at the centre"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Transverse Mercator is a conformal transverse cylindrical projection. It is most useful where the mapped area is relatively narrow in longitude and aligned along a central meridian; scale distortion increases away from that meridian."
+    },
+    {
+      "id": 47,
+      "section": 3,
+      "topic": "Chart Use",
+      "question": "What does a chart scale of 1:1,000,000 mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One nautical mile is represented by one million centimetres"
+        },
+        {
+          "value": "D",
+          "label": "One unit measured on the chart represents one million of the same units on the ground"
+        },
+        {
+          "value": "C",
+          "label": "The chart covers exactly one million square kilometres"
+        },
+        {
+          "value": "B",
+          "label": "All distances are shown in nautical miles regardless of units"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A representative fraction scale of 1:1,000,000 means one unit on the chart corresponds to one million of the same units on the ground. For example, one centimetre on the chart represents one million centimetres, or ten kilometres, on the ground."
+    },
+    {
+      "id": 48,
+      "section": 3,
+      "question": "A chart is drawn at a scale of 1:500,000. What ground distance is represented by 4 cm on the chart?",
+      "options": [
+        {
+          "value": "B",
+          "label": "20 km"
+        },
+        {
+          "value": "A",
+          "label": "2 km"
+        },
+        {
+          "value": "C",
+          "label": "200 km"
+        },
+        {
+          "value": "D",
+          "label": "8 km"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At a scale of 1:500,000, one centimetre represents 500,000 cm, or 5 km. Therefore 4 cm represents 20 km. Always convert the chart and ground units consistently before measuring."
+    },
+    {
+      "id": 49,
+      "section": 3,
+      "question": "On a Mercator chart, why does the scale increase with latitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Earth becomes wider towards the poles"
+        },
+        {
+          "value": "B",
+          "label": "Meridians become parallel on the Earth"
+        },
+        {
+          "value": "D",
+          "label": "The projection's scale factor increases with latitude, enlarging distances in all directions"
+        },
+        {
+          "value": "C",
+          "label": "The chart uses a different datum at high latitudes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mercator is conformal: its local scale factor increases with latitude in all directions to preserve local angles. This increasingly enlarges distances and areas towards the poles; the effect is not confined to east-west distances."
+    },
+    {
+      "id": 50,
+      "section": 3,
+      "question": "When is an Oblique Mercator projection particularly suitable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "When all routes follow the equator"
+        },
+        {
+          "value": "C",
+          "label": "When the mapped region or route corridor is aligned obliquely to the equator and ordinary meridians"
+        },
+        {
+          "value": "B",
+          "label": "When a chart must preserve area rather than local angles"
+        },
+        {
+          "value": "D",
+          "label": "Only when mapping a small circle of latitude"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Oblique Mercator aligns its projection with an oblique great-circle direction. It is useful for elongated regions or route corridors that do not align well with the equator or a conventional north-south central meridian."
+    },
+    {
+      "id": 51,
+      "section": 3,
+      "question": "What is grid convergence at a position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The angle between true north and grid north at that position"
+        },
+        {
+          "value": "B",
+          "label": "The angle between magnetic north and compass north"
+        },
+        {
+          "value": "C",
+          "label": "The angle between magnetic north and grid north"
+        },
+        {
+          "value": "D",
+          "label": "The angle between the aircraft's heading and track"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Grid convergence is the angular difference between true north and grid north. It is used when converting between true and grid directions and is distinct from magnetic variation and grivation."
+    },
+    {
+      "id": 52,
+      "section": 3,
+      "question": "How does scale distortion generally change on a polar stereographic chart as distance from its point or standard circle of true scale increases?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Scale remains identical everywhere on the chart"
+        },
+        {
+          "value": "B",
+          "label": "Scale distortion increases with distance from the point or standard circle of true scale"
+        },
+        {
+          "value": "C",
+          "label": "The projection becomes equal-area towards the poles"
+        },
+        {
+          "value": "D",
+          "label": "All meridians become parallel at high latitudes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A polar stereographic projection is conformal, but it does not have uniform scale everywhere. Scale is true at the specified point or standard circle and distortion generally increases with distance from it."
+    },
+    {
+      "id": 53,
+      "section": 3,
+      "question": "What should a pilot check on a chart compass rose before converting a true direction to magnetic?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only the aircraft's compass deviation card"
+        },
+        {
+          "value": "B",
+          "label": "The chart's contour interval"
+        },
+        {
+          "value": "C",
+          "label": "The aerodrome's transition altitude"
+        },
+        {
+          "value": "D",
+          "label": "The variation value and epoch printed for that compass rose, applying the correct east/west sign"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A chart compass rose gives the magnetic variation applicable to its location and stated epoch. The pilot should use that value and apply the correct east/west conversion, while accounting separately for aircraft compass deviation if converting to compass direction."
+    },
+    {
+      "id": 54,
+      "section": 3,
+      "question": "A chart has a scale of 1:2,000,000. What ground distance is represented by 3 cm?",
+      "options": [
+        {
+          "value": "D",
+          "label": "6 km"
+        },
+        {
+          "value": "A",
+          "label": "60 km"
+        },
+        {
+          "value": "C",
+          "label": "30 km"
+        },
+        {
+          "value": "B",
+          "label": "600 km"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At 1:2,000,000, 1 cm represents 2,000,000 cm, or 20 km. Three centimetres therefore represent 60 km."
+    },
+    {
+      "id": 55,
+      "section": 3,
+      "question": "A distance of 150 NM is measured on a chart at 1:1,000,000. What is its equivalent chart distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "27.78 cm"
+        },
+        {
+          "value": "B",
+          "label": "15 cm"
+        },
+        {
+          "value": "C",
+          "label": "2.78 cm"
+        },
+        {
+          "value": "D",
+          "label": "150 cm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "150 NM is 277.8 km. At 1:1,000,000, 1 cm represents 10 km, so the chart distance is approximately 27.78 cm."
+    },
+    {
+      "id": 56,
+      "section": 3,
+      "question": "On a Lambert conformal conic chart, how are meridians and parallels typically represented?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Meridians are parallel straight lines and parallels are straight lines"
+        },
+        {
+          "value": "B",
+          "label": "Meridians are straight lines converging towards a common point, while parallels are arcs of concentric circles"
+        },
+        {
+          "value": "C",
+          "label": "Meridians are concentric circles and parallels radiate from the pole"
+        },
+        {
+          "value": "D",
+          "label": "Both meridians and parallels are always straight and parallel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In the Lambert conformal conic projection, meridians are straight lines converging towards the cone's apex and parallels are arcs of concentric circles. The projection preserves local angles and is useful for suitable mid-latitude regions."
+    },
+    {
+      "id": 57,
+      "section": 3,
+      "question": "What is grivation at a position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The angular difference between true north and magnetic north"
+        },
+        {
+          "value": "B",
+          "label": "The angular difference between true north and grid north"
+        },
+        {
+          "value": "C",
+          "label": "The angular difference between magnetic north and grid north"
+        },
+        {
+          "value": "D",
+          "label": "The angular difference between compass north and the aircraft's heading"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Grivation is the angular difference between magnetic north and grid north. Grid convergence is the difference between true north and grid north; magnetic variation is the difference between true and magnetic north."
+    },
+    {
+      "id": 58,
+      "section": 3,
+      "question": "What does an isogriv line join on a chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Positions having equal magnetic variation"
+        },
+        {
+          "value": "C",
+          "label": "Positions having equal angular difference between grid north and magnetic north"
+        },
+        {
+          "value": "B",
+          "label": "Positions having equal magnetic dip"
+        },
+        {
+          "value": "D",
+          "label": "Positions having equal true track"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An isogriv joins points of equal grivation, the angular difference between grid north and magnetic north. It is distinct from an isogonal, which joins points of equal magnetic variation."
+    },
+    {
+      "id": 59,
+      "section": 3,
+      "question": "On a Lambert conformal conic chart, at which latitude does chart convergence equal the Earth's meridian convergence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "At the Equator in every Lambert chart"
+        },
+        {
+          "value": "B",
+          "label": "At either standard parallel in every Lambert chart"
+        },
+        {
+          "value": "C",
+          "label": "At the parallel of origin"
+        },
+        {
+          "value": "D",
+          "label": "At the pole, regardless of chart construction"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For a Lambert conformal conic chart, chart convergence equals the Earth's meridian convergence at the parallel of origin. Do not confuse this with the standard parallels, where the projection scale is true for a secant cone."
+    },
+    {
+      "id": 60,
+      "section": 4,
+      "topic": "Dead Reckoning & Wind",
+      "question": "What does the 1-in-60 rule approximate?",
+      "options": [
+        {
+          "value": "B",
+          "label": "The fuel flow is 60 times the groundspeed"
+        },
+        {
+          "value": "A",
+          "label": "The track error in degrees is approximately 60 times the lateral displacement divided by distance flown"
+        },
+        {
+          "value": "C",
+          "label": "The drift angle equals one degree per 60 minutes"
+        },
+        {
+          "value": "D",
+          "label": "The time error is always one minute per degree of longitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 1-in-60 rule approximates small-angle geometry: a one-degree track error produces about one nautical mile of lateral displacement after 60 NM. It can be rearranged to estimate track error or the correction required to regain track."
+    },
+    {
+      "id": 61,
+      "section": 4,
+      "topic": "Dead Reckoning & Wind",
+      "question": "An aircraft's true airspeed is 240 kt and it flies in still air. What is its groundspeed?",
+      "options": [
+        {
+          "value": "C",
+          "label": "240 kt"
+        },
+        {
+          "value": "B",
+          "label": "120 kt"
+        },
+        {
+          "value": "D",
+          "label": "480 kt"
+        },
+        {
+          "value": "A",
+          "label": "It cannot be determined without magnetic variation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In still air, the wind vector is zero, so groundspeed equals true airspeed when direction is unchanged. GS = TAS = 240 kt."
+    },
+    {
+      "id": 62,
+      "section": 4,
+      "topic": "Dead Reckoning & Wind",
+      "question": "What is the purpose of a wind correction angle?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To correct compass deviation"
+        },
+        {
+          "value": "D",
+          "label": "To convert pressure altitude to density altitude"
+        },
+        {
+          "value": "B",
+          "label": "To compensate for magnetic variation"
+        },
+        {
+          "value": "A",
+          "label": "To compensate for the crosswind component so the aircraft maintains the desired track"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The wind correction angle is the angular difference between the aircraft's heading and desired track needed to counter the crosswind component. It is determined from the wind triangle and depends on wind velocity, true airspeed and the desired track."
+    },
+    {
+      "id": 63,
+      "section": 4,
+      "topic": "Dead Reckoning",
+      "question": "Why should a pilot assess the accuracy of a dead-reckoning position?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Dead reckoning is always exact if the aircraft autopilot is engaged"
+        },
+        {
+          "value": "A",
+          "label": "The position is independent of wind"
+        },
+        {
+          "value": "D",
+          "label": "Errors in wind, heading, speed and elapsed time accumulate between reliable fixes"
+        },
+        {
+          "value": "B",
+          "label": "Only magnetic variation affects dead-reckoning accuracy"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Dead-reckoning accuracy depends on the accuracy of the last known position and subsequent estimates of heading, airspeed, wind and time. Errors accumulate over distance and time. Pilots should cross-check with available navigation sources and update the position when reliable fixes are obtained."
+    },
+    {
+      "id": 64,
+      "section": 4,
+      "question": "Which statement about the relationship between heading, track and drift is correct?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Heading and track are always equal in still air and wind"
+        },
+        {
+          "value": "A",
+          "label": "Drift is the angle between magnetic north and true north"
+        },
+        {
+          "value": "B",
+          "label": "Drift is the angle between the aircraft's heading and its track"
+        },
+        {
+          "value": "D",
+          "label": "Drift is the difference between compass and magnetic heading"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Drift is the angular difference between the direction in which the aircraft is heading and the track it makes over the ground. Crosswind commonly causes drift. Variation and deviation are separate compass-reference corrections."
+    },
+    {
+      "id": 65,
+      "section": 4,
+      "question": "In dead-reckoning navigation, which set of information is fundamental to estimating a future position?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Only the aircraft registration and pressure setting"
+        },
+        {
+          "value": "A",
+          "label": "A known position, direction, speed and elapsed time"
+        },
+        {
+          "value": "C",
+          "label": "Only the magnetic variation and compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "The destination weather and runway direction"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dead reckoning estimates position from a known starting position, direction of travel, speed and elapsed time. In practical air navigation, wind must also be considered because it changes the resulting track and groundspeed."
+    },
+    {
+      "id": 66,
+      "section": 4,
+      "question": "A pilot uses the 1-in-60 rule to estimate track error. The aircraft is 3 NM off track after flying 90 NM. Approximately how many degrees is the track error?",
+      "options": [
+        {
+          "value": "D",
+          "label": "2 degrees"
+        },
+        {
+          "value": "B",
+          "label": "3 degrees"
+        },
+        {
+          "value": "A",
+          "label": "1 degree"
+        },
+        {
+          "value": "C",
+          "label": "6 degrees"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The 1-in-60 rule estimates angular error in degrees as (off-track distance ÷ distance flown) × 60. Here, (3 ÷ 90) × 60 = 2 degrees. It is an approximation and is most useful for relatively small angles."
+    },
+    {
+      "id": 67,
+      "section": 4,
+      "question": "A pilot plans 360 NM at 180 kt groundspeed. If the actual groundspeed is 20 kt lower and all else remains constant, what is the actual flight time?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour 48 minutes"
+        },
+        {
+          "value": "D",
+          "label": "2 hours 15 minutes"
+        },
+        {
+          "value": "B",
+          "label": "2 hours"
+        },
+        {
+          "value": "C",
+          "label": "2 hours 30 minutes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The actual groundspeed is 160 kt. Time = 360 ÷ 160 = 2.25 hours, which is 2 hours 15 minutes. The example illustrates why groundspeed updates matter to ETA and fuel monitoring."
+    },
+    {
+      "id": 68,
+      "section": 4,
+      "question": "A route is 240 NM long and the planned groundspeed is 160 kt. What is the planned en-route time, excluding climb and descent allowances?",
+      "options": [
+        {
+          "value": "B",
+          "label": "1 hour 30 minutes"
+        },
+        {
+          "value": "A",
+          "label": "1 hour 20 minutes"
+        },
+        {
+          "value": "C",
+          "label": "1 hour 40 minutes"
+        },
+        {
+          "value": "D",
+          "label": "2 hours"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Time equals distance divided by groundspeed: 240 NM ÷ 160 kt = 1.5 hours, or 1 hour 30 minutes. This is a simple cruise planning calculation and assumes the stated groundspeed applies throughout."
+    },
+    {
+      "id": 69,
+      "section": 4,
+      "question": "An aircraft has a true airspeed of 240 kt and encounters a 30 kt direct headwind. What is its groundspeed along the intended track, assuming no crosswind?",
+      "options": [
+        {
+          "value": "C",
+          "label": "270 kt"
+        },
+        {
+          "value": "B",
+          "label": "240 kt"
+        },
+        {
+          "value": "A",
+          "label": "210 kt"
+        },
+        {
+          "value": "D",
+          "label": "180 kt"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Groundspeed is the aircraft's velocity relative to the ground. With a direct headwind and no crosswind, GS = TAS − headwind = 240 − 30 = 210 kt. A tailwind would be added; a crosswind changes the required heading and may also affect the along-track component."
+    },
+    {
+      "id": 70,
+      "section": 4,
+      "question": "An aircraft must maintain a track of 090°T in a wind from the south. Which heading correction is required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Steer south of 090°T"
+        },
+        {
+          "value": "C",
+          "label": "Steer north of 090°T"
+        },
+        {
+          "value": "B",
+          "label": "Maintain exactly 090°T"
+        },
+        {
+          "value": "D",
+          "label": "Steer west of 090°T"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Wind direction is reported as the direction from which the wind blows. A southerly wind blows towards the north and pushes an eastbound aircraft north of its intended track. To maintain 090°T, the pilot must crab into the wind by steering south of the desired track."
+    },
+    {
+      "id": 71,
+      "section": 4,
+      "question": "An aircraft is 6 NM off track after flying 120 NM along track. Using the 1-in-60 rule, what approximate track error has accumulated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1°"
+        },
+        {
+          "value": "B",
+          "label": "3°"
+        },
+        {
+          "value": "C",
+          "label": "2°"
+        },
+        {
+          "value": "D",
+          "label": "6°"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The 1-in-60 rule gives track error ≈ (6 ÷ 120) × 60 = 3°. This is the angular error between the intended track and the track actually flown. It is distinct from the additional correction needed to regain the original track."
+    },
+    {
+      "id": 72,
+      "section": 4,
+      "question": "A pilot obtains a reliable position fix. What is the primary purpose of updating the dead-reckoning position from this fix?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To replace the planned route with a direct route to destination automatically"
+        },
+        {
+          "value": "A",
+          "label": "To eliminate the need for wind information"
+        },
+        {
+          "value": "B",
+          "label": "A reliable fix resets the navigation reference and allows subsequent DR calculations to start from a known position"
+        },
+        {
+          "value": "D",
+          "label": "To calculate the aircraft's indicated airspeed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A fix is a position established by reliable navigation information. Updating the DR position from a fix removes accumulated position uncertainty up to that point. The pilot can then continue estimating position from the known fix using heading, speed, time and wind."
+    },
+    {
+      "id": 73,
+      "section": 4,
+      "topic": "Dead Reckoning & Wind",
+      "question": "An aircraft has TAS 200 kt and must maintain 090°T. The wind is 030°/40 kt. Approximately what heading and groundspeed are required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "080°T and 177 kt"
+        },
+        {
+          "value": "B",
+          "label": "100°T and 220 kt"
+        },
+        {
+          "value": "C",
+          "label": "090°T and 180 kt"
+        },
+        {
+          "value": "D",
+          "label": "080°T and 200 kt"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The wind is from 030°, so it blows towards 210° and has a 20 kt headwind component and about 34.6 kt of southward crosswind component relative to the 090° track. The aircraft must steer about 10° left, to 080°T, to cancel the southward drift. The along-track airspeed component is about 197 kt; subtracting the 20 kt headwind gives a groundspeed of approximately 177 kt."
+    },
+    {
+      "id": 74,
+      "section": 4,
+      "topic": "Dead Reckoning & Wind",
+      "question": "What is the effect of a tailwind on groundspeed when true airspeed and track are maintained?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It reduces groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "It increases groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "It has no effect on groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "It changes only indicated airspeed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A tailwind component acts in the direction of travel and increases groundspeed for a given true airspeed and track. A headwind reduces groundspeed."
+    },
+    {
+      "id": 75,
+      "section": 4,
+      "topic": "Dead Reckoning",
+      "question": "What is a dead-reckoning position based on?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A previously known position advanced using heading or track, speed, time and estimated wind"
+        },
+        {
+          "value": "B",
+          "label": "A position obtained only from a visual fix"
+        },
+        {
+          "value": "C",
+          "label": "A position transmitted by ATC"
+        },
+        {
+          "value": "D",
+          "label": "A position derived only from radio altitude"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dead reckoning advances a previously known position using the aircraft's direction, speed and elapsed time, with wind effects applied where known or estimated. Its accuracy degrades with uncertainty in heading, speed, time and wind, so it should be updated by reliable fixes."
+    },
+    {
+      "id": 76,
+      "section": 4,
+      "question": "An aircraft is 6 NM right of its intended track after flying 120 NM. If it is to regain track over the next 120 NM, what approximate heading correction from the intended track is required?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3° left"
+        },
+        {
+          "value": "B",
+          "label": "6° left"
+        },
+        {
+          "value": "C",
+          "label": "3° right"
+        },
+        {
+          "value": "D",
+          "label": "6° right"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The track error is approximately (6 ÷ 120) × 60 = 3°. To regain the track over a further 120 NM, a further closing angle of about 3° is required. The total correction is therefore approximately 6° left. Once back on track, remove the closing correction and steer the heading required to maintain track."
+    },
+    {
+      "id": 77,
+      "section": 4,
+      "question": "An aircraft is 600 NM from departure. Its outbound groundspeed is 200 kt and its return groundspeed is 300 kt. How far from departure is the point of equal time?",
+      "options": [
+        {
+          "value": "B",
+          "label": "300 NM"
+        },
+        {
+          "value": "A",
+          "label": "360 NM"
+        },
+        {
+          "value": "C",
+          "label": "400 NM"
+        },
+        {
+          "value": "D",
+          "label": "240 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At PET, outbound time x/200 equals return time (600 − x)/300. Cross-multiplying gives 300x = 120000 − 200x, so 500x = 120000 and x = 240 NM from departure. The faster return groundspeed moves the equal-time point closer to the destination."
+    },
+    {
+      "id": 78,
+      "section": 4,
+      "topic": "Flight Planning",
+      "question": "For a planned out-and-back flight, what does radius of action represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The radius of a standard-rate turn"
+        },
+        {
+          "value": "B",
+          "label": "The distance travelled during one minute of latitude"
+        },
+        {
+          "value": "C",
+          "label": "The maximum distance from departure at which the aircraft can turn back and return under the specified fuel and reserve assumptions"
+        },
+        {
+          "value": "D",
+          "label": "The distance between the PET and PSR in every flight"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Radius of action is a fuel- and time-limited planning concept for an out-and-back flight. It depends on usable fuel, consumption, outbound and return groundspeeds, and the reserve assumptions; it is not the same as PET."
+    },
+    {
+      "id": 79,
+      "section": 4,
+      "question": "A route is 90 NM long. At a groundspeed of 150 kt, what is the estimated time for that leg?",
+      "options": [
+        {
+          "value": "A",
+          "label": "24 minutes"
+        },
+        {
+          "value": "B",
+          "label": "36 minutes"
+        },
+        {
+          "value": "C",
+          "label": "40 minutes"
+        },
+        {
+          "value": "D",
+          "label": "45 minutes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Time = distance ÷ groundspeed = 90 ÷ 150 hour = 0.6 hour. Multiplying by 60 gives 36 minutes. This calculation assumes the groundspeed remains constant for the leg."
+    },
+    {
+      "id": 80,
+      "section": 4,
+      "question": "What is the principal function of a pilot's navigation computer when solving a wind triangle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure magnetic variation directly"
+        },
+        {
+          "value": "B",
+          "label": "To provide terrain clearance without chart information"
+        },
+        {
+          "value": "C",
+          "label": "To replace the aircraft's approved performance manual"
+        },
+        {
+          "value": "D",
+          "label": "To solve relationships between track, heading, airspeed, wind and groundspeed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A navigation computer or flight computer can solve wind-triangle relationships and speed, time, distance and fuel conversions. The pilot must enter correct data and check the result against the flight plan and operating conditions."
+    },
+    {
+      "id": 81,
+      "section": 4,
+      "question": "For a planned leg, actual groundspeed is lower than planned while fuel flow is unchanged. What is the likely effect on fuel used for the leg?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Fuel used will decrease"
+        },
+        {
+          "value": "C",
+          "label": "Fuel used will increase because time en route increases"
+        },
+        {
+          "value": "A",
+          "label": "Fuel used will be unchanged in all cases"
+        },
+        {
+          "value": "B",
+          "label": "Fuel flow will automatically decrease"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At unchanged fuel flow, a longer flight time increases total fuel consumption. Recalculate ETA and fuel remaining using actual progress."
+    },
+    {
+      "id": 82,
+      "section": 5,
+      "topic": "Altimetry & Instruments",
+      "question": "What is the purpose of an altimeter's barometric subscale?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To set the reference pressure used by the pressure-sensing mechanism"
+        },
+        {
+          "value": "B",
+          "label": "To set the aircraft's magnetic heading"
+        },
+        {
+          "value": "C",
+          "label": "To adjust the radio altimeter range"
+        },
+        {
+          "value": "D",
+          "label": "To compensate for wind drift"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The barometric subscale allows the pilot to set the reference pressure, such as QNH or standard pressure. This changes the indicated altitude reference. Correct settings are essential because an incorrect pressure datum can create a significant altitude error."
+    },
+    {
+      "id": 83,
+      "section": 5,
+      "topic": "Altimetry & Instruments",
+      "question": "What is density altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altitude above mean sea level corrected for wind"
+        },
+        {
+          "value": "B",
+          "label": "Height above the nearest terrain"
+        },
+        {
+          "value": "D",
+          "label": "Pressure altitude corrected for non-standard temperature"
+        },
+        {
+          "value": "C",
+          "label": "Pressure altitude corrected for magnetic variation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Density altitude is pressure altitude corrected for non-standard temperature and represents the altitude in the standard atmosphere at which the observed air density would occur. High density altitude reduces engine, propeller and aerodynamic performance."
+    },
+    {
+      "id": 84,
+      "section": 5,
+      "question": "A flight plan is revised after an en-route position fix shows the aircraft is behind schedule. Which calculation should be updated first to obtain a realistic revised ETA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The original planned magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "The actual groundspeed and distance remaining"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's maximum structural cruising speed"
+        },
+        {
+          "value": "D",
+          "label": "The departure aerodrome's elevation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A reliable fix and updated groundspeed allow the pilot to estimate the time required for the remaining route. Revised ETA should be based on current progress and expected conditions, not simply the original planned timing. Any subsequent wind or route changes should also be incorporated."
+    },
+    {
+      "id": 85,
+      "section": 5,
+      "topic": "Altimetry & Instruments",
+      "question": "What is pressure altitude?",
+      "options": [
+        {
+          "value": "D",
+          "label": "The height above the runway threshold"
+        },
+        {
+          "value": "B",
+          "label": "The altitude corrected for non-standard temperature only"
+        },
+        {
+          "value": "C",
+          "label": "The geometric height above the ellipsoid"
+        },
+        {
+          "value": "A",
+          "label": "The altitude indicated when 1013.25 hPa is set on the pressure altimeter"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pressure altitude is the altitude indicated by a pressure altimeter set to the standard pressure datum of 1013.25 hPa. It is a reference used in performance calculations and flight levels. It is not the same as true altitude or height above terrain."
+    },
+    {
+      "id": 86,
+      "section": 5,
+      "question": "Which altitude reference is normally used when setting the altimeter to QNH?",
+      "options": [
+        {
+          "value": "C",
+          "label": "The aerodrome surface"
+        },
+        {
+          "value": "B",
+          "label": "The standard pressure datum only"
+        },
+        {
+          "value": "A",
+          "label": "The aircraft's height above ground"
+        },
+        {
+          "value": "D",
+          "label": "Mean sea level"
+        }
+      ],
+      "answer": "D",
+      "explanation": "QNH is the pressure setting that makes the altimeter indicate elevation above mean sea level when on the aerodrome reference level, subject to instrument error."
+    },
+    {
+      "id": 87,
+      "section": 5,
+      "question": "What does Mach number express in flight navigation and performance calculations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The ratio of indicated airspeed to groundspeed"
+        },
+        {
+          "value": "B",
+          "label": "The ratio of the aircraft's true airspeed to the local speed of sound"
+        },
+        {
+          "value": "C",
+          "label": "The difference between true airspeed and calibrated airspeed"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's groundspeed expressed as a percentage of wind speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mach number is TAS divided by the local speed of sound. Because the speed of sound varies mainly with air temperature, the same TAS can correspond to different Mach numbers at different temperatures."
+    },
+    {
+      "id": 88,
+      "section": 5,
+      "topic": "Dead Reckoning & Wind",
+      "question": "In air colder than ISA, with indicated altitude and pressure setting unchanged, how does true altitude generally compare with indicated altitude?",
+      "options": [
+        {
+          "value": "D",
+          "label": "True altitude is higher than indicated altitude"
+        },
+        {
+          "value": "B",
+          "label": "True altitude is unaffected by temperature"
+        },
+        {
+          "value": "A",
+          "label": "True altitude is lower than indicated altitude, reducing actual terrain clearance"
+        },
+        {
+          "value": "C",
+          "label": "True altitude equals pressure altitude in all conditions"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In colder-than-standard air, pressure levels are closer together. The aircraft's true altitude is lower than the indicated altitude for the same altimeter setting, so terrain clearance is less than the indication suggests. Apply approved cold-temperature corrections where required."
+    },
+    {
+      "id": 89,
+      "section": 5,
+      "topic": "Altimetry & Instruments",
+      "question": "When flying from high pressure to low pressure without resetting the altimeter, what is the general risk?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The altimeter under-reads actual altitude"
+        },
+        {
+          "value": "B",
+          "label": "The altimeter over-reads actual altitude"
+        },
+        {
+          "value": "C",
+          "label": "The altimeter indication is unaffected"
+        },
+        {
+          "value": "D",
+          "label": "The altimeter displays groundspeed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "When moving from higher pressure to lower pressure without resetting the altimeter, the aircraft is lower than the altimeter indicates. The mnemonic 'high to low, look out below' captures this risk. Correct pressure settings are essential for terrain and traffic clearance."
+    },
+    {
+      "id": 90,
+      "section": 5,
+      "question": "When does morning civil twilight begin?",
+      "options": [
+        {
+          "value": "A",
+          "label": "When the centre of the Sun is on the horizon"
+        },
+        {
+          "value": "B",
+          "label": "When the upper limb of the Sun is 6° above the horizon"
+        },
+        {
+          "value": "C",
+          "label": "When the centre of the Sun is 6° below the horizon"
+        },
+        {
+          "value": "D",
+          "label": "When the centre of the Sun is 12° below the horizon"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Morning civil twilight begins when the Sun's centre is 6° below the horizon and ends at sunrise. Evening civil twilight begins at sunset and ends when the Sun's centre reaches 6° below the horizon."
+    },
+    {
+      "id": 91,
+      "section": 5,
+      "question": "A flight plan gives a distance of 420 NM and an average groundspeed of 140 kt. What is the estimated time en route?",
+      "options": [
+        {
+          "value": "D",
+          "label": "2 hours 45 minutes"
+        },
+        {
+          "value": "C",
+          "label": "3 hours"
+        },
+        {
+          "value": "A",
+          "label": "3 hours 15 minutes"
+        },
+        {
+          "value": "B",
+          "label": "3 hours 30 minutes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Time en route is distance divided by groundspeed: 420 ÷ 140 = 3 hours. This is the basic calculation before adding any separately planned allowances for taxi, climb, descent or contingency."
+    },
+    {
+      "id": 92,
+      "section": 5,
+      "question": "With QFE set, what should a correctly functioning altimeter indicate at the aerodrome reference point used to establish that QFE?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Approximately zero"
+        },
+        {
+          "value": "A",
+          "label": "The aerodrome elevation above mean sea level"
+        },
+        {
+          "value": "C",
+          "label": "The pressure altitude"
+        },
+        {
+          "value": "B",
+          "label": "The transition altitude"
+        }
+      ],
+      "answer": "D",
+      "explanation": "QFE is the atmospheric pressure at a specified aerodrome reference point. Setting it makes the altimeter indicate approximately zero at that reference point; the precise reference used must follow the published procedure."
+    },
+    {
+      "id": 93,
+      "section": 5,
+      "question": "What is calibrated airspeed (CAS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Indicated airspeed corrected for instrument and position errors"
+        },
+        {
+          "value": "B",
+          "label": "True airspeed corrected for density only"
+        },
+        {
+          "value": "C",
+          "label": "Groundspeed corrected for wind"
+        },
+        {
+          "value": "D",
+          "label": "Mach number corrected for temperature"
+        }
+      ],
+      "answer": "A",
+      "explanation": "CAS is IAS corrected for instrument and position errors. Equivalent airspeed applies a further compressibility correction, and TAS is obtained by correcting EAS for air density. Groundspeed also includes the wind vector."
+    },
+    {
+      "id": 94,
+      "section": 5,
+      "topic": "Flight Planning & Fuel",
+      "question": "What is the effect of an increase in groundspeed on time en route for a fixed distance?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Time en route increases"
+        },
+        {
+          "value": "C",
+          "label": "Time en route decreases"
+        },
+        {
+          "value": "A",
+          "label": "Time en route remains unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Time en route becomes equal to fuel endurance"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For a fixed distance, time = distance ÷ groundspeed. Increasing groundspeed therefore reduces time en route, assuming route distance is unchanged."
+    },
+    {
+      "id": 95,
+      "section": 5,
+      "question": "A pilot converts 12 minutes into a fraction of an hour for a distance-speed calculation. What fraction is correct?",
+      "options": [
+        {
+          "value": "C",
+          "label": "0.2 hour"
+        },
+        {
+          "value": "A",
+          "label": "0.12 hour"
+        },
+        {
+          "value": "D",
+          "label": "0.25 hour"
+        },
+        {
+          "value": "B",
+          "label": "0.5 hour"
+        }
+      ],
+      "answer": "C",
+      "explanation": "There are 60 minutes in an hour. Twelve minutes is 12 ÷ 60 = 0.2 hour. Converting minutes correctly avoids common errors in time, distance and fuel calculations."
+    },
+    {
+      "id": 96,
+      "section": 5,
+      "question": "A groundspeed of 210 kt is maintained for 12 minutes. What distance is covered?",
+      "options": [
+        {
+          "value": "B",
+          "label": "21 NM"
+        },
+        {
+          "value": "D",
+          "label": "35 NM"
+        },
+        {
+          "value": "A",
+          "label": "42 NM"
+        },
+        {
+          "value": "C",
+          "label": "52.5 NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Twelve minutes is 0.2 hour. Distance = 210 × 0.2 = 42 NM."
+    },
+    {
+      "id": 97,
+      "section": 5,
+      "question": "An aircraft flies 360 NM in 2 hours 24 minutes. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "140 kt"
+        },
+        {
+          "value": "B",
+          "label": "150 kt"
+        },
+        {
+          "value": "C",
+          "label": "160 kt"
+        },
+        {
+          "value": "D",
+          "label": "180 kt"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Two hours 24 minutes is 2.4 hours. 360/2.4 = 150 kt."
+    },
+    {
+      "id": 98,
+      "section": 5,
+      "question": "A flight has 480 NM remaining and groundspeed is 160 kt. What is the estimated time remaining?",
+      "options": [
+        {
+          "value": "C",
+          "label": "3 hours"
+        },
+        {
+          "value": "B",
+          "label": "2 hours 30 minutes"
+        },
+        {
+          "value": "A",
+          "label": "3 hours 20 minutes"
+        },
+        {
+          "value": "D",
+          "label": "4 hours"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Time remaining = 480/160 = 3 hours, assuming groundspeed remains constant."
+    },
+    {
+      "id": 99,
+      "section": 5,
+      "question": "A fuel flow of 2,400 kg/h continues for 45 minutes. How much fuel is consumed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,200 kg"
+        },
+        {
+          "value": "B",
+          "label": "2,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "2,400 kg"
+        },
+        {
+          "value": "D",
+          "label": "1,800 kg"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Forty-five minutes is 0.75 hour. Fuel used = 2,400 × 0.75 = 1,800 kg."
+    },
+    {
+      "id": 100,
+      "section": 5,
+      "question": "What does a standard pressure setting of 1013.25 hPa establish?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Height above the runway threshold"
+        },
+        {
+          "value": "A",
+          "label": "True altitude under all atmospheric conditions"
+        },
+        {
+          "value": "D",
+          "label": "A common pressure datum for flight levels"
+        },
+        {
+          "value": "B",
+          "label": "The local QFE"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The standard setting establishes the pressure datum used to express vertical position as flight levels above the transition altitude/level system."
+    },
+    {
+      "id": 101,
+      "section": 6,
+      "topic": "In-flight Navigation",
+      "question": "How can visual observations support in-flight navigation?",
+      "options": [
+        {
+          "value": "D",
+          "label": "By replacing all instrument cross-checks in instrument conditions"
+        },
+        {
+          "value": "A",
+          "label": "By identifying charted landmarks and comparing their observed position and timing with the planned route"
+        },
+        {
+          "value": "C",
+          "label": "By determining magnetic variation without a chart"
+        },
+        {
+          "value": "B",
+          "label": "By calculating aircraft mass and centre of gravity"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Visual observations can provide independent position confirmation when suitable landmarks and conditions are available. Compare the observed feature, bearing and timing with the chart and navigation log; do not rely on visual identification alone when uncertain."
+    },
+    {
+      "id": 102,
+      "section": 6,
+      "topic": "Flight Planning",
+      "question": "What is point of safe return (PSR) used to determine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The point where outbound and return times are equal"
+        },
+        {
+          "value": "B",
+          "label": "The latest point along a route from which the aircraft can return to the departure point with the required fuel assumptions"
+        },
+        {
+          "value": "C",
+          "label": "The point where the aircraft must begin descent"
+        },
+        {
+          "value": "D",
+          "label": "The point where local time equals UTC"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Point of safe return is the latest point from which an aircraft can return to its departure aerodrome with the defined fuel available and required reserves, using the assumed speeds, winds and fuel consumption. It is different from the point of equal time."
+    },
+    {
+      "id": 103,
+      "section": 6,
+      "question": "An aircraft is flying a route with a planned destination and a suitable return alternate. Which factor most directly changes the point of equal time (PET) from the outbound leg?",
+      "options": [
+        {
+          "value": "D",
+          "label": "The outbound and return groundspeeds"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's true airspeed alone, irrespective of wind"
+        },
+        {
+          "value": "C",
+          "label": "The magnetic variation at the destination only"
+        },
+        {
+          "value": "A",
+          "label": "The aircraft's indicated altitude only"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The point of equal time is where the time to continue to the destination equals the time to return to the departure point. Its position depends on the distance and the groundspeeds in both directions. A headwind/tailwind difference can move the PET substantially."
+    },
+    {
+      "id": 104,
+      "section": 6,
+      "topic": "Flight Planning & Fuel",
+      "question": "What is the basic purpose of a fuel reserve requirement?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To ensure the aircraft lands with empty tanks"
+        },
+        {
+          "value": "B",
+          "label": "To compensate only for compass error"
+        },
+        {
+          "value": "A",
+          "label": "To replace alternate aerodrome planning"
+        },
+        {
+          "value": "D",
+          "label": "To provide fuel beyond the planned trip fuel for specified contingencies and operational needs"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel reserves provide additional fuel beyond the planned trip requirement for contingencies, alternate requirements, final reserve and other applicable operational needs. Exact quantities and definitions depend on the applicable regulations, operation type and operator procedures."
+    },
+    {
+      "id": 105,
+      "section": 6,
+      "topic": "Navigation Systems",
+      "question": "What is the principal reason for checking the validity and cycle of an aeronautical navigation database?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To increase engine thrust"
+        },
+        {
+          "value": "D",
+          "label": "To correct the aircraft's compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "To replace NOTAM review"
+        },
+        {
+          "value": "A",
+          "label": "To ensure procedure, waypoint and navigation data are current for the intended operation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Navigation databases are periodically updated to reflect changes to procedures, waypoints, airways and other aeronautical data. Crews must verify the database cycle and suitability for the intended operation. A current database does not remove the need to review NOTAMs and operational publications."
+    },
+    {
+      "id": 106,
+      "section": 6,
+      "topic": "Flight Planning",
+      "question": "What is the main purpose of an in-flight fuel check at navigation waypoints?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To compare actual fuel remaining and consumption with the plan and revise estimates if necessary"
+        },
+        {
+          "value": "B",
+          "label": "To determine the aircraft's magnetic heading"
+        },
+        {
+          "value": "C",
+          "label": "To check the radio altimeter calibration"
+        },
+        {
+          "value": "D",
+          "label": "To confirm the runway length at destination"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In-flight fuel checks compare actual fuel remaining and consumption with planned values at defined points. They help identify unexpected burn, delays or route changes early enough for the crew to revise fuel predictions, destination choices and reserves."
+    },
+    {
+      "id": 107,
+      "section": 6,
+      "question": "What is the most appropriate response when a navigation fix is inconsistent with the aircraft's expected position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignore it if the aircraft is on autopilot"
+        },
+        {
+          "value": "B",
+          "label": "Immediately change the planned route without checking"
+        },
+        {
+          "value": "D",
+          "label": "Assume the navigation database is always correct"
+        },
+        {
+          "value": "C",
+          "label": "Cross-check the source, instruments, datum, timing and other independent navigation information"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An unexpected fix should trigger a disciplined cross-check. Verify the observation and its timing, instrument or sensor status, datum and chart information, then compare independent sources. Do not make an unverified correction based on one doubtful indication."
+    },
+    {
+      "id": 108,
+      "section": 6,
+      "question": "What is the principal advantage of obtaining a position fix from two suitably intersecting lines of position?",
+      "options": [
+        {
+          "value": "C",
+          "label": "It removes all instrument errors"
+        },
+        {
+          "value": "B",
+          "label": "It provides groundspeed without timing"
+        },
+        {
+          "value": "A",
+          "label": "It determines the aircraft's fuel remaining"
+        },
+        {
+          "value": "D",
+          "label": "It narrows the possible position to their intersection"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Two independent lines of position intersect at a point, providing a fix in ideal geometry. In practice, observation errors and shallow intersection angles affect fix accuracy, so additional observations or a third LOP may improve confidence."
+    },
+    {
+      "id": 109,
+      "section": 6,
+      "question": "If two lines of position intersect at a very acute angle, what is the likely effect on the accuracy of the fix?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The fix is always more accurate"
+        },
+        {
+          "value": "B",
+          "label": "Small observational errors can cause a relatively large position uncertainty"
+        },
+        {
+          "value": "D",
+          "label": "The fix becomes independent of instrument accuracy"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's groundspeed becomes zero"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A shallow intersection angle gives poor crossing geometry. Small errors in either line can move the intersection substantially, producing a larger uncertainty area. Lines intersecting closer to a right angle generally provide a stronger fix."
+    },
+    {
+      "id": 110,
+      "section": 6,
+      "topic": "In-flight Navigation",
+      "question": "What should a pilot generally do when navigation uncertainty becomes significant and position cannot be confirmed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Make repeated random turns until a landmark appears"
+        },
+        {
+          "value": "B",
+          "label": "Descend below minimum safe altitude to improve visual reference"
+        },
+        {
+          "value": "D",
+          "label": "Continue as if the estimated position were exact"
+        },
+        {
+          "value": "C",
+          "label": "Maintain safe aircraft control, use the applicable lost-position procedure and seek assistance as appropriate"
+        }
+      ],
+      "answer": "C",
+      "explanation": "When position uncertainty becomes significant, the pilot should prioritise terrain and traffic safety, follow the applicable lost-position procedure, use available navigation aids and request assistance from ATS when appropriate. Random manoeuvres or unsafe descent can increase the hazard."
+    },
+    {
+      "id": 111,
+      "section": 6,
+      "topic": "Dead Reckoning",
+      "question": "What is a fix in air navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An estimated position based only on the last heading"
+        },
+        {
+          "value": "D",
+          "label": "A position determined by observation or navigation information at a particular time"
+        },
+        {
+          "value": "B",
+          "label": "A planned position at the end of the route"
+        },
+        {
+          "value": "C",
+          "label": "A point where the aircraft must always change altitude"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A fix is a position determined from observations or navigation information at a particular time, such as crossing bearings, GNSS or visual references. A fix can be used to update the dead-reckoning position and revise groundspeed, track error and ETA."
+    },
+    {
+      "id": 112,
+      "section": 6,
+      "topic": "Flight Planning & Fuel",
+      "question": "Which factor most directly increases specific range in a given aircraft when other conditions are held appropriately constant?",
+      "options": [
+        {
+          "value": "B",
+          "label": "A higher fuel flow with no increase in distance"
+        },
+        {
+          "value": "A",
+          "label": "A more efficient cruise condition that yields more distance per unit of fuel"
+        },
+        {
+          "value": "C",
+          "label": "A larger headwind component"
+        },
+        {
+          "value": "D",
+          "label": "An increase in avoidable drag"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Specific range is distance travelled per unit of fuel. It improves when the aircraft operates at a more fuel-efficient combination of speed, altitude, mass and engine setting. Higher fuel flow without a proportionate increase in distance, headwind or additional drag reduces specific range."
+    },
+    {
+      "id": 113,
+      "section": 6,
+      "topic": "Flight Planning",
+      "question": "What is the purpose of a navigation flight log?",
+      "options": [
+        {
+          "value": "D",
+          "label": "To replace the aircraft technical log"
+        },
+        {
+          "value": "A",
+          "label": "To record only passenger names"
+        },
+        {
+          "value": "B",
+          "label": "To provide a certificate of airworthiness"
+        },
+        {
+          "value": "C",
+          "label": "To record planned and actual navigation data such as headings, times, fuel and position checks"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A navigation flight log provides a structured record of planned and actual route data, including tracks, headings, groundspeeds, ETAs, fuel figures and position checks. It helps crews monitor progress, identify deviations and make timely revisions."
+    },
+    {
+      "id": 114,
+      "section": 6,
+      "topic": "Flight Planning",
+      "question": "What is point of equal time (PET) in route planning?",
+      "options": [
+        {
+          "value": "D",
+          "label": "The point where fuel remaining equals zero"
+        },
+        {
+          "value": "A",
+          "label": "The point where the aircraft reaches its service ceiling"
+        },
+        {
+          "value": "C",
+          "label": "The point where the wind component changes sign"
+        },
+        {
+          "value": "B",
+          "label": "The point where the time to continue to destination equals the time to return to the departure point"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The point of equal time is the location along a route where the time to continue to the destination equals the time to return to the departure point, based on the assumed groundspeeds. It is a time comparison and differs from an equi-fuel point."
+    },
+    {
+      "id": 115,
+      "section": 6,
+      "question": "Which statement about a line of position (LOP) is correct?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It always identifies one exact position without additional information"
+        },
+        {
+          "value": "B",
+          "label": "It is necessarily a great-circle route"
+        },
+        {
+          "value": "A",
+          "label": "It represents a set of possible positions consistent with an observation"
+        },
+        {
+          "value": "C",
+          "label": "It is the same as an aircraft's heading"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A line of position is a line or curve on which the aircraft must lie, based on a navigation observation. A single LOP normally leaves uncertainty along the line; intersecting independent LOPs can provide a position fix."
+    },
+    {
+      "id": 116,
+      "section": 6,
+      "question": "An aircraft has 5,400 kg of usable fuel and a steady fuel flow of 1,800 kg/h. What is the endurance, ignoring reserves?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 hours"
+        },
+        {
+          "value": "B",
+          "label": "2 hours 30 minutes"
+        },
+        {
+          "value": "D",
+          "label": "3 hours"
+        },
+        {
+          "value": "C",
+          "label": "3 hours 30 minutes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Endurance = fuel quantity divided by fuel flow: 5,400/1,800 = 3 hours. Operational reserves must be considered separately."
+    },
+    {
+      "id": 117,
+      "section": 6,
+      "question": "Which statement about a flight management system (FMS) is most accurate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An FMS independently guarantees terrain clearance and separation from other aircraft"
+        },
+        {
+          "value": "B",
+          "label": "An FMS removes the need for pilots to verify navigation data"
+        },
+        {
+          "value": "C",
+          "label": "An FMS integrates navigation, performance and aircraft data to support route management and guidance, subject to correct inputs and monitoring"
+        },
+        {
+          "value": "D",
+          "label": "An FMS always uses GPS as its only navigation source"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An FMS combines navigation sensors, route data, performance information and aircraft-system inputs to provide functions such as lateral/vertical guidance and flight-plan management. It does not guarantee terrain clearance or traffic separation, and its outputs require appropriate pilot monitoring and cross-checking."
+    },
+    {
+      "id": 118,
+      "section": 6,
+      "topic": "Flight Planning & Fuel",
+      "question": "What is the purpose of a flight plan filed with air traffic services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To guarantee that the aircraft is airworthy"
+        },
+        {
+          "value": "C",
+          "label": "To replace the operational flight plan"
+        },
+        {
+          "value": "B",
+          "label": "To provide relevant flight details for ATS alerting, coordination and service provision"
+        },
+        {
+          "value": "D",
+          "label": "To certify the aircraft's fuel quantity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A flight plan supplies ATS with information such as aircraft identification, route, level, speed, departure and destination details, and other relevant data. It supports alerting, coordination and air traffic services, but does not replace the operator's operational flight planning or aircraft documentation."
+    },
+    {
+      "id": 119,
+      "section": 6,
+      "topic": "Navigation Systems",
+      "question": "An aircraft climbs from 3,000 ft to 9,000 ft at an average vertical speed of 1,000 ft/min. If its average groundspeed during the climb is 180 kt, approximately how far does it travel over the ground?",
+      "options": [
+        {
+          "value": "A",
+          "label": "12 NM"
+        },
+        {
+          "value": "B",
+          "label": "15 NM"
+        },
+        {
+          "value": "C",
+          "label": "18 NM"
+        },
+        {
+          "value": "D",
+          "label": "24 NM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The climb is 6,000 ft. At 1,000 ft/min, it takes 6 minutes, or 0.1 hour. Distance = groundspeed × time = 180 × 0.1 = 18 NM. In operational planning, use the appropriate average groundspeed and performance data for the actual climb."
+    },
+    {
+      "id": 120,
+      "section": 7,
+      "question": "What is the operational significance of an aircraft's centre of gravity?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It determines magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "It affects longitudinal stability, control forces and controllability"
+        },
+        {
+          "value": "C",
+          "label": "It fixes pressure altitude"
+        },
+        {
+          "value": "A",
+          "label": "It determines geometric wing area"
+        }
+      ],
+      "answer": "B",
+      "explanation": "CG position affects pitching moment, stability and control. The approved aircraft documentation defines the permissible envelope; a CG outside it can compromise handling and controllability."
+    },
+    {
+      "id": 121,
+      "section": 7,
+      "question": "In a mass-and-balance schedule, what is the datum?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's empty-mass value"
+        },
+        {
+          "value": "B",
+          "label": "The point at which lift is generated"
+        },
+        {
+          "value": "C",
+          "label": "The reference pressure for altimeter calibration"
+        },
+        {
+          "value": "D",
+          "label": "The reference plane from which longitudinal arms are measured"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The datum is a manufacturer-defined or otherwise specified reference plane. Arms are measured from it using the stated sign convention; it need not be at the nose or CG."
+    },
+    {
+      "id": 122,
+      "section": 7,
+      "question": "An item has a mass of 80 kg and an arm of 4.0 m aft of datum. What is its moment?",
+      "options": [
+        {
+          "value": "B",
+          "label": "320 kg·m aft"
+        },
+        {
+          "value": "A",
+          "label": "20 kg·m aft"
+        },
+        {
+          "value": "C",
+          "label": "84 kg·m aft"
+        },
+        {
+          "value": "D",
+          "label": "320 kg·m forward"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Moment = mass × arm = 80 × 4.0 = 320 kg·m. Direction follows the sign convention, which must be applied consistently when summing moments."
+    },
+    {
+      "id": 123,
+      "section": 7,
+      "question": "DOM is 4,200 kg, traffic load is 650 kg and take-off fuel is 900 kg. What is take-off mass, ignoring any taxi-fuel burn?",
+      "options": [
+        {
+          "value": "A",
+          "label": "5,100 kg"
+        },
+        {
+          "value": "B",
+          "label": "5,650 kg"
+        },
+        {
+          "value": "C",
+          "label": "5,750 kg"
+        },
+        {
+          "value": "D",
+          "label": "6,400 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Take-off mass = DOM + traffic load + take-off fuel = 4,200 + 650 + 900 = 5,750 kg. In actual planning, use the approved mass definitions and account for taxi fuel and any other applicable items."
+    },
+    {
+      "id": 124,
+      "section": 7,
+      "question": "A 60 kg load is moved 2.5 m aft without changing total mass. What is the change in aircraft moment?",
+      "options": [
+        {
+          "value": "D",
+          "label": "150 kg·m aft"
+        },
+        {
+          "value": "B",
+          "label": "24 kg·m aft"
+        },
+        {
+          "value": "C",
+          "label": "62.5 kg·m aft"
+        },
+        {
+          "value": "A",
+          "label": "150 kg·m forward"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Change in moment = moved mass × distance moved = 60 × 2.5 = 150 kg·m aft. Divide the revised total moment by total mass to obtain the new CG."
+    },
+    {
+      "id": 125,
+      "section": 7,
+      "question": "With aft arms defined as positive, what is the arm of an item 1.2 m forward of datum?",
+      "options": [
+        {
+          "value": "D",
+          "label": "+1.2 m"
+        },
+        {
+          "value": "B",
+          "label": "0 m"
+        },
+        {
+          "value": "A",
+          "label": "The arm is always positive"
+        },
+        {
+          "value": "C",
+          "label": "−1.2 m"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Forward is negative under the stated convention. Apply that sign to the item's moment and the aircraft's total moment."
+    },
+    {
+      "id": 126,
+      "section": 7,
+      "question": "CG is at 2.40 m from datum, LEMAC at 1.80 m and MAC is 1.50 m. What is CG as %MAC?",
+      "options": [
+        {
+          "value": "A",
+          "label": "25% MAC"
+        },
+        {
+          "value": "C",
+          "label": "60% MAC"
+        },
+        {
+          "value": "B",
+          "label": "40% MAC"
+        },
+        {
+          "value": "D",
+          "label": "80% MAC"
+        }
+      ],
+      "answer": "B",
+      "explanation": "%MAC = [(CG − LEMAC) ÷ MAC] × 100 = [(2.40 − 1.80) ÷ 1.50] × 100 = 40%. Use the aircraft's own LEMAC and MAC."
+    },
+    {
+      "id": 127,
+      "section": 7,
+      "question": "What does zero fuel mass represent?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Aircraft mass including all usable fuel"
+        },
+        {
+          "value": "A",
+          "label": "Aircraft mass excluding usable fuel"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft mass excluding crew and operating items"
+        },
+        {
+          "value": "C",
+          "label": "Maximum permitted ramp mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ZFM excludes usable fuel but includes the aircraft and payload under the applicable definition. It is checked independently against any maximum ZFM limitation."
+    },
+    {
+      "id": 128,
+      "section": 7,
+      "question": "Dry operating mass normally includes which group?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Payload and all usable fuel only"
+        },
+        {
+          "value": "B",
+          "label": "Passengers, baggage and trip fuel only"
+        },
+        {
+          "value": "D",
+          "label": "Basic aircraft mass plus crew and defined operating items"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft structure with no crew or operating items"
+        }
+      ],
+      "answer": "D",
+      "explanation": "DOM is built from basic aircraft mass plus crew and operating items as defined by the approved mass-and-balance system. Exact inclusions must follow that system."
+    },
+    {
+      "id": 129,
+      "section": 7,
+      "question": "Why can maximum ramp mass be greater than maximum take-off mass?",
+      "options": [
+        {
+          "value": "B",
+          "label": "It allows for fuel expected to be consumed during taxi"
+        },
+        {
+          "value": "D",
+          "label": "It includes an allowance for landing mass"
+        },
+        {
+          "value": "C",
+          "label": "It permits structural overload during taxi"
+        },
+        {
+          "value": "A",
+          "label": "It is always equal to maximum zero-fuel mass"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ramp mass is assessed before taxi. The difference commonly allows for expected taxi fuel burn; it does not permit exceeding any structural or operational limit."
+    },
+    {
+      "id": 130,
+      "section": 7,
+      "question": "A load shifts aft during flight. What is the principal mass-and-balance concern?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Aircraft total mass automatically increases"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic variation changes"
+        },
+        {
+          "value": "A",
+          "label": "Wing area increases"
+        },
+        {
+          "value": "C",
+          "label": "The CG may move aft and leave the approved envelope"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A load shift changes moment and may move CG outside limits. The moving load can also impose damaging inertia forces, which is why restraint is essential."
+    },
+    {
+      "id": 131,
+      "section": 7,
+      "question": "Why may lateral CG need to be checked?",
+      "options": [
+        {
+          "value": "B",
+          "label": "It changes the aircraft's longitude"
+        },
+        {
+          "value": "A",
+          "label": "Unequal lateral loading can create roll trim and control problems"
+        },
+        {
+          "value": "C",
+          "label": "It determines the longitudinal datum"
+        },
+        {
+          "value": "D",
+          "label": "It removes the need to check longitudinal CG"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Asymmetric loading can require sustained roll control or trim. Where the aircraft's approved data specifies lateral limits, they are separate from longitudinal CG limits."
+    },
+    {
+      "id": 132,
+      "section": 7,
+      "question": "Fuel is burned from tanks located aft of the current CG. What is the likely initial CG movement?",
+      "options": [
+        {
+          "value": "D",
+          "label": "Aft"
+        },
+        {
+          "value": "B",
+          "label": "No movement is possible"
+        },
+        {
+          "value": "C",
+          "label": "Always to the wing root"
+        },
+        {
+          "value": "A",
+          "label": "Forward"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Removing mass aft of the current CG removes an aft moment and generally moves the remaining CG forward. The actual result depends on tank locations and fuel distribution."
+    },
+    {
+      "id": 133,
+      "section": 7,
+      "question": "Why use standard passenger and baggage masses only under authorised conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Standard masses are always more accurate than actual masses"
+        },
+        {
+          "value": "D",
+          "label": "They remove the need to calculate CG"
+        },
+        {
+          "value": "C",
+          "label": "The approved scheme defines when standard values and adjustments are valid"
+        },
+        {
+          "value": "B",
+          "label": "They are identical for every aircraft and operation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Standard masses are an approved method with defined conditions and categories, not universal constants. Use actual masses or the prescribed standard scheme as required."
+    },
+    {
+      "id": 134,
+      "section": 7,
+      "question": "A 25 kg bag is loaded 6 m aft of datum. What moment does it contribute?",
+      "options": [
+        {
+          "value": "A",
+          "label": "31 kg·m aft"
+        },
+        {
+          "value": "D",
+          "label": "150 kg·m aft"
+        },
+        {
+          "value": "B",
+          "label": "4.17 kg·m aft"
+        },
+        {
+          "value": "C",
+          "label": "150 kg·m forward"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Moment = 25 × 6 = 150 kg·m aft. Add the item moment algebraically to the other moments before calculating loaded CG."
+    },
+    {
+      "id": 135,
+      "section": 7,
+      "question": "Why might approved ballast be carried?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To bring CG within limits when loading cannot otherwise achieve it"
+        },
+        {
+          "value": "B",
+          "label": "To increase maximum structural mass"
+        },
+        {
+          "value": "C",
+          "label": "To reduce runway length in every condition"
+        },
+        {
+          "value": "D",
+          "label": "To correct compass deviation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ballast changes moment but also adds mass. It must be approved, secured and included in calculations; it cannot increase certified mass limits."
+    },
+    {
+      "id": 136,
+      "section": 7,
+      "question": "Calculated ZFM exceeds maximum ZFM, but take-off mass is below MTOM. Is loading acceptable?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Yes, because MTOM is the only mass limit"
+        },
+        {
+          "value": "A",
+          "label": "No, each applicable mass limit must be met independently"
+        },
+        {
+          "value": "B",
+          "label": "Yes, if fuel is reduced after take-off"
+        },
+        {
+          "value": "D",
+          "label": "Only if CG is forward"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mass limits such as ZFM, MTOM and landing mass are independent constraints. Compliance with one does not cure an exceedance of another."
+    },
+    {
+      "id": 137,
+      "section": 7,
+      "question": "Why must cargo be adequately restrained?",
+      "options": [
+        {
+          "value": "B",
+          "label": "To prevent movement under acceleration or turbulence that could injure occupants or alter CG"
+        },
+        {
+          "value": "A",
+          "label": "To prevent changes in magnetic variation"
+        },
+        {
+          "value": "C",
+          "label": "To keep pressure altitude constant"
+        },
+        {
+          "value": "D",
+          "label": "To increase certified payload"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Unrestrained cargo can move, injure occupants, damage structure and shift CG. Restraint must meet approved loading and securing requirements."
+    },
+    {
+      "id": 138,
+      "section": 7,
+      "question": "Two loads are 100 kg at +3 m and 50 kg at −2 m from datum, aft positive. What is their combined moment?",
+      "options": [
+        {
+          "value": "C",
+          "label": "400 kg·m"
+        },
+        {
+          "value": "B",
+          "label": "−200 kg·m"
+        },
+        {
+          "value": "D",
+          "label": "200 kg·m"
+        },
+        {
+          "value": "A",
+          "label": "500 kg·m"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Moments are +300 and −100 kg·m. Their algebraic sum is +200 kg·m. This is the combined moment of the two items, not the aircraft's final CG."
+    },
+    {
+      "id": 139,
+      "section": 7,
+      "question": "LEMAC is 2.0 m from datum, MAC is 1.5 m and CG is 18% MAC. What is CG from datum?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2.18 m"
+        },
+        {
+          "value": "B",
+          "label": "2.30 m"
+        },
+        {
+          "value": "D",
+          "label": "2.70 m"
+        },
+        {
+          "value": "C",
+          "label": "2.27 m"
+        }
+      ],
+      "answer": "C",
+      "explanation": "CG = LEMAC + (0.18 × MAC) = 2.0 + 0.27 = 2.27 m. The stated LEMAC and MAC must apply to the aircraft configuration."
+    },
+    {
+      "id": 140,
+      "section": 8,
+      "question": "What does V1 represent in take-off performance planning?",
+      "options": [
+        {
+          "value": "C",
+          "label": "The speed at which the nose wheel must lift"
+        },
+        {
+          "value": "A",
+          "label": "A performance-derived decision speed for the applicable accelerate-stop/continue case"
+        },
+        {
+          "value": "B",
+          "label": "The minimum safe climb speed in all aircraft"
+        },
+        {
+          "value": "D",
+          "label": "The speed at which landing gear must be retracted"
+        }
+      ],
+      "answer": "A",
+      "explanation": "V1 is calculated from aircraft, runway and environmental conditions under defined assumptions. It is not a universal fixed speed and must come from approved performance data."
+    },
+    {
+      "id": 141,
+      "section": 8,
+      "question": "Which statement best describes VR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The minimum control speed on the ground"
+        },
+        {
+          "value": "B",
+          "label": "The speed at which the aircraft reaches 35 ft"
+        },
+        {
+          "value": "D",
+          "label": "The maximum speed with landing gear extended"
+        },
+        {
+          "value": "C",
+          "label": "The speed at which rotation is initiated under the approved procedure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VR is the scheduled rotation speed. It is derived using aircraft-specific performance and operating limitations and is not interchangeable with V1 or V2."
+    },
+    {
+      "id": 142,
+      "section": 8,
+      "question": "What is the primary purpose of V2?",
+      "options": [
+        {
+          "value": "B",
+          "label": "It is the take-off safety speed for the specified initial-climb performance case"
+        },
+        {
+          "value": "D",
+          "label": "It is the decision speed for rejecting every take-off"
+        },
+        {
+          "value": "C",
+          "label": "It is the maximum tyre speed"
+        },
+        {
+          "value": "A",
+          "label": "It is the threshold crossing speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "V2 is associated with take-off safety and specified initial-climb performance, including the relevant engine-inoperative case. Exact scheduling is aircraft-specific."
+    },
+    {
+      "id": 143,
+      "section": 8,
+      "question": "TORA is 2,400 m and declared clearway is 300 m. What is TODA, assuming no other limiting factor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2,100 m"
+        },
+        {
+          "value": "C",
+          "label": "2,400 m"
+        },
+        {
+          "value": "D",
+          "label": "2,700 m"
+        },
+        {
+          "value": "B",
+          "label": "3,000 m"
+        }
+      ],
+      "answer": "D",
+      "explanation": "TODA = TORA + declared clearway = 2,400 + 300 = 2,700 m. A stopway is not added to TODA."
+    },
+    {
+      "id": 144,
+      "section": 8,
+      "question": "ASDA is composed of which declared distances?",
+      "options": [
+        {
+          "value": "D",
+          "label": "TORA plus any declared stopway"
+        },
+        {
+          "value": "A",
+          "label": "TORA plus clearway"
+        },
+        {
+          "value": "C",
+          "label": "TODA plus clearway"
+        },
+        {
+          "value": "B",
+          "label": "LDA plus stopway"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ASDA is the distance available for the accelerate-stop case: TORA plus any declared stopway. Clearway contributes to TODA, not ASDA."
+    },
+    {
+      "id": 145,
+      "section": 8,
+      "question": "TORA is 2,100 m, TODA 2,450 m and ASDA 2,250 m. What clearway and stopway are implied?",
+      "options": [
+        {
+          "value": "C",
+          "label": "350 m stopway and 150 m clearway"
+        },
+        {
+          "value": "B",
+          "label": "200 m clearway and 350 m stopway"
+        },
+        {
+          "value": "D",
+          "label": "No clearway or stopway"
+        },
+        {
+          "value": "A",
+          "label": "350 m clearway and 150 m stopway"
+        }
+      ],
+      "answer": "A",
+      "explanation": "TODA − TORA = 350 m clearway. ASDA − TORA = 150 m stopway. These declared distances serve different performance purposes."
+    },
+    {
+      "id": 146,
+      "section": 8,
+      "question": "What is a balanced field in the accelerate-stop/accelerate-go concept?",
+      "options": [
+        {
+          "value": "C",
+          "label": "TORA, TODA and ASDA are identical"
+        },
+        {
+          "value": "B",
+          "label": "The runway has equal clearway and stopway lengths"
+        },
+        {
+          "value": "A",
+          "label": "The accelerate-stop and accelerate-go distances are equal for the limiting case"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft has equal take-off and landing mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Balanced field refers to equality of accelerate-stop and accelerate-go distances for the defined limiting case and assumptions. Resulting V1 and distances are condition-dependent."
+    },
+    {
+      "id": 147,
+      "section": 8,
+      "question": "Why does increasing pressure altitude generally reduce take-off and climb performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases air density and lift"
+        },
+        {
+          "value": "D",
+          "label": "Lower air density degrades engine and aerodynamic performance"
+        },
+        {
+          "value": "C",
+          "label": "It reduces aircraft mass automatically"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates runway friction"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Higher pressure altitude generally means lower air density. Engine thrust or power and aerodynamic performance can be reduced; use approved charts for the actual effect."
+    },
+    {
+      "id": 148,
+      "section": 8,
+      "question": "At a given pressure altitude, a higher-than-ISA temperature generally does what to take-off performance?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Increases density and improves climb performance"
+        },
+        {
+          "value": "C",
+          "label": "Has no effect on performance"
+        },
+        {
+          "value": "D",
+          "label": "Reduces density and degrades take-off/climb performance"
+        },
+        {
+          "value": "A",
+          "label": "Reduces runway slope"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At a given pressure, higher temperature reduces density. This generally degrades engine and aerodynamic performance and increases take-off distance."
+    },
+    {
+      "id": 149,
+      "section": 8,
+      "question": "Which statement correctly distinguishes VMCG from VMCA?",
+      "options": [
+        {
+          "value": "B",
+          "label": "VMCG is the minimum control speed on the ground; VMCA is the minimum control speed in the air, under specified conditions"
+        },
+        {
+          "value": "A",
+          "label": "VMCG is the minimum approach speed; VMCA is the maximum operating speed"
+        },
+        {
+          "value": "C",
+          "label": "VMCG applies only with all engines operating; VMCA applies only after landing"
+        },
+        {
+          "value": "D",
+          "label": "They are identical speeds measured in different units"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VMCG concerns directional control on the ground following failure of the critical engine under specified certification conditions. VMCA concerns directional control in the air under specified conditions. Neither is a normal operating target speed; use the aircraft's approved data."
+    },
+    {
+      "id": 150,
+      "section": 8,
+      "question": "Why is runway contamination significant to take-off performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always improves tyre braking"
+        },
+        {
+          "value": "C",
+          "label": "It changes aircraft empty mass"
+        },
+        {
+          "value": "D",
+          "label": "It makes balanced-field calculations unnecessary"
+        },
+        {
+          "value": "B",
+          "label": "It can affect rolling resistance, acceleration, directional control and stopping"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Water, slush, snow or ice can affect acceleration, spray ingestion, directional control and rejected-take-off stopping. Use reported conditions and aircraft-specific data."
+    },
+    {
+      "id": 151,
+      "section": 8,
+      "question": "How can anti-ice or additional bleed-air use affect take-off performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases declared runway length"
+        },
+        {
+          "value": "D",
+          "label": "It can reduce available engine thrust or power"
+        },
+        {
+          "value": "C",
+          "label": "It reduces aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates temperature effects"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Engine anti-ice and bleed-air use can change available thrust or power. Use the correct system configuration in the aircraft's approved performance calculation."
+    },
+    {
+      "id": 152,
+      "section": 8,
+      "question": "Why can excessively early rotation be hazardous?",
+      "options": [
+        {
+          "value": "C",
+          "label": "It guarantees a shorter take-off"
+        },
+        {
+          "value": "B",
+          "label": "It increases TORA"
+        },
+        {
+          "value": "D",
+          "label": "It removes the need for V2"
+        },
+        {
+          "value": "A",
+          "label": "It can produce an inefficient attitude, increased drag or risk of ground stall/tail strike"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rotation must occur at the scheduled speed and rate. Early rotation can increase drag or produce an unsafe attitude; the DGCA syllabus specifically notes ground-stall risk."
+    },
+    {
+      "id": 153,
+      "section": 8,
+      "question": "What distinguishes best angle from best rate of climb?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Best angle maximises speed; best rate minimises fuel"
+        },
+        {
+          "value": "A",
+          "label": "They are identical at all weights"
+        },
+        {
+          "value": "B",
+          "label": "Best angle maximises height per horizontal distance; best rate maximises height per time"
+        },
+        {
+          "value": "D",
+          "label": "Best angle is used only in descent"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Best angle of climb is used to gain height over the least horizontal distance. Best rate gains the most height per unit time. Speeds vary with aircraft and conditions."
+    },
+    {
+      "id": 154,
+      "section": 8,
+      "question": "Why can a turn during an engine-inoperative climb reduce obstacle clearance?",
+      "options": [
+        {
+          "value": "B",
+          "label": "A turn always increases climb gradient"
+        },
+        {
+          "value": "C",
+          "label": "Bank increases load factor and may increase drag, reducing climb capability"
+        },
+        {
+          "value": "D",
+          "label": "Bank eliminates failed-engine drag"
+        },
+        {
+          "value": "A",
+          "label": "Aircraft mass becomes zero"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A banked turn increases load factor and can increase drag and stall speed. Permitted turns and obstacle clearance must follow aircraft-specific procedures and data."
+    },
+    {
+      "id": 155,
+      "section": 8,
+      "question": "What is climb gradient?",
+      "options": [
+        {
+          "value": "C",
+          "label": "Vertical distance gained divided by horizontal distance travelled"
+        },
+        {
+          "value": "B",
+          "label": "Vertical speed divided by elapsed time"
+        },
+        {
+          "value": "A",
+          "label": "Horizontal distance divided by fuel flow"
+        },
+        {
+          "value": "D",
+          "label": "The angle between magnetic and true north"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Climb gradient is vertical gain divided by horizontal distance, commonly expressed as a percentage. It is distinct from rate of climb, which is vertical distance per time."
+    },
+    {
+      "id": 156,
+      "section": 8,
+      "question": "A net climb gradient is 2.4%. Approximately how much height is gained over 5 NM? Use 1 NM = 6,076 ft.",
+      "options": [
+        {
+          "value": "D",
+          "label": "121.5 ft"
+        },
+        {
+          "value": "A",
+          "label": "729 ft"
+        },
+        {
+          "value": "C",
+          "label": "1,215 ft"
+        },
+        {
+          "value": "B",
+          "label": "2,430 ft"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Horizontal distance = 5 × 6,076 = 30,380 ft. Height gain = 0.024 × 30,380 ≈ 729 ft. Operational obstacle assessment uses prescribed net-flight-path methods."
+    },
+    {
+      "id": 157,
+      "section": 8,
+      "question": "Why is a net flight path used for obstacle-clearance assessment?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It applies prescribed margins to gross performance to provide a conservative basis"
+        },
+        {
+          "value": "B",
+          "label": "It represents maximum theoretical climb"
+        },
+        {
+          "value": "C",
+          "label": "It removes the need to consider terrain"
+        },
+        {
+          "value": "A",
+          "label": "It is identical to gross flight path"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Net flight path incorporates prescribed reductions or margins to gross performance. It provides the conservative basis required by applicable certification and operational rules."
+    },
+    {
+      "id": 158,
+      "section": 8,
+      "question": "What does an OEI service ceiling describe?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The maximum cabin altitude"
+        },
+        {
+          "value": "D",
+          "label": "The highest altitude at which both engines can be started"
+        },
+        {
+          "value": "B",
+          "label": "The altitude at which specified one-engine-inoperative climb capability reaches a defined small rate"
+        },
+        {
+          "value": "C",
+          "label": "The maximum structural altitude in every condition"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An OEI service ceiling is defined by a specified residual climb capability with one engine inoperative under stated conditions. The exact definition is aircraft-specific."
+    },
+    {
+      "id": 159,
+      "section": 8,
+      "question": "What is drift-down after an engine failure at cruise altitude?",
+      "options": [
+        {
+          "value": "B",
+          "label": "An immediate turn back to departure"
+        },
+        {
+          "value": "C",
+          "label": "A descent to the lowest terrain regardless of route"
+        },
+        {
+          "value": "D",
+          "label": "A method of increasing maximum take-off mass"
+        },
+        {
+          "value": "A",
+          "label": "A controlled descent to an altitude where required OEI performance can be maintained"
+        }
+      ],
+      "answer": "A",
+      "explanation": "After engine failure, the aircraft may be unable to maintain cruise altitude. Drift-down planning identifies a suitable lower altitude and route with terrain and performance considered."
+    },
+    {
+      "id": 160,
+      "section": 8,
+      "question": "Maximum-range cruise primarily aims to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximise altitude gained per minute"
+        },
+        {
+          "value": "B",
+          "label": "Maximise distance travelled per unit of fuel"
+        },
+        {
+          "value": "C",
+          "label": "Minimise groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "Maximise fuel flow"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Maximum-range cruise optimises distance per fuel, not highest speed or lowest fuel flow alone. The optimum depends on mass, altitude, temperature, configuration and engine characteristics."
+    },
+    {
+      "id": 161,
+      "section": 8,
+      "question": "Maximum-endurance cruise primarily aims to:",
+      "options": [
+        {
+          "value": "B",
+          "label": "Maximise distance per unit of fuel"
+        },
+        {
+          "value": "D",
+          "label": "Minimise time to destination"
+        },
+        {
+          "value": "C",
+          "label": "Maximise true airspeed"
+        },
+        {
+          "value": "A",
+          "label": "Maximise time airborne per unit of fuel"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Maximum endurance maximises time aloft for a given fuel quantity. It differs from maximum range, which optimises distance per fuel."
+    },
+    {
+      "id": 162,
+      "section": 8,
+      "question": "Why may a lower cruise altitude be required after engine failure or decompression?",
+      "options": [
+        {
+          "value": "C",
+          "label": "For OEI performance or a safe breathing altitude, as applicable"
+        },
+        {
+          "value": "B",
+          "label": "Lower altitude always reduces fuel flow"
+        },
+        {
+          "value": "A",
+          "label": "It increases certified maximum mass"
+        },
+        {
+          "value": "D",
+          "label": "It eliminates terrain-clearance considerations"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Engine failure may require drift-down to an OEI ceiling; decompression may require descent to a safe breathing altitude. Terrain, route, fuel and procedures remain relevant."
+    },
+    {
+      "id": 163,
+      "section": 8,
+      "question": "What does a descent performance chart help determine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "Dry operating mass"
+        },
+        {
+          "value": "C",
+          "label": "Top-of-descent, time, distance and fuel under stated assumptions"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's runway approach lighting category"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Descent charts provide data for a specified configuration, speed schedule and conditions. Apply them using the correct assumptions and aircraft-specific procedure."
+    },
+    {
+      "id": 164,
+      "section": 8,
+      "question": "Which mass limit is directly relevant when checking whether the aircraft may land?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Maximum landing mass"
+        },
+        {
+          "value": "D",
+          "label": "Maximum zero-fuel mass only"
+        },
+        {
+          "value": "C",
+          "label": "Maximum ramp mass only"
+        },
+        {
+          "value": "A",
+          "label": "Maximum tyre mass"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Expected landing mass must not exceed maximum landing mass. Structural and runway-performance checks are separate; the most restrictive applicable limit governs."
+    },
+    {
+      "id": 165,
+      "section": 8,
+      "question": "LDA is 1,900 m and calculated landing distance required is 2,050 m. What is the result?",
+      "options": [
+        {
+          "value": "A",
+          "label": "There is a 150 m landing margin"
+        },
+        {
+          "value": "D",
+          "label": "Landing is acceptable if below MTOM"
+        },
+        {
+          "value": "C",
+          "label": "LDA can be added to TORA"
+        },
+        {
+          "value": "B",
+          "label": "The landing performance requirement is not met"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Required distance exceeds available distance by 150 m. The runway is unsuitable for that calculation unless an approved alternative method or conditions produce compliance."
+    },
+    {
+      "id": 166,
+      "section": 8,
+      "question": "Why must landing performance account for runway surface condition and slope?",
+      "options": [
+        {
+          "value": "D",
+          "label": "They change the aircraft datum"
+        },
+        {
+          "value": "B",
+          "label": "They determine magnetic variation"
+        },
+        {
+          "value": "C",
+          "label": "They affect braking, rolling resistance and stopping distance"
+        },
+        {
+          "value": "A",
+          "label": "They remove the need to calculate landing mass"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wet/contaminated surfaces and slope can materially change landing distance. Use the approved performance method and correct runway condition information."
+    },
+    {
+      "id": 167,
+      "section": 8,
+      "question": "In the LCN method of runway pavement assessment, what does the runway's LCN represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The runway's declared take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "The maximum permitted aircraft crosswind"
+        },
+        {
+          "value": "C",
+          "label": "The runway's magnetic direction"
+        },
+        {
+          "value": "D",
+          "label": "A pavement bearing-strength classification used with the aircraft's loading classification and wheel-loading data, including single isolated wheel loading"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Load Classification Number expresses pavement bearing strength in the LCN system. It is assessed against the aircraft's corresponding loading classification and wheel-loading characteristics, including single isolated wheel loading, using the applicable published method."
+    },
+    {
+      "id": 168,
+      "section": 8,
+      "question": "A table gives 1,520 m at 60,000 kg and 1,600 m at 62,000 kg. Estimate at 61,000 kg by linear interpolation.",
+      "options": [
+        {
+          "value": "B",
+          "label": "1,520 m"
+        },
+        {
+          "value": "A",
+          "label": "1,580 m"
+        },
+        {
+          "value": "C",
+          "label": "1,560 m"
+        },
+        {
+          "value": "D",
+          "label": "1,600 m"
+        }
+      ],
+      "answer": "C",
+      "explanation": "61,000 kg is halfway between the tabulated masses. Half the 80 m difference is 40 m, so the estimate is 1,520 + 40 = 1,560 m. Use only where approved chart instructions permit."
+    },
+    {
+      "id": 169,
+      "section": 8,
+      "question": "What does a brake-energy limitation address during a rejected take-off?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Thermal energy absorbed by the brakes and the risk of exceeding their capability"
+        },
+        {
+          "value": "B",
+          "label": "Fuel quantity in wing tanks"
+        },
+        {
+          "value": "D",
+          "label": "Maximum cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "Compass turning error"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A high-energy rejected take-off can heat brakes substantially. Brake-energy limits, cooling times and inspections are aircraft-specific and must follow approved manuals."
+    },
+    {
+      "id": 170,
+      "section": 9,
+      "question": "A route leg is 360 NM and planned groundspeed is 240 kt. What is planned leg time?",
+      "options": [
+        {
+          "value": "C",
+          "label": "1 hour 15 minutes"
+        },
+        {
+          "value": "A",
+          "label": "1 hour 45 minutes"
+        },
+        {
+          "value": "D",
+          "label": "2 hours"
+        },
+        {
+          "value": "B",
+          "label": "1 hour 30 minutes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Time = distance ÷ groundspeed = 360/240 = 1.5 hours, or 1 hour 30 minutes."
+    },
+    {
+      "id": 171,
+      "section": 9,
+      "question": "Three legs are 120 NM at 180 kt, 150 NM at 200 kt and 90 NM at 180 kt. Total time, ignoring climb/descent allowances?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hour 45 minutes"
+        },
+        {
+          "value": "C",
+          "label": "1 hour 55 minutes"
+        },
+        {
+          "value": "B",
+          "label": "2 hours"
+        },
+        {
+          "value": "D",
+          "label": "2 hours 15 minutes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Leg times are 40, 45 and 30 minutes respectively. Total = 115 minutes, or 1 hour 55 minutes."
+    },
+    {
+      "id": 172,
+      "section": 9,
+      "question": "What is a key requirement when planning an ETOPS flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Plan only the destination and disregard en-route alternates"
+        },
+        {
+          "value": "B",
+          "label": "Use the nearest aerodrome regardless of weather or facilities"
+        },
+        {
+          "value": "C",
+          "label": "Assume the aircraft can divert to any aerodrome without performance checks"
+        },
+        {
+          "value": "D",
+          "label": "Identify suitable en-route alternate aerodromes and verify diversion-time, weather, facilities, performance and fuel compliance under the approved ETOPS rules"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ETOPS planning requires suitable en-route alternates within the applicable diversion-time framework. Weather, aerodrome facilities, aircraft capability, route, performance and fuel must meet approved operational requirements. Exact limits depend on aircraft, approval and applicable regulations."
+    },
+    {
+      "id": 173,
+      "section": 9,
+      "question": "Planned fuel remaining was 5,400 kg; actual is 5,050 kg. What is the deviation?",
+      "options": [
+        {
+          "value": "C",
+          "label": "350 kg more than planned"
+        },
+        {
+          "value": "B",
+          "label": "5,050 kg less than planned"
+        },
+        {
+          "value": "A",
+          "label": "350 kg less than planned"
+        },
+        {
+          "value": "D",
+          "label": "10,450 kg less than planned"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Actual remaining is 350 kg below plan. Investigate the cause, recalculate predictions and reserves, and follow the operator's fuel-management procedure."
+    },
+    {
+      "id": 174,
+      "section": 9,
+      "question": "A fuel sample has a stated density of 0.80 kg/L. What is the mass of 1,000 L at that density?",
+      "options": [
+        {
+          "value": "A",
+          "label": "80 kg"
+        },
+        {
+          "value": "C",
+          "label": "800 kg"
+        },
+        {
+          "value": "B",
+          "label": "1,250 kg"
+        },
+        {
+          "value": "D",
+          "label": "8,000 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mass = volume × density = 1,000 L × 0.80 kg/L = 800 kg. Fuel density varies with fuel type and temperature, so use the density specified for the actual calculation rather than a universal value."
+    },
+    {
+      "id": 175,
+      "section": 9,
+      "question": "A flight is 420 NM from departure. Outbound GS is 210 kt and return GS is 140 kt. PET from departure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "252 NM"
+        },
+        {
+          "value": "B",
+          "label": "168 NM"
+        },
+        {
+          "value": "D",
+          "label": "210 NM"
+        },
+        {
+          "value": "C",
+          "label": "280 NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At PET, x/210 = (420−x)/140. Solving gives x = 252 NM. PET is where time to continue equals time to return under the stated groundspeeds."
+    },
+    {
+      "id": 176,
+      "section": 9,
+      "question": "What information is essential when calculating a point of safe return (PSR)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic variation and runway width only"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft empty mass and destination elevation only"
+        },
+        {
+          "value": "C",
+          "label": "Usable fuel, fuel-consumption and reserve assumptions, and the applicable outbound and return groundspeeds"
+        },
+        {
+          "value": "D",
+          "label": "Destination time zone and compass deviation only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "PSR is a fuel-limited planning point. Its calculation depends on usable fuel, fuel consumption, protected reserve assumptions and the groundspeeds for the relevant outbound and return portions. The precise method must match the stated flight profile and operational definition."
+    },
+    {
+      "id": 177,
+      "section": 9,
+      "question": "Why are PET and PSR not interchangeable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PET is based on equal time; PSR is based on fuel/range capability"
+        },
+        {
+          "value": "B",
+          "label": "PET is a mass limit and PSR is a runway limit"
+        },
+        {
+          "value": "D",
+          "label": "PET applies only to helicopters"
+        },
+        {
+          "value": "C",
+          "label": "PSR always occurs at destination"
+        }
+      ],
+      "answer": "A",
+      "explanation": "PET compares time to continue and return. PSR identifies the fuel-limited point beyond which return under stated assumptions is no longer possible."
+    },
+    {
+      "id": 178,
+      "section": 9,
+      "question": "What should a route radio plan record for the relevant ATS/weather facilities and navigation aids?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only the aircraft registration and transponder code"
+        },
+        {
+          "value": "C",
+          "label": "Only the destination runway length"
+        },
+        {
+          "value": "D",
+          "label": "The required frequencies and call signs or identifiers, checked against current aeronautical information"
+        },
+        {
+          "value": "B",
+          "label": "Only the crew's preferred radio channel"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The DGCA Appendix A flight-planning syllabus includes communication frequencies and call signs for ATS and in-flight services, plus navigation-aid types, frequencies and identifiers. Verify current details against the AIP and NOTAM."
+    },
+    {
+      "id": 179,
+      "section": 9,
+      "question": "Why determine wind for each route leg rather than assume it is constant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Wind is always zero above transition altitude"
+        },
+        {
+          "value": "C",
+          "label": "TAS changes magnetic variation"
+        },
+        {
+          "value": "D",
+          "label": "Longitude prevents wind variation"
+        },
+        {
+          "value": "B",
+          "label": "Wind can vary with position and altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Forecast wind can vary along the route and with altitude. Each leg's wind affects heading, groundspeed and time, so use the appropriate forecast."
+    },
+    {
+      "id": 180,
+      "section": 9,
+      "question": "Actual GS is 185 kt instead of planned 200 kt over 300 NM remaining. Additional time?",
+      "options": [
+        {
+          "value": "A",
+          "label": "About 2.3 minutes"
+        },
+        {
+          "value": "D",
+          "label": "About 7.3 minutes"
+        },
+        {
+          "value": "C",
+          "label": "About 15 minutes"
+        },
+        {
+          "value": "B",
+          "label": "About 30 minutes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Planned time = 300/200 = 1.5 h. Actual = 300/185 ≈ 1.6216 h. Difference ≈ 7.3 minutes. Revise ETA using current best estimates."
+    },
+    {
+      "id": 181,
+      "section": 9,
+      "question": "What is the principal purpose of checking current NOTAM before flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To obtain aircraft basic empty mass"
+        },
+        {
+          "value": "B",
+          "label": "To calculate compass deviation"
+        },
+        {
+          "value": "D",
+          "label": "To permanently replace the AIP"
+        },
+        {
+          "value": "C",
+          "label": "To identify temporary changes or unavailability affecting route and aerodromes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "NOTAM provide time-critical changes or hazards affecting facilities, services, procedures, airspace and aerodromes. They supplement the AIP and other published information."
+    },
+    {
+      "id": 182,
+      "section": 9,
+      "question": "What is the role of the AIP in flight planning?",
+      "options": [
+        {
+          "value": "D",
+          "label": "It publishes aeronautical information of a lasting character"
+        },
+        {
+          "value": "B",
+          "label": "It is a real-time radar display"
+        },
+        {
+          "value": "C",
+          "label": "It is the aircraft performance manual"
+        },
+        {
+          "value": "A",
+          "label": "It records actual fuel remaining"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The AIP contains enduring aeronautical information such as aerodrome, airspace, route, communication and procedure data. Amendments, supplements and NOTAM must also be checked."
+    },
+    {
+      "id": 183,
+      "section": 9,
+      "question": "Why check published minimum en-route altitude information against the route and chart?",
+      "options": [
+        {
+          "value": "C",
+          "label": "It determines maximum ramp mass"
+        },
+        {
+          "value": "A",
+          "label": "It sets compass deviation"
+        },
+        {
+          "value": "B",
+          "label": "It supports required terrain/obstacle clearance and, where specified, navigation coverage"
+        },
+        {
+          "value": "D",
+          "label": "It is always the same as transition altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Published minima have defined purposes. Select the applicable minimum for route segment, terrain, navigation requirements and procedure; MEA, MOCA and MORA are not interchangeable."
+    },
+    {
+      "id": 184,
+      "section": 9,
+      "question": "What is the purpose of a SID?",
+      "options": [
+        {
+          "value": "D",
+          "label": "A published instrument departure route from an aerodrome towards the en-route structure"
+        },
+        {
+          "value": "A",
+          "label": "A final approach landing-distance calculation"
+        },
+        {
+          "value": "C",
+          "label": "A replacement for the filed flight plan"
+        },
+        {
+          "value": "B",
+          "label": "A standard holding pattern at destination only"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A Standard Instrument Departure provides a published transition from the aerodrome to the en-route phase, with applicable track and altitude constraints. ATC clearance and current procedure govern."
+    },
+    {
+      "id": 185,
+      "section": 9,
+      "question": "What is the purpose of a STAR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine-out take-off performance"
+        },
+        {
+          "value": "D",
+          "label": "Aircraft zero-fuel mass"
+        },
+        {
+          "value": "B",
+          "label": "A replacement for approach chart and clearance"
+        },
+        {
+          "value": "C",
+          "label": "A published arrival route from the en-route structure towards an instrument approach"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A Standard Arrival Route provides a published transition from en-route towards the terminal area and approach. Observe constraints and the ATC clearance."
+    },
+    {
+      "id": 186,
+      "section": 9,
+      "question": "Why assess an alternate aerodrome during flight planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase certified aircraft range"
+        },
+        {
+          "value": "C",
+          "label": "To avoid checking destination weather"
+        },
+        {
+          "value": "B",
+          "label": "To ensure a suitable diversion option if destination cannot be used"
+        },
+        {
+          "value": "D",
+          "label": "To replace required fuel planning"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Alternate suitability involves weather, runway, facilities, operating hours, approach capability, NOTAM and fuel/performance considerations under applicable requirements."
+    },
+    {
+      "id": 187,
+      "section": 9,
+      "question": "During diversion re-planning, what should be recalculated?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Only departure magnetic variation"
+        },
+        {
+          "value": "A",
+          "label": "Route, time, fuel, reserves and suitability of the new destination/alternate"
+        },
+        {
+          "value": "C",
+          "label": "Only original top-of-descent"
+        },
+        {
+          "value": "D",
+          "label": "Only dry operating mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A diversion changes distance, winds, time, fuel use and possibly reserve needs. Assess the revised plan with current information and approved procedures."
+    },
+    {
+      "id": 188,
+      "section": 9,
+      "question": "What is the purpose of an ICAO flight plan?",
+      "options": [
+        {
+          "value": "D",
+          "label": "To certify the aircraft mass-and-balance schedule"
+        },
+        {
+          "value": "B",
+          "label": "To replace an ATC clearance"
+        },
+        {
+          "value": "A",
+          "label": "To provide ATS with intended-flight information for coordination and services"
+        },
+        {
+          "value": "C",
+          "label": "To record only fuel uplift"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The flight plan communicates intended flight details to ATS. Filing does not itself constitute an ATC clearance or authorise a route."
+    },
+    {
+      "id": 189,
+      "section": 9,
+      "question": "Why cross-check the filed flight plan against navigation and fuel plans?",
+      "options": [
+        {
+          "value": "B",
+          "label": "To detect inconsistencies in route, level, timing, endurance and destination/alternate data"
+        },
+        {
+          "value": "A",
+          "label": "To make the filed plan override the flight manual"
+        },
+        {
+          "value": "C",
+          "label": "To remove NOTAM review"
+        },
+        {
+          "value": "D",
+          "label": "To ensure maximum speed is flown"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cross-checking ensures filed ATS information agrees with the operational plan. Discrepancies can affect ATC coordination, fuel assumptions and monitoring."
+    },
+    {
+      "id": 190,
+      "section": 10,
+      "question": "What is the purpose of an EFIS control panel in a typical installation?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To alter the aircraft's magnetic variation"
+        },
+        {
+          "value": "B",
+          "label": "To calculate the aircraft's dry operating mass"
+        },
+        {
+          "value": "D",
+          "label": "To let the crew select display modes, ranges and navigation information presented on the electronic displays"
+        },
+        {
+          "value": "A",
+          "label": "To change the pressure datum of the standby altimeter"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An EFIS control panel allows the crew to select display format, range, mode and available information layers. The display units present data from aircraft sensors and navigation systems; exact controls vary by aircraft installation."
+    },
+    {
+      "id": 191,
+      "section": 10,
+      "question": "What is the primary purpose of EFIS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To calculate structural mass limits"
+        },
+        {
+          "value": "D",
+          "label": "To provide engine thrust directly"
+        },
+        {
+          "value": "C",
+          "label": "To replace pilot cross-checks"
+        },
+        {
+          "value": "B",
+          "label": "To present flight and navigation information electronically on cockpit displays"
+        }
+      ],
+      "answer": "B",
+      "explanation": "EFIS presents information such as attitude, air data, heading and navigation on electronic displays. Architecture and functions depend on the aircraft installation."
+    },
+    {
+      "id": 192,
+      "section": 10,
+      "question": "In a typical EFIS installation, what is the usual distinction between PFD and ND?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PFD displays only engine parameters; ND cabin temperature"
+        },
+        {
+          "value": "D",
+          "label": "PFD emphasises primary flight parameters; ND presents route and navigation situation"
+        },
+        {
+          "value": "C",
+          "label": "Both displays have identical functions on every aircraft"
+        },
+        {
+          "value": "B",
+          "label": "ND is used only for mass-and-balance calculations"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The PFD typically consolidates attitude, airspeed, altitude, vertical speed and flight guidance. The ND presents route, heading, navigation aids and related information; layouts vary."
+    },
+    {
+      "id": 193,
+      "section": 10,
+      "question": "Which is a typical source of data supplied to an FMS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only aircraft paint scheme"
+        },
+        {
+          "value": "B",
+          "label": "Only ATIS voice recording"
+        },
+        {
+          "value": "D",
+          "label": "Only landing gear position"
+        },
+        {
+          "value": "C",
+          "label": "Air data, inertial/GNSS position, navigation database and crew-entered route/performance data"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An FMS combines sensor inputs, database information and crew entries. Invalid or misleading inputs can degrade its outputs, so cross-checking remains essential."
+    },
+    {
+      "id": 194,
+      "section": 10,
+      "question": "What is an FMS route discontinuity?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A temporary loss of cabin pressure"
+        },
+        {
+          "value": "B",
+          "label": "A compass deviation error"
+        },
+        {
+          "value": "D",
+          "label": "A break where the programmed route does not connect continuously to the next leg"
+        },
+        {
+          "value": "C",
+          "label": "A normal change from climb to cruise thrust"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A discontinuity indicates an unconnected part of the programmed route. Resolve it only in accordance with the clearance and procedure; blindly deleting it can create an unintended route."
+    },
+    {
+      "id": 195,
+      "section": 10,
+      "question": "Why check navigation database validity before flight?",
+      "options": [
+        {
+          "value": "B",
+          "label": "It controls aircraft empty mass"
+        },
+        {
+          "value": "A",
+          "label": "It may contain changed procedures, waypoints or data outside its validity period"
+        },
+        {
+          "value": "C",
+          "label": "It sets runway friction coefficient"
+        },
+        {
+          "value": "D",
+          "label": "It automatically confirms ATC clearance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Navigation data has defined effective periods. Verify currency and suitability and cross-check the programmed route against current authorised information."
+    },
+    {
+      "id": 196,
+      "section": 10,
+      "question": "What is the basic function of GPWS/EGPWS?",
+      "options": [
+        {
+          "value": "C",
+          "label": "To warn of hazardous terrain proximity or unsafe terrain closure/flight-path conditions"
+        },
+        {
+          "value": "B",
+          "label": "To provide traffic separation using transponder replies"
+        },
+        {
+          "value": "D",
+          "label": "To calculate take-off mass"
+        },
+        {
+          "value": "A",
+          "label": "To provide weather radar returns"
+        }
+      ],
+      "answer": "C",
+      "explanation": "GPWS alerts crews to hazardous terrain proximity or flight-path conditions. Enhanced systems may use terrain databases and position information; modes and procedures are aircraft-specific."
+    },
+    {
+      "id": 197,
+      "section": 10,
+      "question": "What is the difference between a TCAS TA and RA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TA commands immediate descent; RA only displays traffic"
+        },
+        {
+          "value": "C",
+          "label": "TA alerts to nearby traffic; RA provides vertical manoeuvre guidance to resolve a collision threat"
+        },
+        {
+          "value": "B",
+          "label": "TA is a terrain warning; RA is a weather warning"
+        },
+        {
+          "value": "D",
+          "label": "They are identical alerts with different colours"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A TA draws attention to potentially conflicting traffic. An RA provides vertical guidance when a collision threat is predicted. Follow the approved aircraft procedure."
+    },
+    {
+      "id": 198,
+      "section": 10,
+      "question": "When a TCAS RA is issued, what is the general crew priority?",
+      "options": [
+        {
+          "value": "B",
+          "label": "Respond promptly in accordance with the RA and approved procedures, coordinating with ATC as required"
+        },
+        {
+          "value": "C",
+          "label": "Ignore it if ATC has issued a different vertical instruction"
+        },
+        {
+          "value": "A",
+          "label": "Continue clearance without reference to RA"
+        },
+        {
+          "value": "D",
+          "label": "Make an unbriefed lateral turn instead"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Follow the RA using approved procedures and communicate with ATC when workload permits. Detailed response and phraseology must follow current rules and operator procedures."
+    },
+    {
+      "id": 199,
+      "section": 10,
+      "question": "Which conventional GPWS mode is associated with excessive descent rate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mode 1"
+        },
+        {
+          "value": "B",
+          "label": "Mode 2"
+        },
+        {
+          "value": "C",
+          "label": "Mode 3"
+        },
+        {
+          "value": "D",
+          "label": "Mode 5"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In conventional GPWS mode terminology, Mode 1 warns of excessive descent rate. Other modes address conditions such as excessive terrain closure, altitude loss after take-off/go-around, unsafe terrain clearance/configuration and glideslope deviation. Mode availability and logic vary by installation."
+    },
+    {
+      "id": 200,
+      "section": 10,
+      "question": "What is an important limitation of FMS/EFIS guidance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Electronic displays cannot show navigation information"
+        },
+        {
+          "value": "C",
+          "label": "FMS always knows ATC clearance automatically"
+        },
+        {
+          "value": "D",
+          "label": "A displayed route guarantees terrain and traffic separation"
+        },
+        {
+          "value": "B",
+          "label": "It depends on valid sensors, correct data and correct crew selections"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Integrated displays depend on sensor integrity, database currency and crew entries. Pilots must monitor and cross-check rather than treat displayed guidance as infallible."
+    }
+  ],
+  "contentReviewStatus": "structural_checks_passed; independent instructor/SME factual sign-off outstanding"
+}

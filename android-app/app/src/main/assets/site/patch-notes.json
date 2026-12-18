@@ -1,0 +1,48 @@
+{
+  "version": "2026.12.16.20",
+  "publishedAt": "2026-12-16",
+  "notes": [
+    {
+      "type": "Navigation",
+      "publishedAt": "2026-12-16",
+      "title": "Official SkyLead link and centred aircraft mark",
+      "description": "Restored the ABOUT link to the official SkyLead Global website on the welcome screen, launch hub and practice header. Replaced the takeoff-panel glyph with a centred aircraft SVG."
+    },
+    {
+      "type": "Mobile",
+      "publishedAt": "2026-12-16",
+      "title": "Mobile transparency and credit layout",
+      "description": "The launch-hub project information, creator credit, acknowledgement and source references now use a more robust narrow-screen layout."
+    },
+    {
+      "type": "Reliability",
+      "publishedAt": "2026-12-16",
+      "title": "Quiz recovery and update checks improved",
+      "description": "Saved attempts now recover correctly, bank switching is isolated, and quiz launch waits for the selected bank to load. The dismissed welcome screen is now fully removed from hit-testing so it cannot block the launch hub. Update checks and question rendering are also hardened."
+    },
+    {
+      "type": "Navigation",
+      "publishedAt": "2026-12-16",
+      "title": "SkyLead launch hub",
+      "description": "A single destination hub brings together CPL/ATPL question banks, the GeoFS flight simulator and CPL study resources, with project information and acknowledgements below."
+    },
+    {
+      "type": "Resources",
+      "publishedAt": "2026-12-16",
+      "title": "CPL subject-wise study resources",
+      "description": "Six subject folders and a master Google Drive folder are available from the Resources destination. Folder access depends on the sharing permissions set in Google Drive."
+    },
+    {
+      "type": "Question banks",
+      "publishedAt": "2026-12-16",
+      "title": "CPL and ATPL practice libraries",
+      "description": "Three CPL banks now provide 600 questions, and the CPL dashboard total reflects all three live banks. Ten supplementary ATPL banks provide 1,550 questions, including three aircraft-specific sets. These are independent practice questions; instructor and subject-matter validation remains outstanding."
+    },
+    {
+      "type": "Welcome",
+      "publishedAt": "2026-12-16",
+      "title": "Welcome screen and Terms of Service",
+      "description": "A dedicated welcome and Terms of Service step explains the independent student-created nature of SkyLead before users enter the site."
+    }
+  ]
+}

@@ -1,0 +1,5344 @@
+{
+  "title": "DGCA ATPL Radio Aids & Instruments",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "available",
+  "plannedQuestions": 200,
+  "questionsCompleted": 200,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, Appendix C: Radio Aids and Instruments (Avionics)"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Radio Navigation Fundamentals",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Instrument Landing System",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Surveillance & Collision Avoidance",
+      "start": 11,
+      "end": 15
+    },
+    {
+      "id": 4,
+      "title": "GNSS & Inertial Navigation",
+      "start": 16,
+      "end": 19
+    },
+    {
+      "id": 5,
+      "title": "Flight Instruments & Systems",
+      "start": 20,
+      "end": 23
+    },
+    {
+      "id": 6,
+      "title": "VOR & ADF",
+      "start": 24,
+      "end": 27
+    },
+    {
+      "id": 7,
+      "title": "DME & Distance",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "id": 8,
+      "title": "ILS & Approach Aids",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "id": 9,
+      "title": "GNSS Augmentation & Area Navigation",
+      "start": 34,
+      "end": 37
+    },
+    {
+      "id": 10,
+      "title": "Surveillance Systems",
+      "start": 38,
+      "end": 40
+    },
+    {
+      "id": 11,
+      "title": "Flight Instruments",
+      "start": 41,
+      "end": 43
+    },
+    {
+      "id": 12,
+      "title": "Radio propagation & direction finding",
+      "start": 44,
+      "end": 61
+    },
+    {
+      "id": 13,
+      "title": "NDB, ADF & RMI",
+      "start": 62,
+      "end": 79
+    },
+    {
+      "id": 14,
+      "title": "VOR, Doppler VOR & DME",
+      "start": 80,
+      "end": 97
+    },
+    {
+      "id": 15,
+      "title": "ILS & approach aids",
+      "start": 98,
+      "end": 115
+    },
+    {
+      "id": 16,
+      "title": "Radar & surveillance",
+      "start": 116,
+      "end": 133
+    },
+    {
+      "id": 17,
+      "title": "RNAV, GNSS & inertial navigation",
+      "start": 134,
+      "end": 151
+    },
+    {
+      "id": 18,
+      "title": "Pitot-static & air data instruments",
+      "start": 152,
+      "end": 169
+    },
+    {
+      "id": 19,
+      "title": "Gyros, compass systems & radio altimeter",
+      "start": 170,
+      "end": 187
+    },
+    {
+      "id": 20,
+      "title": "Automatic flight control, warnings & recording",
+      "start": 188,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Radio Navigation Fundamentals",
+      "question": "What is the principal function of a VHF omnidirectional range (VOR) station?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide bearing information based on the aircraft's magnetic bearing from the station"
+        },
+        {
+          "value": "B",
+          "label": "To provide slant-range distance to the station"
+        },
+        {
+          "value": "C",
+          "label": "To provide vertical guidance on an instrument approach"
+        },
+        {
+          "value": "D",
+          "label": "To indicate the relative bearing of an NDB"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Radio Navigation Fundamentals",
+      "question": "A VOR radial is defined as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "The magnetic bearing from the VOR station to the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "The magnetic bearing from the aircraft to the VOR station"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft's magnetic heading"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's ground track over the surface"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A VOR radial is a magnetic bearing extending outward from the station. It is not the aircraft's heading or track; the bearing to the station is reciprocal."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Radio Navigation Fundamentals",
+      "question": "What does a DME system measure directly?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Horizontal ground distance to the station"
+        },
+        {
+          "value": "B",
+          "label": "Bearing from the aircraft to the station"
+        },
+        {
+          "value": "C",
+          "label": "Groundspeed relative to the station"
+        },
+        {
+          "value": "D",
+          "label": "Slant-range distance between the aircraft and the ground transponder"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Radio Navigation Fundamentals",
+      "question": "Why can DME distance differ from the aircraft's horizontal distance to the station?",
+      "options": [
+        {
+          "value": "A",
+          "label": "DME corrects the measured range for wind"
+        },
+        {
+          "value": "B",
+          "label": "DME reports slant range, including the vertical component"
+        },
+        {
+          "value": "C",
+          "label": "DME measures distance along the aircraft's ground track"
+        },
+        {
+          "value": "D",
+          "label": "DME converts true distance into magnetic distance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Radio Navigation Fundamentals",
+      "question": "An ADF receiver tuned to an NDB indicates the relative bearing of the station. To obtain the magnetic bearing to the station, the pilot should:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Subtract the relative bearing from magnetic heading"
+        },
+        {
+          "value": "B",
+          "label": "Add the relative bearing to true heading"
+        },
+        {
+          "value": "C",
+          "label": "Subtract magnetic heading from relative bearing"
+        },
+        {
+          "value": "D",
+          "label": "Add the relative bearing to the magnetic heading, normalising to 360 degrees"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An ADF determines the relative bearing of the NDB from the aircraft's nose. Magnetic bearing to the beacon is obtained by adding relative bearing to magnetic heading and normalising to 000°–360°."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Instrument Landing System",
+      "question": "Which ILS component provides lateral guidance to the runway centreline?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Glide path"
+        },
+        {
+          "value": "B",
+          "label": "Marker beacon"
+        },
+        {
+          "value": "C",
+          "label": "Localizer"
+        },
+        {
+          "value": "D",
+          "label": "Approach lighting system"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Instrument Landing System",
+      "question": "Which ILS component provides vertical guidance along the nominal approach path?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Published DME distances or fixes"
+        },
+        {
+          "value": "B",
+          "label": "Glide path"
+        },
+        {
+          "value": "C",
+          "label": "A signal defining the extended runway centreline"
+        },
+        {
+          "value": "D",
+          "label": "Localizer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The glide path provides vertical guidance on the ILS approach. Its usable path and tolerances depend on the installation and published procedure."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Instrument Landing System",
+      "question": "What is the main purpose of ILS marker beacons, where installed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "B",
+          "label": "To identify specific positions along the approach path by coded audio and visual indications"
+        },
+        {
+          "value": "C",
+          "label": "Vertical displacement from the nominal path"
+        },
+        {
+          "value": "D",
+          "label": "To avoid capturing an unintended false lobe"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Marker beacons identify defined positions along an approach using coded audio and cockpit indications. Some procedures use DME or other fixes instead, so the published chart determines what is available."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Instrument Landing System",
+      "question": "What is a major operational reason for monitoring ILS identification?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "B",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "C",
+          "label": "It confirms that the receiver is tuned to the intended facility"
+        },
+        {
+          "value": "D",
+          "label": "Approved operational capability and associated minima"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Instrument Landing System",
+      "question": "What is the purpose of a back-course localizer indication, where a back-course procedure is published?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Published DME distances or fixes"
+        },
+        {
+          "value": "B",
+          "label": "To provide a reciprocal localizer course that may require reverse-sensing awareness"
+        },
+        {
+          "value": "C",
+          "label": "A signal defining the extended runway centreline"
+        },
+        {
+          "value": "D",
+          "label": "Localizer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "Surveillance & Collision Avoidance",
+      "question": "What is the primary purpose of secondary surveillance radar (SSR) in cooperative surveillance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pulse energy and range resolution"
+        },
+        {
+          "value": "B",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        },
+        {
+          "value": "C",
+          "label": "An earlier echo returns after a later pulse is sent"
+        },
+        {
+          "value": "D",
+          "label": "An area hidden from radar by an obstruction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "Surveillance & Collision Avoidance",
+      "question": "Which transponder code is internationally recognised as the general emergency code?",
+      "options": [
+        {
+          "value": "A",
+          "label": "7700"
+        },
+        {
+          "value": "B",
+          "label": "7500"
+        },
+        {
+          "value": "C",
+          "label": "7600"
+        },
+        {
+          "value": "D",
+          "label": "7000"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The standard emergency codes are 7500 for unlawful interference, 7600 for radio communication failure and 7700 for a general emergency. The selected code must be used with the applicable procedures."
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Surveillance & Collision Avoidance",
+      "question": "Which transponder code is associated with radio communication failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "7500"
+        },
+        {
+          "value": "B",
+          "label": "7700"
+        },
+        {
+          "value": "C",
+          "label": "7000"
+        },
+        {
+          "value": "D",
+          "label": "7600"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The standard emergency codes are 7500 for unlawful interference, 7600 for radio communication failure and 7700 for a general emergency. The selected code must be used with the applicable procedures."
+    },
+    {
+      "id": 14,
+      "section": 3,
+      "topic": "Surveillance & Collision Avoidance",
+      "question": "What is the principal purpose of ACAS/TCAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+        },
+        {
+          "value": "B",
+          "label": "Time between transmission and echo reception"
+        },
+        {
+          "value": "C",
+          "label": "Antenna azimuth at echo reception"
+        },
+        {
+          "value": "D",
+          "label": "Number of transmitted radar pulses per second"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 15,
+      "section": 3,
+      "topic": "Surveillance & Collision Avoidance",
+      "question": "What is the correct general response to a TCAS resolution advisory (RA)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A transponder identity-code reply"
+        },
+        {
+          "value": "B",
+          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "C",
+          "label": "A pressure-altitude reply"
+        },
+        {
+          "value": "D",
+          "label": "Selective aircraft addressing and expanded data exchange"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ACAS/TCAS uses replies from suitably equipped aircraft to assess collision threats. A traffic advisory alerts the crew; a resolution advisory provides vertical avoidance guidance and must be handled in accordance with aircraft procedures."
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "topic": "GNSS & Inertial Navigation",
+      "question": "What is the basic principle used by GNSS receivers to determine position?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dead reckoning using heading and airspeed only"
+        },
+        {
+          "value": "B",
+          "label": "Comparing localizer and glide-path signals"
+        },
+        {
+          "value": "C",
+          "label": "Trilateration using measured signal travel times from multiple satellites"
+        },
+        {
+          "value": "D",
+          "label": "Triangulation using only two satellites"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A GNSS receiver calculates position from satellite signal travel-time measurements. It solves for the receiver's three-dimensional position and clock offset; satellite geometry, blockage and interference affect accuracy and integrity."
+    },
+    {
+      "id": 17,
+      "section": 4,
+      "topic": "GNSS & Inertial Navigation",
+      "question": "What does RAIM provide in a GNSS navigation context?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An independent check on the integrity of satellite navigation measurements using redundant satellite information"
+        },
+        {
+          "value": "B",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "C",
+          "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "D",
+          "label": "Establish initial attitude and reference orientation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Area and satellite navigation systems derive position from onboard sensors, satellite measurements or combinations of both. Accuracy, integrity and sensor availability must be considered."
+    },
+    {
+      "id": 18,
+      "section": 4,
+      "topic": "GNSS & Inertial Navigation",
+      "question": "What is a key characteristic of an inertial navigation system (INS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flight along a desired path using suitable navigation sensors"
+        },
+        {
+          "value": "B",
+          "label": "Ground radio aids, GNSS and inertial sensors"
+        },
+        {
+          "value": "C",
+          "label": "It estimates motion and position from onboard sensors without relying on external radio navigation signals"
+        },
+        {
+          "value": "D",
+          "label": "Navigation, performance and guidance functions"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 19,
+      "section": 4,
+      "topic": "GNSS & Inertial Navigation",
+      "question": "What is the main function of an aircraft flight management system (FMS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Improved accuracy, integrity, availability or continuity"
+        },
+        {
+          "value": "B",
+          "label": "Receiver Autonomous Integrity Monitoring"
+        },
+        {
+          "value": "C",
+          "label": "To manage navigation and performance functions using aircraft and route data"
+        },
+        {
+          "value": "D",
+          "label": "Required navigation integrity cannot be assured"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Area and satellite navigation systems derive position from onboard sensors, satellite measurements or combinations of both. Accuracy, integrity and sensor availability must be considered."
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "topic": "Flight Instruments & Systems",
+      "question": "What does a radio altimeter measure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "IAS corrected for instrument and position errors"
+        },
+        {
+          "value": "B",
+          "label": "Height above the terrain or surface directly beneath the aircraft within its operating range"
+        },
+        {
+          "value": "C",
+          "label": "CAS corrected for compressibility effects"
+        },
+        {
+          "value": "D",
+          "label": "TAS divided by local speed of sound"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 21,
+      "section": 5,
+      "topic": "Flight Instruments & Systems",
+      "question": "What is the purpose of an attitude indicator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To display aircraft pitch and bank attitude relative to a reference"
+        },
+        {
+          "value": "B",
+          "label": "Height above the surface directly beneath the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Approximately 4.2 to 4.4 GHz"
+        },
+        {
+          "value": "D",
+          "label": "Measured height may differ from runway-threshold height"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gyro, compass and radio-altimeter systems rely on different physical references. Their indications must be interpreted according to the sensor principle and its characteristic errors."
+    },
+    {
+      "id": 22,
+      "section": 5,
+      "topic": "Flight Instruments & Systems",
+      "question": "What is the main purpose of an aircraft weather radar?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Number of transmitted radar pulses per second"
+        },
+        {
+          "value": "B",
+          "label": "Pulse energy and range resolution"
+        },
+        {
+          "value": "C",
+          "label": "To detect precipitation-related returns ahead of the aircraft"
+        },
+        {
+          "value": "D",
+          "label": "An earlier echo returns after a later pulse is sent"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 23,
+      "section": 5,
+      "topic": "Flight Instruments & Systems",
+      "question": "What is the function of an enhanced ground proximity warning system (EGPWS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide terrain and obstacle awareness and alert the crew to potentially hazardous proximity"
+        },
+        {
+          "value": "B",
+          "label": "Unwanted yaw oscillations such as Dutch roll"
+        },
+        {
+          "value": "C",
+          "label": "Relieves sustained longitudinal control forces"
+        },
+        {
+          "value": "D",
+          "label": "Engine thrust towards a selected speed or thrust target"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is cone of confusion associated with a VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A region near and above the station where bearing indications may become unreliable"
+        },
+        {
+          "value": "B",
+          "label": "Reflections from terrain or structures"
+        },
+        {
+          "value": "C",
+          "label": "Reduced site-reflection bearing errors"
+        },
+        {
+          "value": "D",
+          "label": "To confirm the correct facility"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Near and above a VOR, signal geometry can make bearing indications unstable. During station passage the TO/FROM indication may reverse and the CDI can fluctuate."
+    },
+    {
+      "id": 25,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is station passage commonly indicated by when tracking directly over a VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The unit maintains continuous range measurement"
+        },
+        {
+          "value": "B",
+          "label": "Retaining distance from a selected station while retuning navigation frequency"
+        },
+        {
+          "value": "C",
+          "label": "Round-trip propagation time for range calculation"
+        },
+        {
+          "value": "D",
+          "label": "A rapid change or reversal in the TO/FROM indication and movement of the CDI through the centre"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Near and above a VOR, signal geometry can make bearing indications unstable. During station passage the TO/FROM indication may reverse and the CDI can fluctuate."
+    },
+    {
+      "id": 26,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is one limitation of an NDB/ADF system compared with VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Directional response with nulls"
+        },
+        {
+          "value": "B",
+          "label": "The loop's 180-degree ambiguity"
+        },
+        {
+          "value": "C",
+          "label": "ADF bearings can be affected by propagation and atmospheric effects such as coastal refraction and thunderstorms"
+        },
+        {
+          "value": "D",
+          "label": "The station is directly to the right"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 27,
+      "section": 6,
+      "topic": "VOR & ADF",
+      "question": "What is the meaning of an ADF relative bearing of 000 degrees?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The station is directly ahead of the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "Signal bending across land-sea boundaries"
+        },
+        {
+          "value": "C",
+          "label": "Sky-wave interference with ground-wave reception"
+        },
+        {
+          "value": "D",
+          "label": "Lightning-generated radio static"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An ADF determines the relative bearing of the NDB from the aircraft's nose. Magnetic bearing to the beacon is obtained by adding relative bearing to magnetic heading and normalising to 000°–360°."
+    },
+    {
+      "id": 28,
+      "section": 7,
+      "topic": "DME & Distance",
+      "question": "Why does DME slant-range error become proportionally more significant close to the station?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "B",
+          "label": "The desired course for CDI and TO-FROM display"
+        },
+        {
+          "value": "C",
+          "label": "The vertical component becomes a larger fraction of the short horizontal distance"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic bearing from station to aircraft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "DME measures slant range by timing interrogations and replies. It is the direct aircraft-to-transponder distance, not horizontal ground distance; the difference is greatest when high and close to the station."
+    },
+    {
+      "id": 29,
+      "section": 7,
+      "topic": "DME & Distance",
+      "question": "What does DME hold mode generally allow in an aircraft equipped with suitable systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft is on or near the selected course"
+        },
+        {
+          "value": "B",
+          "label": "The DME receiver can retain the selected station while the navigation frequency is changed, subject to system design"
+        },
+        {
+          "value": "C",
+          "label": "Reflections from terrain or structures"
+        },
+        {
+          "value": "D",
+          "label": "Reduced site-reflection bearing errors"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 30,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is the purpose of an ILS localizer monitor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To detect certain facility faults or out-of-tolerance conditions and provide warnings or shutdown as designed"
+        },
+        {
+          "value": "B",
+          "label": "Objects can distort the vertical guidance signal"
+        },
+        {
+          "value": "C",
+          "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "D",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 31,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is localizer course width?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Glide path"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "C",
+          "label": "The angular width of the localizer course sector defined by the signal characteristics"
+        },
+        {
+          "value": "D",
+          "label": "Vertical displacement from the nominal path"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 32,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is the main operational risk of an ILS false glide path?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It may provide misleading vertical guidance at an unintended angle"
+        },
+        {
+          "value": "B",
+          "label": "Identify a point near the decision region"
+        },
+        {
+          "value": "C",
+          "label": "Identify a point close to the runway threshold"
+        },
+        {
+          "value": "D",
+          "label": "Detect unacceptable signal performance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The glide path provides vertical guidance on the ILS approach. Its usable path and tolerances depend on the installation and published procedure."
+    },
+    {
+      "id": 33,
+      "section": 8,
+      "topic": "ILS & Approach Aids",
+      "question": "What is the purpose of approach lighting systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the intended facility"
+        },
+        {
+          "value": "B",
+          "label": "To provide visual cues that help pilots transition from instrument guidance to visual alignment and landing"
+        },
+        {
+          "value": "C",
+          "label": "Uncertainty between reciprocal directions"
+        },
+        {
+          "value": "D",
+          "label": "The radio horizon"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 34,
+      "section": 9,
+      "topic": "GNSS Augmentation",
+      "question": "What is the principal function of SBAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To augment GNSS with wide-area corrections and integrity information"
+        },
+        {
+          "value": "B",
+          "label": "To detect sensor, position or database errors"
+        },
+        {
+          "value": "C",
+          "label": "Trilateration from satellite signal travel times"
+        },
+        {
+          "value": "D",
+          "label": "Three position coordinates and receiver clock offset must be solved"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Area and satellite navigation systems derive position from onboard sensors, satellite measurements or combinations of both. Accuracy, integrity and sensor availability must be considered."
+    },
+    {
+      "id": 35,
+      "section": 9,
+      "topic": "GNSS Augmentation",
+      "question": "What is the principal function of GBAS at an aerodrome?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "B",
+          "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "C",
+          "label": "To provide local GNSS augmentation for precision approach guidance and related operations"
+        },
+        {
+          "value": "D",
+          "label": "Establish initial attitude and reference orientation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Area and satellite navigation systems derive position from onboard sensors, satellite measurements or combinations of both. Accuracy, integrity and sensor availability must be considered."
+    },
+    {
+      "id": 36,
+      "section": 9,
+      "topic": "Area Navigation",
+      "question": "What does RNAV capability allow an aircraft to do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flight along a desired path using suitable navigation sensors"
+        },
+        {
+          "value": "B",
+          "label": "Navigate on a desired flight path within the coverage of suitable navigation aids or within the capability of self-contained systems"
+        },
+        {
+          "value": "C",
+          "label": "Ground radio aids, GNSS and inertial sensors"
+        },
+        {
+          "value": "D",
+          "label": "Navigation, performance and guidance functions"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Area and satellite navigation systems derive position from onboard sensors, satellite measurements or combinations of both. Accuracy, integrity and sensor availability must be considered."
+    },
+    {
+      "id": 37,
+      "section": 9,
+      "topic": "Area Navigation",
+      "question": "What is a key distinction between RNAV and RNP specifications?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Improved accuracy, integrity, availability or continuity"
+        },
+        {
+          "value": "B",
+          "label": "RNP includes an onboard performance monitoring and alerting requirement"
+        },
+        {
+          "value": "C",
+          "label": "Receiver Autonomous Integrity Monitoring"
+        },
+        {
+          "value": "D",
+          "label": "Required navigation integrity cannot be assured"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Area and satellite navigation systems derive position from onboard sensors, satellite measurements or combinations of both. Accuracy, integrity and sensor availability must be considered."
+    },
+    {
+      "id": 38,
+      "section": 10,
+      "topic": "Surveillance Systems",
+      "question": "What is the main difference between primary and secondary radar?",
+      "options": [
+        {
+          "value": "A",
+          "label": "High reflectivity, often substantial precipitation"
+        },
+        {
+          "value": "B",
+          "label": "Reduction of signal strength through a medium"
+        },
+        {
+          "value": "C",
+          "label": "Primary radar detects reflected energy, while secondary radar relies on aircraft transponder replies"
+        },
+        {
+          "value": "D",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 39,
+      "section": 10,
+      "topic": "Surveillance Systems",
+      "question": "What additional capability is associated with Mode S transponders compared with basic Mode A/C operation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A transponder identity-code reply"
+        },
+        {
+          "value": "B",
+          "label": "Selective addressing and aircraft-specific data exchange, depending on equipment"
+        },
+        {
+          "value": "C",
+          "label": "A pressure-altitude reply"
+        },
+        {
+          "value": "D",
+          "label": "Precipitation reflectivity ahead of the aircraft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 40,
+      "section": 10,
+      "topic": "Surveillance Systems",
+      "question": "What is ADS-B Out?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Automatic broadcast of aircraft-derived position and other surveillance data to compatible receivers"
+        },
+        {
+          "value": "B",
+          "label": "Different propagation over land and sea"
+        },
+        {
+          "value": "C",
+          "label": "Sky-wave interference with the ground wave"
+        },
+        {
+          "value": "D",
+          "label": "Introduce atmospheric static noise"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 41,
+      "section": 11,
+      "topic": "Flight Instruments",
+      "question": "What is the purpose of an AHRS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide attitude and heading information using sensors and processing"
+        },
+        {
+          "value": "B",
+          "label": "Independent magnetic heading reference"
+        },
+        {
+          "value": "C",
+          "label": "Tendency of a spinning gyro to maintain orientation"
+        },
+        {
+          "value": "D",
+          "label": "Gyro response to applied torque about a displaced axis"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gyro, compass and radio-altimeter systems rely on different physical references. Their indications must be interpreted according to the sensor principle and its characteristic errors."
+    },
+    {
+      "id": 42,
+      "section": 11,
+      "topic": "Flight Instruments",
+      "question": "What is a key difference between a pressure altimeter and a radio altimeter?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approximately zero vertical speed"
+        },
+        {
+          "value": "B",
+          "label": "Providing static pressure if the primary source is blocked"
+        },
+        {
+          "value": "C",
+          "label": "To prevent ice blocking the pressure opening"
+        },
+        {
+          "value": "D",
+          "label": "A pressure altimeter derives altitude from static pressure; a radio altimeter measures height above the surface below"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 43,
+      "section": 11,
+      "topic": "Flight Instruments",
+      "question": "What is the main purpose of an air data computer?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reducing response lag"
+        },
+        {
+          "value": "B",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "C",
+          "label": "IAS corrected for instrument and position errors"
+        },
+        {
+          "value": "D",
+          "label": "To process pitot-static and other sensor inputs to calculate air data parameters for aircraft systems and displays"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 44,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What sets radio-wave frequency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cycles per second"
+        },
+        {
+          "value": "B",
+          "label": "Sky wave"
+        },
+        {
+          "value": "C",
+          "label": "Bearing of a received transmission"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic bearing to the transmitting station"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Frequency is the number of complete cycles per second and is measured in hertz (Hz). It is distinct from wavelength, which describes the spatial length of one cycle."
+    },
+    {
+      "id": 45,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: How are wavelength and frequency related in free space?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Different propagation over land and sea"
+        },
+        {
+          "value": "B",
+          "label": "Sky-wave interference with the ground wave"
+        },
+        {
+          "value": "C",
+          "label": "They are inversely proportional"
+        },
+        {
+          "value": "D",
+          "label": "Introduce atmospheric static noise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In free space, radio-wave speed is effectively constant, so wavelength and frequency are inversely proportional (λ = c/f). Increasing frequency therefore shortens wavelength."
+    },
+    {
+      "id": 46,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: Which propagation follows the Earth's surface at lower frequencies?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sky wave"
+        },
+        {
+          "value": "B",
+          "label": "Ground wave"
+        },
+        {
+          "value": "C",
+          "label": "Bearing of a received transmission"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic bearing to the transmitting station"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 47,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: Which propagation can return HF signals from the ionosphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Different propagation over land and sea"
+        },
+        {
+          "value": "B",
+          "label": "Sky wave"
+        },
+        {
+          "value": "C",
+          "label": "Introduce atmospheric static noise"
+        },
+        {
+          "value": "D",
+          "label": "Reception of direct and reflected signal paths"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sky-wave propagation uses refraction in the ionosphere to return radio energy toward Earth. It can extend reception beyond line of sight, but varies with frequency, time and ionospheric conditions."
+    },
+    {
+      "id": 48,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What does a ground direction-finding station establish?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Obstruct or distort the line-of-sight signal"
+        },
+        {
+          "value": "B",
+          "label": "To confirm the intended facility"
+        },
+        {
+          "value": "C",
+          "label": "Bearing of a received transmission"
+        },
+        {
+          "value": "D",
+          "label": "Uncertainty between reciprocal directions"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 49,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What is QDM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic bearing to the transmitting station"
+        },
+        {
+          "value": "B",
+          "label": "Uncertainty between reciprocal directions"
+        },
+        {
+          "value": "C",
+          "label": "The radio horizon"
+        },
+        {
+          "value": "D",
+          "label": "Cycles per second"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 50,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What is QDR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Direct radio path within the radio horizon"
+        },
+        {
+          "value": "B",
+          "label": "Greater antenna height"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic bearing from the transmitting station"
+        },
+        {
+          "value": "D",
+          "label": "Different propagation over land and sea"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 51,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What is QTE?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the intended facility"
+        },
+        {
+          "value": "B",
+          "label": "True bearing from the transmitting station"
+        },
+        {
+          "value": "C",
+          "label": "Uncertainty between reciprocal directions"
+        },
+        {
+          "value": "D",
+          "label": "The radio horizon"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 52,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What is line-of-sight propagation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "True bearing from the transmitting station"
+        },
+        {
+          "value": "B",
+          "label": "Greater antenna height"
+        },
+        {
+          "value": "C",
+          "label": "Direct radio path within the radio horizon"
+        },
+        {
+          "value": "D",
+          "label": "Different propagation over land and sea"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 53,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What increases an airborne radio horizon?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the intended facility"
+        },
+        {
+          "value": "B",
+          "label": "Greater antenna height"
+        },
+        {
+          "value": "C",
+          "label": "Uncertainty between reciprocal directions"
+        },
+        {
+          "value": "D",
+          "label": "The radio horizon"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 54,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What can cause coastal refraction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bearing of a received transmission"
+        },
+        {
+          "value": "B",
+          "label": "Different propagation over land and sea"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic bearing to the transmitting station"
+        },
+        {
+          "value": "D",
+          "label": "Direct radio path within the radio horizon"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 55,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What causes night effect in low-frequency navigation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reception of direct and reflected signal paths"
+        },
+        {
+          "value": "B",
+          "label": "Obstruct or distort the line-of-sight signal"
+        },
+        {
+          "value": "C",
+          "label": "To confirm the intended facility"
+        },
+        {
+          "value": "D",
+          "label": "Sky-wave interference with the ground wave"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Frequency is the number of complete cycles per second and is measured in hertz (Hz). It is distinct from wavelength, which describes the spatial length of one cycle."
+    },
+    {
+      "id": 56,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What can thunderstorms do to low-frequency radio signals?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Introduce atmospheric static noise"
+        },
+        {
+          "value": "B",
+          "label": "They are inversely proportional"
+        },
+        {
+          "value": "C",
+          "label": "Ground wave"
+        },
+        {
+          "value": "D",
+          "label": "Sky wave"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Frequency is the number of complete cycles per second and is measured in hertz (Hz). It is distinct from wavelength, which describes the spatial length of one cycle."
+    },
+    {
+      "id": 57,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What is multipath reception?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reception of direct and reflected signal paths"
+        },
+        {
+          "value": "B",
+          "label": "Direct radio path within the radio horizon"
+        },
+        {
+          "value": "C",
+          "label": "Greater antenna height"
+        },
+        {
+          "value": "D",
+          "label": "Different propagation over land and sea"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Multipath occurs when direct and reflected copies of a signal reach the receiver by different paths. Their phase differences can distort the signal and degrade the indication."
+    },
+    {
+      "id": 58,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What can terrain masking do to VHF reception?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Uncertainty between reciprocal directions"
+        },
+        {
+          "value": "B",
+          "label": "Obstruct or distort the line-of-sight signal"
+        },
+        {
+          "value": "C",
+          "label": "The radio horizon"
+        },
+        {
+          "value": "D",
+          "label": "Cycles per second"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 59,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: Why does a beacon transmit an identification signal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic bearing to the transmitting station"
+        },
+        {
+          "value": "B",
+          "label": "Direct radio path within the radio horizon"
+        },
+        {
+          "value": "C",
+          "label": "To confirm the intended facility"
+        },
+        {
+          "value": "D",
+          "label": "Greater antenna height"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 60,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What is bearing ambiguity in some DF systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Introduce atmospheric static noise"
+        },
+        {
+          "value": "B",
+          "label": "Uncertainty between reciprocal directions"
+        },
+        {
+          "value": "C",
+          "label": "Reception of direct and reflected signal paths"
+        },
+        {
+          "value": "D",
+          "label": "Obstruct or distort the line-of-sight signal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 61,
+      "section": 12,
+      "topic": "Radio propagation & direction finding",
+      "question": "Radio propagation & direction finding: What largely limits VHF navigation range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The radio horizon"
+        },
+        {
+          "value": "B",
+          "label": "Ground wave"
+        },
+        {
+          "value": "C",
+          "label": "Sky wave"
+        },
+        {
+          "value": "D",
+          "label": "Bearing of a received transmission"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Radio propagation and direction finding depend on frequency, antenna geometry, terrain and atmospheric conditions. These factors affect signal coverage and the reliability of the bearing or indication."
+    },
+    {
+      "id": 62,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does an ADF determine from an NDB signal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic bearing to the beacon"
+        },
+        {
+          "value": "B",
+          "label": "Relative bearing of the beacon"
+        },
+        {
+          "value": "C",
+          "label": "True bearing from the station"
+        },
+        {
+          "value": "D",
+          "label": "Slant-range distance to the beacon"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 63,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: How is magnetic bearing to an NDB calculated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft longitudinal axis"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
+        },
+        {
+          "value": "C",
+          "label": "Relative bearing of the beacon"
+        },
+        {
+          "value": "D",
+          "label": "Directional response with nulls"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 64,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does the ADF loop antenna provide?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bearing against a stabilised heading reference"
+        },
+        {
+          "value": "B",
+          "label": "Airframe-induced ADF error varying with relative bearing"
+        },
+        {
+          "value": "C",
+          "label": "Signal bending across land-sea boundaries"
+        },
+        {
+          "value": "D",
+          "label": "Directional response with nulls"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The loop antenna has a directional response with nulls that allow the receiver to determine the direction of arrival. By itself, the loop response has a 180-degree ambiguity."
+    },
+    {
+      "id": 65,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does the ADF sense antenna resolve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bearing data is invalid or signal is inadequate"
+        },
+        {
+          "value": "B",
+          "label": "To confirm the intended beacon"
+        },
+        {
+          "value": "C",
+          "label": "The loop's 180-degree ambiguity"
+        },
+        {
+          "value": "D",
+          "label": "Greater susceptibility to propagation and electrical errors"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The sense antenna removes the loop antenna's 180-degree ambiguity, allowing the ADF system to identify the correct bearing direction."
+    },
+    {
+      "id": 66,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does relative bearing 090 degrees indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The loop's 180-degree ambiguity"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic bearing to the station"
+        },
+        {
+          "value": "C",
+          "label": "Reciprocal bearing from the station"
+        },
+        {
+          "value": "D",
+          "label": "The station is directly to the right"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An ADF determines the relative bearing of the NDB from the aircraft's nose. Magnetic bearing to the beacon is obtained by adding relative bearing to magnetic heading and normalising to 000°–360°."
+    },
+    {
+      "id": 67,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does the head of an RMI pointer show?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic bearing to the station"
+        },
+        {
+          "value": "B",
+          "label": "Lightning-generated radio static"
+        },
+        {
+          "value": "C",
+          "label": "A region near the beacon with unreliable bearing"
+        },
+        {
+          "value": "D",
+          "label": "Rapid change and possible instability"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An RMI combines bearing information with a heading reference. The pointer head indicates bearing to the selected station, while the compass card supplies the directional reference."
+    },
+    {
+      "id": 68,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does the tail of an RMI pointer show?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reciprocal bearing from the station"
+        },
+        {
+          "value": "B",
+          "label": "Relative bearing of the beacon"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
+        },
+        {
+          "value": "D",
+          "label": "Directional response with nulls"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An RMI combines bearing information with a heading reference. The pointer head indicates bearing to the selected station, while the compass card supplies the directional reference."
+    },
+    {
+      "id": 69,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What is an RMI advantage over a fixed-card ADF?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airframe-induced ADF error varying with relative bearing"
+        },
+        {
+          "value": "B",
+          "label": "Signal bending across land-sea boundaries"
+        },
+        {
+          "value": "C",
+          "label": "Bearing against a stabilised heading reference"
+        },
+        {
+          "value": "D",
+          "label": "Sky-wave interference with ground-wave reception"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 70,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What is quadrantal error?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the intended beacon"
+        },
+        {
+          "value": "B",
+          "label": "Airframe-induced ADF error varying with relative bearing"
+        },
+        {
+          "value": "C",
+          "label": "Greater susceptibility to propagation and electrical errors"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft longitudinal axis"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 71,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What causes ADF coastal refraction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The station is directly to the right"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic bearing to the station"
+        },
+        {
+          "value": "C",
+          "label": "Reciprocal bearing from the station"
+        },
+        {
+          "value": "D",
+          "label": "Signal bending across land-sea boundaries"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 72,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What causes ADF night effect?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A region near the beacon with unreliable bearing"
+        },
+        {
+          "value": "B",
+          "label": "Rapid change and possible instability"
+        },
+        {
+          "value": "C",
+          "label": "Bearing data is invalid or signal is inadequate"
+        },
+        {
+          "value": "D",
+          "label": "Sky-wave interference with ground-wave reception"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 73,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: Why can thunderstorms disturb ADF?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic heading plus relative bearing, normalised to 360 degrees"
+        },
+        {
+          "value": "B",
+          "label": "Lightning-generated radio static"
+        },
+        {
+          "value": "C",
+          "label": "Directional response with nulls"
+        },
+        {
+          "value": "D",
+          "label": "The loop's 180-degree ambiguity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 74,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What is the NDB cone of confusion?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airframe-induced ADF error varying with relative bearing"
+        },
+        {
+          "value": "B",
+          "label": "A region near the beacon with unreliable bearing"
+        },
+        {
+          "value": "C",
+          "label": "Signal bending across land-sea boundaries"
+        },
+        {
+          "value": "D",
+          "label": "Sky-wave interference with ground-wave reception"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 75,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What occurs to ADF bearing near station passage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rapid change and possible instability"
+        },
+        {
+          "value": "B",
+          "label": "Greater susceptibility to propagation and electrical errors"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft longitudinal axis"
+        },
+        {
+          "value": "D",
+          "label": "Relative bearing of the beacon"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 76,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What does an ADF warning flag mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic bearing to the station"
+        },
+        {
+          "value": "B",
+          "label": "Reciprocal bearing from the station"
+        },
+        {
+          "value": "C",
+          "label": "Bearing data is invalid or signal is inadequate"
+        },
+        {
+          "value": "D",
+          "label": "Bearing against a stabilised heading reference"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 77,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: Why monitor NDB identification?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A region near the beacon with unreliable bearing"
+        },
+        {
+          "value": "B",
+          "label": "Rapid change and possible instability"
+        },
+        {
+          "value": "C",
+          "label": "To confirm the intended beacon"
+        },
+        {
+          "value": "D",
+          "label": "Bearing data is invalid or signal is inadequate"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 78,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What is a key NDB limitation compared with VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Greater susceptibility to propagation and electrical errors"
+        },
+        {
+          "value": "B",
+          "label": "Directional response with nulls"
+        },
+        {
+          "value": "C",
+          "label": "The loop's 180-degree ambiguity"
+        },
+        {
+          "value": "D",
+          "label": "The station is directly to the right"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An NDB transmits an omnidirectional low- or medium-frequency signal. The aircraft ADF determines its relative bearing; interpretation must account for heading, antenna characteristics and propagation errors."
+    },
+    {
+      "id": 79,
+      "section": 13,
+      "topic": "NDB, ADF & RMI",
+      "question": "NDB, ADF & RMI: What is relative bearing referenced to?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Signal bending across land-sea boundaries"
+        },
+        {
+          "value": "B",
+          "label": "Sky-wave interference with ground-wave reception"
+        },
+        {
+          "value": "C",
+          "label": "Lightning-generated radio static"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft longitudinal axis"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An ADF determines the relative bearing of the NDB from the aircraft's nose. Magnetic bearing to the beacon is obtained by adding relative bearing to magnetic heading and normalising to 000°–360°."
+    },
+    {
+      "id": 80,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does a VOR radial represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The desired course for CDI and TO-FROM display"
+        },
+        {
+          "value": "B",
+          "label": "Selected course leads towards the station"
+        },
+        {
+          "value": "C",
+          "label": "A fixed phase reference for comparison"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic bearing from station to aircraft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A VOR radial is a magnetic bearing extending outward from the station. It is not the aircraft's heading or track; the bearing to the station is reciprocal."
+    },
+    {
+      "id": 81,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does VOR TO indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slant-range distance to the ground transponder"
+        },
+        {
+          "value": "B",
+          "label": "The direct range includes vertical separation"
+        },
+        {
+          "value": "C",
+          "label": "Selected course leads towards the station"
+        },
+        {
+          "value": "D",
+          "label": "High altitude and close to the station"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 82,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does VOR FROM indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Selected course leads away from the station"
+        },
+        {
+          "value": "B",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "C",
+          "label": "The desired course for CDI and TO-FROM display"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic bearing from station to aircraft"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 83,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does the VOR reference phase provide?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft azimuth around the station"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft is on or near the selected course"
+        },
+        {
+          "value": "C",
+          "label": "A fixed phase reference for comparison"
+        },
+        {
+          "value": "D",
+          "label": "Reflections from terrain or structures"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 84,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does the VOR variable phase represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "High altitude and close to the station"
+        },
+        {
+          "value": "B",
+          "label": "The airborne unit acquires valid station replies"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft azimuth around the station"
+        },
+        {
+          "value": "D",
+          "label": "The unit maintains continuous range measurement"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 85,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does a centred VOR CDI indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft is on or near the selected course"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic bearing from station to aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Selected course leads towards the station"
+        },
+        {
+          "value": "D",
+          "label": "A fixed phase reference for comparison"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 86,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What causes VOR multipath error?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the correct facility"
+        },
+        {
+          "value": "B",
+          "label": "Slant-range distance to the ground transponder"
+        },
+        {
+          "value": "C",
+          "label": "The direct range includes vertical separation"
+        },
+        {
+          "value": "D",
+          "label": "Reflections from terrain or structures"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 87,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What is a Doppler VOR advantage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Round-trip propagation time for range calculation"
+        },
+        {
+          "value": "B",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "C",
+          "label": "Reduced site-reflection bearing errors"
+        },
+        {
+          "value": "D",
+          "label": "The desired course for CDI and TO-FROM display"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 88,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: Why check VOR identification?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the correct facility"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft azimuth around the station"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft is on or near the selected course"
+        },
+        {
+          "value": "D",
+          "label": "Reflections from terrain or structures"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 89,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does DME measure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slant-range distance to the ground transponder"
+        },
+        {
+          "value": "B",
+          "label": "The airborne unit acquires valid station replies"
+        },
+        {
+          "value": "C",
+          "label": "The unit maintains continuous range measurement"
+        },
+        {
+          "value": "D",
+          "label": "Retaining distance from a selected station while retuning navigation frequency"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 90,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: Why can DME exceed horizontal distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Selected course leads towards the station"
+        },
+        {
+          "value": "B",
+          "label": "A fixed phase reference for comparison"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft azimuth around the station"
+        },
+        {
+          "value": "D",
+          "label": "The direct range includes vertical separation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 91,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: When is DME slant-range error most significant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To confirm the correct facility"
+        },
+        {
+          "value": "B",
+          "label": "Slant-range distance to the ground transponder"
+        },
+        {
+          "value": "C",
+          "label": "High altitude and close to the station"
+        },
+        {
+          "value": "D",
+          "label": "The direct range includes vertical separation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "DME measures slant range by timing interrogations and replies. It is the direct aircraft-to-transponder distance, not horizontal ground distance; the difference is greatest when high and close to the station."
+    },
+    {
+      "id": 92,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What happens during DME search?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "B",
+          "label": "The desired course for CDI and TO-FROM display"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic bearing from station to aircraft"
+        },
+        {
+          "value": "D",
+          "label": "The airborne unit acquires valid station replies"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 93,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What happens during DME tracking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft is on or near the selected course"
+        },
+        {
+          "value": "B",
+          "label": "Reflections from terrain or structures"
+        },
+        {
+          "value": "C",
+          "label": "Reduced site-reflection bearing errors"
+        },
+        {
+          "value": "D",
+          "label": "The unit maintains continuous range measurement"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 94,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What is DME hold used for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The airborne unit acquires valid station replies"
+        },
+        {
+          "value": "B",
+          "label": "Retaining distance from a selected station while retuning navigation frequency"
+        },
+        {
+          "value": "C",
+          "label": "The unit maintains continuous range measurement"
+        },
+        {
+          "value": "D",
+          "label": "Round-trip propagation time for range calculation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 95,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does DME pulse timing determine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Selected course leads away from the station"
+        },
+        {
+          "value": "B",
+          "label": "A fixed phase reference for comparison"
+        },
+        {
+          "value": "C",
+          "label": "Round-trip propagation time for range calculation"
+        },
+        {
+          "value": "D",
+          "label": "Aircraft azimuth around the station"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 96,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: Does DME independently provide bearing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slant-range distance to the ground transponder"
+        },
+        {
+          "value": "B",
+          "label": "The direct range includes vertical separation"
+        },
+        {
+          "value": "C",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "D",
+          "label": "High altitude and close to the station"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 97,
+      "section": 14,
+      "topic": "VOR, Doppler VOR & DME",
+      "question": "VOR, Doppler VOR & DME: What does the VOR OBS selector set?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No, it provides distance"
+        },
+        {
+          "value": "B",
+          "label": "The desired course for CDI and TO-FROM display"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic bearing from station to aircraft"
+        },
+        {
+          "value": "D",
+          "label": "Selected course leads towards the station"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VOR provides azimuth information from reference and variable signals, while DME provides slant-range distance. Their indications are different and should not be interchanged."
+    },
+    {
+      "id": 98,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: Which ILS component gives lateral guidance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Localizer"
+        },
+        {
+          "value": "B",
+          "label": "Glide path"
+        },
+        {
+          "value": "C",
+          "label": "Marker beacon"
+        },
+        {
+          "value": "D",
+          "label": "DME distance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 99,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: Which ILS component gives vertical guidance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "B",
+          "label": "Approved operational capability and associated minima"
+        },
+        {
+          "value": "C",
+          "label": "Published DME distances or fixes"
+        },
+        {
+          "value": "D",
+          "label": "Glide path"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The glide path provides vertical guidance on the ILS approach. Its usable path and tolerances depend on the installation and published procedure."
+    },
+    {
+      "id": 100,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does equal localizer modulation indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "B",
+          "label": "Approved operational capability and associated minima"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "D",
+          "label": "Published DME distances or fixes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 101,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does the glide-path receiver show?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Objects can reflect signals and distort course guidance"
+        },
+        {
+          "value": "B",
+          "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "C",
+          "label": "Vertical displacement from the nominal path"
+        },
+        {
+          "value": "D",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 102,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: Why intercept an ILS glide path from below?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Localizer"
+        },
+        {
+          "value": "B",
+          "label": "Glide path"
+        },
+        {
+          "value": "C",
+          "label": "Vertical displacement from the nominal path"
+        },
+        {
+          "value": "D",
+          "label": "To avoid capturing an unintended false lobe"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The glide path provides vertical guidance on the ILS approach. Its usable path and tolerances depend on the installation and published procedure."
+    },
+    {
+      "id": 103,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does ILS identification verify?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify a point near the decision region"
+        },
+        {
+          "value": "B",
+          "label": "Identify a point close to the runway threshold"
+        },
+        {
+          "value": "C",
+          "label": "Detect unacceptable signal performance"
+        },
+        {
+          "value": "D",
+          "label": "The intended facility is tuned"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 104,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does a localizer warning flag mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approved operational capability and associated minima"
+        },
+        {
+          "value": "B",
+          "label": "Lateral guidance is unreliable"
+        },
+        {
+          "value": "C",
+          "label": "Published DME distances or fixes"
+        },
+        {
+          "value": "D",
+          "label": "A signal defining the extended runway centreline"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 105,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What is the traditional outer-marker function?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To avoid capturing an unintended false lobe"
+        },
+        {
+          "value": "B",
+          "label": "The intended facility is tuned"
+        },
+        {
+          "value": "C",
+          "label": "Lateral guidance is unreliable"
+        },
+        {
+          "value": "D",
+          "label": "Identify a defined point on final approach"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 106,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What is the traditional middle-marker function?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify a point near the decision region"
+        },
+        {
+          "value": "B",
+          "label": "Objects can distort the vertical guidance signal"
+        },
+        {
+          "value": "C",
+          "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "D",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 107,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What is the traditional inner-marker function?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify a point close to the runway threshold"
+        },
+        {
+          "value": "B",
+          "label": "Glide path"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "D",
+          "label": "Vertical displacement from the nominal path"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 108,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does ILS ground monitoring do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify a point near the decision region"
+        },
+        {
+          "value": "B",
+          "label": "Identify a point close to the runway threshold"
+        },
+        {
+          "value": "C",
+          "label": "Objects can reflect signals and distort course guidance"
+        },
+        {
+          "value": "D",
+          "label": "Detect unacceptable signal performance"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 109,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: Why protect localizer critical areas?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Visual cues during transition to landing"
+        },
+        {
+          "value": "B",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "C",
+          "label": "Approved operational capability and associated minima"
+        },
+        {
+          "value": "D",
+          "label": "Objects can reflect signals and distort course guidance"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 110,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: Why protect glide-path sensitive areas?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "B",
+          "label": "Vertical displacement from the nominal path"
+        },
+        {
+          "value": "C",
+          "label": "Objects can distort the vertical guidance signal"
+        },
+        {
+          "value": "D",
+          "label": "To avoid capturing an unintended false lobe"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 111,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What is the purpose of approach lighting?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Objects can distort the vertical guidance signal"
+        },
+        {
+          "value": "B",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "C",
+          "label": "Approved operational capability and associated minima"
+        },
+        {
+          "value": "D",
+          "label": "Visual cues during transition to landing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 112,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What is a major MLS distinction from ILS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft is on the localizer course"
+        },
+        {
+          "value": "B",
+          "label": "Vertical displacement from the nominal path"
+        },
+        {
+          "value": "C",
+          "label": "Scanning microwave beams allow more flexible approach paths"
+        },
+        {
+          "value": "D",
+          "label": "To avoid capturing an unintended false lobe"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 113,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does ILS category describe?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approved operational capability and associated minima"
+        },
+        {
+          "value": "B",
+          "label": "Identify a point close to the runway threshold"
+        },
+        {
+          "value": "C",
+          "label": "Detect unacceptable signal performance"
+        },
+        {
+          "value": "D",
+          "label": "Objects can reflect signals and distort course guidance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ILS guidance is divided between lateral localizer information and vertical glide-path information. Associated identifiers and approach aids must be checked against the published procedure."
+    },
+    {
+      "id": 114,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What can replace marker beacon cues on some approaches?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A signal defining the extended runway centreline"
+        },
+        {
+          "value": "B",
+          "label": "Localizer"
+        },
+        {
+          "value": "C",
+          "label": "Glide path"
+        },
+        {
+          "value": "D",
+          "label": "Published DME distances or fixes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Marker beacons identify defined positions along an approach using coded audio and cockpit indications. Some procedures use DME or other fixes instead, so the published chart determines what is available."
+    },
+    {
+      "id": 115,
+      "section": 15,
+      "topic": "ILS & approach aids",
+      "question": "ILS & approach aids: What does the localizer antenna array radiate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lateral guidance is unreliable"
+        },
+        {
+          "value": "B",
+          "label": "Identify a defined point on final approach"
+        },
+        {
+          "value": "C",
+          "label": "A signal defining the extended runway centreline"
+        },
+        {
+          "value": "D",
+          "label": "Identify a point near the decision region"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The localizer provides lateral guidance aligned with the extended runway centreline. The glide path supplies vertical guidance, so the two components perform different tasks."
+    },
+    {
+      "id": 116,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: How does primary radar detect an aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+        },
+        {
+          "value": "B",
+          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "C",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "D",
+          "label": "By receiving radio energy reflected from it"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Primary radar detects reflected radio energy from an object and does not require an aircraft transponder. Detection depends on target characteristics, range, antenna geometry and propagation."
+    },
+    {
+      "id": 117,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: How does SSR obtain aircraft data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By interrogating an airborne transponder"
+        },
+        {
+          "value": "B",
+          "label": "Number of transmitted radar pulses per second"
+        },
+        {
+          "value": "C",
+          "label": "Pulse energy and range resolution"
+        },
+        {
+          "value": "D",
+          "label": "An earlier echo returns after a later pulse is sent"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 118,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: How is pulse-radar range determined?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Selective aircraft addressing and expanded data exchange"
+        },
+        {
+          "value": "B",
+          "label": "Precipitation reflectivity ahead of the aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Time between transmission and echo reception"
+        },
+        {
+          "value": "D",
+          "label": "Radar attenuation weakens the beam and return"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 119,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: How is target bearing determined by rotating radar?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        },
+        {
+          "value": "B",
+          "label": "Antenna azimuth at echo reception"
+        },
+        {
+          "value": "C",
+          "label": "7700"
+        },
+        {
+          "value": "D",
+          "label": "7600"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 120,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What is pulse repetition frequency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By receiving radio energy reflected from it"
+        },
+        {
+          "value": "B",
+          "label": "Number of transmitted radar pulses per second"
+        },
+        {
+          "value": "C",
+          "label": "By interrogating an airborne transponder"
+        },
+        {
+          "value": "D",
+          "label": "Time between transmission and echo reception"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 121,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What does radar pulse width influence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Suppresses stationary clutter"
+        },
+        {
+          "value": "B",
+          "label": "A transponder identity-code reply"
+        },
+        {
+          "value": "C",
+          "label": "A pressure-altitude reply"
+        },
+        {
+          "value": "D",
+          "label": "Pulse energy and range resolution"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 122,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What causes second-time-around echoes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical position of the radar beam"
+        },
+        {
+          "value": "B",
+          "label": "High reflectivity, often substantial precipitation"
+        },
+        {
+          "value": "C",
+          "label": "Reduction of signal strength through a medium"
+        },
+        {
+          "value": "D",
+          "label": "An earlier echo returns after a later pulse is sent"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 123,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What is radar shadow?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "B",
+          "label": "An area hidden from radar by an obstruction"
+        },
+        {
+          "value": "C",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "D",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 124,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What does moving target indication do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Number of transmitted radar pulses per second"
+        },
+        {
+          "value": "B",
+          "label": "Pulse energy and range resolution"
+        },
+        {
+          "value": "C",
+          "label": "An earlier echo returns after a later pulse is sent"
+        },
+        {
+          "value": "D",
+          "label": "Suppresses stationary clutter"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 125,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What is SSR Mode A?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Precipitation reflectivity ahead of the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "Radar attenuation weakens the beam and return"
+        },
+        {
+          "value": "C",
+          "label": "No, it primarily detects precipitation reflectivity"
+        },
+        {
+          "value": "D",
+          "label": "A transponder identity-code reply"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 126,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What is SSR Mode C?",
+      "options": [
+        {
+          "value": "A",
+          "label": "7700"
+        },
+        {
+          "value": "B",
+          "label": "A pressure-altitude reply"
+        },
+        {
+          "value": "C",
+          "label": "7600"
+        },
+        {
+          "value": "D",
+          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 127,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What is a key Mode S capability?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By interrogating an airborne transponder"
+        },
+        {
+          "value": "B",
+          "label": "Time between transmission and echo reception"
+        },
+        {
+          "value": "C",
+          "label": "Antenna azimuth at echo reception"
+        },
+        {
+          "value": "D",
+          "label": "Selective aircraft addressing and expanded data exchange"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 128,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What does airborne weather radar detect?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Precipitation reflectivity ahead of the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "Suppresses stationary clutter"
+        },
+        {
+          "value": "C",
+          "label": "A transponder identity-code reply"
+        },
+        {
+          "value": "D",
+          "label": "A pressure-altitude reply"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 129,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: Why can heavy precipitation hide weather behind it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Radar attenuation weakens the beam and return"
+        },
+        {
+          "value": "B",
+          "label": "High reflectivity, often substantial precipitation"
+        },
+        {
+          "value": "C",
+          "label": "Reduction of signal strength through a medium"
+        },
+        {
+          "value": "D",
+          "label": "To interrogate aircraft transponders and receive coded replies"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 130,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: Does weather radar directly measure turbulence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "B",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "C",
+          "label": "No, it primarily detects precipitation reflectivity"
+        },
+        {
+          "value": "D",
+          "label": "By receiving radio energy reflected from it"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 131,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What does radar tilt control adjust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pulse energy and range resolution"
+        },
+        {
+          "value": "B",
+          "label": "An earlier echo returns after a later pulse is sent"
+        },
+        {
+          "value": "C",
+          "label": "Vertical position of the radar beam"
+        },
+        {
+          "value": "D",
+          "label": "An area hidden from radar by an obstruction"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 132,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What does a strong weather-radar return usually indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Precipitation reflectivity ahead of the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "High reflectivity, often substantial precipitation"
+        },
+        {
+          "value": "C",
+          "label": "Radar attenuation weakens the beam and return"
+        },
+        {
+          "value": "D",
+          "label": "No, it primarily detects precipitation reflectivity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 133,
+      "section": 16,
+      "topic": "Radar & surveillance",
+      "question": "Radar & surveillance: What is radar attenuation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "7600"
+        },
+        {
+          "value": "B",
+          "label": "To alert the flight crew to potential collision threats from suitably equipped aircraft and, where applicable, issue resolution advisories"
+        },
+        {
+          "value": "C",
+          "label": "Follow the RA promptly unless doing so would jeopardise the safety of the aircraft, and advise ATC when able"
+        },
+        {
+          "value": "D",
+          "label": "Reduction of signal strength through a medium"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Surveillance systems use reflected radar energy or cooperative transponder replies. The system type determines what information is available and what limitations apply."
+    },
+    {
+      "id": 134,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is the purpose of RNAV?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Following only direct tracks between ground radio stations"
+        },
+        {
+          "value": "B",
+          "label": "Maintaining position by visual reference alone"
+        },
+        {
+          "value": "C",
+          "label": "Receiving ATC radar vectors without onboard navigation"
+        },
+        {
+          "value": "D",
+          "label": "Flight along a desired path using suitable navigation sensors"
+        }
+      ],
+      "answer": "D",
+      "explanation": "RNAV allows an aircraft to navigate along a desired path within the capability of its navigation system, using suitable sensor inputs. It is not restricted to tracking directly between ground-based radio stations."
+    },
+    {
+      "id": 135,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: Which sources may feed RNAV?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "B",
+          "label": "Ground radio aids, GNSS and inertial sensors"
+        },
+        {
+          "value": "C",
+          "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "D",
+          "label": "Establish initial attitude and reference orientation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 136,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What does an FMS integrate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flight along a desired path using suitable navigation sensors"
+        },
+        {
+          "value": "B",
+          "label": "Ground radio aids, GNSS and inertial sensors"
+        },
+        {
+          "value": "C",
+          "label": "Navigation, performance and guidance functions"
+        },
+        {
+          "value": "D",
+          "label": "Coded routes, waypoints, procedures and facility data"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 137,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What does an FMS navigation database contain?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Receiver Autonomous Integrity Monitoring"
+        },
+        {
+          "value": "B",
+          "label": "Coded routes, waypoints, procedures and facility data"
+        },
+        {
+          "value": "C",
+          "label": "Required navigation integrity cannot be assured"
+        },
+        {
+          "value": "D",
+          "label": "Integrating measured acceleration and angular motion"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 138,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: Why cross-check FMS position independently?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To detect sensor, position or database errors"
+        },
+        {
+          "value": "B",
+          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+        },
+        {
+          "value": "C",
+          "label": "Specific force along its sensitive axis"
+        },
+        {
+          "value": "D",
+          "label": "Stabilise local-level reference and control navigation errors"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 139,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is the basic GNSS fixing method?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To detect sensor, position or database errors"
+        },
+        {
+          "value": "B",
+          "label": "Trilateration from satellite signal travel times"
+        },
+        {
+          "value": "C",
+          "label": "Three position coordinates and receiver clock offset must be solved"
+        },
+        {
+          "value": "D",
+          "label": "Improved accuracy, integrity, availability or continuity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 140,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: Why are four satellites normally needed for 3D GNSS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "B",
+          "label": "Three position coordinates and receiver clock offset must be solved"
+        },
+        {
+          "value": "C",
+          "label": "Establish initial attitude and reference orientation"
+        },
+        {
+          "value": "D",
+          "label": "Using Earth-rate sensing to establish true north"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 141,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is the purpose of GNSS augmentation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ground radio aids, GNSS and inertial sensors"
+        },
+        {
+          "value": "B",
+          "label": "Navigation, performance and guidance functions"
+        },
+        {
+          "value": "C",
+          "label": "Improved accuracy, integrity, availability or continuity"
+        },
+        {
+          "value": "D",
+          "label": "Coded routes, waypoints, procedures and facility data"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 142,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What does RAIM stand for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Required navigation integrity cannot be assured"
+        },
+        {
+          "value": "B",
+          "label": "Integrating measured acceleration and angular motion"
+        },
+        {
+          "value": "C",
+          "label": "Receiver Autonomous Integrity Monitoring"
+        },
+        {
+          "value": "D",
+          "label": "Self-contained navigation without external radio signals"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 143,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What does a GNSS integrity alert mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Specific force along its sensitive axis"
+        },
+        {
+          "value": "B",
+          "label": "Stabilise local-level reference and control navigation errors"
+        },
+        {
+          "value": "C",
+          "label": "Flight along a desired path using suitable navigation sensors"
+        },
+        {
+          "value": "D",
+          "label": "Required navigation integrity cannot be assured"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 144,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is the basic INS principle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Trilateration from satellite signal travel times"
+        },
+        {
+          "value": "B",
+          "label": "Three position coordinates and receiver clock offset must be solved"
+        },
+        {
+          "value": "C",
+          "label": "Integrating measured acceleration and angular motion"
+        },
+        {
+          "value": "D",
+          "label": "Improved accuracy, integrity, availability or continuity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 145,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is a major INS advantage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Establish initial attitude and reference orientation"
+        },
+        {
+          "value": "B",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "C",
+          "label": "Using Earth-rate sensing to establish true north"
+        },
+        {
+          "value": "D",
+          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 146,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What causes INS position drift?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Accumulated inertial sensor errors"
+        },
+        {
+          "value": "B",
+          "label": "Navigation, performance and guidance functions"
+        },
+        {
+          "value": "C",
+          "label": "Coded routes, waypoints, procedures and facility data"
+        },
+        {
+          "value": "D",
+          "label": "To detect sensor, position or database errors"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 147,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is the purpose of INS alignment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Required navigation integrity cannot be assured"
+        },
+        {
+          "value": "B",
+          "label": "Integrating measured acceleration and angular motion"
+        },
+        {
+          "value": "C",
+          "label": "Self-contained navigation without external radio signals"
+        },
+        {
+          "value": "D",
+          "label": "Establish initial attitude and reference orientation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 148,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is gyrocompassing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Stabilise local-level reference and control navigation errors"
+        },
+        {
+          "value": "B",
+          "label": "Using Earth-rate sensing to establish true north"
+        },
+        {
+          "value": "C",
+          "label": "Flight along a desired path using suitable navigation sensors"
+        },
+        {
+          "value": "D",
+          "label": "Ground radio aids, GNSS and inertial sensors"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 149,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is a strapdown inertial system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+        },
+        {
+          "value": "B",
+          "label": "Three position coordinates and receiver clock offset must be solved"
+        },
+        {
+          "value": "C",
+          "label": "Improved accuracy, integrity, availability or continuity"
+        },
+        {
+          "value": "D",
+          "label": "Receiver Autonomous Integrity Monitoring"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 150,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What does an INS accelerometer measure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Establish initial attitude and reference orientation"
+        },
+        {
+          "value": "B",
+          "label": "Using Earth-rate sensing to establish true north"
+        },
+        {
+          "value": "C",
+          "label": "Fixed aircraft-mounted sensors with software coordinate transformation"
+        },
+        {
+          "value": "D",
+          "label": "Specific force along its sensitive axis"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 151,
+      "section": 17,
+      "topic": "RNAV, GNSS & inertial navigation",
+      "question": "RNAV, GNSS & inertial navigation: What is Schuler tuning intended to do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Coded routes, waypoints, procedures and facility data"
+        },
+        {
+          "value": "B",
+          "label": "Stabilise local-level reference and control navigation errors"
+        },
+        {
+          "value": "C",
+          "label": "To detect sensor, position or database errors"
+        },
+        {
+          "value": "D",
+          "label": "Trilateration from satellite signal travel times"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An inertial system estimates attitude, velocity and position from onboard sensors and can operate without external radio signals. Sensor errors accumulate over time, producing drift unless the solution is updated."
+    },
+    {
+      "id": 152,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What pressure does a pitot tube sense?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Static pressure"
+        },
+        {
+          "value": "B",
+          "label": "Total pressure"
+        },
+        {
+          "value": "C",
+          "label": "Dynamic pressure only"
+        },
+        {
+          "value": "D",
+          "label": "Cabin differential pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The pitot opening senses total (stagnation) pressure. The airspeed system compares total pressure with static pressure to derive impact pressure; a blockage can produce characteristic instrument errors."
+    },
+    {
+      "id": 153,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What pressure does a static port sense?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ambient static pressure"
+        },
+        {
+          "value": "B",
+          "label": "Air data parameters from pitot-static and temperature inputs"
+        },
+        {
+          "value": "C",
+          "label": "Total pressure"
+        },
+        {
+          "value": "D",
+          "label": "Airspeed indication tends towards zero"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 154,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What pressure difference drives a conventional ASI?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Total pressure minus static pressure"
+        },
+        {
+          "value": "B",
+          "label": "TAS divided by local speed of sound"
+        },
+        {
+          "value": "C",
+          "label": "Air data parameters from pitot-static and temperature inputs"
+        },
+        {
+          "value": "D",
+          "label": "Ambient static pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 155,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What if the pitot opening is blocked but drain remains open?",
+      "options": [
+        {
+          "value": "A",
+          "label": "CAS corrected for compressibility effects"
+        },
+        {
+          "value": "B",
+          "label": "TAS divided by local speed of sound"
+        },
+        {
+          "value": "C",
+          "label": "Airspeed indication tends towards zero"
+        },
+        {
+          "value": "D",
+          "label": "Air data parameters from pitot-static and temperature inputs"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 156,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What if pitot opening and drain are blocked but static remains clear?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ASI behaves similarly to an altimeter"
+        },
+        {
+          "value": "B",
+          "label": "It remains near the altitude at blockage"
+        },
+        {
+          "value": "C",
+          "label": "Approximately zero vertical speed"
+        },
+        {
+          "value": "D",
+          "label": "Providing static pressure if the primary source is blocked"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 157,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What happens to an altimeter with blocked static source?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reducing response lag"
+        },
+        {
+          "value": "B",
+          "label": "It remains near the altitude at blockage"
+        },
+        {
+          "value": "C",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "D",
+          "label": "IAS corrected for instrument and position errors"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A blocked static source traps the pressure present at the time of blockage. The altimeter may freeze, the VSI tends toward zero after transients, and airspeed errors depend on whether the aircraft climbs or descends."
+    },
+    {
+      "id": 158,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What does a VSI show with blocked static source after transients?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approximately zero vertical speed"
+        },
+        {
+          "value": "B",
+          "label": "Ambient static pressure"
+        },
+        {
+          "value": "C",
+          "label": "Total pressure minus static pressure"
+        },
+        {
+          "value": "D",
+          "label": "Airspeed indication tends towards zero"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A blocked static source traps the pressure present at the time of blockage. The altimeter may freeze, the VSI tends toward zero after transients, and airspeed errors depend on whether the aircraft climbs or descends."
+    },
+    {
+      "id": 159,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What is an alternate static source for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Static pressure"
+        },
+        {
+          "value": "B",
+          "label": "Providing static pressure if the primary source is blocked"
+        },
+        {
+          "value": "C",
+          "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "D",
+          "label": "Reducing response lag"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A blocked static source traps the pressure present at the time of blockage. The altimeter may freeze, the VSI tends toward zero after transients, and airspeed errors depend on whether the aircraft climbs or descends."
+    },
+    {
+      "id": 160,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: Why are pitot tubes heated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TAS divided by local speed of sound"
+        },
+        {
+          "value": "B",
+          "label": "Air data parameters from pitot-static and temperature inputs"
+        },
+        {
+          "value": "C",
+          "label": "Total pressure"
+        },
+        {
+          "value": "D",
+          "label": "To prevent ice blocking the pressure opening"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The pitot opening senses total (stagnation) pressure. The airspeed system compares total pressure with static pressure to derive impact pressure; a blockage can produce characteristic instrument errors."
+    },
+    {
+      "id": 161,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What does a pressure altimeter sense directly?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "B",
+          "label": "Reducing response lag"
+        },
+        {
+          "value": "C",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "D",
+          "label": "Static pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 162,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What does the altimeter barometric setting select?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "B",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "C",
+          "label": "IAS corrected for instrument and position errors"
+        },
+        {
+          "value": "D",
+          "label": "CAS corrected for compressibility effects"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 163,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What does a conventional VSI measure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It remains near the altitude at blockage"
+        },
+        {
+          "value": "B",
+          "label": "Approximately zero vertical speed"
+        },
+        {
+          "value": "C",
+          "label": "Rate of change of static pressure"
+        },
+        {
+          "value": "D",
+          "label": "Providing static pressure if the primary source is blocked"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 164,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What is the purpose of an instantaneous VSI?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Static pressure"
+        },
+        {
+          "value": "B",
+          "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "C",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "D",
+          "label": "Reducing response lag"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 165,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What is IAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "B",
+          "label": "Air data parameters from pitot-static and temperature inputs"
+        },
+        {
+          "value": "C",
+          "label": "Total pressure"
+        },
+        {
+          "value": "D",
+          "label": "Ambient static pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 166,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What is CAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approximately zero vertical speed"
+        },
+        {
+          "value": "B",
+          "label": "Providing static pressure if the primary source is blocked"
+        },
+        {
+          "value": "C",
+          "label": "To prevent ice blocking the pressure opening"
+        },
+        {
+          "value": "D",
+          "label": "IAS corrected for instrument and position errors"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 167,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What is EAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airspeed indicator reading before specified corrections"
+        },
+        {
+          "value": "B",
+          "label": "CAS corrected for compressibility effects"
+        },
+        {
+          "value": "C",
+          "label": "IAS corrected for instrument and position errors"
+        },
+        {
+          "value": "D",
+          "label": "TAS divided by local speed of sound"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 168,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What is Mach number?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airspeed indication tends towards zero"
+        },
+        {
+          "value": "B",
+          "label": "ASI behaves similarly to an altimeter"
+        },
+        {
+          "value": "C",
+          "label": "It remains near the altitude at blockage"
+        },
+        {
+          "value": "D",
+          "label": "TAS divided by local speed of sound"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 169,
+      "section": 18,
+      "topic": "Pitot-static & air data instruments",
+      "question": "Pitot-static & air data instruments: What does an air data computer calculate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The pressure datum for altitude indication"
+        },
+        {
+          "value": "B",
+          "label": "Rate of change of static pressure"
+        },
+        {
+          "value": "C",
+          "label": "Air data parameters from pitot-static and temperature inputs"
+        },
+        {
+          "value": "D",
+          "label": "Reducing response lag"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pitot-static instruments derive air-data indications from total and static pressure. A blockage or leak affects each instrument according to the pressure source it uses."
+    },
+    {
+      "id": 170,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What is gyroscopic rigidity?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gyro response to applied torque about a displaced axis"
+        },
+        {
+          "value": "B",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
+          "value": "C",
+          "label": "Sensor imperfections and noise"
+        },
+        {
+          "value": "D",
+          "label": "Tendency of a spinning gyro to maintain orientation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Gyroscopic rigidity is the tendency of a spinning rotor to maintain its orientation in space. It is distinct from precession, which describes the response to an applied torque."
+    },
+    {
+      "id": 171,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What is gyroscopic precession?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gyro response to applied torque about a displaced axis"
+        },
+        {
+          "value": "B",
+          "label": "False indication towards north during acceleration"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft-induced magnetic deviation"
+        },
+        {
+          "value": "D",
+          "label": "Direction of the Earth's magnetic field"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gyroscopic precession is the response of a spinning gyro to an applied torque, occurring about an axis displaced by 90 degrees in the direction of rotation."
+    },
+    {
+      "id": 172,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What causes apparent gyro drift?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pitch and bank relative to a reference horizon"
+        },
+        {
+          "value": "B",
+          "label": "Turn rate and slip or skid coordination"
+        },
+        {
+          "value": "C",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
+          "value": "D",
+          "label": "Independent magnetic heading reference"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 173,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What causes random gyro drift?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Frequency difference between counter-propagating laser beams"
+        },
+        {
+          "value": "B",
+          "label": "Gyro heading stability with magnetic correction"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic dip acting during a turn"
+        },
+        {
+          "value": "D",
+          "label": "Sensor imperfections and noise"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 174,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What does a rate gyro sense?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Angular rate about its sensitive axis"
+        },
+        {
+          "value": "B",
+          "label": "Approximately 4.2 to 4.4 GHz"
+        },
+        {
+          "value": "C",
+          "label": "It gives height above the surface below"
+        },
+        {
+          "value": "D",
+          "label": "Measured height may differ from runway-threshold height"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 175,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: How does a ring laser gyro detect rotation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gyro response to applied torque about a displaced axis"
+        },
+        {
+          "value": "B",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
+          "value": "C",
+          "label": "Sensor imperfections and noise"
+        },
+        {
+          "value": "D",
+          "label": "Frequency difference between counter-propagating laser beams"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A ring laser gyro detects rotation through the Sagnac effect: counter-propagating laser beams experience a frequency difference when the device rotates."
+    },
+    {
+      "id": 176,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What does a slaved gyro compass combine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft-induced magnetic deviation"
+        },
+        {
+          "value": "B",
+          "label": "Direction of the Earth's magnetic field"
+        },
+        {
+          "value": "C",
+          "label": "Gyro heading stability with magnetic correction"
+        },
+        {
+          "value": "D",
+          "label": "Height above the surface directly beneath the aircraft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 177,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What causes magnetic compass turning error?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Turn rate and slip or skid coordination"
+        },
+        {
+          "value": "B",
+          "label": "Independent magnetic heading reference"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic dip acting during a turn"
+        },
+        {
+          "value": "D",
+          "label": "Tendency of a spinning gyro to maintain orientation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 178,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What is acceleration error on east-west heading in the Northern Hemisphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Frequency difference between counter-propagating laser beams"
+        },
+        {
+          "value": "B",
+          "label": "False indication towards north during acceleration"
+        },
+        {
+          "value": "C",
+          "label": "Gyro heading stability with magnetic correction"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic dip acting during a turn"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 179,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What is compass compensation intended to reduce?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It gives height above the surface below"
+        },
+        {
+          "value": "B",
+          "label": "Measured height may differ from runway-threshold height"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft-induced magnetic deviation"
+        },
+        {
+          "value": "D",
+          "label": "Pitch and bank relative to a reference horizon"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 180,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What does a flux valve sense?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
+          "value": "B",
+          "label": "Direction of the Earth's magnetic field"
+        },
+        {
+          "value": "C",
+          "label": "Sensor imperfections and noise"
+        },
+        {
+          "value": "D",
+          "label": "Angular rate about its sensitive axis"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 181,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What does a radio altimeter measure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sensor imperfections and noise"
+        },
+        {
+          "value": "B",
+          "label": "Angular rate about its sensitive axis"
+        },
+        {
+          "value": "C",
+          "label": "Frequency difference between counter-propagating laser beams"
+        },
+        {
+          "value": "D",
+          "label": "Height above the surface directly beneath the aircraft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 182,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What is the conventional radio-altimeter frequency band?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approximately 4.2 to 4.4 GHz"
+        },
+        {
+          "value": "B",
+          "label": "Independent magnetic heading reference"
+        },
+        {
+          "value": "C",
+          "label": "Tendency of a spinning gyro to maintain orientation"
+        },
+        {
+          "value": "D",
+          "label": "Gyro response to applied torque about a displaced axis"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 183,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: Why is radio altitude useful during landing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gyro response to applied torque about a displaced axis"
+        },
+        {
+          "value": "B",
+          "label": "It gives height above the surface below"
+        },
+        {
+          "value": "C",
+          "label": "Earth rotation and changes in local reference frame"
+        },
+        {
+          "value": "D",
+          "label": "Sensor imperfections and noise"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 184,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What limits radio-altimeter interpretation over sloping terrain?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It gives height above the surface below"
+        },
+        {
+          "value": "B",
+          "label": "Pitch and bank relative to a reference horizon"
+        },
+        {
+          "value": "C",
+          "label": "Turn rate and slip or skid coordination"
+        },
+        {
+          "value": "D",
+          "label": "Measured height may differ from runway-threshold height"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 185,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What does an attitude indicator display?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Sensor imperfections and noise"
+        },
+        {
+          "value": "B",
+          "label": "Pitch and bank relative to a reference horizon"
+        },
+        {
+          "value": "C",
+          "label": "Angular rate about its sensitive axis"
+        },
+        {
+          "value": "D",
+          "label": "Frequency difference between counter-propagating laser beams"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 186,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What does a turn coordinator indicate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Turn rate and slip or skid coordination"
+        },
+        {
+          "value": "B",
+          "label": "Direction of the Earth's magnetic field"
+        },
+        {
+          "value": "C",
+          "label": "Height above the surface directly beneath the aircraft"
+        },
+        {
+          "value": "D",
+          "label": "Approximately 4.2 to 4.4 GHz"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 187,
+      "section": 19,
+      "topic": "Gyros, compass systems & radio altimeter",
+      "question": "Gyros, compass systems & radio altimeter: What is the purpose of a standby compass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tendency of a spinning gyro to maintain orientation"
+        },
+        {
+          "value": "B",
+          "label": "Gyro response to applied torque about a displaced axis"
+        },
+        {
+          "value": "C",
+          "label": "Independent magnetic heading reference"
+        },
+        {
+          "value": "D",
+          "label": "Earth rotation and changes in local reference frame"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A radio altimeter measures height above the surface directly beneath the aircraft using radio signals. It is not a barometric altitude above mean sea level."
+    },
+    {
+      "id": 188,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does a flight director provide?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hazardous proximity to terrain"
+        },
+        {
+          "value": "B",
+          "label": "Predictive terrain awareness using position and terrain database"
+        },
+        {
+          "value": "C",
+          "label": "Visual pitch and roll commands"
+        },
+        {
+          "value": "D",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A flight director computes and displays pitch and roll guidance commands for the pilot to follow. It provides guidance cues; it does not itself move the flight controls unless coupled to an autopilot."
+    },
+    {
+      "id": 189,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does an autopilot do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A system that can continue landing after a defined single failure"
+        },
+        {
+          "value": "B",
+          "label": "Unwanted yaw oscillations such as Dutch roll"
+        },
+        {
+          "value": "C",
+          "label": "Relieves sustained longitudinal control forces"
+        },
+        {
+          "value": "D",
+          "label": "Automatically controls aircraft attitude or flight path in selected modes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An autopilot automatically controls aircraft attitude or flight path in selected modes. The crew must monitor mode annunciations and flight-path response."
+    },
+    {
+      "id": 190,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does an autopilot mode annunciator show?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "B",
+          "label": "Armed and active lateral, vertical and approach modes"
+        },
+        {
+          "value": "C",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "D",
+          "label": "Visual pitch and roll commands"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An autopilot automatically controls aircraft attitude or flight path in selected modes. The crew must monitor mode annunciations and flight-path response."
+    },
+    {
+      "id": 191,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What is fail-passive autoland?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Relieves sustained longitudinal control forces"
+        },
+        {
+          "value": "B",
+          "label": "Engine thrust towards a selected speed or thrust target"
+        },
+        {
+          "value": "C",
+          "label": "Warns when approaching or deviating from a selected altitude"
+        },
+        {
+          "value": "D",
+          "label": "A failure does not cause significant deviation but may prevent automatic landing completion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Autoland capability depends on system redundancy and failure behaviour. Fail-passive systems do not create significant deviation after a defined failure but may not complete the automatic landing; fail-operational systems can continue after specified failures."
+    },
+    {
+      "id": 192,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What is fail-operational autoland?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Visual pitch and roll commands"
+        },
+        {
+          "value": "B",
+          "label": "Automatically controls aircraft attitude or flight path in selected modes"
+        },
+        {
+          "value": "C",
+          "label": "Armed and active lateral, vertical and approach modes"
+        },
+        {
+          "value": "D",
+          "label": "A system that can continue landing after a defined single failure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Autoland capability depends on system redundancy and failure behaviour. Fail-passive systems do not create significant deviation after a defined failure but may not complete the automatic landing; fail-operational systems can continue after specified failures."
+    },
+    {
+      "id": 193,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does a yaw damper reduce?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Unwanted yaw oscillations such as Dutch roll"
+        },
+        {
+          "value": "B",
+          "label": "Warns when approaching or deviating from a selected altitude"
+        },
+        {
+          "value": "C",
+          "label": "Hazardous proximity to terrain"
+        },
+        {
+          "value": "D",
+          "label": "Predictive terrain awareness using position and terrain database"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A yaw damper applies rudder corrections to reduce unwanted yaw oscillations, including Dutch roll. It improves directional stability but does not replace pilot control."
+    },
+    {
+      "id": 194,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does automatic pitch trim do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Armed and active lateral, vertical and approach modes"
+        },
+        {
+          "value": "B",
+          "label": "A failure does not cause significant deviation but may prevent automatic landing completion"
+        },
+        {
+          "value": "C",
+          "label": "A system that can continue landing after a defined single failure"
+        },
+        {
+          "value": "D",
+          "label": "Relieves sustained longitudinal control forces"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+    },
+    {
+      "id": 195,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does autothrust control?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine thrust towards a selected speed or thrust target"
+        },
+        {
+          "value": "B",
+          "label": "Predictive terrain awareness using position and terrain database"
+        },
+        {
+          "value": "C",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "D",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Autothrust or autothrottle adjusts engine thrust to achieve a selected speed or thrust target. It is distinct from the autopilot's control of aircraft attitude or flight path."
+    },
+    {
+      "id": 196,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What does altitude alerting do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A system that can continue landing after a defined single failure"
+        },
+        {
+          "value": "B",
+          "label": "Unwanted yaw oscillations such as Dutch roll"
+        },
+        {
+          "value": "C",
+          "label": "Warns when approaching or deviating from a selected altitude"
+        },
+        {
+          "value": "D",
+          "label": "Relieves sustained longitudinal control forces"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+    },
+    {
+      "id": 197,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What is GPWS designed to warn about?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hazardous proximity to terrain"
+        },
+        {
+          "value": "B",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "C",
+          "label": "Visual pitch and roll commands"
+        },
+        {
+          "value": "D",
+          "label": "Automatically controls aircraft attitude or flight path in selected modes"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+    },
+    {
+      "id": 198,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What is the key EGPWS enhancement?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Relieves sustained longitudinal control forces"
+        },
+        {
+          "value": "B",
+          "label": "Predictive terrain awareness using position and terrain database"
+        },
+        {
+          "value": "C",
+          "label": "Engine thrust towards a selected speed or thrust target"
+        },
+        {
+          "value": "D",
+          "label": "Warns when approaching or deviating from a selected altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Automatic flight-control and warning systems have distinct functions. Crew must understand the active mode, the information displayed and the limitations of each system."
+    },
+    {
+      "id": 199,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What is a TCAS traffic advisory for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Automatically controls aircraft attitude or flight path in selected modes"
+        },
+        {
+          "value": "B",
+          "label": "Alerting crew to nearby transponder-equipped traffic"
+        },
+        {
+          "value": "C",
+          "label": "Armed and active lateral, vertical and approach modes"
+        },
+        {
+          "value": "D",
+          "label": "A failure does not cause significant deviation but may prevent automatic landing completion"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A TCAS traffic advisory alerts the crew to nearby transponder-equipped traffic and helps identify a potential collision threat. A traffic advisory is not a manoeuvre command; a resolution advisory provides vertical avoidance guidance."
+    },
+    {
+      "id": 200,
+      "section": 20,
+      "topic": "Automatic flight control, warnings & recording",
+      "question": "Automatic flight control, warnings & recording: What is a TCAS resolution advisory for?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Warns when approaching or deviating from a selected altitude"
+        },
+        {
+          "value": "B",
+          "label": "Hazardous proximity to terrain"
+        },
+        {
+          "value": "C",
+          "label": "Providing vertical manoeuvre guidance to increase separation"
+        },
+        {
+          "value": "D",
+          "label": "Predictive terrain awareness using position and terrain database"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A TCAS resolution advisory provides vertical manoeuvre guidance intended to increase separation from conflicting traffic. The crew should respond promptly in accordance with the aircraft procedure and advise ATC when workload permits."
+    }
+  ],
+  "notes": [
+    "Original practice questions, not official DGCA examination questions.",
+    "Structured against the DGCA CAR Section 7, Series B, Part VI, Appendix C syllabus. Questions cover radio propagation and direction finding, ADF/NDB/RMI, VOR/Doppler VOR/DME, ILS, radar and surveillance, RNAV/GNSS/inertial navigation, pitot-static and air-data systems, gyros/compass/radio altimeter, and automatic flight control and warning systems.",
+    "Answer positions are balanced at 50 each for A, B, C and D and are mixed throughout the question sequence, with no run longer than two identical keys.",
+    "Distractors have been rebuilt using alternative concepts from the corresponding syllabus topic. Automated checks remove exact duplicates and close lexical overlaps; an independent subject-matter review is still required for semantic ambiguity and technical precision.",
+    "Explanations for the previously templated items have been rewritten with topic-specific operating principles and limitations. Operational procedures, approvals and equipment-specific behaviour must be checked against current DGCA requirements, AIP India and approved aircraft/avionics documentation.",
+    "Status remains in_review. This bank is not represented as an official DGCA question bank or as instructor-approved."
+  ],
+  "contentReviewStatus": "content_review_required; 183 questions share repeated explanations; question-specific rationale rewrite required"
+}

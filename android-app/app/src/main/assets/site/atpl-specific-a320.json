@@ -1,0 +1,1383 @@
+{
+  "title": "DGCA ATPL Technical Specific - Airbus A320-200 (CFM56)",
+  "aircraftConfiguration": "A320-214 baseline with CFM56-5B engine family. Engine sub-rating, aircraft modification status and operator-specific fit are not assumed.",
+  "durationMinutes": 60,
+  "passPercent": 70,
+  "status": "complete",
+  "plannedQuestions": 50,
+  "questionsCompleted": 50,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6 (Technical Specific, particular aircraft and its systems).",
+    "Airbus official A320 Family public information for family-level context; this is not a substitute for approved aircraft manuals.",
+    "Original student practice questions. Proprietary FCOM, QRH, AFM and other controlled manuals have not been reproduced.",
+    "Question set limited to general system architecture and principles; configuration-dependent limitations, memory actions, switch positions and operator procedures are intentionally excluded pending approved aircraft documentation and instructor validation."
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Aircraft Architecture & Flight Deck",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Flight Controls & Fly-by-Wire",
+      "start": 6,
+      "end": 12
+    },
+    {
+      "id": 3,
+      "title": "Hydraulic & Landing Gear Systems",
+      "start": 13,
+      "end": 18
+    },
+    {
+      "id": 4,
+      "title": "Electrical Power",
+      "start": 19,
+      "end": 24
+    },
+    {
+      "id": 5,
+      "title": "Fuel & Powerplant",
+      "start": 25,
+      "end": 30
+    },
+    {
+      "id": 6,
+      "title": "Pneumatic, Air Conditioning & Pressurisation",
+      "start": 31,
+      "end": 35
+    },
+    {
+      "id": 7,
+      "title": "Avionics, Autoflight & Indications",
+      "start": 36,
+      "end": 41
+    },
+    {
+      "id": 8,
+      "title": "Integrated Technical Scenarios",
+      "start": 42,
+      "end": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which control interface is characteristic of the Airbus A320 flight deck?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A side-stick whose inputs are processed by flight-control computers"
+        },
+        {
+          "value": "B",
+          "label": "A conventional control column mechanically linked to the elevators"
+        },
+        {
+          "value": "C",
+          "label": "A centre yoke connected directly to the ailerons"
+        },
+        {
+          "value": "D",
+          "label": "A pair of independent mechanical control wheels"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The A320 uses side-sticks and a fly-by-wire architecture. Pilot inputs are interpreted by flight-control computers, which command the control surfaces through the aircraft's control systems."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "What is the primary purpose of the A320's ECAM system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace the primary flight displays during normal operation"
+        },
+        {
+          "value": "B",
+          "label": "To display engine and aircraft-system information, warnings and associated procedures"
+        },
+        {
+          "value": "C",
+          "label": "To calculate take-off performance without aircraft data"
+        },
+        {
+          "value": "D",
+          "label": "To provide the sole source of navigation position"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ECAM centralises engine indications and aircraft-system monitoring. It presents alerts and system information to help the crew identify abnormal conditions and manage the associated procedure."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which statement best describes A320-family cockpit commonality?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Every A320-family aircraft has identical engines and performance limits"
+        },
+        {
+          "value": "B",
+          "label": "A common type rating removes the need to study aircraft modifications"
+        },
+        {
+          "value": "C",
+          "label": "Common cockpit design supports transition, but differences training and aircraft-specific documentation may still apply"
+        },
+        {
+          "value": "D",
+          "label": "All A320-family variants have interchangeable flight manuals"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Airbus designed substantial cockpit and operational commonality across the A320 family. Commonality does not mean every variant, engine fit, modification or operator configuration is identical."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "What is the purpose of the flight control unit (FCU)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control hydraulic fluid temperature"
+        },
+        {
+          "value": "B",
+          "label": "To act as the primary electrical generator control panel"
+        },
+        {
+          "value": "C",
+          "label": "To replace the flight management and guidance computers"
+        },
+        {
+          "value": "D",
+          "label": "To provide the crew interface for selected guidance targets and modes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The FCU is the flight-deck interface used to select guidance targets and modes. The flight management and guidance computers process guidance and autopilot functions."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck",
+      "question": "Which description best fits the A320 cockpit display philosophy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flight and navigation information is integrated with dedicated system-monitoring displays"
+        },
+        {
+          "value": "B",
+          "label": "All system information is permanently shown on one central display"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft relies primarily on analogue engine gauges"
+        },
+        {
+          "value": "D",
+          "label": "Navigation and system alerts are displayed only on the MCDU"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The A320 uses an integrated electronic flight deck. Primary flight and navigation information is shown on dedicated displays, while ECAM provides engine and aircraft-system monitoring and alert information."
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "What is the main role of the A320 flight-control computers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To supply hydraulic pressure directly to all actuators"
+        },
+        {
+          "value": "B",
+          "label": "To translate pilot and guidance inputs into commands for the flight-control system"
+        },
+        {
+          "value": "C",
+          "label": "To generate all AC electrical power"
+        },
+        {
+          "value": "D",
+          "label": "To calculate cabin passenger loading"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The flight-control computers process pilot inputs, sensor data and guidance commands according to the applicable control law, then command the flight-control system."
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "Which pair identifies two principal types of A320 flight-control computers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "FMGC and FAC only"
+        },
+        {
+          "value": "B",
+          "label": "TR and inverter"
+        },
+        {
+          "value": "C",
+          "label": "ELAC and SEC"
+        },
+        {
+          "value": "D",
+          "label": "BSCU and LGCIU"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The A320 flight-control architecture includes Elevator Aileron Computers (ELACs) and Spoiler Elevator Computers (SECs), alongside Flight Augmentation Computers (FACs)."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "What is the purpose of the A320 flight-control laws?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To determine the legal minimum crew complement"
+        },
+        {
+          "value": "B",
+          "label": "To select the engine oil grade"
+        },
+        {
+          "value": "C",
+          "label": "To control cabin temperature schedules"
+        },
+        {
+          "value": "D",
+          "label": "To define how flight-control computers interpret inputs and provide aircraft response and protections"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Flight-control laws define how pilot inputs are translated into aircraft response and what handling characteristics and protections are available. Available law depends on system status and failures."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "Which statement about the A320 side-sticks is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They are independent input devices, so simultaneous inputs require crew awareness"
+        },
+        {
+          "value": "B",
+          "label": "They are mechanically interconnected so movement of one always moves the other"
+        },
+        {
+          "value": "C",
+          "label": "They directly move the control surfaces through cables"
+        },
+        {
+          "value": "D",
+          "label": "They are used only when the autopilot is disengaged"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The A320 side-sticks are not mechanically interconnected. Each pilot's input is sensed by the flight-control system, and simultaneous inputs are managed by priority logic and indicated to the crew."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "What is the function of side-stick priority logic?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To select which hydraulic system supplies the landing gear"
+        },
+        {
+          "value": "B",
+          "label": "To determine which pilot's input has priority when both side-sticks are operated"
+        },
+        {
+          "value": "C",
+          "label": "To transfer control automatically to the autopilot"
+        },
+        {
+          "value": "D",
+          "label": "To prevent any pilot input during an approach"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Priority logic manages competing side-stick inputs and provides a means for one pilot to take priority. The crew must understand the associated indications and approved procedures."
+    },
+    {
+      "id": 11,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "Which surfaces are part of the A320 primary flight-control system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Flaps, slats and landing gear doors only"
+        },
+        {
+          "value": "B",
+          "label": "Spoilers and thrust reversers only"
+        },
+        {
+          "value": "C",
+          "label": "Ailerons, elevators and rudder"
+        },
+        {
+          "value": "D",
+          "label": "Trim tabs and trim wheels only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ailerons, elevators and rudder provide the primary roll, pitch and yaw control functions. Spoilers also contribute to roll control and lift-dumping functions."
+    },
+    {
+      "id": 12,
+      "section": 2,
+      "topic": "Flight Controls & Fly-by-Wire",
+      "question": "What is the purpose of the A320 high-lift system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide directional control on the ground"
+        },
+        {
+          "value": "B",
+          "label": "To replace the primary flight-control computers"
+        },
+        {
+          "value": "C",
+          "label": "To reduce electrical generator frequency"
+        },
+        {
+          "value": "D",
+          "label": "To increase lift capability at lower speeds for take-off and landing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Slats and flaps change wing aerodynamic characteristics to provide additional lift, and flap extension also increases drag. This supports lower-speed operations within approved limits."
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the principal purpose of the flight augmentation computers (FACs)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide flight-envelope-related augmentation and associated functions within the flight-control architecture"
+        },
+        {
+          "value": "B",
+          "label": "To provide the aircraft's main AC electrical supply"
+        },
+        {
+          "value": "C",
+          "label": "To control the fuel transfer sequence"
+        },
+        {
+          "value": "D",
+          "label": "To operate the landing gear extension mechanism"
+        }
+      ],
+      "answer": "A",
+      "explanation": "FACs contribute augmentation functions within the A320 flight-control architecture. Their detailed functions and failure effects should be learned from the applicable approved aircraft documentation."
+    },
+    {
+      "id": 14,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "How many independent hydraulic systems are commonly identified in the A320 architecture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Two: left and right"
+        },
+        {
+          "value": "B",
+          "label": "Three: Green, Blue and Yellow"
+        },
+        {
+          "value": "C",
+          "label": "Four: Green, Blue, Yellow and Red"
+        },
+        {
+          "value": "D",
+          "label": "One central system"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The A320 hydraulic architecture is organised around three systems commonly identified as Green, Blue and Yellow. Their sources, users and backup arrangements are configuration-dependent."
+    },
+    {
+      "id": 15,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the function of the power transfer unit (PTU)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transfer hydraulic fluid between all three systems"
+        },
+        {
+          "value": "B",
+          "label": "To convert AC electrical power into DC power"
+        },
+        {
+          "value": "C",
+          "label": "To transfer hydraulic power between the Green and Yellow systems without transferring fluid"
+        },
+        {
+          "value": "D",
+          "label": "To provide engine thrust during an engine failure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The PTU transfers hydraulic power between the Green and Yellow systems while keeping their hydraulic fluids separate. It is a power-transfer device, not a fluid-transfer connection."
+    },
+    {
+      "id": 16,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "Which statement best describes A320 hydraulic-system separation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All three systems normally share one common fluid reservoir"
+        },
+        {
+          "value": "B",
+          "label": "Hydraulic fluid is routinely transferred between Green, Blue and Yellow"
+        },
+        {
+          "value": "C",
+          "label": "The Blue system is only a pressurised extension of the Green system"
+        },
+        {
+          "value": "D",
+          "label": "The systems are separate circuits, with designed power-transfer or backup features where applicable"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Green, Blue and Yellow hydraulic systems are separate circuits. Specific devices can provide backup or power transfer, but the architecture preserves separation of the hydraulic fluids."
+    },
+    {
+      "id": 17,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the purpose of the ram air turbine (RAT)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide an emergency source of power when normal sources are lost"
+        },
+        {
+          "value": "B",
+          "label": "To cool engine oil during cruise"
+        },
+        {
+          "value": "C",
+          "label": "To pressurise the cabin during every normal climb"
+        },
+        {
+          "value": "D",
+          "label": "To drive nose-wheel steering during taxi"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The RAT deploys into the airflow to provide an emergency source of power. Depending on configuration and system conditions, it drives an emergency hydraulic pump and supports emergency electrical generation."
+    },
+    {
+      "id": 18,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems",
+      "question": "What is the primary function of the landing-gear control and interface system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To calculate aircraft centre of gravity"
+        },
+        {
+          "value": "B",
+          "label": "To manage landing-gear sequencing, indications and related control logic"
+        },
+        {
+          "value": "C",
+          "label": "To control engine fuel metering"
+        },
+        {
+          "value": "D",
+          "label": "To command the primary flight-control laws"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Landing-gear control and interface functions manage commanded operation, sequencing, monitoring and flight-deck indications. Exact logic and emergency procedures are aircraft-specific."
+    },
+    {
+      "id": 19,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What is the purpose of the brake and steering control architecture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide the sole source of hydraulic pressure"
+        },
+        {
+          "value": "B",
+          "label": "To control wing anti-ice valves"
+        },
+        {
+          "value": "C",
+          "label": "To manage braking functions and nose-wheel steering control"
+        },
+        {
+          "value": "D",
+          "label": "To regulate cabin differential pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The brake and steering control architecture manages functions such as normal and alternate braking, anti-skid and nose-wheel steering. Specific control units and failure modes are configuration-dependent."
+    },
+    {
+      "id": 20,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which sources can normally contribute to the A320 AC electrical supply?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only the aircraft batteries"
+        },
+        {
+          "value": "B",
+          "label": "Only the RAT under all operating conditions"
+        },
+        {
+          "value": "C",
+          "label": "Hydraulic pumps and the PTU"
+        },
+        {
+          "value": "D",
+          "label": "Engine-driven generators, the APU generator and external power"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The A320 electrical architecture can receive AC power from engine-driven generators, the APU generator or external ground power. Emergency electrical supply arrangements are separate."
+    },
+    {
+      "id": 21,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What is the purpose of a transformer-rectifier unit (TR)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert AC electrical power into DC power"
+        },
+        {
+          "value": "B",
+          "label": "To convert hydraulic pressure into electrical power"
+        },
+        {
+          "value": "C",
+          "label": "To convert DC power into engine bleed air"
+        },
+        {
+          "value": "D",
+          "label": "To synchronise engine N1 indications"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A transformer-rectifier unit converts AC electrical power into DC power for the aircraft's DC electrical network. It is distinct from an inverter, which converts DC to AC."
+    },
+    {
+      "id": 22,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What is the basic role of the aircraft batteries?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To supply all aircraft electrical loads continuously during normal flight"
+        },
+        {
+          "value": "B",
+          "label": "To provide stored electrical energy for designated services and backup functions"
+        },
+        {
+          "value": "C",
+          "label": "To power engine-driven fuel pumps mechanically"
+        },
+        {
+          "value": "D",
+          "label": "To replace the APU as a pneumatic source"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The batteries provide stored electrical energy for designated aircraft services and backup functions. They are not intended to supply every aircraft load continuously during normal operation."
+    },
+    {
+      "id": 23,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "What is the purpose of the emergency electrical generation arrangement?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To restore every electrical bus to normal operation without limitations"
+        },
+        {
+          "value": "B",
+          "label": "To provide additional thrust during take-off"
+        },
+        {
+          "value": "C",
+          "label": "To maintain selected essential electrical services after loss of normal generation"
+        },
+        {
+          "value": "D",
+          "label": "To operate cabin entertainment systems during cruise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The emergency electrical arrangement is designed to maintain selected essential services when normal electrical generation is lost. Exact loads and sequence depend on configuration."
+    },
+    {
+      "id": 24,
+      "section": 4,
+      "topic": "Electrical Power",
+      "question": "Which statement about the A320 electrical network is most accurate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It uses only DC power throughout the aircraft"
+        },
+        {
+          "value": "B",
+          "label": "It has no electrical connection to the APU"
+        },
+        {
+          "value": "C",
+          "label": "It relies on hydraulic systems to regulate electrical frequency"
+        },
+        {
+          "value": "D",
+          "label": "It distributes both AC and DC power through dedicated buses and conversion equipment"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The A320 has AC and DC electrical networks. Generators supply AC power, while transformer-rectifier units and other conversion equipment support DC distribution."
+    },
+    {
+      "id": 25,
+      "section": 5,
+      "topic": "Fuel & Powerplant",
+      "question": "Why are electrical bus-tie and bus-supply arrangements important?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They allow designed sources to supply designated buses and support reconfiguration after certain failures"
+        },
+        {
+          "value": "B",
+          "label": "They ensure all generators are permanently connected in parallel"
+        },
+        {
+          "value": "C",
+          "label": "They allow hydraulic fluid to flow between systems"
+        },
+        {
+          "value": "D",
+          "label": "They eliminate the need for electrical protection"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bus-supply and tie arrangements provide controlled distribution and reconfiguration of electrical power. Protection and isolation help prevent faults from propagating through the network."
+    },
+    {
+      "id": 26,
+      "section": 5,
+      "topic": "Fuel & Powerplant",
+      "question": "What is the purpose of the engine FADEC on the CFM56-5B?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide cabin pressurisation commands"
+        },
+        {
+          "value": "B",
+          "label": "To provide electronic engine control and manage engine operation within defined limits"
+        },
+        {
+          "value": "C",
+          "label": "To control the aircraft landing gear"
+        },
+        {
+          "value": "D",
+          "label": "To replace the flight-management computers"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Full Authority Digital Engine Control manages engine-control functions using sensor inputs and control logic. Functions include fuel scheduling and engine-parameter management within approved limits."
+    },
+    {
+      "id": 27,
+      "section": 5,
+      "topic": "Fuel & Powerplant",
+      "question": "Which statement best describes the CFM56-5B engine family?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A free-turbine turboprop engine family"
+        },
+        {
+          "value": "B",
+          "label": "A piston engine with a constant-speed propeller"
+        },
+        {
+          "value": "C",
+          "label": "A high-bypass turbofan engine family"
+        },
+        {
+          "value": "D",
+          "label": "A low-bypass turbojet without a fan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The CFM56-5B is a high-bypass turbofan engine family used on A320ceo aircraft. Specific ratings and configuration details vary by engine sub-model and installation."
+    },
+    {
+      "id": 28,
+      "section": 5,
+      "topic": "Fuel & Powerplant",
+      "question": "What is the main purpose of engine fuel metering?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To transfer fuel between wing and centre tanks only"
+        },
+        {
+          "value": "B",
+          "label": "To cool the aircraft avionics bays"
+        },
+        {
+          "value": "C",
+          "label": "To pressurise hydraulic reservoirs"
+        },
+        {
+          "value": "D",
+          "label": "To deliver the required quantity of fuel to the combustor according to engine-control demands"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel metering controls the quantity of fuel delivered to the combustor in response to engine-control demands and operating conditions. It is distinct from aircraft tank transfer and feed management."
+    },
+    {
+      "id": 29,
+      "section": 5,
+      "topic": "Fuel & Powerplant",
+      "question": "Why should engine indications be interpreted as a set rather than in isolation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine parameters are interrelated and together provide a more complete picture of engine condition"
+        },
+        {
+          "value": "B",
+          "label": "Each indication is an independent measurement of thrust"
+        },
+        {
+          "value": "C",
+          "label": "Only fuel flow is relevant to engine health"
+        },
+        {
+          "value": "D",
+          "label": "The FADEC prevents all abnormal engine conditions"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Engine parameters such as speed, temperature, pressure and fuel flow are interrelated. Cross-checking them provides a more reliable assessment than interpreting one indication alone."
+    },
+    {
+      "id": 30,
+      "section": 5,
+      "topic": "Fuel & Powerplant",
+      "question": "What is the primary purpose of the aircraft fuel-feed system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To control engine variable stator vanes directly"
+        },
+        {
+          "value": "B",
+          "label": "To supply the engines with fuel from aircraft tanks under the required conditions"
+        },
+        {
+          "value": "C",
+          "label": "To provide hydraulic pressure to flight controls"
+        },
+        {
+          "value": "D",
+          "label": "To cool cabin air-conditioning packs"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The fuel-feed system manages delivery of fuel from aircraft tanks to the engines. Tank configuration, pump logic and feed priorities must be checked against approved documentation."
+    },
+    {
+      "id": 31,
+      "section": 6,
+      "topic": "Pneumatic, Air Conditioning & Pressurisation",
+      "question": "Which statement about A320 fuel-system details is safest for a study bank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All A320 aircraft use identical tank quantities and pump logic"
+        },
+        {
+          "value": "B",
+          "label": "Fuel-system operation is determined only by the engine model"
+        },
+        {
+          "value": "C",
+          "label": "Tank capacities, transfer logic and indications should be tied to the exact aircraft configuration"
+        },
+        {
+          "value": "D",
+          "label": "Operator modifications never affect fuel-system indications"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuel-system details can vary with aircraft configuration, modifications and installed equipment. A reliable question must identify applicable documentation rather than assume universal capacities or logic."
+    },
+    {
+      "id": 32,
+      "section": 6,
+      "topic": "Pneumatic, Air Conditioning & Pressurisation",
+      "question": "What is the primary purpose of the A320 pneumatic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To distribute hydraulic fluid to flight-control actuators"
+        },
+        {
+          "value": "B",
+          "label": "To supply DC electrical power to the flight deck"
+        },
+        {
+          "value": "C",
+          "label": "To control primary flight surfaces directly"
+        },
+        {
+          "value": "D",
+          "label": "To distribute compressed air for systems such as air conditioning, pressurisation and engine starting"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The pneumatic system distributes compressed air from available sources to users such as air-conditioning packs, pressurisation-related systems and engine starting, subject to configuration."
+    },
+    {
+      "id": 33,
+      "section": 6,
+      "topic": "Pneumatic, Air Conditioning & Pressurisation",
+      "question": "Which sources may provide pneumatic air to the A320?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine bleed air, APU bleed air or an external pneumatic source where fitted"
+        },
+        {
+          "value": "B",
+          "label": "Only the aircraft batteries"
+        },
+        {
+          "value": "C",
+          "label": "Only the hydraulic PTU"
+        },
+        {
+          "value": "D",
+          "label": "Only ram air from the RAT"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The A320 pneumatic architecture can use engine bleed air, APU bleed air and, where available, an external pneumatic ground source. Source availability depends on conditions and configuration."
+    },
+    {
+      "id": 34,
+      "section": 6,
+      "topic": "Pneumatic, Air Conditioning & Pressurisation",
+      "question": "What is the function of the air-conditioning packs?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To generate hydraulic pressure for flight controls"
+        },
+        {
+          "value": "B",
+          "label": "To condition and regulate air supplied to the aircraft distribution system"
+        },
+        {
+          "value": "C",
+          "label": "To control engine fan speed"
+        },
+        {
+          "value": "D",
+          "label": "To provide the sole source of cabin pressurisation control signals"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Air-conditioning packs process incoming air to provide conditioned air for distribution. Cabin temperature control and pressurisation are related but distinct functions."
+    },
+    {
+      "id": 35,
+      "section": 6,
+      "topic": "Pneumatic, Air Conditioning & Pressurisation",
+      "question": "What is the main purpose of cabin pressurisation control?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain engine compressor pressure ratio"
+        },
+        {
+          "value": "B",
+          "label": "To regulate hydraulic reservoir pressure"
+        },
+        {
+          "value": "C",
+          "label": "To maintain a controlled cabin pressure schedule suitable for occupants and aircraft operation"
+        },
+        {
+          "value": "D",
+          "label": "To control the oxygen concentration of cabin air"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cabin pressurisation control regulates cabin pressure and cabin altitude according to the aircraft pressure schedule. The system uses controlled air inflow and outflow."
+    },
+    {
+      "id": 36,
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
+      "question": "Why is the outflow valve important in a pressurised aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It supplies bleed air directly to the engine combustor"
+        },
+        {
+          "value": "B",
+          "label": "It controls hydraulic fluid flow to the landing gear"
+        },
+        {
+          "value": "C",
+          "label": "It regulates AC electrical frequency"
+        },
+        {
+          "value": "D",
+          "label": "It regulates discharge of cabin air and therefore helps control cabin pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The outflow valve regulates the amount of air leaving the pressurised fuselage. By controlling outflow in coordination with air supply, the system manages cabin pressure."
+    },
+    {
+      "id": 37,
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
+      "question": "What is the primary role of the A320 flight management and guidance computers (FMGCs)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide flight-management functions and compute guidance for the autoflight system"
+        },
+        {
+          "value": "B",
+          "label": "To control engine fire-extinguishing bottles"
+        },
+        {
+          "value": "C",
+          "label": "To supply AC power to the main buses"
+        },
+        {
+          "value": "D",
+          "label": "To operate landing-gear doors directly"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The FMGCs combine flight-management functions with guidance computation for the autoflight system. They work with other sensors and interfaces; crew monitoring remains essential."
+    },
+    {
+      "id": 38,
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
+      "question": "What is the purpose of the inertial reference component of the air-data/inertial-reference system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure fuel quantity in wing tanks"
+        },
+        {
+          "value": "B",
+          "label": "To provide inertial attitude, heading and motion-related reference data"
+        },
+        {
+          "value": "C",
+          "label": "To provide hydraulic pressure to the Blue system"
+        },
+        {
+          "value": "D",
+          "label": "To detect smoke in the cargo compartment"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The inertial reference system provides aircraft attitude, heading and motion-related information. Air-data functions provide pressure-derived parameters; both support displays and other systems."
+    },
+    {
+      "id": 39,
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
+      "question": "Why are multiple air-data and inertial reference sources installed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase engine thrust during take-off"
+        },
+        {
+          "value": "B",
+          "label": "To reduce the number of flight-control computers"
+        },
+        {
+          "value": "C",
+          "label": "To provide redundancy and support comparison or reconfiguration when a source is faulty"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for pitot and static sensing"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Multiple reference sources provide redundancy and allow system monitoring, comparison and reconfiguration after certain failures. The crew must recognise disagreement and follow applicable procedures."
+    },
+    {
+      "id": 40,
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
+      "question": "What is the purpose of the A320 autopilot within the autoflight system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace the flight-control computers"
+        },
+        {
+          "value": "B",
+          "label": "To operate engine fuel pumps"
+        },
+        {
+          "value": "C",
+          "label": "To determine the legal dispatch status of the aircraft"
+        },
+        {
+          "value": "D",
+          "label": "To control the aircraft along selected or managed flight paths within available modes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The autopilot provides automatic flight-path control using commands from the autoflight guidance system and aircraft sensors. Mode awareness and monitoring remain essential."
+    },
+    {
+      "id": 41,
+      "section": 7,
+      "topic": "Avionics, Autoflight & Indications",
+      "question": "Which statement best describes the relationship between the MCDU and FMGC?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The MCDU provides a crew interface for entering and reviewing flight-management data used by the FMGC"
+        },
+        {
+          "value": "B",
+          "label": "The MCDU is the primary hydraulic controller"
+        },
+        {
+          "value": "C",
+          "label": "The MCDU directly operates flight-control surfaces"
+        },
+        {
+          "value": "D",
+          "label": "The MCDU replaces the primary flight display"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The MCDU is a flight-deck interface used to enter and review flight-management information. The FMGC performs the associated flight-management and guidance computations."
+    },
+    {
+      "id": 42,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "A320 electrical power",
+      "question": "During normal operation, why can the APU generator be useful when the aircraft is on the ground?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It can supply electrical power to the aircraft electrical network when appropriately configured"
+        },
+        {
+          "value": "B",
+          "label": "It pressurises the hydraulic reservoirs directly"
+        },
+        {
+          "value": "C",
+          "label": "It replaces the aircraft batteries as the sole emergency source"
+        },
+        {
+          "value": "D",
+          "label": "It drives the engine-driven fuel pumps while the engines are shut down"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The APU is an auxiliary power source. Its generator can supply aircraft electrical loads on the ground, subject to the aircraft's configuration and operating procedures."
+    },
+    {
+      "id": 43,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Hydraulic and flight controls",
+      "question": "Why does the A320 use more than one hydraulic system for aircraft services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To make all services dependent on one common pump"
+        },
+        {
+          "value": "B",
+          "label": "To provide system redundancy and distribute power to different aircraft services"
+        },
+        {
+          "value": "C",
+          "label": "To allow hydraulic fluid to be used as engine fuel"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for electrical power"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Separate hydraulic systems provide redundancy and distribute power to aircraft services. The exact consumers and alternate supply arrangements depend on the approved aircraft configuration."
+    },
+    {
+      "id": 44,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Air conditioning and pneumatic systems",
+      "question": "What is the relationship between engine bleed air and the air-conditioning packs on the baseline A320?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bleed air is used only to inflate the escape slides"
+        },
+        {
+          "value": "B",
+          "label": "The packs generate bleed air for the engines"
+        },
+        {
+          "value": "C",
+          "label": "Conditioned air is supplied to the cabin after pack processing of the pneumatic air supply"
+        },
+        {
+          "value": "D",
+          "label": "The packs provide hydraulic pressure to the flight controls"
+        }
+      ],
+      "answer": "C",
+      "explanation": "On the baseline CFM56-powered A320, pneumatic air from the engine bleed system can supply the air-conditioning packs. The packs condition the air before distribution. Exact operation varies with configuration and operating phase."
+    },
+    {
+      "id": 45,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Fuel and engine systems",
+      "question": "Why is fuel temperature monitored during flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel temperature has no operational significance once airborne"
+        },
+        {
+          "value": "B",
+          "label": "It determines cabin pressure automatically"
+        },
+        {
+          "value": "C",
+          "label": "It is used only to calculate passenger payload"
+        },
+        {
+          "value": "D",
+          "label": "Fuel temperature must remain within applicable limits to protect fuel-system operation and ensure fuel remains suitable for use"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel temperature is monitored because excessively cold fuel can affect fuel-system operation and fuel suitability. Applicable limits and crew actions must come from the aircraft's current approved documentation."
+    },
+    {
+      "id": 46,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Flight deck indications",
+      "question": "An ECAM alert appears during flight. What is the soundest general crew response?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Identify the alert, maintain aircraft control, and apply the applicable approved procedure with appropriate cross-checking"
+        },
+        {
+          "value": "B",
+          "label": "Immediately reset every affected system"
+        },
+        {
+          "value": "C",
+          "label": "Ignore the alert if the aircraft remains controllable"
+        },
+        {
+          "value": "D",
+          "label": "Use an unrelated QRH procedure to clear the display"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ECAM supports alert recognition and procedure management, but it does not replace aircraft control, crew coordination or the approved procedure. The current FCOM/QRH and operator SOP govern the response."
+    },
+    {
+      "id": 47,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Autoflight and navigation",
+      "question": "The aircraft is following a managed lateral route. Which source is principally responsible for computing the programmed route guidance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The landing-gear control interface"
+        },
+        {
+          "value": "B",
+          "label": "The flight management and guidance computers using available navigation data"
+        },
+        {
+          "value": "C",
+          "label": "The brake and steering control unit"
+        },
+        {
+          "value": "D",
+          "label": "The cabin pressure controller"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The FMGCs perform flight-management and guidance computations using the programmed route and available navigation inputs. The crew must monitor navigation accuracy and mode annunciations."
+    },
+    {
+      "id": 48,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Flight controls and high-lift devices",
+      "question": "Why should a crew consider both slat/flap configuration and aircraft speed during approach?",
+      "options": [
+        {
+          "value": "A",
+          "label": "High-lift devices are used only to improve cruise speed"
+        },
+        {
+          "value": "B",
+          "label": "The configuration changes cabin differential pressure"
+        },
+        {
+          "value": "C",
+          "label": "High-lift configuration affects lift and drag, while speed must remain appropriate for the selected configuration"
+        },
+        {
+          "value": "D",
+          "label": "Slats and flaps control yaw in place of the rudder"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Slats and flaps alter wing lift and drag. The selected configuration and associated speed schedule must remain within the approved aircraft limitations and the operator's procedures."
+    },
+    {
+      "id": 49,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Landing gear and braking",
+      "question": "What is the principal reason for monitoring brake temperature after a high-energy landing or rejected take-off?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Brake temperature determines the aircraft's radio range"
+        },
+        {
+          "value": "B",
+          "label": "It is used to set the cabin altitude"
+        },
+        {
+          "value": "C",
+          "label": "It confirms the correct engine thrust rating"
+        },
+        {
+          "value": "D",
+          "label": "Excessive brake heat can affect brake capability and may create inspection, cooling or dispatch implications"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Brake energy produces heat. Elevated brake temperatures can affect braking capability and may require specific cooling, inspection or operational restrictions under the approved procedures."
+    },
+    {
+      "id": 50,
+      "section": 8,
+      "topic": "Integrated Technical Scenarios",
+      "subtopic": "Aircraft systems integration",
+      "question": "Why should an A320 technical question always identify the aircraft and engine configuration where relevant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Systems, equipment, limitations and procedures can differ by variant, engine fit, modification status and operator configuration"
+        },
+        {
+          "value": "B",
+          "label": "All aircraft carrying the A320 name have identical systems"
+        },
+        {
+          "value": "C",
+          "label": "Configuration details matter only for cabin crew"
+        },
+        {
+          "value": "D",
+          "label": "A type rating guarantees every aircraft modification is identical"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The A320 family includes different variants, engine installations and modification standards. Technical knowledge must be matched to the aircraft's approved configuration and current documentation."
+    }
+  ],
+  "notes": [
+    "Initial batch 1-40 covers aircraft architecture, flight deck, fly-by-wire, hydraulic, landing gear, electrical, fuel, CFM56-5B family, pneumatic, air conditioning, pressurisation, avionics and autoflight.",
+    "No operational memory items, exact limitations, switch positions, abnormal checklists, dispatch rules or performance figures are included without applicable approved source data.",
+    "Supplementary study material only, not an official DGCA paper or DGCA-endorsed resource. Independent A320 type-rated instructor/SME validation is required before treating the bank as technically approved.",
+    "Structural QA after initial batch: 41 sequential IDs; 7 contiguous section ranges; four distinct option labels per question; valid answer keys; explanations on every item; no duplicate stems; answer positions A=11, B=10, C=10, D=10. Content accuracy still requires type-rated instructor/SME validation."
+  ],
+  "contentReviewStatus": "type_rated_instructor_validation_required; 50 original practice items"
+}
