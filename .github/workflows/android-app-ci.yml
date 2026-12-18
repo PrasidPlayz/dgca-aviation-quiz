@@ -1,7 +1,7 @@
 name: SkyLead Android CI
 on:
-  pull_request:
-    branches: [main]
+  push:
+    branches: ['android/**']
     paths: ['android-app/**', '.github/workflows/android-app-ci.yml']
   workflow_dispatch:
 permissions:
