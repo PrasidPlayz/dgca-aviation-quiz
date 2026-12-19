@@ -9,6 +9,17 @@ import android.graphics.Color
 import android.net.Uri
 import android.os.Bundle
 import android.os.Build
+import android.os.Handler
+import android.os.Looper
+import android.util.Base64
+import android.webkit.JavascriptInterface
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
+import java.net.URL
+import java.security.MessageDigest
+import java.util.concurrent.Executors
+import javax.net.ssl.HttpsURLConnection
+import org.json.JSONObject
 import android.view.WindowInsets
 import android.window.OnBackInvokedCallback
 import android.window.OnBackInvokedDispatcher
@@ -38,6 +49,8 @@ class MainActivity : Activity() {
     private lateinit var root: FrameLayout
     private lateinit var assetLoader: WebViewAssetLoader
     private var backInvokedCallback: OnBackInvokedCallback? = null
+    private val updateExecutor = Executors.newSingleThreadExecutor()
+    private val mainHandler = Handler(Looper.getMainLooper())
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -89,6 +102,9 @@ class MainActivity : Activity() {
             isHorizontalScrollBarEnabled = false
             overScrollMode = View.OVER_SCROLL_NEVER
         }
+        // The only native bridge exposes one fixed update operation. The WebView
+        // remains restricted to the packaged appassets origin and cannot navigate externally.
+        webView.addJavascriptInterface(ContentUpdateBridge(), "SkyLeadUpdates")
         webView.settings.apply {
             javaScriptEnabled = true
             domStorageEnabled = true
@@ -154,6 +170,174 @@ class MainActivity : Activity() {
         if (savedInstanceState == null || webView.restoreState(savedInstanceState) == null) {
             webView.loadUrl("https://$APP_ASSET_HOST/assets/site/index.html")
         }
+    }
+
+
+    private inner class ContentUpdateBridge {
+        @JavascriptInterface
+        fun checkAndInstall(callbackId: String) {
+            if (!callbackId.matches(Regex("[A-Za-z0-9_-]{1,64}"))) return
+            mainHandler.post {
+                if (!::webView.isInitialized ||
+                    webView.url?.startsWith("https://$APP_ASSET_HOST/") != true) return@post
+                updateExecutor.execute {
+                    val result = try {
+                        performContentUpdate()
+                    } catch (error: Exception) {
+                        JSONObject()
+                            .put("ok", false)
+                            .put("error", (error.message ?: "Secure update failed").take(180))
+                    }
+                    mainHandler.post {
+                        if (::webView.isInitialized) {
+                            val callback = JSONObject.quote(callbackId)
+                            val payload = JSONObject.quote(result.toString())
+                            webView.evaluateJavascript(
+                                "window.__skyleadUpdateResult&&window.__skyleadUpdateResult($callback,$payload);",
+                                null
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private fun performContentUpdate(): JSONObject {
+        val envelope = fetchContentManifest()
+        val manifest = com.skylead.aviation.security.SignedContentManifestVerifier.verify(
+            envelope,
+            TRUSTED_CONTENT_KEYS,
+            System.currentTimeMillis() / 1000L
+        )
+
+        val versions = getSharedPreferences("verified-content-versions", Context.MODE_PRIVATE)
+        val hashes = getSharedPreferences("verified-content-hashes", Context.MODE_PRIVATE)
+        val manifestVersions = getSharedPreferences("verified-content-manifest", Context.MODE_PRIVATE)
+        val previousManifestVersion = manifestVersions.getLong("contentVersion", 0L)
+        if (manifest.contentVersion < previousManifestVersion) {
+            throw SecurityException("Content manifest rollback rejected")
+        }
+        val advancingAssets = manifest.assets.filter {
+            it.version > versions.getLong(it.id, 0L)
+        }
+        if (manifest.contentVersion == previousManifestVersion && advancingAssets.isNotEmpty()) {
+            throw SecurityException("Question-bank versions changed without a manifest version increase")
+        }
+
+        val activeDirectory = File(filesDir, "verified-content/active")
+        val selected = mutableSetOf<String>()
+        var alreadyCurrent = 0
+        for (asset in manifest.assets) {
+            val currentVersion = versions.getLong(asset.id, 0L)
+            if (asset.version < currentVersion) {
+                throw SecurityException("Question-bank rollback rejected for ${asset.id}")
+            }
+            val storedHash = hashes.getString(asset.id, null)
+            if (currentVersion > 0L && asset.version == currentVersion &&
+                storedHash != null && storedHash != asset.sha256) {
+                throw SecurityException("Question-bank content changed without a version increase")
+            }
+
+            val suffix = if (asset.mimeType == "application/pdf") ".pdf" else ".json"
+            val activeFile = File(activeDirectory, asset.id + suffix)
+            val activeMatches = activeFile.isFile &&
+                activeFile.inputStream().use { sha256(it) == asset.sha256 }
+            val bundledMatches = asset.mimeType == "application/json" && try {
+                assets.open("site/${asset.id}.json").use { sha256(it) == asset.sha256 }
+            } catch (_: java.io.IOException) {
+                false
+            }
+
+            if (activeMatches || bundledMatches) {
+                if (asset.version > currentVersion || currentVersion == 0L) {
+                    check(versions.edit().putLong(asset.id, asset.version).commit()) {
+                        "Could not save question-bank version"
+                    }
+                }
+                check(hashes.edit().putString(asset.id, asset.sha256).commit()) {
+                    "Could not save question-bank digest"
+                }
+                alreadyCurrent++
+            } else {
+                selected += asset.id
+            }
+        }
+
+        val installResult = if (selected.isEmpty()) {
+            VerifiedContentInstaller.InstallResult(emptyList(), emptyList())
+        } else {
+            VerifiedContentInstaller(this).install(manifest, selected)
+        }
+        for (asset in manifest.assets.filter { it.id in installResult.installed || it.id in installResult.skipped }) {
+            check(hashes.edit().putString(asset.id, asset.sha256).commit()) {
+                "Could not save installed question-bank digest"
+            }
+        }
+        check(manifestVersions.edit().putLong("contentVersion", manifest.contentVersion).commit()) {
+            "Could not save content manifest version"
+        }
+
+        return JSONObject()
+            .put("ok", true)
+            .put("status", if (installResult.installed.isEmpty()) "up_to_date" else "updated")
+            .put("manifestVersion", manifest.contentVersion)
+            .put("checked", manifest.assets.size)
+            .put("downloaded", installResult.installed.size)
+            .put("current", alreadyCurrent + installResult.skipped.size)
+    }
+
+    private fun fetchContentManifest(): ByteArray {
+        val connection = (URL(CONTENT_MANIFEST_URL).openConnection() as HttpsURLConnection).apply {
+            instanceFollowRedirects = false
+            connectTimeout = 12_000
+            readTimeout = 20_000
+            requestMethod = "GET"
+            setRequestProperty("Accept", "application/json, text/plain")
+            setRequestProperty("Accept-Encoding", "identity")
+            useCaches = false
+        }
+        try {
+            if (connection.responseCode != HttpsURLConnection.HTTP_OK) {
+                throw SecurityException("Update server returned HTTP ${connection.responseCode}")
+            }
+            val contentType = connection.contentType?.substringBefore(';')?.trim()?.lowercase()
+            if (contentType !in setOf("application/json", "text/plain")) {
+                throw SecurityException("Update manifest has an unexpected content type")
+            }
+            if (connection.contentLengthLong > MAX_MANIFEST_BYTES) {
+                throw SecurityException("Update manifest is too large")
+            }
+            connection.inputStream.use { input ->
+                val output = ByteArrayOutputStream()
+                val buffer = ByteArray(8192)
+                var total = 0
+                while (true) {
+                    val count = input.read(buffer)
+                    if (count < 0) break
+                    total += count
+                    if (total > MAX_MANIFEST_BYTES) {
+                        throw SecurityException("Update manifest is too large")
+                    }
+                    output.write(buffer, 0, count)
+                }
+                if (total == 0) throw SecurityException("Update manifest is empty")
+                return output.toByteArray()
+            }
+        } finally {
+            connection.disconnect()
+        }
+    }
+
+    private fun sha256(input: InputStream): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        val buffer = ByteArray(16 * 1024)
+        while (true) {
+            val count = input.read(buffer)
+            if (count < 0) break
+            digest.update(buffer, 0, count)
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
     }
 
     /**
@@ -263,6 +447,7 @@ class MainActivity : Activity() {
     }
 
     override fun onDestroy() {
+        updateExecutor.shutdownNow()
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             backInvokedCallback?.let {
                 onBackInvokedDispatcher.unregisterOnBackInvokedCallback(it)
@@ -271,5 +456,16 @@ class MainActivity : Activity() {
         super.onDestroy()
     }
 
-    companion object { private const val APP_ASSET_HOST = "appassets.androidplatform.net" }
+    companion object {
+        private const val APP_ASSET_HOST = "appassets.androidplatform.net"
+        private const val CONTENT_MANIFEST_URL =
+            "https://raw.githubusercontent.com/PrasidPlayz/dgca-aviation-quiz/android/security-first-prototype/android-app/app/src/main/assets/site/content-manifest.json"
+        private const val MAX_MANIFEST_BYTES = 256 * 1024
+        private val TRUSTED_CONTENT_KEYS = mapOf(
+            "skylead-content-2026" to Base64.decode(
+                "MCowBQYDK2VwAyEAxkg3CfVlJ0J+BMxSFPWecKfw0w8fu33Bwwyq03UAIQY=",
+                Base64.DEFAULT
+            )
+        )
+    }
 }
