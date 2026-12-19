@@ -66,7 +66,7 @@ function signContentManifest() {
     payload: payloadBytes.toString('base64url'),
     signature: signature.toString('base64url')
   };
-  fs.writeFileSync(manifestPath, JSON.stringify(envelope, null, 2) + '\\n');
+  fs.writeFileSync(manifestPath, JSON.stringify(envelope, null, 2) + '\n');
   console.log('Signed content manifest v' + payload.contentVersion + ' with ' + assets.length + ' question banks.');
 }
 
