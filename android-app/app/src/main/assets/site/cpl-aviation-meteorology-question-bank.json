@@ -91,19 +91,19 @@
       "options": [
         {
           "value": "A",
-          "label": "78% and 21%"
+          "label": "78 : 21"
         },
         {
           "value": "B",
-          "label": "80% and 19%"
+          "label": "80 : 19"
         },
         {
           "value": "C",
-          "label": "60% and 40%"
+          "label": "60 : 40"
         },
         {
           "value": "D",
-          "label": "75.5% and 23.1%"
+          "label": "75.5 : 23.1"
         }
       ],
       "answer": "D",
@@ -128,7 +128,7 @@
         },
         {
           "value": "D",
-          "label": "20,000 ft (5.5–6 km)"
+          "label": "20,000 ft"
         }
       ],
       "answer": "D",
