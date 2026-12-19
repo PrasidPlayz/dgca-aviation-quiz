@@ -38,7 +38,7 @@ GitHub Actions builds a **debug-only test APK** and retains it as a short-lived 
 
 - The app exposes one fixed native operation: `SkyLeadUpdates.checkAndInstall(callbackId)`. The page cannot supply a URL, path, filename or arbitrary command.
 - The native updater fetches one fixed HTTPS manifest from this Android branch, verifies its Ed25519 signature and expiry, then checks bank versions, file sizes and SHA-256 digests.
-- Only the 13 allowlisted question-bank JSON files can be updated. Downloaded files are validated and activated in app-private storage. Failed updates must preserve the last known-good bank.
+- Only the 13 allowlisted question-bank JSON files can be updated. Downloaded files are validated and activated in app-private storage. The app re-hashes each active downloaded bank before serving it; a missing, untracked, or corrupted override is discarded and the immutable APK copy is served instead. Failed updates must preserve offline practice.
 - The app checks all 13 banks. If nothing changed, it reports that the banks are current. Updated banks become active after the app reloads outside the current quiz.
 - The public signing key is embedded in both the Android verifier and offline audit. The matching private key must be kept outside the repository, CI and chat.
 - To publish changed banks, edit the Android snapshot, sign a fresh manifest locally with the owner-held key, and commit the updated bank files and manifest to this development branch. CI verifies the signature and every local digest.
