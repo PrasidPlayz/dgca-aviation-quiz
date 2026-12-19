@@ -17,14 +17,13 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "version", "url", "sizeBytes", "sha256", "mimeType"],
+        "required": ["id", "version", "sizeBytes", "sha256", "mimeType"],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$" },
           "version": { "type": "integer", "minimum": 1 },
-          "url": { "type": "string", "format": "uri", "pattern": "^https://raw\\.githubusercontent\\.com/PrasidPlayz/dgca-aviation-quiz/[^?#]+\\.(json|pdf)$" },
-          "sizeBytes": { "type": "integer", "minimum": 1, "maximum": 26214400 },
+          "sizeBytes": { "type": "integer", "minimum": 1, "maximum": 10485760 },
           "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
-          "mimeType": { "enum": ["application/json", "application/pdf"] }
+          "mimeType": { "const": "application/json" }
         }
       }
     }
