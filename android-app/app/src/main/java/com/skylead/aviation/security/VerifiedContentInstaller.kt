@@ -152,8 +152,21 @@ class VerifiedContentInstaller(private val context: Context) {
                     "Question IDs must be positive and unique"
                 }
                 require(q.getString("question").isNotBlank()) { "Question text is empty" }
-                require(q.getJSONArray("options").length() >= 2) { "Question has too few options" }
-                require(q.getString("answer").isNotBlank()) { "Question answer is missing" }
+                val options = q.getJSONArray("options")
+                require(options.length() == 4) { "Question must contain exactly four options" }
+                val optionValues = mutableSetOf<String>()
+                for (optionIndex in 0 until options.length()) {
+                    val option = options.getJSONObject(optionIndex)
+                    val value = option.getString("value")
+                    require(value.isNotBlank() && optionValues.add(value)) {
+                        "Question option values must be nonblank and unique"
+                    }
+                    require(option.getString("label").isNotBlank()) { "Question option label is empty" }
+                }
+                val answer = q.getString("answer")
+                require(answer.isNotBlank() && answer in optionValues) {
+                    "Question answer does not match any option"
+                }
             }
         } else if (asset.mimeType == "application/pdf") {
             file.inputStream().use { input ->
