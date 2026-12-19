@@ -1,0 +1,2 @@
+# Never commit the owner-controlled SkyLead content signing private key.
+skylead-content-signing-key.pem
