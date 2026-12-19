@@ -106,6 +106,7 @@ if (!fs.existsSync(manifestPath)) {
       throw new Error('payload schema or bank count is invalid');
     }
     const seen = new Set();
+    const digestMismatches = [];
     for (const file of banks) {
       const id = file.slice(0, -5);
       const asset = payload.assets.find(item => item.id === id);
@@ -116,9 +117,12 @@ if (!fs.existsSync(manifestPath)) {
       if (asset.version < 1 || Object.hasOwn(asset, 'url') ||
           asset.sizeBytes !== raw.length || asset.sha256 !== hash ||
           asset.mimeType !== 'application/json') {
-        throw new Error('signed manifest does not match bundled bank ' + file);
+        digestMismatches.push(file + ': actual sizeBytes=' + raw.length +
+          ', actual sha256=' + hash + '; manifest sizeBytes=' + asset.sizeBytes +
+          ', manifest sha256=' + asset.sha256);
       }
     }
+    if (digestMismatches.length) throw new Error(digestMismatches.join('\\n'));
   } catch (error) {
     failures.push('signed content manifest: ' + error.message);
   }
