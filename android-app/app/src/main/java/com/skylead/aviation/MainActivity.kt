@@ -249,10 +249,16 @@ class MainActivity : Activity() {
     }
 
     private fun navigateBackOrFinish() {
-        if (::webView.isInitialized && webView.canGoBack()) {
-            webView.goBack()
-        } else {
+        if (!::webView.isInitialized) {
             finish()
+            return
+        }
+        // SkyLead is a single-page app: its internal screens are hidden/shown in
+        // the same document, so WebView history alone cannot navigate them.
+        webView.evaluateJavascript(
+            "(function(){return window.skyleadAndroidBack ? window.skyleadAndroidBack() : false;})()"
+        ) { result ->
+            if (result == "false" || result == "null") finish()
         }
     }
 
