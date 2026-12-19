@@ -81,7 +81,12 @@ for(const file of banks){
   if(q.id!==i+1)failures.push(file+': non-sequential ID at '+(i+1));
   if(typeof q.question!=='string'||!q.question.trim())failures.push(file+': empty question '+q.id);
   if(!Array.isArray(q.options)||q.options.length!==4)failures.push(file+': invalid options '+q.id);
-  else if(!q.options.some(o=>o.value===q.answer))failures.push(file+': invalid answer '+q.id);
+  else {
+   const values=q.options.map(o=>o.value);
+   if(values.some(v=>typeof v!=='string'||!v.trim())||new Set(values).size!==4)failures.push(file+': blank or duplicate option values '+q.id);
+   if(q.options.some(o=>typeof o.label!=='string'||!o.label.trim()))failures.push(file+': blank option label '+q.id);
+   if(!values.includes(q.answer))failures.push(file+': invalid answer '+q.id);
+  }
   if(typeof q.explanation!=='string'||!q.explanation.trim())failures.push(file+': missing explanation '+q.id);
  });
 }
