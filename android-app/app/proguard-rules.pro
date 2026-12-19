@@ -1,5 +1,8 @@
 # Keep AndroidX WebKit compatibility helpers used by the local asset loader.
 -keep class androidx.webkit.** { *; }
 
-# The app exposes one fixed @JavascriptInterface method for signed data updates.
-# Do not add broad keep rules for arbitrary application classes or bridge methods.
+# Preserve only explicitly annotated WebView bridge methods so R8 cannot rename or strip
+# the fixed JavaScript API used by the packaged offline page.
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
