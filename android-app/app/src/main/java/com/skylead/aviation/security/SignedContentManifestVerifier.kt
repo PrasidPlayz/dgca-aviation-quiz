@@ -2,7 +2,6 @@ package com.skylead.aviation.security
 
 import org.json.JSONArray
 import org.json.JSONObject
-import java.net.URI
 import java.nio.charset.StandardCharsets
 import org.bouncycastle.crypto.params.Ed25519PublicKeyParameters
 import org.bouncycastle.crypto.signers.Ed25519Signer
@@ -19,9 +18,23 @@ object SignedContentManifestVerifier {
     private const val MAX_PAYLOAD_BYTES = 128 * 1024
     private const val MAX_ASSETS = 100
     private const val MAX_JSON_BYTES = 10L * 1024 * 1024
-    private const val MAX_PDF_BYTES = 25L * 1024 * 1024
-    private const val RAW_REPOSITORY_PREFIX =
-        "/PrasidPlayz/dgca-aviation-quiz/"
+    private const val RAW_CONTENT_BASE_URL =
+        "https://raw.githubusercontent.com/PrasidPlayz/dgca-aviation-quiz/android/security-first-prototype/android-app/app/src/main/assets/site/"
+    private val ALLOWED_ASSET_IDS = setOf(
+        "cpl-general-navigation-question-bank",
+        "cpl-aviation-meteorology-question-bank",
+        "cpl-technical-general-question-bank",
+        "atpl-air-navigation-question-bank",
+        "atpl-aviation-meteorology-question-bank",
+        "atpl-air-regulations-question-bank",
+        "atpl-radio-aids-and-instruments-question-bank",
+        "atpl-aircraft-and-engines-question-bank",
+        "atpl-technical-performance-question-bank",
+        "atpl-rtr-a-question-bank",
+        "atpl-specific-a320",
+        "atpl-specific-b737",
+        "atpl-specific-atr72"
+    )
 
     data class ContentAsset(
         val id: String,
@@ -102,46 +115,26 @@ object SignedContentManifestVerifier {
                 require(seenIds.add(it.id)) { "Duplicate asset ID" }
             }
         }
+        require(seenIds == ALLOWED_ASSET_IDS) { "Manifest must contain all approved question banks" }
         return VerifiedManifest(keyId, contentVersion, issuedAt, expiresAt, assets)
     }
 
     private fun parseAsset(json: JSONObject): ContentAsset {
-        requireExactKeys(json, setOf("id", "version", "url", "sizeBytes", "sha256", "mimeType"))
+        requireExactKeys(json, setOf("id", "version", "sizeBytes", "sha256", "mimeType"))
         val id = json.getString("id")
-        require(id.matches(Regex("[a-z0-9][a-z0-9._-]{0,63}"))) { "Invalid asset ID" }
+        require(id in ALLOWED_ASSET_IDS) { "Question-bank ID is not permitted" }
         val version = json.getLong("version")
         require(version > 0) { "Invalid asset version" }
-        val url = json.getString("url")
-        validateAssetUrl(url)
         val size = json.getLong("sizeBytes")
+        require(size in 1..MAX_JSON_BYTES) { "Question-bank size is outside permitted limits" }
         val mime = json.getString("mimeType")
-        val maxSize = when (mime) {
-            "application/json" -> MAX_JSON_BYTES
-            "application/pdf" -> MAX_PDF_BYTES
-            else -> throw SecurityException("Asset MIME type is not permitted")
-        }
-        require(size in 1..maxSize) { "Asset size is outside permitted limits" }
+        require(mime == "application/json") { "Only question-bank JSON is permitted" }
         val hash = json.getString("sha256")
         require(hash.matches(Regex("[a-f0-9]{64}"))) { "Invalid SHA-256 digest" }
+        // URL is derived from a fixed repository path and allowlisted ID.
+        // A signed manifest cannot redirect the native installer to another host or file.
+        val url = RAW_CONTENT_BASE_URL + id + ".json"
         return ContentAsset(id, version, url, size, hash, mime)
-    }
-
-    private fun validateAssetUrl(value: String) {
-        val uri = URI(value)
-        require(uri.scheme == "https" && uri.host == "raw.githubusercontent.com") {
-            "Asset URL origin is not permitted"
-        }
-        require(uri.userInfo == null && uri.port == -1 && uri.query == null && uri.fragment == null) {
-            "Asset URL contains forbidden components"
-        }
-        val path = uri.rawPath ?: throw SecurityException("Asset URL path is missing")
-        require(path.startsWith(RAW_REPOSITORY_PREFIX)) { "Asset URL is outside the SkyLead repository" }
-        require(!path.contains("%") && path.split('/').none { it == "." || it == ".." }) {
-            "Asset URL path traversal is not permitted"
-        }
-        require(path.endsWith(".json") || path.endsWith(".pdf")) {
-            "Only JSON and PDF data assets are permitted"
-        }
     }
 
     private fun decodeBase64Url(value: String, maxBytes: Int): ByteArray {
