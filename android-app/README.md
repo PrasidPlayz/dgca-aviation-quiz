@@ -31,14 +31,24 @@ gradle -p android-app assembleDebug
 
 GitHub Actions builds a **debug-only test APK** and retains it as a short-lived workflow artifact. It is not a public release APK and must not be distributed as the final signed app.
 
-## Not implemented yet
+## Signed question-bank updates
 
-- Native Ed25519 manifest verification and a native data-only installer are implemented. The installer enforces HTTPS repository-scoped URLs, no redirects, bounded time/size, exact MIME/length, SHA-256, JSON question structure or PDF magic bytes, private app storage, per-asset monotonic versions and same-filesystem atomic replacement.\n- The installer is not yet connected to a production manifest endpoint. The trusted production public key is intentionally not configured, so online updates remain disabled until the owner provisions and verifies the public key and publishes a signed manifest. No private key belongs in Git or chat.
-- Optional online content/PDF downloads and selective bank installation.
-- Owner-controlled release keystore and signed release APK.
-- Device install/offline regression testing and tamper testing.
+- The Android **Check for updates** action calls one fixed native operation. It does not enable network access inside the WebView.
+- The native updater fetches the signed manifest from the Android branch, verifies its Ed25519 signature, expiry, repository-scoped URLs, per-bank versions, file sizes and SHA-256 digests, then downloads only changed question-bank JSON files.
+- Downloaded files are checked for valid question structure and activated in app-private storage. The previous good bank remains in place until a verified replacement is ready.
+- The app checks all 13 question banks. If no data changed, it reports that the banks are up to date. If data changed, it reloads the app after the current quiz has been exited.
+- The initial manifest is version 1. The signing public key is embedded in the APK. The matching private key is owner-controlled and must remain outside Git and chat.
+- To publish updated banks, edit the Android-branch copies under `android-app/app/src/main/assets/site/`, then sign a fresh manifest locally:
 
-Do not add network access to the WebView or accept remotely downloaded executable code to shortcut these missing pieces. The signed data-only updater must be implemented as a separate native component.
+```powershell
+$env:SKYLEAD_CONTENT_SIGNING_KEY_FILE="$env:USERPROFILE\Documents\skylead-content-signing-key.pem"
+node android-app/scripts/offline-audit.mjs --sign-content-manifest
+```
+
+Commit the changed bank JSON and `content-manifest.json` to `android/security-first-prototype`. The CI audit verifies the signature and checks that every manifest digest matches the committed bank. Do not commit the private key.
+
+- Content updates do not update the APK binary. Native app upgrades still require a separately signed APK and Android's normal user-approved installation flow.
+- The current GitHub Actions artifact is a debug test APK, not a public release build. A release APK needs the owner's separately controlled Android signing keystore.
 
 ## Security limitations
 
