@@ -82,7 +82,14 @@ class VerifiedContentInstaller(private val context: Context) {
                 throw SecurityException("Content server returned HTTP $status; redirects are not followed")
             }
             val contentType = connection.contentType?.substringBefore(';')?.trim()?.lowercase(Locale.ROOT)
-            if (contentType != asset.mimeType) throw SecurityException("Content MIME type mismatch")
+            // raw.githubusercontent.com may label repository JSON as text/plain.
+            // The signed SHA-256 and strict JSON parser remain the authoritative checks.
+            val acceptedTypes = if (asset.mimeType == "application/json") {
+                setOf("application/json", "text/plain")
+            } else {
+                setOf(asset.mimeType)
+            }
+            if (contentType !in acceptedTypes) throw SecurityException("Content MIME type mismatch")
             val declaredLength = connection.contentLengthLong
             if (declaredLength != -1L && declaredLength != asset.sizeBytes) {
                 throw SecurityException("Content length does not match signed manifest")
