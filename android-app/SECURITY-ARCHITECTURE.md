@@ -1,54 +1,84 @@
 # SkyLead Android Security Architecture
 
-## Scope and product model
+## Product scope
 
-This is an account-free, offline-first Android companion. It must never add registration, login, email/password, Google sign-in, authentication gates, profiles, identity tracking or account-backed sync. The app opens directly into SkyLead and stores progress locally.
+SkyLead Android is an account-free, offline-first companion to the existing quiz website.
 
-The initial native build packages the existing site and all 13 current question banks (2,150 questions), the ATPL index, patch notes and aircraft artwork. This makes all current CPL/ATPL practice content available offline immediately. The tradeoff is a larger initial APK. Selective bank/PDF downloads are a later feature, not a claim about the current build.
+- No registration, login, Google sign-in, email/password, subscription or account-backed sync.
+- The app opens directly into the bundled quiz experience.
+- Practice content is available offline after installation.
+- Progress is stored locally on the device. It is not synced to a cloud account.
+- The Android project is isolated on `android/security-first-prototype`. Production `main` must remain unchanged until explicit approval.
 
-## Implemented native boundary
+## Repository and packaged content
 
-- Kotlin Activity hosts the unchanged website snapshot using AndroidX WebViewAssetLoader at the HTTPS-style `appassets.androidplatform.net` origin.
-- Relative fetches for local JSON files remain same-origin and work offline.
-- The WebView serves only packaged app assets. All other script-initiated resource requests receive a blocked response.
-- Main-frame external navigation is handed to Android's external app/browser, never to the privileged WebView.
-- JavaScript is enabled only because the existing quiz UI requires it. No JavaScript-to-native bridge is registered.
-- WebView remote debugging, file/content access, universal file URL access, mixed content and pop-up windows are disabled.
-- Cleartext network traffic is disabled. The current manifest does not grant Internet permission.
-- Android backup is disabled. Progress remains local to the app installation.
-- Release builds enable R8 shrinking/obfuscation.
+The Android app packages a snapshot of the website under:
 
-## Threat model
+`android-app/app/src/main/assets/site/`
 
-Assume a learner may inspect APK contents and JavaScript, use debugging/root tools, repackage the app, modify local state, timers, scores or question data, or attempt to replace update metadata. Hardening raises the effort required but cannot make locally available content secret or an owner-controlled device tamper-proof.
+This is an intentional offline copy, not accidental duplication. The WebView loads the bundled HTML, styles, scripts, artwork and question banks from the APK. Relative JSON requests resolve against the local HTTPS-style `appassets.androidplatform.net` origin.
 
-## Implemented signed content update path
+The initial snapshot contains 13 question-bank JSON files. Automated checks validate their JSON structure and expected question inventory. These checks do not certify aviation subject-matter accuracy.
 
-- The app embeds one owner-controlled Ed25519 public key and a fixed HTTPS manifest URL on the Android development branch. The matching private signing key is not in the repository.
-- A single JavaScript bridge method, `checkAndInstall(callbackId)`, is exposed to the packaged app page. It accepts no URL, path, file name, or arbitrary command. The privileged WebView still blocks every script-initiated network request.
-- Native code fetches the manifest over HTTPS with redirects disabled, bounded time/size, and accepted JSON/text MIME types. It verifies the Ed25519 signature over the exact decoded payload bytes before trusting any manifest field.
-- Manifest expiry, issue time, global content version, per-bank monotonic versions, unique IDs, exact field allowlists, repository-scoped raw GitHub URLs, MIME types, byte sizes and SHA-256 digests are checked.
-- Only the 13 known question-bank JSON files are listed in the initial manifest. No HTML, JavaScript, WASM, APK, DEX, native library or arbitrary executable file can be installed as content.
-- The installer downloads selected files to app-private staging, enforces HTTPS/no redirects/time/size/MIME/hash, validates question IDs, question text, options and answer structure, then atomically replaces the active data file. Failed downloads leave the previous active/bundled bank available.
-- The WebView asset path serves only the exact downloaded JSON bank names from private storage. All other content falls back to immutable APK assets. The updater never changes executable app code.
-- A signed manifest is checked against the app's current per-bank versions and stored digests. Rollbacks and same-version content mutation are rejected. If no bank changed, the UI reports that all 13 banks are up to date. If banks changed, the app reloads after the current quiz is exited.
-- The initial signed manifest is content version 1 and expires one year after issuance. The existing `offline-audit.mjs` script can regenerate and sign it locally with `SKYLEAD_CONTENT_SIGNING_KEY_FILE`; it increments the global manifest version and only increments an individual bank version when that bank's SHA-256 changes. CI verifies the signature and all 13 local digests.
-- Data-only updates are separate from APK updates. Android app binaries still require a new APK signed with the same owner-controlled Android keystore and user approval to install.
+## WebView security boundary
 
-## Remaining release requirements
+- The WebView loads the packaged site from AndroidX `WebViewAssetLoader`.
+- JavaScript and DOM storage are enabled because the existing quiz UI requires them.
+- File access, content-provider access, universal file URL access, mixed content, pop-up windows and WebView remote debugging are disabled.
+- Script-initiated network requests are blocked. Only the app's fixed native update operation performs network access.
+- Main-frame links outside the packaged app origin are handed to Android's external browser or app.
+- Cleartext traffic is disabled.
+- Android backup is disabled.
+- The app requests no broad storage, contacts, location, camera or microphone permissions.
 
-1. Test signed manifest retrieval and all 13 asset digests on a real Android device, including offline startup and interrupted downloads.
-2. Add device-level regression coverage for updates during/after practice and for preserving the last known-good bank.
-3. Create and securely back up the owner's Android release keystore before producing a public release APK.
-4. Do not merge the Android branch or change production `main` without explicit approval.
+The manifest includes `INTERNET` only for the native signed-content updater. This does not grant the page general network access.
 
-## APK signing and distribution
+## Native update bridge
 
-- Public releases must use one owner-controlled Android signing key. The keystore/password must never enter Git history or chat.
-- Future APK updates must use the same signing identity and a strictly increasing versionCode.
-- GitHub Actions currently builds only a debug test APK. Do not publish that artifact as the final app.
-- Add release signing only after the owner creates and securely backs up the keystore. Never generate or expose the private release key in CI logs.
+The packaged page receives one narrow JavaScript interface:
 
-## Release gate
+`SkyLeadUpdates.checkAndInstall(callbackId)`
 
-No public APK until the app has been built, installed and tested on real Android devices; all current question banks launch offline; progress survives app restarts; external navigation cannot enter the privileged WebView; invalid content updates are rejected; interrupted downloads preserve known-good data; release WebView debugging and broad permissions are absent; and APK signing is verified. Production `main` must remain unchanged until explicit approval.
+The callback identifier is syntax-checked. The bridge does not accept a URL, path, filename, arbitrary command or executable content. The native operation is asynchronous and returns a structured result to the packaged page.
+
+The updater fetches one fixed HTTPS manifest from the Android development branch. Redirects are disabled, response size and time are bounded, and only JSON/text manifest MIME types are accepted.
+
+## Signed data-only content updates
+
+- An Ed25519 signature is checked over the exact decoded payload bytes before the payload JSON is trusted.
+- The app uses a fixed embedded public key and key ID. The corresponding private signing key must remain owner-controlled and outside Git, CI logs and chat.
+- The manifest has exact field allowlists, a fixed schema, expiry and issue-time checks, a monotonic global content version, per-bank versions, unique asset IDs, bounded file sizes and SHA-256 digests.
+- Asset IDs are hard-allowlisted. URLs are derived from a fixed raw GitHub repository path rather than accepted as arbitrary manifest input.
+- Only the 13 approved question-bank JSON files can be installed. HTML, JavaScript, CSS, WASM, APK, DEX, native libraries and arbitrary files are not updateable content.
+- Downloads use HTTPS with redirects disabled, bounded time and size, accepted MIME types, exact byte counts and SHA-256 verification.
+- JSON question structure is validated before activation.
+- New data is written to app-private staging and atomically moved into the active directory. A failed download or validation must leave the last known-good file in place.
+- The WebView path handler exposes only known JSON bank filenames from the private active directory. Other assets fall back to the immutable APK copy.
+- APK updates are separate from content updates and always require a new APK signed with the same owner-controlled Android signing identity and user approval.
+
+## Key handling
+
+The content-signing private key is not stored in this repository. Keep an offline backup in a secure location and never paste the private key into chat, source code, CI variables or commit history.
+
+The public key may be embedded in the app and audit tooling. If the signing key is rotated, update the public key in both locations, create a newly signed manifest, and verify the new key/signature pair before publishing any update.
+
+The Android APK release keystore is a separate key from the content-signing key. It must be created and backed up by the owner before a public release. Never generate or expose the Android release private key in CI logs.
+
+## Threat model and limitations
+
+Assume a device owner can inspect the APK, extract bundled question banks, inspect JavaScript, use root/debugging tools, modify local storage, or repackage the application. Obfuscation and integrity checks raise the effort required; they do not make an owner-controlled device tamper-proof.
+
+Offline timers, scores and exam sessions cannot be made cheat-proof when all trusted state is local. A truly authoritative exam requires a trusted server-side session, timing and scoring model. That is outside this offline-first product scope.
+
+## Release gates
+
+Do not publish or merge the Android app until all of the following are complete:
+
+1. The content manifest signature verifies with the public key embedded in the app.
+2. All 13 manifest asset sizes and SHA-256 digests match the exact packaged JSON files.
+3. Android unit tests and offline/security audits pass.
+4. The APK builds successfully and is installed on a real Android device.
+5. Cold start, offline question loading, navigation, local progress persistence and external-link handling are tested.
+6. Interrupted and invalid content updates are rejected without losing the last known-good banks.
+7. The release APK is signed with the owner's backed-up Android release keystore.
+8. The production branch remains unchanged until explicit merge approval.
