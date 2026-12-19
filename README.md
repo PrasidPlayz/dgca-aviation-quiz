@@ -1,43 +1,63 @@
 # SkyLead DGCA Aviation Quiz
 
-An independent DGCA-focused aviation practice question bank for CPL and ATPL students.
+An independent, DGCA-focused aviation practice resource for CPL and ATPL students.
 
-## Website
+## Live website
 
 https://prasidplayz.github.io/dgca-aviation-quiz/
 
-## Repository guide
+## Repository layout
 
-### CPL question banks
-- `cpl-general-navigation-question-bank.json` — CPL General Navigation and Aviation Instruments.
-- `cpl-aviation-meteorology-question-bank.json` — CPL Aviation Meteorology.
+- Root-level JSON files and `index.html`: production website source and question banks.
+- `assets/`: website artwork and static media.
+- `tests/`: static question-bank checks and browser smoke tests.
+- `.github/workflows/skylead-qa.yml`: production-branch QA workflow.
+- `android-app/`: isolated Android project and its bundled offline website snapshot.
+- `.github/workflows/android-app-ci.yml`: Android-branch build and security checks.
 
-### ATPL question banks
-- `atpl-air-navigation-question-bank.json` — Air Navigation (DGCA Appendix A).
-- `atpl-aviation-meteorology-question-bank.json` — Aviation Meteorology (Appendix B).
-- `atpl-radio-aids-and-instruments-question-bank.json` — Radio Aids and Instruments (Appendix C).
-- `atpl-air-regulations-question-bank.json` — Air Regulations (Appendix D).
-- `atpl-aircraft-and-engines-question-bank.json` — Aircraft and Engines / Technical General (Appendix E).
+The Android snapshot intentionally duplicates the website assets. It is packaged into the APK so the app can start and practise without an internet connection. Keep the root website source and Android snapshot in sync when deliberately preparing an Android update. Do not remove the snapshot as a duplicate.
+
+## CPL question banks
+
+- `cpl-general-navigation-question-bank.json` — General Navigation.
+- `cpl-aviation-meteorology-question-bank.json` — Aviation Meteorology.
+- `cpl-technical-general-question-bank.json` — Technical General.
+
+## ATPL question banks
+
+- `atpl-air-navigation-question-bank.json` — Air Navigation.
+- `atpl-aviation-meteorology-question-bank.json` — Aviation Meteorology.
+- `atpl-air-regulations-question-bank.json` — Air Regulations.
+- `atpl-radio-aids-and-instruments-question-bank.json` — Radio Aids and Instruments.
+- `atpl-aircraft-and-engines-question-bank.json` — Aircraft and Engines / Technical General.
 - `atpl-technical-performance-question-bank.json` — Technical Performance.
 - `atpl-rtr-a-question-bank.json` — Radio Telephony Restricted (Aeronautical).
+- `atpl-specific-a320.json`, `atpl-specific-b737.json`, `atpl-specific-atr72.json` — aircraft-specific practice banks.
 
-### Index and website
-- `atpl-question-bank-index.json` — ATPL bank inventory, completion counts, release status and syllabus notes.
-- `index.html` — Website, user interface and quiz application.
+`atpl-question-bank-index.json` records the ATPL bank inventory, completion counts and release notes.
 
-## Question bank format
+## Question-bank format
 
-The JSON files contain the question-bank title, exam settings, sections and multiple-choice questions. Each question is intended to have four options, one answer key and an explanation.
+Question banks are JSON files loaded by the website. Questions are expected to contain four distinct options, one answer key and an explanation. The automated audits check structural integrity; they do not replace aviation subject-matter review.
 
-## Status and accuracy
+## Accuracy and attribution
 
-These are original, independent practice questions. They are not official DGCA examination papers and are not represented as an official DGCA question bank. A bank marked `in_review` or `in_progress` should not be treated as fully validated or released. Aviation students should cross-check technical and regulatory material against current DGCA publications, applicable Indian legislation and approved aircraft documentation.
+These are independent practice questions, not official DGCA examination papers or an official DGCA question bank. Check current DGCA publications, Indian legislation, approved aircraft documentation and instructor guidance before relying on technical or regulatory answers.
 
-Technical Specific and aircraft-performance material must be matched to the relevant aircraft variant and approved manuals. RTR(A) MCQs do not replace practical aural and visual signal assessments.
+Aircraft-specific material must match the applicable aircraft variant and approved manuals. RTR(A) practice questions do not replace practical aural or visual signal assessments.
 
-## Running locally
+## Running the website locally
 
-Download or clone the repository and open `index.html` through a local static web server. The website fetches the JSON question banks by their descriptive filenames, so keep the JSON files alongside `index.html`.
+Serve the repository root with a local static web server and open `index.html`. Keep the website JSON banks alongside the HTML file because the application loads them by their descriptive filenames.
+
+## Android development
+
+The Android project is under `android-app/` and is developed on `android/security-first-prototype`. It is offline-first, account-free and separate from the live website deployment. See:
+
+- [Android build and contributor guide](android-app/README.md)
+- [Android security architecture](android-app/SECURITY-ARCHITECTURE.md)
+
+The Android branch must not be merged into `main` until its release gates are met and the owner explicitly approves the merge. Debug CI APKs are test artifacts, not public release builds.
 
 ## Attribution
 
