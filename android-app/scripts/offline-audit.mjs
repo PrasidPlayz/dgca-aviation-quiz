@@ -45,8 +45,6 @@ function signContentManifest() {
     return {
       id,
       version: old ? old.version + (old.sha256 === hash ? 0 : 1) : 1,
-      url: 'https://raw.githubusercontent.com/PrasidPlayz/dgca-aviation-quiz/' +
-        branch + '/android-app/app/src/main/assets/site/' + file,
       sizeBytes: raw.length,
       sha256: hash,
       mimeType: 'application/json'
@@ -115,9 +113,7 @@ if (!fs.existsSync(manifestPath)) {
       seen.add(id);
       const raw = fs.readFileSync(path.join(root, file));
       const hash = crypto.createHash('sha256').update(raw).digest('hex');
-      const expectedUrl = 'https://raw.githubusercontent.com/PrasidPlayz/dgca-aviation-quiz/' +
-        'android/security-first-prototype/android-app/app/src/main/assets/site/' + file;
-      if (asset.version < 1 || asset.url !== expectedUrl ||
+      if (asset.version < 1 || Object.hasOwn(asset, 'url') ||
           asset.sizeBytes !== raw.length || asset.sha256 !== hash ||
           asset.mimeType !== 'application/json') {
         throw new Error('signed manifest does not match bundled bank ' + file);
