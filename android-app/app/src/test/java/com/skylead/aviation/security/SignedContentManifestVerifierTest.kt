@@ -30,7 +30,6 @@ class SignedContentManifestVerifierTest {
         val asset = JSONObject()
             .put("id", "cpl-navigation")
             .put("version", 2)
-            .put("url", "https://raw.githubusercontent.com/PrasidPlayz/dgca-aviation-quiz/android-content/banks/cpl-navigation.json")
             .put("sizeBytes", 2048)
             .put("sha256", "a".repeat(64))
             .put("mimeType", "application/json")
@@ -71,10 +70,10 @@ class SignedContentManifestVerifierTest {
         }
     }
 
-    @Test fun rejectsExecutableAndOffRepositoryUrls() {
+    @Test fun rejectsUnknownQuestionBankIds() {
         val invalid = JSONObject(String(validPayload(), StandardCharsets.UTF_8))
         val asset = invalid.getJSONArray("assets").getJSONObject(0)
-        asset.put("url", "https://evil.example/payload.json")
+        asset.put("id", "unapproved-bank")
         assertThrows(IllegalArgumentException::class.java) {
             SignedContentManifestVerifier.verify(envelope(invalid.toString().toByteArray()), keys, now)
         }
