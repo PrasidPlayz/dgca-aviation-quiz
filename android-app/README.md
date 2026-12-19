@@ -1,31 +1,34 @@
 # SkyLead Android App
 
-The Android app is being developed on `android/security-first-prototype`. It is isolated from the production website.
+The Android companion is developed on `android/security-first-prototype`. It is isolated from the production website and must not be merged into `main` without explicit approval.
 
 ## Product rules
 
-- No account, registration, login, Google sign-in, email/password, profile, authentication gate or account-backed sync.
-- Launch directly into SkyLead. Progress is saved locally on the device.
-- Core learning experience and all current CPL/ATPL question banks are packaged with the app so practice works without internet from first launch.
-- The native updater has the Android INTERNET permission, but the privileged WebView remains offline-only. Network access is not granted to page JavaScript.
-- The existing SkyLead interface and question-bank JSON files are copied into `app/src/main/assets/site/`. The source website files on `main` are not modified.
-- The current bundle includes 13 question banks (2,150 questions), ATPL index, patch notes and aircraft artwork. Bundling all banks makes the initial APK larger than a selective-download build, but guarantees immediate offline access.
-- External links are handed to Android's browser. They are not loaded inside the app's privileged WebView.
+- No account, registration, login, Google sign-in, email/password, profile, authentication gate, subscription or account-backed sync.
+- Launch directly into SkyLead. Progress is stored locally on the device.
+- The complete current CPL/ATPL practice experience is bundled for offline use from first launch.
+- The native updater uses Android's `INTERNET` permission. Page JavaScript remains unable to make arbitrary network requests.
+- The Android snapshot under `app/src/main/assets/site/` is intentional. It packages the website HTML, scripts, styles, artwork and question banks into the APK.
+- The current bundle contains 13 question banks, the ATPL index, patch notes and aircraft artwork. The offline audit checks the expected 2,150-question inventory and bank structure; it does not certify aviation subject-matter accuracy.
+- External links open in Android's browser, outside the privileged WebView.
 
-## Android project
+## Project structure
 
-- Native Kotlin Activity with AndroidX WebViewAssetLoader.
-- Local content is served from the HTTPS-style `appassets.androidplatform.net` origin, so relative JSON fetches and Web Storage work without `file://` access.
-- WebView debugging, file access, content access, mixed content and multiple windows are disabled.
-- Script-initiated network requests are denied. Cleartext traffic is disabled.
-- Android app data is excluded from platform backup. There is no cloud account or cloud progress store.
-- Release builds enable R8 shrinking/obfuscation. This raises reverse-engineering effort but is not unbreakable protection.
+- `app/src/main/java/`: native Activity, WebView boundary, signed-manifest verifier and content installer.
+- `app/src/main/assets/site/`: immutable offline website snapshot and bundled question banks.
+- `app/src/main/res/`: Android launcher icon, theme and network security configuration.
+- `app/src/test/`: verifier and content-policy unit tests.
+- `security/`: JSON schemas for the signed manifest envelope and payload.
+- `scripts/offline-audit.mjs`: question-bank, manifest and security-boundary audit.
 
 ## Build
 
-Open the `android-app/` folder in Android Studio, or use Gradle 8.13 with JDK 17 and Android SDK platform 36:
+Requirements: JDK 17, Android SDK platform 36 and Gradle 8.14.
+
+Open this directory in Android Studio, or run:
 
 ```bash
+gradle -p android-app testDebugUnitTest
 gradle -p android-app assembleDebug
 ```
 
@@ -33,23 +36,29 @@ GitHub Actions builds a **debug-only test APK** and retains it as a short-lived 
 
 ## Signed question-bank updates
 
-- The Android **Check for updates** action calls one fixed native operation. It does not enable network access inside the WebView.
-- The native updater fetches the signed manifest from the Android branch, verifies its Ed25519 signature, expiry, repository-scoped URLs, per-bank versions, file sizes and SHA-256 digests, then downloads only changed question-bank JSON files.
-- Downloaded files are checked for valid question structure and activated in app-private storage. The previous good bank remains in place until a verified replacement is ready.
-- The app checks all 13 question banks. If no data changed, it reports that the banks are up to date. If data changed, it reloads the app after the current quiz has been exited.
-- The initial manifest is version 1. The signing public key is embedded in the APK. The matching private key is owner-controlled and must remain outside Git and chat.
-- To publish updated banks, edit the Android-branch copies under `android-app/app/src/main/assets/site/`, then sign a fresh manifest locally:
+- The app exposes one fixed native operation: `SkyLeadUpdates.checkAndInstall(callbackId)`. The page cannot supply a URL, path, filename or arbitrary command.
+- The native updater fetches one fixed HTTPS manifest from this Android branch, verifies its Ed25519 signature and expiry, then checks bank versions, file sizes and SHA-256 digests.
+- Only the 13 allowlisted question-bank JSON files can be updated. Downloaded files are validated and activated in app-private storage. Failed updates must preserve the last known-good bank.
+- The app checks all 13 banks. If nothing changed, it reports that the banks are current. Updated banks become active after the app reloads outside the current quiz.
+- The public signing key is embedded in both the Android verifier and offline audit. The matching private key must be kept outside the repository, CI and chat.
+- To publish changed banks, edit the Android snapshot, sign a fresh manifest locally with the owner-held key, and commit the updated bank files and manifest to this development branch. CI verifies the signature and every local digest.
+
+Example signing command:
 
 ```powershell
 $env:SKYLEAD_CONTENT_SIGNING_KEY_FILE="$env:USERPROFILE\Documents\skylead-content-signing-key.pem"
 node android-app/scripts/offline-audit.mjs --sign-content-manifest
 ```
 
-Commit the changed bank JSON and `content-manifest.json` to `android/security-first-prototype`. The CI audit verifies the signature and checks that every manifest digest matches the committed bank. Do not commit the private key.
+Content updates do not update the APK binary. APK updates require a separately signed binary and Android's normal user-approved installation flow.
 
-- Content updates do not update the APK binary. Native app upgrades still require a separately signed APK and Android's normal user-approved installation flow.
-- The current GitHub Actions artifact is a debug test APK, not a public release build. A release APK needs the owner's separately controlled Android signing keystore.
+## Signing and release
+
+- The content-signing key and Android APK release keystore are separate credentials.
+- Never commit either private key or put either in CI logs.
+- A public release requires an owner-created, securely backed-up Android release keystore and a verified signing identity.
+- Current CI output is a debug test artifact only. No public release APK is ready.
 
 ## Security limitations
 
-No app on a device controlled by its owner can be made impossible to inspect or modify. Offline question content can eventually be extracted. Offline exam scores and timers are not cheat-proof. No APK is ready for public release yet.
+A device owner can eventually inspect the APK and extract offline question content. Obfuscation raises reverse-engineering effort but is not unbreakable. Offline timers and scores are not cheat-proof because the trusted state is local.
