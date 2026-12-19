@@ -23,7 +23,12 @@ function signContentManifest() {
   if (!keyPath || !fs.existsSync(keyPath)) {
     throw new Error('Set SKYLEAD_CONTENT_SIGNING_KEY_FILE to your offline Ed25519 private-key PEM path.');
   }
-  const privateKey = crypto.createPrivateKey(fs.readFileSync(keyPath));
+  const resolvedKeyPath = path.resolve(keyPath);
+  const relativeKeyPath = path.relative(process.cwd(), resolvedKeyPath);
+  if (!relativeKeyPath.startsWith('..') && !path.isAbsolute(relativeKeyPath)) {
+    throw new Error('Keep the private signing key outside the repository directory.');
+  }
+  const privateKey = crypto.createPrivateKey(fs.readFileSync(resolvedKeyPath));
   let previous = null;
   if (fs.existsSync(manifestPath)) {
     const oldEnvelope = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
