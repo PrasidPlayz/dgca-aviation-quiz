@@ -22,26 +22,25 @@ The initial native build packages the existing site and all 13 current question 
 
 Assume a learner may inspect APK contents and JavaScript, use debugging/root tools, repackage the app, modify local state, timers, scores or question data, or attempt to replace update metadata. Hardening raises the effort required but cannot make locally available content secret or an owner-controlled device tamper-proof.
 
-## Implemented cryptographic foundation\n\n- `SignedContentManifestVerifier` verifies Ed25519 over the exact decoded payload bytes before parsing payload JSON.\n- Envelope and payload fields are allowlisted; unknown/missing fields are rejected.\n- Manifest expiry, issue time, version, asset count, unique IDs, per-asset versions, size limits, SHA-256 format, MIME types and repository URL scope are checked.\n- Only JSON and PDF data assets are permitted. `VerifiedContentInstaller` accepts only a verified manifest object, downloads selected assets with redirects disabled, enforces byte and MIME limits, validates SHA-256 plus JSON question-bank structure or PDF signature, and activates files in app-private storage with same-filesystem atomic rename.\n- Asset versions are monotonic per ID. Lower versions are rejected; identical versions are skipped.\n- The installer is not yet wired to a production manifest URL or trusted production public key. Until key provisioning and endpoint publication, online updating is deliberately unavailable.\n- The trusted-key map is intentionally empty in the app until the owner provisions a public key. An unknown key fails closed. Tests use an ephemeral test key and never include a production private key.\n\n## Remaining signed content updater requirements
+## Implemented signed content update path
 
-The initial build has no updater and no app network access. Do not enable generic WebView networking to add updates. Implement a separate native updater with these requirements:
+- The app embeds one owner-controlled Ed25519 public key and a fixed HTTPS manifest URL on the Android development branch. The matching private signing key is not in the repository.
+- A single JavaScript bridge method, `checkAndInstall(callbackId)`, is exposed to the packaged app page. It accepts no URL, path, file name, or arbitrary command. The privileged WebView still blocks every script-initiated network request.
+- Native code fetches the manifest over HTTPS with redirects disabled, bounded time/size, and accepted JSON/text MIME types. It verifies the Ed25519 signature over the exact decoded payload bytes before trusting any manifest field.
+- Manifest expiry, issue time, global content version, per-bank monotonic versions, unique IDs, exact field allowlists, repository-scoped raw GitHub URLs, MIME types, byte sizes and SHA-256 digests are checked.
+- Only the 13 known question-bank JSON files are listed in the initial manifest. No HTML, JavaScript, WASM, APK, DEX, native library or arbitrary executable file can be installed as content.
+- The installer downloads selected files to app-private staging, enforces HTTPS/no redirects/time/size/MIME/hash, validates question IDs, question text, options and answer structure, then atomically replaces the active data file. Failed downloads leave the previous active/bundled bank available.
+- The WebView asset path serves only the exact downloaded JSON bank names from private storage. All other content falls back to immutable APK assets. The updater never changes executable app code.
+- A signed manifest is checked against the app's current per-bank versions and stored digests. Rollbacks and same-version content mutation are rejected. If no bank changed, the UI reports that all 13 banks are up to date. If banks changed, the app reloads after the current quiz is exited.
+- The initial signed manifest is content version 1 and expires one year after issuance. The existing `offline-audit.mjs` script can regenerate and sign it locally with `SKYLEAD_CONTENT_SIGNING_KEY_FILE`; it increments the global manifest version and only increments an individual bank version when that bank's SHA-256 changes. CI verifies the signature and all 13 local digests.
+- Data-only updates are separate from APK updates. Android app binaries still require a new APK signed with the same owner-controlled Android keystore and user approval to install.
 
-1. Embed an Ed25519 public verification key in the APK; keep its private counterpart offline and out of Git/chat.
-2. Fetch a small manifest only from a fixed HTTPS origin, with strict host/path/redirect/size/time limits.
-3. Verify the signature over the exact decoded payload bytes before parsing/trusting the manifest.
-4. Permit only inert data assets (question-bank JSON and explicitly approved documents). Never accept JavaScript, HTML, WASM, DEX, APKs, native libraries or arbitrary executable content as a content update.
-5. Validate asset ID, version, MIME type, byte size, SHA-256, JSON schema, question count and question-bank invariants.
-6. Download to a temporary app-private file, validate fully, then atomically promote. Preserve the last known-good asset if any step fails.
-7. Use monotonic versions and reject rollback unless a separately signed recovery policy authorizes it.
-8. Network unavailable, update failure or invalid metadata must never block launch or access to bundled/previously installed content.
-9. Add explicit user-visible choices for optional large downloads. Never download every optional PDF in the background without consent.
+## Remaining release requirements
 
-## Local data and exam integrity
-
-- Keep progress in app-private storage. Do not claim encryption prevents extraction on rooted/compromised devices.
-- No cloud recovery exists. If export/import is added, it must be an explicit user-controlled local file operation.
-- Offline practice and offline mock exams are local simulations. A modified client can alter questions, timer and score; do not advertise offline results as verified or cheat-proof.
-- No invasive surveillance or broad permissions. Root/integrity signals, if added, are risk indicators only.
+1. Test signed manifest retrieval and all 13 asset digests on a real Android device, including offline startup and interrupted downloads.
+2. Add device-level regression coverage for updates during/after practice and for preserving the last known-good bank.
+3. Create and securely back up the owner's Android release keystore before producing a public release APK.
+4. Do not merge the Android branch or change production `main` without explicit approval.
 
 ## APK signing and distribution
 
