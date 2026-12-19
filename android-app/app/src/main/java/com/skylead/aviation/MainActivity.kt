@@ -1,5 +1,7 @@
 package com.skylead.aviation
 
+import com.skylead.aviation.security.VerifiedContentInstaller
+
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Intent
