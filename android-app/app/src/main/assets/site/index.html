@@ -1890,17 +1890,53 @@ async function skyleadTransition(title,tone,phase,onCovered){
  patchButton.addEventListener('click',openPatchNotes);
  document.getElementById('slPatchClose')?.addEventListener('click',closePatchNotes);
  patchOverlay.addEventListener('click',event=>{if(event.target===patchOverlay)closePatchNotes()});
+ let pendingNativeUpdate=null;
+ window.__skyleadUpdateResult=function(callbackId,rawResult){
+  if(callbackId!==pendingNativeUpdate)return;
+  pendingNativeUpdate=null;
+  let result;try{result=JSON.parse(rawResult)}catch(error){result={ok:false,error:'The update response was invalid.'}}
+  check.disabled=false;
+  if(!result.ok){
+   setStatus('Secure update failed: '+String(result.error||'Unknown error'),true);
+   check.querySelector('span').textContent='Try again';
+   check.dataset.action='check';
+   return;
+  }
+  if(result.status==='updated'){
+   const count=Number(result.downloaded)||0;
+   setStatus('Updated '+count+' question bank'+(count===1?'':'s')+'. Reloading SkyLead to load the new data…');
+   check.querySelector('span').textContent='Reload SkyLead';
+   check.dataset.action='reload';
+   window.setTimeout(()=>location.reload(),1200);
+  }else{
+   setStatus('You’re up to date. '+(Number(result.checked)||0)+' question banks were verified.');
+   check.querySelector('span').textContent='Check again';
+   check.dataset.action='check';
+  }
+ };
  check.addEventListener('click',async()=>{
-  if(check.dataset.action==='refresh'){location.reload();return;}
-  check.disabled=true;check.dataset.action='check';check.querySelector('span').textContent='Checking…';setStatus('Checking the release manifest…');
+  if(check.dataset.action==='reload'||check.dataset.action==='refresh'){location.reload();return;}
+  if(window.SkyLeadUpdates&&typeof window.SkyLeadUpdates.checkAndInstall==='function'){
+   const quiz=document.getElementById('quiz');
+   if(quiz&&!quiz.classList.contains('hidden')){
+    setStatus('Finish your current practice session before updating question banks.',true);
+    return;
+   }
+   check.disabled=true;check.dataset.action='check';check.querySelector('span').textContent='Checking content…';setStatus('Verifying the signed content manifest and checking all question banks…');
+   pendingNativeUpdate='u'+Date.now().toString(36);
+   try{window.SkyLeadUpdates.checkAndInstall(pendingNativeUpdate)}
+   catch(error){pendingNativeUpdate=null;check.disabled=false;setStatus('Could not start the secure update. Try again.',true);check.querySelector('span').textContent='Try again';}
+   return;
+  }
+  check.disabled=true;check.dataset.action='check';check.querySelector('span').textContent='Checking…';setStatus('Checking the website release manifest…');
   try{
    const data=await loadRelease(true);
    if(data.version!==CURRENT_VERSION){
-    setStatus('A newer release manifest is available. Refresh this page to load it.');
+    setStatus('A newer website release is available. Refresh this page to load it.');
     check.querySelector('span').textContent='Refresh page';
     check.dataset.action='refresh';
    }else{
-    setStatus('The release manifest matches this page version. Hosting deployment status is not verified by this check.');
+    setStatus('The website release manifest matches this page version. Question-bank data is not updated by this website check.');
     check.querySelector('span').textContent='Check again';
     check.dataset.action='check';
    }
