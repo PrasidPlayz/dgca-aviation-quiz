@@ -75,10 +75,17 @@ class SignedContentManifestVerifierTest {
     }
 
     @Test fun rejectsTamperedPayload() {
-        val signed = envelope(validPayload())
-        val altered = String(signed, StandardCharsets.UTF_8).replace("\"payload\":\"", "\"payload\":\"A")
+        val signedEnvelope = JSONObject(String(envelope(validPayload()), StandardCharsets.UTF_8))
+        val decodedPayload = Base64.getUrlDecoder().decode(signedEnvelope.getString("payload"))
+        decodedPayload[0] = (decodedPayload[0].toInt() xor 1).toByte()
+        signedEnvelope.put(
+            "payload",
+            Base64.getUrlEncoder().withoutPadding().encodeToString(decodedPayload)
+        )
         assertThrows(SecurityException::class.java) {
-            SignedContentManifestVerifier.verify(altered.toByteArray(), keys, now)
+            SignedContentManifestVerifier.verify(
+                signedEnvelope.toString().toByteArray(StandardCharsets.UTF_8), keys, now
+            )
         }
     }
 
