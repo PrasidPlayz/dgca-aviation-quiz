@@ -347,7 +347,7 @@ class MainActivity : Activity() {
      * requests. No PDFs, arbitrary paths, HTML, scripts, or other downloaded files are served.
      * A missing downloaded bank transparently falls back to the immutable APK asset.
      */
-    private class VerifiedContentPathHandler(context: Context) : WebViewAssetLoader.PathHandler {
+    private class VerifiedContentPathHandler(private val context: Context) : WebViewAssetLoader.PathHandler {
         private val activeDirectory = File(context.filesDir, "verified-content/active")
         private val assets = context.assets
 
