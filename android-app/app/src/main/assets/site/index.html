@@ -1770,6 +1770,26 @@ async function skyleadTransition(title,tone,phase,onCovered){
  document.getElementById('openQuestionBanks')?.addEventListener('click',()=>openApp('banks'));
  document.getElementById('openResources')?.addEventListener('click',()=>openApp('resources'));
  returnButton?.addEventListener('click',showHub);
+
+ // Native Android back follows the visible SkyLead screen hierarchy instead of
+ // exiting the Activity while the single-page app is showing an internal screen.
+ window.skyleadAndroidBack=()=>{
+  const patch=document.getElementById('slPatchOverlay');
+  if(patch&&!patch.hidden){document.getElementById('slPatchClose')?.click();return true;}
+  const confirm=document.getElementById('atplConfirmModal');
+  if(confirm&&confirm.getAttribute('aria-hidden')==='false'){
+   document.getElementById('atplConfirmNo')?.click();return true;
+  }
+  const quiz=document.getElementById('quiz');
+  const results=document.getElementById('results');
+  const resources=document.getElementById('cplResourcesView');
+  const home=document.getElementById('home');
+  const visible=el=>!!el&&!el.classList.contains('hidden')&&!el.hidden;
+  if(visible(quiz)){document.getElementById('headerQuizHome')?.click();return true;}
+  if(visible(results)){document.getElementById('resultsHome')?.click();return true;}
+  if(visible(resources)||visible(home)){returnButton?.click();return true;}
+  return false;
+ };
 })();
 </script>
 <button class="sl-release-tab" id="slReleaseTab" type="button" aria-label="Open updates and patch notes" aria-expanded="false" aria-controls="slReleasePopover" title="Updates">
