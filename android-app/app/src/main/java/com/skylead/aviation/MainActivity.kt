@@ -8,6 +8,10 @@ import java.io.File
 import android.graphics.Color
 import android.net.Uri
 import android.os.Bundle
+import android.os.Build
+import android.view.WindowInsets
+import android.window.OnBackInvokedCallback
+import android.window.OnBackInvokedDispatcher
 import android.view.Gravity
 import android.view.View
 import android.webkit.WebChromeClient
@@ -33,14 +37,43 @@ class MainActivity : Activity() {
     private lateinit var webView: WebView
     private lateinit var root: FrameLayout
     private lateinit var assetLoader: WebViewAssetLoader
+    private var backInvokedCallback: OnBackInvokedCallback? = null
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         window.statusBarColor = Color.rgb(7, 17, 30)
         window.navigationBarColor = Color.rgb(7, 17, 30)
-        root = FrameLayout(this)
+        root = FrameLayout(this).apply {
+            setBackgroundColor(Color.rgb(7, 17, 30))
+            // Android 15+ enforces edge-to-edge for modern target SDKs. Keep the
+            // WebView below the status bar/cutout and above the navigation bar.
+            setOnApplyWindowInsetsListener { view, insets ->
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                    val safeInsets = insets.getInsets(
+                        WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout()
+                    )
+                    view.setPadding(safeInsets.left, safeInsets.top, safeInsets.right, safeInsets.bottom)
+                } else {
+                    @Suppress("DEPRECATION")
+                    view.setPadding(
+                        insets.systemWindowInsetLeft,
+                        insets.systemWindowInsetTop,
+                        insets.systemWindowInsetRight,
+                        insets.systemWindowInsetBottom
+                    )
+                }
+                insets
+            }
+        }
         setContentView(root)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            backInvokedCallback = OnBackInvokedCallback { navigateBackOrFinish() }
+            onBackInvokedDispatcher.registerOnBackInvokedCallback(
+                OnBackInvokedDispatcher.PRIORITY_DEFAULT,
+                backInvokedCallback!!
+            )
+        }
 
         assetLoader = WebViewAssetLoader.Builder()
             .setDomain(APP_ASSET_HOST)
@@ -210,10 +243,26 @@ class MainActivity : Activity() {
         super.onSaveInstanceState(outState)
     }
 
-    @Deprecated("Handled by the Android system back dispatcher")
+    @Deprecated("Use the platform back dispatcher on Android 13+")
     override fun onBackPressed() {
-        if (::webView.isInitialized && webView.canGoBack()) webView.goBack()
-        else super.onBackPressed()
+        navigateBackOrFinish()
+    }
+
+    private fun navigateBackOrFinish() {
+        if (::webView.isInitialized && webView.canGoBack()) {
+            webView.goBack()
+        } else {
+            finish()
+        }
+    }
+
+    override fun onDestroy() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            backInvokedCallback?.let {
+                onBackInvokedDispatcher.unregisterOnBackInvokedCallback(it)
+            }
+        }
+        super.onDestroy()
     }
 
     companion object { private const val APP_ASSET_HOST = "appassets.androidplatform.net" }
