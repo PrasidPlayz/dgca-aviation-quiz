@@ -1,0 +1,5069 @@
+{
+  "title": "DGCA Aviation Instruments & General Navigation",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Airspeed Indicator (ASI)",
+      "start": 1,
+      "end": 20
+    },
+    {
+      "id": 2,
+      "title": "Pressure Altimeter",
+      "start": 21,
+      "end": 40
+    },
+    {
+      "id": 3,
+      "title": "High-Speed Flight & Machmeter",
+      "start": 41,
+      "end": 60
+    },
+    {
+      "id": 4,
+      "title": "Vertical Speed Indicator (VSI), IVSI & ADC",
+      "start": 61,
+      "end": 80
+    },
+    {
+      "id": 5,
+      "title": "Gyroscopes & Flight Instruments",
+      "start": 81,
+      "end": 100
+    },
+    {
+      "id": 6,
+      "title": "Inertial Navigation System (INS) & Turn Rates",
+      "start": 101,
+      "end": 120
+    },
+    {
+      "id": 7,
+      "title": "VOR Navigation",
+      "start": 121,
+      "end": 140
+    },
+    {
+      "id": 8,
+      "title": "General Navigation Formulae & Problems",
+      "start": 141,
+      "end": 160
+    },
+    {
+      "id": 9,
+      "title": "The Earth, Directions & Chart Projections",
+      "start": 161,
+      "end": 180
+    },
+    {
+      "id": 10,
+      "title": "Mass, Balance & Payload Calculations",
+      "start": 181,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "The Airspeed Indicator (ASI) is fundamentally a differential pressure gauge that measures:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Static pressure only"
+        },
+        {
+          "value": "B",
+          "label": "Ambient air density"
+        },
+        {
+          "value": "C",
+          "label": "Pitot pressure minus Static pressure (Dynamic pressure)"
+        },
+        {
+          "value": "D",
+          "label": "Pitot pressure plus Static pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An airspeed indicator compares pitot (total) pressure with static pressure. Their difference is dynamic pressure, which varies with the aircraft's speed through the air. In symbols, q = Pt − Ps."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "In an ASI, which pressure is fed inside the flexible metal capsule (diaphragm)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Static pressure"
+        },
+        {
+          "value": "B",
+          "label": "Cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "Vacuum pressure"
+        },
+        {
+          "value": "D",
+          "label": "Pitot (Total) pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pitot (total) pressure is fed into the ASI capsule, while static pressure surrounds the capsule inside the instrument case. The pressure difference makes the capsule expand or contract and drives the pointer."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "What are the ISA MSL calibration values for a standard Airspeed Indicator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1013.25 hPa, +15°C, 1.225 kg/m3"
+        },
+        {
+          "value": "B",
+          "label": "1013.25 kg/m3, +15°C, 1.225 hPa"
+        },
+        {
+          "value": "C",
+          "label": "1000 hPa, 0°C, 1.000 kg/m3"
+        },
+        {
+          "value": "D",
+          "label": "29.92 hPa, +15°C, 1.225 kg/m3"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ISA mean sea-level reference conditions are 1013.25 hPa, +15°C and 1.225 kg/m³. These are standard reference values used for instrument calibration and performance calculations."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "Calibrated Airspeed (CAS) is Indicated Airspeed (IAS) corrected for:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Compressibility error only"
+        },
+        {
+          "value": "B",
+          "label": "Density and Temperature errors"
+        },
+        {
+          "value": "C",
+          "label": "Instrument and Position (Pressure) errors"
+        },
+        {
+          "value": "D",
+          "label": "Wind velocity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Calibrated Airspeed is Indicated Airspeed corrected for instrument error and position error. Instrument error comes from the mechanism; position error comes from pressure disturbances around the pitot-static sensing points."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "question": "Equivalent Airspeed (EAS) is obtained by correcting CAS for:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Density error"
+        },
+        {
+          "value": "B",
+          "label": "Compressibility error"
+        },
+        {
+          "value": "C",
+          "label": "Position error"
+        },
+        {
+          "value": "D",
+          "label": "Instrument error"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Equivalent Airspeed is CAS corrected for compressibility effects. The usual sequence is IAS → CAS (instrument and position corrections) → EAS (compressibility correction) → TAS (density correction)."
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "question": "True Airspeed (TAS) is obtained by correcting EAS for:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Instrument friction"
+        },
+        {
+          "value": "B",
+          "label": "Compressibility"
+        },
+        {
+          "value": "C",
+          "label": "Air density (altitude and temperature)"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic variation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "True Airspeed is Equivalent Airspeed corrected for the effect of air density. At a given EAS, the aircraft must move faster through thinner air to produce the same aerodynamic pressure. Density varies mainly with altitude and temperature. Remember the sequence: IAS → CAS → EAS → TAS."
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "question": "As an aircraft climbs at a constant IAS in ISA conditions, its TAS will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Remain constant"
+        },
+        {
+          "value": "B",
+          "label": "Increase by approximately 1.75%–2% per 1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "Decrease by 2% per 1000 ft"
+        },
+        {
+          "value": "D",
+          "label": "Drop to zero at the tropopause"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At constant IAS in ISA conditions, TAS increases as the aircraft climbs because air density decreases. A useful rule of thumb in the lower atmosphere is roughly 2% more TAS per 1,000 ft for the same IAS. The exact relationship depends on the atmospheric conditions."
+    },
+    {
+      "id": 8,
+      "section": 1,
+      "question": "An aircraft flies at 10,000 ft ISA with an EAS of 200 kts. Using the rule of thumb, its approximate TAS is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "240 kts"
+        },
+        {
+          "value": "B",
+          "label": "220 kts"
+        },
+        {
+          "value": "C",
+          "label": "160 kts"
+        },
+        {
+          "value": "D",
+          "label": "200 kts"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At 10,000 ft, the rule of thumb gives an increase of about 20%: 200 kt × 1.20 = 240 kt. This is an approximation for quick mental calculations, not a substitute for a proper TAS calculation using pressure and temperature."
+    },
+    {
+      "id": 9,
+      "section": 1,
+      "question": "If the static vent becomes blocked and the aircraft subsequently climbs, the ASI will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read accurately"
+        },
+        {
+          "value": "B",
+          "label": "Over-read"
+        },
+        {
+          "value": "C",
+          "label": "Drop immediately to zero"
+        },
+        {
+          "value": "D",
+          "label": "Under-read"
+        }
+      ],
+      "answer": "D",
+      "explanation": "With the static source blocked, the ASI case traps the pressure from the moment of blockage. During a climb, outside static pressure falls but the trapped case pressure stays higher. The pressure difference across the ASI mechanism becomes too small, so the instrument under-reads."
+    },
+    {
+      "id": 10,
+      "section": 1,
+      "question": "If the static vent becomes blocked and the aircraft descends, the ASI will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read zero"
+        },
+        {
+          "value": "B",
+          "label": "Over-read"
+        },
+        {
+          "value": "C",
+          "label": "Under-read"
+        },
+        {
+          "value": "D",
+          "label": "Remain frozen"
+        }
+      ],
+      "answer": "B",
+      "explanation": "With the static source blocked, the case retains the pressure present at the time of blockage. During a descent, outside static pressure rises while the trapped case pressure remains lower. This makes the pitot-to-case pressure difference too large, so the ASI over-reads."
+    },
+    {
+      "id": 11,
+      "section": 1,
+      "question": "If the pitot tube (and its drain hole) becomes completely blocked and the aircraft climbs, the ASI will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Over-read (acting like an altimeter)"
+        },
+        {
+          "value": "B",
+          "label": "Oscillate randomly"
+        },
+        {
+          "value": "C",
+          "label": "Under-read"
+        },
+        {
+          "value": "D",
+          "label": "Remain constant"
+        }
+      ],
+      "answer": "A",
+      "explanation": "When both the pitot opening and drain are blocked, total pressure is trapped in the pitot line. In a climb, static pressure falls while trapped total pressure remains nearly fixed, increasing the pressure difference sensed by the ASI. It therefore over-reads, behaving somewhat like an altimeter."
+    },
+    {
+      "id": 12,
+      "section": 1,
+      "question": "If the pitot tube (and drain hole) is blocked and the aircraft descends, the ASI will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Over-read"
+        },
+        {
+          "value": "B",
+          "label": "Under-read"
+        },
+        {
+          "value": "C",
+          "label": "Indicate TAS"
+        },
+        {
+          "value": "D",
+          "label": "Read accurately"
+        }
+      ],
+      "answer": "B",
+      "explanation": "With the pitot opening and drain blocked, total pressure remains trapped. During a descent, outside static pressure rises toward the trapped total pressure, reducing the pressure difference across the ASI. The indicated airspeed therefore decreases and under-reads."
+    },
+    {
+      "id": 13,
+      "section": 1,
+      "question": "A leak in the pitot tube line inside an unpressurised or pressurised aircraft will cause the ASI to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Over-read"
+        },
+        {
+          "value": "B",
+          "label": "Indicate Mach number"
+        },
+        {
+          "value": "C",
+          "label": "Read accurately"
+        },
+        {
+          "value": "D",
+          "label": "Under-read"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A leak in the pitot line allows total pressure to escape, so the pressure delivered to the ASI capsule is lower than it should be. The sensed pitot-static difference is reduced and the ASI under-reads. The basic effect is the loss of pitot pressure, regardless of whether the aircraft is pressurised."
+    },
+    {
+      "id": 14,
+      "section": 1,
+      "question": "A leak in the static line inside an UNPRESSURISED aircraft causes the ASI to over-read because of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increased pitot pressure"
+        },
+        {
+          "value": "B",
+          "label": "High cabin pressure"
+        },
+        {
+          "value": "C",
+          "label": "Aerodynamic suction lowering cabin pressure below ambient static"
+        },
+        {
+          "value": "D",
+          "label": "Compressibility"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In an unpressurised aircraft, a static-line leak inside the fuselage can expose the instrument to cabin pressure. Aerodynamic suction can make cabin pressure lower than the true outside static pressure. The lower case pressure increases the pitot-to-static differential, causing an over-read."
+    },
+    {
+      "id": 15,
+      "section": 1,
+      "question": "A leak in the static line inside a PRESSURISED aircraft causes the ASI to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Under-read"
+        },
+        {
+          "value": "B",
+          "label": "Read accurately"
+        },
+        {
+          "value": "C",
+          "label": "Read zero"
+        },
+        {
+          "value": "D",
+          "label": "Over-read"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In a pressurised aircraft, cabin pressure is normally higher than outside ambient static pressure. If a static-line leak exposes the instruments to cabin pressure, the pressure around the ASI capsule becomes too high. This reduces the sensed differential pressure and causes an under-read."
+    },
+    {
+      "id": 16,
+      "section": 1,
+      "question": "Why is an over-reading ASI considered more dangerous than an under-reading ASI during approach?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel consumption increases"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft may exceed VNE"
+        },
+        {
+          "value": "C",
+          "label": "The flaps cannot be extended"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft will stall at a higher indicated airspeed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An over-reading ASI shows a speed higher than the aircraft's actual speed. On approach, the pilot may believe the aircraft is safely above the stall speed while the true airspeed is already too low. The aircraft can therefore stall while the ASI still indicates a seemingly higher speed."
+    },
+    {
+      "id": 17,
+      "section": 1,
+      "question": "On an ASI dial, the lower limit of the White Arc represents:",
+      "options": [
+        {
+          "value": "A",
+          "label": "VNO"
+        },
+        {
+          "value": "B",
+          "label": "VS1"
+        },
+        {
+          "value": "C",
+          "label": "VSO (stall speed in landing configuration)"
+        },
+        {
+          "value": "D",
+          "label": "VFE"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The white arc is the flap operating range. Its lower limit is VSO, the stall speed or minimum steady-flight speed in the landing configuration. VS1 is the corresponding reference stall speed in a specified configuration, commonly the clean configuration, and is associated with the green arc's lower limit."
+    },
+    {
+      "id": 18,
+      "section": 1,
+      "question": "Which V-speed denotes the Maximum Structural Cruising Speed (upper limit of the Green Arc)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "VNE"
+        },
+        {
+          "value": "B",
+          "label": "VLE"
+        },
+        {
+          "value": "C",
+          "label": "VLO"
+        },
+        {
+          "value": "D",
+          "label": "VNO"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VNO is the maximum structural cruising speed and marks the upper limit of the green arc. The green arc is the normal operating range; above VNO, operation is generally restricted to smooth air and with caution. VNE is the never-exceed speed, shown by the red radial line."
+    },
+    {
+      "id": 19,
+      "section": 1,
+      "question": "The maximum speed at which the landing gear may be raised or lowered is designated as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "VLO"
+        },
+        {
+          "value": "B",
+          "label": "VS1"
+        },
+        {
+          "value": "C",
+          "label": "VLE"
+        },
+        {
+          "value": "D",
+          "label": "VFE"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VLO is the maximum speed at which the landing gear may be operated, meaning raised or lowered. VLE is the maximum speed at which the aircraft may fly with the gear extended. The distinction is gear movement versus gear already down."
+    },
+    {
+      "id": 20,
+      "section": 1,
+      "question": "The Red Radial Line on an Airspeed Indicator dial marks:",
+      "options": [
+        {
+          "value": "A",
+          "label": "VSO"
+        },
+        {
+          "value": "B",
+          "label": "VNE (Never Exceed Speed)"
+        },
+        {
+          "value": "C",
+          "label": "VNO"
+        },
+        {
+          "value": "D",
+          "label": "VFE"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The red radial line marks VNE, the never-exceed speed. It is the maximum speed that must not be exceeded because structural or aerodynamic limits may be compromised. VNO is the top of the green arc, not the red line."
+    },
+    {
+      "id": 21,
+      "section": 2,
+      "question": "In a Pressure Altimeter, the aneroid capsule is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Open to static pressure"
+        },
+        {
+          "value": "B",
+          "label": "Connected to Pitot pressure"
+        },
+        {
+          "value": "C",
+          "label": "Evacuated and sealed, prevented from collapsing by a leaf spring"
+        },
+        {
+          "value": "D",
+          "label": "Filled with mercury"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pressure altimeter uses sealed, evacuated aneroid capsules. Outside static pressure acts on the capsule from the instrument case; as pressure changes, the capsule expands or contracts against its internal spring and moves the indicating mechanism. It is not connected to pitot pressure."
+    },
+    {
+      "id": 22,
+      "section": 2,
+      "question": "As an aircraft climbs, static pressure inside the altimeter case decreases, causing the aneroid capsule to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rotate"
+        },
+        {
+          "value": "B",
+          "label": "Remain rigid"
+        },
+        {
+          "value": "C",
+          "label": "Expand"
+        },
+        {
+          "value": "D",
+          "label": "Contract"
+        }
+      ],
+      "answer": "C",
+      "explanation": "During a climb, outside static pressure decreases. The pressure inside the sealed aneroid capsule is lower than the pressure that would otherwise be acting on it, so the capsule expands. Linkages convert this expansion into an increasing altitude indication."
+    },
+    {
+      "id": 23,
+      "section": 2,
+      "question": "A Sensitive Altimeter typically employs:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Two or three aneroid capsules, a bi-metallic temperature compensator, and jewelled bearings"
+        },
+        {
+          "value": "B",
+          "label": "A single capsule"
+        },
+        {
+          "value": "C",
+          "label": "A laser gyro"
+        },
+        {
+          "value": "D",
+          "label": "A dash-pot piston"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A sensitive altimeter uses multiple aneroid capsules to obtain sufficient movement and sensitivity from small pressure changes. Temperature compensation and low-friction precision bearings help reduce errors and improve indication. Exact construction varies by instrument design."
+    },
+    {
+      "id": 24,
+      "section": 2,
+      "question": "In a Servo-Assisted Altimeter, lag error is virtually eliminated by using:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A capillary metering unit"
+        },
+        {
+          "value": "B",
+          "label": "An Electromagnetic (EM) induction pick-off device"
+        },
+        {
+          "value": "C",
+          "label": "A mercury column"
+        },
+        {
+          "value": "D",
+          "label": "A thicker leaf spring"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A servo-assisted altimeter uses an electromagnetic pick-off to detect very small movements of the sensing element and drive the indication through a servo system. This reduces the mechanical loading and lag associated with directly driving the display through a conventional linkage."
+    },
+    {
+      "id": 25,
+      "section": 2,
+      "question": "What is the permissible tolerance of a Servo-Assisted Altimeter at Mean Sea Level?",
+      "options": [
+        {
+          "value": "A",
+          "label": "±200 ft"
+        },
+        {
+          "value": "B",
+          "label": "±100 ft"
+        },
+        {
+          "value": "C",
+          "label": "±30 ft"
+        },
+        {
+          "value": "D",
+          "label": "±10 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The answer in this question bank is ±30 ft at mean sea level. Treat this as the stated syllabus/instrument-tolerance figure for this question, not a universal tolerance for every altimeter: allowable errors depend on the applicable instrument standard, test point and aircraft installation."
+    },
+    {
+      "id": 26,
+      "section": 2,
+      "question": "Due to mechanical lag error during a rapid descent, a conventional altimeter will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read zero"
+        },
+        {
+          "value": "B",
+          "label": "Over-read"
+        },
+        {
+          "value": "C",
+          "label": "Read accurately"
+        },
+        {
+          "value": "D",
+          "label": "Under-read"
+        }
+      ],
+      "answer": "B",
+      "explanation": "During a rapid descent, outside static pressure is increasing. A conventional altimeter mechanism cannot respond instantly, so its indication lags behind the actual pressure change and temporarily remains higher than the correct value. It therefore over-reads during the descent."
+    },
+    {
+      "id": 27,
+      "section": 2,
+      "question": "Per DGCA syllabus, Hysteresis error in an altimeter capsule:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Is eliminated by setting QNH"
+        },
+        {
+          "value": "B",
+          "label": "Decreases with flight time"
+        },
+        {
+          "value": "C",
+          "label": "Occurs only on the ground"
+        },
+        {
+          "value": "D",
+          "label": "Increases with flight time"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hysteresis is the tendency of an aneroid capsule to follow a slightly different pressure-versus-deflection path depending on whether pressure is increasing or decreasing. It is a mechanical material-history effect, not something corrected by selecting QNH. The option's wording that it 'increases with flight time' is a simplified syllabus statement; the underlying principle is path-dependent lag."
+    },
+    {
+      "id": 28,
+      "section": 2,
+      "question": "If an aircraft flies from a High Pressure area to a Low Pressure area without resetting the altimeter sub-scale, the altimeter will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Under-read (safe)"
+        },
+        {
+          "value": "B",
+          "label": "Over-read (true altitude is dangerously lower than indicated)"
+        },
+        {
+          "value": "C",
+          "label": "Read accurately"
+        },
+        {
+          "value": "D",
+          "label": "Freeze"
+        }
+      ],
+      "answer": "B",
+      "explanation": "When flying from high pressure to low pressure without resetting the sub-scale, the altimeter retains the higher pressure setting. The lower atmospheric pressure makes the aircraft's true altitude lower than the indicated altitude. This is the classic warning: 'From high to low, look out below.'"
+    },
+    {
+      "id": 29,
+      "section": 2,
+      "question": "Flying into air that is colder than ISA causes the pressure altimeter to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Over-read by approximately 4% per 10°C ISA deviation"
+        },
+        {
+          "value": "B",
+          "label": "Under-read by 4% per 10°C"
+        },
+        {
+          "value": "C",
+          "label": "Read true altitude"
+        },
+        {
+          "value": "D",
+          "label": "Over-read by 1% per 10°C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In air colder than ISA, pressure levels are closer together vertically than the standard atmosphere assumes. With the same indicated pressure altitude, the aircraft is therefore lower in true altitude than the altimeter indicates. The approximate 4% per 10°C rule is a rule of thumb; the exact error depends on the height above the reference level and the temperature profile."
+    },
+    {
+      "id": 30,
+      "section": 2,
+      "question": "An aircraft flies at an Indicated Altitude of 10,000 ft (QNH set, station at MSL) where OAT is −25°C (ISA = −5°C). What is its approximate True Altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "10,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "9,200 ft"
+        },
+        {
+          "value": "C",
+          "label": "8,500 ft"
+        },
+        {
+          "value": "D",
+          "label": "10,800 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The air is 20°C colder than ISA (−25°C actual versus −5°C ISA). Using the approximate 4% per 10°C rule, the altitude error is about 8% of 10,000 ft, or 800 ft. True altitude ≈ 10,000 − 800 = 9,200 ft. This is an approximation, not a precise cold-temperature correction."
+    },
+    {
+      "id": 31,
+      "section": 2,
+      "question": "If the static vent becomes blocked in an unpressurised aircraft, an emergency alternate static source can be obtained by breaking the glass of the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Turn & Slip Indicator"
+        },
+        {
+          "value": "B",
+          "label": "Altimeter"
+        },
+        {
+          "value": "C",
+          "label": "Artificial Horizon"
+        },
+        {
+          "value": "D",
+          "label": "Vertical Speed Indicator (VSI)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The question refers to an emergency alternate static source obtained from cockpit pressure by opening the VSI case. The cockpit pressure may differ from outside static pressure, so the indications can change and require correction. In real operations, use only the alternate-static procedure approved in the aircraft flight manual or POH; do not break an instrument glass unless the aircraft procedure specifically directs it."
+    },
+    {
+      "id": 32,
+      "section": 2,
+      "question": "A leak in the static line inside a pressurised aircraft cabin will cause the altimeter to indicate:",
+      "options": [
+        {
+          "value": "A",
+          "label": "True Altitude"
+        },
+        {
+          "value": "B",
+          "label": "Over-reading by 1000 ft"
+        },
+        {
+          "value": "C",
+          "label": "Cabin Altitude (severe under-reading)"
+        },
+        {
+          "value": "D",
+          "label": "Zero"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A static-line leak into a pressurised cabin can expose the altimeter to cabin pressure instead of outside ambient pressure. Cabin pressure is normally higher, so the altimeter interprets it as being at a lower altitude and under-reads, tending to indicate cabin altitude."
+    },
+    {
+      "id": 33,
+      "section": 2,
+      "question": "What is the approximate height change corresponding to 1 hPa at Mean Sea Level (MSL) and at 18,000 ft respectively?",
+      "options": [
+        {
+          "value": "A",
+          "label": "27 ft and 50 ft"
+        },
+        {
+          "value": "B",
+          "label": "50 ft and 27 ft"
+        },
+        {
+          "value": "C",
+          "label": "30 ft and 30 ft"
+        },
+        {
+          "value": "D",
+          "label": "10 ft and 64 ft"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The pressure change represented by 1 hPa corresponds to a greater vertical distance at higher altitude because the air is less dense. The approximate values used here are 27 ft per hPa near MSL and about 50 ft per hPa around 18,000 ft. These are approximations, not a constant conversion at all levels."
+    },
+    {
+      "id": 34,
+      "section": 2,
+      "question": "The vertical distance of a level or point measured from Mean Sea Level (MSL) is defined as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altitude"
+        },
+        {
+          "value": "B",
+          "label": "Flight Level"
+        },
+        {
+          "value": "C",
+          "label": "Pressure Altitude"
+        },
+        {
+          "value": "D",
+          "label": "Height"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Altitude is the vertical distance of a point or level above mean sea level. Height is measured above a specified datum, such as the ground or aerodrome, while flight level is a pressure-altitude surface referenced to the standard pressure setting."
+    },
+    {
+      "id": 35,
+      "section": 2,
+      "question": "When QFE is set on the altimeter sub-scale, the altimeter reads:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aerodrome elevation on ground and Altitude in flight"
+        },
+        {
+          "value": "B",
+          "label": "Pressure Altitude on ground"
+        },
+        {
+          "value": "C",
+          "label": "Flight Level in flight"
+        },
+        {
+          "value": "D",
+          "label": "Zero on ground and Height above aerodrome in flight"
+        }
+      ],
+      "answer": "D",
+      "explanation": "With QFE set, the altimeter is referenced to the aerodrome pressure. It reads approximately zero at the QFE reference aerodrome and indicates height above that aerodrome in flight. This differs from QNH, which gives altitude above mean sea level."
+    },
+    {
+      "id": 36,
+      "section": 2,
+      "question": "QNH is defined as aerodrome pressure reduced to MSL taking into account:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dew point temperature"
+        },
+        {
+          "value": "B",
+          "label": "Wind speed"
+        },
+        {
+          "value": "C",
+          "label": "Actual prevailing temperature"
+        },
+        {
+          "value": "D",
+          "label": "ISA conditions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "QNH is the aerodrome atmospheric pressure reduced to mean sea level using the standard/ISA temperature assumption. It allows the altimeter to indicate aerodrome elevation when the aircraft is on the aerodrome reference level. It is not reduced using the actual prevailing temperature."
+    },
+    {
+      "id": 37,
+      "section": 2,
+      "question": "Given Pressure Altitude = 4,000 ft and OAT = +27°C (ISA = +7°C), calculate the Density Altitude (using 120 ft/°C):",
+      "options": [
+        {
+          "value": "A",
+          "label": "4,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "6,400 ft"
+        },
+        {
+          "value": "C",
+          "label": "1,600 ft"
+        },
+        {
+          "value": "D",
+          "label": "7,200 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Density altitude ≈ pressure altitude + 120 × (OAT − ISA temperature). The temperature is 20°C above ISA, so the correction is 120 × 20 = 2,400 ft. Density altitude ≈ 4,000 + 2,400 = 6,400 ft. Hotter-than-standard air is less dense and behaves like a higher altitude."
+    },
+    {
+      "id": 38,
+      "section": 2,
+      "question": "The Transition Altitude (TA) in India is commonly:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "2,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "4,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "18,000 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The question bank uses 4,000 ft as the commonly taught Indian transition-altitude figure. However, transition altitude is published for the relevant aerodrome or area and must be checked in current AIP/NOTAM information; it is not a universal value for every location in India."
+    },
+    {
+      "id": 39,
+      "section": 2,
+      "question": "When climbing through the Transition Altitude (TA), a pilot resets the altimeter from:",
+      "options": [
+        {
+          "value": "A",
+          "label": "QNH to QFE"
+        },
+        {
+          "value": "B",
+          "label": "QFE to QFF"
+        },
+        {
+          "value": "C",
+          "label": "STD (1013.25) to QNH"
+        },
+        {
+          "value": "D",
+          "label": "QNH to STD (1013.25 hPa)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "When climbing through the transition altitude, the pilot changes the altimeter setting from local QNH to the standard pressure setting, 1013.25 hPa, and thereafter refers to flight levels. On descent, the reverse change is made at the transition level."
+    },
+    {
+      "id": 40,
+      "section": 2,
+      "question": "The airspace between the Transition Altitude and the Transition Level is known as the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transition Layer"
+        },
+        {
+          "value": "B",
+          "label": "Control Zone"
+        },
+        {
+          "value": "C",
+          "label": "Terminal Area"
+        },
+        {
+          "value": "D",
+          "label": "Stratopause"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The transition layer is the vertical airspace between the transition altitude and the transition level. Aircraft climbing through it use standard pressure above the transition altitude; aircraft descending through it change to the local altimeter setting at the transition level."
+    },
+    {
+      "id": 41,
+      "section": 3,
+      "question": "The Critical Mach Number (MCRIT) is defined as the lowest aircraft Mach number at which:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Shock waves disappear"
+        },
+        {
+          "value": "B",
+          "label": "Airflow over any part of the aircraft first reaches the local speed of sound"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft stalls"
+        },
+        {
+          "value": "D",
+          "label": "The entire aircraft reaches Mach 1.0"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Critical Mach number is the lowest free-stream Mach number at which airflow over any part of the aircraft first reaches Mach 1. Local acceleration over the wing can make the airflow sonic before the aircraft itself reaches Mach 1. Shock waves and compressibility effects can then develop."
+    },
+    {
+      "id": 42,
+      "section": 3,
+      "question": "The Local Speed of Sound (LSS) in air depends solely upon:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Absolute temperature (in Kelvin)"
+        },
+        {
+          "value": "B",
+          "label": "Air density"
+        },
+        {
+          "value": "C",
+          "label": "Relative humidity"
+        },
+        {
+          "value": "D",
+          "label": "Atmospheric pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For dry air, the local speed of sound is determined by the absolute temperature of the air. Pressure and density do not independently determine it when temperature is specified. Use Kelvin, not Celsius, in the square-root relationship."
+    },
+    {
+      "id": 43,
+      "section": 3,
+      "question": "Which formula correctly calculates the Local Speed of Sound (LSS) in knots?",
+      "options": [
+        {
+          "value": "A",
+          "label": "LSS = 38.95 × T (in °C)"
+        },
+        {
+          "value": "B",
+          "label": "LSS = 1.98 × √T"
+        },
+        {
+          "value": "C",
+          "label": "LSS = 38.95 × √T (in Kelvin)"
+        },
+        {
+          "value": "D",
+          "label": "LSS = 661 / √T"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The approximate relationship is LSS = 38.95 × √T(K), giving speed in knots. The square root is essential because the speed of sound is proportional to the square root of absolute temperature. Never substitute Celsius directly."
+    },
+    {
+      "id": 44,
+      "section": 3,
+      "question": "In ISA conditions, the Local Speed of Sound at Mean Sea Level (+15°C) is approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "760 kts"
+        },
+        {
+          "value": "B",
+          "label": "573 kts"
+        },
+        {
+          "value": "C",
+          "label": "661 kts"
+        },
+        {
+          "value": "D",
+          "label": "600 kts"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At ISA sea-level temperature of 288.15 K (+15°C), the local speed of sound is approximately 661 kt. This is the familiar standard sea-level value; it changes with temperature at altitude."
+    },
+    {
+      "id": 45,
+      "section": 3,
+      "question": "In ISA conditions at 40,000 ft (−56.5°C), the Local Speed of Sound is approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "573 kts"
+        },
+        {
+          "value": "B",
+          "label": "873 kts"
+        },
+        {
+          "value": "C",
+          "label": "450 kts"
+        },
+        {
+          "value": "D",
+          "label": "661 kts"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At the ISA tropopause temperature of about −56.5°C, absolute temperature is about 216.65 K. Since speed of sound varies with √T, the value falls to approximately 573 kt."
+    },
+    {
+      "id": 46,
+      "section": 3,
+      "question": "An aircraft flies at Mach 0.80 where the OAT is −43°C (230 K, √230 ≈ 15.17). What is its TAS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "473 kts"
+        },
+        {
+          "value": "B",
+          "label": "529 kts"
+        },
+        {
+          "value": "C",
+          "label": "410 kts"
+        },
+        {
+          "value": "D",
+          "label": "591 kts"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mach number is TAS divided by local speed of sound. LSS ≈ 38.95 × √230 ≈ 591 kt; TAS = 0.80 × 591 ≈ 473 kt. The temperature must be converted to Kelvin before using the formula."
+    },
+    {
+      "id": 47,
+      "section": 3,
+      "question": "A Machmeter is mechanically a combination of which two instruments?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altimeter and Gyro"
+        },
+        {
+          "value": "B",
+          "label": "VSI and Compass"
+        },
+        {
+          "value": "C",
+          "label": "ASI and VSI"
+        },
+        {
+          "value": "D",
+          "label": "ASI and Pressure Altimeter"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A conventional Machmeter combines an airspeed-sensing system with a pressure-altitude/static-pressure sensing element. The ASI-related part responds to pitot-static pressure difference, while the altimeter capsule responds to static pressure, allowing the instrument to indicate the ratio of TAS to local speed of sound."
+    },
+    {
+      "id": 48,
+      "section": 3,
+      "question": "In terms of pressures, Mach Number is a function of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pitot + Static"
+        },
+        {
+          "value": "B",
+          "label": "Dynamic × Static"
+        },
+        {
+          "value": "C",
+          "label": "Static / Pitot"
+        },
+        {
+          "value": "D",
+          "label": "(Pitot − Static) / Static"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mach number can be expressed using pitot (total) pressure and static pressure. The pitot-static difference represents impact pressure; comparing that difference with static pressure gives the pressure ratio from which Mach is determined. The simplified expression in the option is (Pitot − Static) / Static."
+    },
+    {
+      "id": 49,
+      "section": 3,
+      "question": "Which pitot-static instrument is NOT calibrated to ISA and has no Density, Temperature, or Compressibility errors?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Machmeter"
+        },
+        {
+          "value": "B",
+          "label": "Instantaneous VSI"
+        },
+        {
+          "value": "C",
+          "label": "Pressure Altimeter"
+        },
+        {
+          "value": "D",
+          "label": "Airspeed Indicator"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A Machmeter is designed to indicate Mach using pressure relationships rather than an ISA-calibrated airspeed scale. It therefore does not have the same density, temperature and compressibility interpretation errors as a conventional ASI; instrument errors can still exist."
+    },
+    {
+      "id": 50,
+      "section": 3,
+      "question": "If an aircraft climbs at a constant TAS in the troposphere, its Mach number will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase (because LSS decreases with temperature)"
+        },
+        {
+          "value": "B",
+          "label": "Remain constant"
+        },
+        {
+          "value": "C",
+          "label": "Drop to zero"
+        },
+        {
+          "value": "D",
+          "label": "Decrease"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the troposphere, temperature normally decreases with height, so local speed of sound decreases. Since Mach = TAS / LSS, if TAS remains constant while LSS falls, the Mach number increases."
+    },
+    {
+      "id": 51,
+      "section": 3,
+      "question": "If an aircraft climbs at a constant Mach number in the troposphere, its TAS will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase"
+        },
+        {
+          "value": "B",
+          "label": "Double"
+        },
+        {
+          "value": "C",
+          "label": "Remain constant"
+        },
+        {
+          "value": "D",
+          "label": "Decrease"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At constant Mach, TAS equals Mach multiplied by local speed of sound. As temperature and therefore speed of sound decrease through the troposphere, TAS decreases while Mach remains unchanged."
+    },
+    {
+      "id": 52,
+      "section": 3,
+      "question": "If an aircraft climbs at a constant Mach number inside the isothermal lower stratosphere (11–20 km), its TAS will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Decrease"
+        },
+        {
+          "value": "B",
+          "label": "Fluctuate"
+        },
+        {
+          "value": "C",
+          "label": "Increase"
+        },
+        {
+          "value": "D",
+          "label": "Remain constant"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the ISA isothermal lower stratosphere, temperature remains approximately constant. Since local speed of sound depends on temperature, it also remains constant; at constant Mach, TAS therefore remains constant."
+    },
+    {
+      "id": 53,
+      "section": 3,
+      "question": "If the static vent becomes blocked during a CLIMB, the Machmeter will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Freeze at 0.0"
+        },
+        {
+          "value": "B",
+          "label": "Read accurately"
+        },
+        {
+          "value": "C",
+          "label": "Under-read"
+        },
+        {
+          "value": "D",
+          "label": "Over-read"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A Machmeter uses static pressure as part of its pressure ratio. If the static source is blocked during a climb, the instrument's static-pressure input is trapped while actual static pressure falls. The resulting pressure ratio error causes the Machmeter to under-read in the standard blockage model used by this question bank."
+    },
+    {
+      "id": 54,
+      "section": 3,
+      "question": "If the static vent becomes blocked during a DESCENT, the Machmeter will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read TAS"
+        },
+        {
+          "value": "B",
+          "label": "Read accurately"
+        },
+        {
+          "value": "C",
+          "label": "Over-read"
+        },
+        {
+          "value": "D",
+          "label": "Under-read"
+        }
+      ],
+      "answer": "C",
+      "explanation": "If the static source is blocked during a descent, actual outside static pressure rises while the instrument retains the earlier, lower static pressure. This distorts the pressure ratio and causes an over-read in the standard blockage model used by this question bank."
+    },
+    {
+      "id": 55,
+      "section": 3,
+      "question": "If the pitot tube becomes blocked during a CLIMB, the Machmeter will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Drop to zero"
+        },
+        {
+          "value": "B",
+          "label": "Over-read"
+        },
+        {
+          "value": "C",
+          "label": "Remain constant"
+        },
+        {
+          "value": "D",
+          "label": "Under-read"
+        }
+      ],
+      "answer": "B",
+      "explanation": "With the pitot source blocked during a climb, the trapped total pressure remains while outside static pressure decreases. The pressure difference relative to static pressure becomes too large, so the Machmeter over-reads, following the same basic pitot-static blockage behaviour as an ASI."
+    },
+    {
+      "id": 56,
+      "section": 3,
+      "question": "If the pitot tube becomes blocked during a DESCENT, the Machmeter will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read accurately"
+        },
+        {
+          "value": "B",
+          "label": "Under-read"
+        },
+        {
+          "value": "C",
+          "label": "Over-read"
+        },
+        {
+          "value": "D",
+          "label": "Remain constant"
+        }
+      ],
+      "answer": "B",
+      "explanation": "With the pitot source blocked during a descent, outside static pressure increases toward the trapped total pressure. The effective pitot-static pressure difference becomes too small, so the Machmeter under-reads."
+    },
+    {
+      "id": 57,
+      "section": 3,
+      "question": "Machmeter blockage errors follow the exact same pattern as blockage errors in the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical Speed Indicator"
+        },
+        {
+          "value": "B",
+          "label": "Pressure Altimeter"
+        },
+        {
+          "value": "C",
+          "label": "Airspeed Indicator (ASI)"
+        },
+        {
+          "value": "D",
+          "label": "Directional Gyro"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Machmeter uses pitot and static pressure inputs, so blockage effects are based on the same pressure-source principles as an airspeed indicator. The exact magnitude differs because the Machmeter also accounts for static pressure in its Mach computation."
+    },
+    {
+      "id": 58,
+      "section": 3,
+      "question": "Inside a Machmeter, the sealed Altimeter capsule expands and contracts in response to changes in:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cabin temperature"
+        },
+        {
+          "value": "B",
+          "label": "Total Air Temperature"
+        },
+        {
+          "value": "C",
+          "label": "Dynamic pressure"
+        },
+        {
+          "value": "D",
+          "label": "Static pressure inside the case"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The sealed aneroid capsule in the Machmeter senses static pressure changes within the instrument case. It provides the pressure-altitude component needed to relate impact pressure to the local speed of sound."
+    },
+    {
+      "id": 59,
+      "section": 3,
+      "question": "What is 0°C expressed in Absolute Temperature (Kelvin)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "0 K"
+        },
+        {
+          "value": "B",
+          "label": "273 K"
+        },
+        {
+          "value": "C",
+          "label": "100 K"
+        },
+        {
+          "value": "D",
+          "label": "373 K"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Absolute temperature is measured from absolute zero. Kelvin = Celsius + 273.15, so 0°C is 273.15 K, conventionally rounded to 273 K for this question."
+    },
+    {
+      "id": 60,
+      "section": 3,
+      "question": "An aircraft flying at TAS 450 kts where LSS is 600 kts has a Mach number of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.33"
+        },
+        {
+          "value": "B",
+          "label": "0.75"
+        },
+        {
+          "value": "C",
+          "label": "0.80"
+        },
+        {
+          "value": "D",
+          "label": "0.65"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mach number = TAS ÷ local speed of sound = 450 ÷ 600 = 0.75. A Mach number below 1 means the aircraft is flying at a subsonic fraction of the local speed of sound."
+    },
+    {
+      "id": 61,
+      "section": 4,
+      "question": "The Vertical Speed Indicator (VSI) measures:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rate of change of static atmospheric pressure"
+        },
+        {
+          "value": "B",
+          "label": "Air density"
+        },
+        {
+          "value": "C",
+          "label": "Absolute static pressure"
+        },
+        {
+          "value": "D",
+          "label": "Dynamic pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A VSI measures the rate of change of static pressure, which is related to the aircraft's vertical speed. It does not measure vertical motion directly; it senses the pressure difference created by the restricted flow of static pressure into the instrument case."
+    },
+    {
+      "id": 62,
+      "section": 4,
+      "question": "In a basic VSI, static pressure is fed directly into the capsule and into the sealed case via a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bi-metallic strip"
+        },
+        {
+          "value": "B",
+          "label": "Metering unit (capillary constriction)"
+        },
+        {
+          "value": "C",
+          "label": "Pitot tube"
+        },
+        {
+          "value": "D",
+          "label": "Vacuum pump"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Static pressure is applied directly to the VSI diaphragm/capsule and also reaches the instrument case through a calibrated restriction or metering unit. The restriction delays pressure equalisation in the case, creating a temporary pressure difference that moves the pointer."
+    },
+    {
+      "id": 63,
+      "section": 4,
+      "question": "When an aircraft enters a climb, the VSI capsule:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Expands"
+        },
+        {
+          "value": "B",
+          "label": "Remains unchanged"
+        },
+        {
+          "value": "C",
+          "label": "Collapses completely"
+        },
+        {
+          "value": "D",
+          "label": "Contracts (because capsule pressure drops faster than case pressure)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "When the aircraft enters a climb, outside static pressure begins to decrease. Pressure inside the capsule responds more quickly than pressure in the case, so capsule pressure becomes lower and the capsule contracts. The resulting differential moves the VSI toward a climb indication."
+    },
+    {
+      "id": 64,
+      "section": 4,
+      "question": "During a descent, the VSI capsule:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Contracts"
+        },
+        {
+          "value": "B",
+          "label": "Vibrates"
+        },
+        {
+          "value": "C",
+          "label": "Expands"
+        },
+        {
+          "value": "D",
+          "label": "Freezes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "During a descent, outside static pressure increases. The capsule pressure rises before the restricted case pressure catches up, so the capsule expands relative to the case. This produces a descent indication on the VSI."
+    },
+    {
+      "id": 65,
+      "section": 4,
+      "question": "When a conventional VSI first enters a climb, its indication initially:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Indicates a descent"
+        },
+        {
+          "value": "B",
+          "label": "Remains fixed at zero until level flight"
+        },
+        {
+          "value": "C",
+          "label": "Immediately shows the exact climb rate"
+        },
+        {
+          "value": "D",
+          "label": "Lags behind the actual vertical speed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A conventional VSI has a calibrated restriction, so its indication takes time to build after a change in vertical speed. At the start of a climb, the pointer lags behind the actual climb rate rather than instantly showing the exact value."
+    },
+    {
+      "id": 66,
+      "section": 4,
+      "question": "If the static vent becomes blocked, the VSI will show:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A permanent zero reading"
+        },
+        {
+          "value": "B",
+          "label": "Cabin altitude"
+        },
+        {
+          "value": "C",
+          "label": "Maximum descent"
+        },
+        {
+          "value": "D",
+          "label": "Maximum climb"
+        }
+      ],
+      "answer": "A",
+      "explanation": "If the static source is blocked, no changing static pressure reaches the VSI capsule or case. The pressure difference that drives the instrument disappears after the trapped pressures stabilise, so the VSI settles at zero."
+    },
+    {
+      "id": 67,
+      "section": 4,
+      "question": "Unlike the pressure altimeter, the VSI is NOT affected by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Position error"
+        },
+        {
+          "value": "B",
+          "label": "Lag error"
+        },
+        {
+          "value": "C",
+          "label": "Static blockage"
+        },
+        {
+          "value": "D",
+          "label": "Temperature error"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A conventional VSI is affected by lag and static-system errors, but it does not use an ISA-calibrated speed scale or rely on air density in the way an ASI does. Therefore it is not subject to the same temperature error as a pressure altimeter's altitude indication."
+    },
+    {
+      "id": 68,
+      "section": 4,
+      "question": "To eliminate lag error in high-performance aircraft, an Instantaneous VSI (IVSI) incorporates:",
+      "options": [
+        {
+          "value": "A",
+          "label": "A magnetic flux valve"
+        },
+        {
+          "value": "B",
+          "label": "Spring-loaded dash-pot accelerometer pistons"
+        },
+        {
+          "value": "C",
+          "label": "A second aneroid capsule"
+        },
+        {
+          "value": "D",
+          "label": "A Pitot connection"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An Instantaneous VSI uses spring-loaded dash-pot accelerometer pistons to sense vertical acceleration and provide an immediate initial indication. This supplements the conventional pressure mechanism and reduces the delay associated with the metering unit."
+    },
+    {
+      "id": 69,
+      "section": 4,
+      "question": "What is a known disadvantage of an IVSI during steep turns (bank angle > 40°)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It trips the circuit breaker"
+        },
+        {
+          "value": "B",
+          "label": "Increased G-force pulls the dash-pot piston down, causing a false climb indication"
+        },
+        {
+          "value": "C",
+          "label": "It shows a false descent"
+        },
+        {
+          "value": "D",
+          "label": "It reads permanent zero"
+        }
+      ],
+      "answer": "B",
+      "explanation": "During a steep turn, increased normal acceleration can act on the IVSI's accelerometer mechanism. The dash-pot piston may respond to the G load as though there were a vertical acceleration, creating a false climb indication even when the aircraft is not climbing."
+    },
+    {
+      "id": 70,
+      "section": 4,
+      "question": "In Clear Air Turbulence (CAT), an IVSI tends to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Under-read"
+        },
+        {
+          "value": "B",
+          "label": "Freeze"
+        },
+        {
+          "value": "C",
+          "label": "Overreact with small fluctuations that should be ignored"
+        },
+        {
+          "value": "D",
+          "label": "Read zero"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An IVSI responds to vertical acceleration as well as pressure change, so turbulence can cause rapid small fluctuations in the indication. Pilots should interpret these transient movements cautiously and use the overall trend and aircraft attitude/flight path rather than chasing every pointer movement."
+    },
+    {
+      "id": 71,
+      "section": 4,
+      "question": "During a ground serviceability check between −20°C and +50°C, a VSI must read zero within:",
+      "options": [
+        {
+          "value": "A",
+          "label": "±500 fpm"
+        },
+        {
+          "value": "B",
+          "label": "±100 fpm"
+        },
+        {
+          "value": "C",
+          "label": "±50 fpm"
+        },
+        {
+          "value": "D",
+          "label": "±200 fpm"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The question bank gives ±200 ft/min as the permissible zero indication tolerance for the stated ground-check temperature range. This is a syllabus/instrument-check figure; the applicable aircraft maintenance manual and instrument standard take precedence for an actual serviceability check."
+    },
+    {
+      "id": 72,
+      "section": 4,
+      "question": "Outside the −20°C to +50°C temperature range, the permissible ground tolerance for a VSI is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "±100 fpm"
+        },
+        {
+          "value": "B",
+          "label": "±300 fpm"
+        },
+        {
+          "value": "C",
+          "label": "±400 fpm"
+        },
+        {
+          "value": "D",
+          "label": "±200 fpm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "For temperatures outside the stated −20°C to +50°C band, the bank specifies a wider tolerance of ±300 ft/min. As with the preceding question, use the applicable approved maintenance data for real instrument acceptance limits."
+    },
+    {
+      "id": 73,
+      "section": 4,
+      "question": "Short-term static pressure fluctuations during abrupt pitch or flap changes cause which VSI error?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Density error"
+        },
+        {
+          "value": "B",
+          "label": "Hysteresis error"
+        },
+        {
+          "value": "C",
+          "label": "Manoeuvre-induced / Position error"
+        },
+        {
+          "value": "D",
+          "label": "Compressibility error"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Abrupt pitch or flap changes can alter local airflow around a static port and cause short-term changes in sensed static pressure. This produces a manoeuvre-induced or position-related VSI error, rather than a density or compressibility error."
+    },
+    {
+      "id": 74,
+      "section": 4,
+      "question": "In modern large aircraft, conventional mechanical pitot-static instruments are replaced by outputs from a central:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Air Data Computer (ADC)"
+        },
+        {
+          "value": "B",
+          "label": "Inertial Reference Unit"
+        },
+        {
+          "value": "C",
+          "label": "Weather Radar"
+        },
+        {
+          "value": "D",
+          "label": "Flight Management System only"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Modern aircraft commonly use an Air Data Computer to process pitot-static and temperature inputs and provide digital air-data outputs to flight displays and other systems. This replaces many separate mechanical indications with centrally computed data."
+    },
+    {
+      "id": 75,
+      "section": 4,
+      "question": "Which raw sensor inputs are fed into an Air Data Computer (ADC)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel flow and GPS"
+        },
+        {
+          "value": "B",
+          "label": "Engine RPM and Oil pressure"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic heading and VOR radials"
+        },
+        {
+          "value": "D",
+          "label": "Pitot pressure, Static pressure, and Total Air Temperature (TAT)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An ADC receives pitot (total) pressure, static pressure and temperature information, often from a Total Air Temperature probe. From these inputs it can calculate airspeed, altitude, vertical speed, Mach and related air-data parameters."
+    },
+    {
+      "id": 76,
+      "section": 4,
+      "question": "In addition to Altitude, VS, IAS, and Mach Number, a standard Air Data System (ADS) can compute and display:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cloud Base"
+        },
+        {
+          "value": "B",
+          "label": "Magnetic Variation"
+        },
+        {
+          "value": "C",
+          "label": "TAT, SAT, and TAS"
+        },
+        {
+          "value": "D",
+          "label": "Runway Visual Range"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Using pitot pressure, static pressure and temperature, an air data system can calculate total air temperature, static air temperature and true airspeed in addition to altitude, vertical speed, indicated airspeed and Mach. Cloud base, magnetic variation and RVR require other data sources."
+    },
+    {
+      "id": 77,
+      "section": 4,
+      "question": "How does an ADC improve accuracy over conventional mechanical pitot-static instruments?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It ignores static pressure"
+        },
+        {
+          "value": "B",
+          "label": "It applies stored digital corrections for probe position errors and recovery factors"
+        },
+        {
+          "value": "C",
+          "label": "It uses mercury barometers"
+        },
+        {
+          "value": "D",
+          "label": "It eliminates the need for pitot tubes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An ADC can apply calibrated corrections for probe position error and recovery factor, along with other sensor and installation corrections stored in its configuration. This improves computed air-data accuracy; it does not eliminate the need for pitot-static sensors."
+    },
+    {
+      "id": 78,
+      "section": 4,
+      "question": "When an aircraft levels off after a prolonged high-rate climb, the VSI pointer takes a few seconds to return to zero due to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Time required for case and capsule pressures to equalize through the metering unit"
+        },
+        {
+          "value": "B",
+          "label": "Coriolis force"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic dip"
+        },
+        {
+          "value": "D",
+          "label": "Pitot icing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "After levelling off, the capsule and case pressures do not equalise instantly because air must pass through the calibrated metering unit. The VSI therefore takes a few seconds to return to zero even though the aircraft has stopped climbing."
+    },
+    {
+      "id": 79,
+      "section": 4,
+      "question": "Another common name for the Vertical Speed Indicator (VSI) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rate of Climb and Descent Indicator (RCDI)"
+        },
+        {
+          "value": "B",
+          "label": "Accelerometer"
+        },
+        {
+          "value": "C",
+          "label": "Machmeter"
+        },
+        {
+          "value": "D",
+          "label": "Rate of Turn Indicator"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The VSI is also called the Rate of Climb and Descent Indicator (RCDI), because it indicates the aircraft's vertical rate rather than its altitude or acceleration alone."
+    },
+    {
+      "id": 80,
+      "section": 4,
+      "question": "If the metering unit (capillary) inside a VSI becomes completely clogged, the instrument will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Read accurately"
+        },
+        {
+          "value": "B",
+          "label": "Indicate IAS"
+        },
+        {
+          "value": "C",
+          "label": "Act like a very sensitive altimeter (pegging at full scale)"
+        },
+        {
+          "value": "D",
+          "label": "Read zero permanently"
+        }
+      ],
+      "answer": "C",
+      "explanation": "If the capillary becomes completely blocked, pressure in the instrument case cannot equalise normally with the capsule. The trapped pressure difference can persist as static pressure changes, making the instrument behave like a very sensitive altimeter and potentially drive the pointer toward full scale."
+    },
+    {
+      "id": 81,
+      "section": 5,
+      "question": "The two fundamental properties of a gyroscope are:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Acceleration and Velocity"
+        },
+        {
+          "value": "B",
+          "label": "Drift and Topple"
+        },
+        {
+          "value": "C",
+          "label": "Rigidity in Space and Precession"
+        },
+        {
+          "value": "D",
+          "label": "Inertia and Gravity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A spinning gyroscope exhibits rigidity in space, tending to maintain the direction of its spin axis, and precession, the response of the axis to an applied torque. These two properties underpin the operation of many aircraft gyroscopic instruments."
+    },
+    {
+      "id": 82,
+      "section": 5,
+      "question": "Gyroscopic Rigidity (R) is expressed by the formula:",
+      "options": [
+        {
+          "value": "A",
+          "label": "R = m / ω"
+        },
+        {
+          "value": "B",
+          "label": "R = I × ω = m r² ω"
+        },
+        {
+          "value": "C",
+          "label": "R = T / P"
+        },
+        {
+          "value": "D",
+          "label": "Both (A) and (B)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Gyroscopic rigidity is angular momentum: R = Iω. For a rotor treated as a mass concentrated at radius r, its moment of inertia is I = mr², giving R = mr²ω. Greater rotor mass, larger radius and higher spin speed increase rigidity."
+    },
+    {
+      "id": 83,
+      "section": 5,
+      "question": "How are Rigidity (R) and Precession (P) related for a given applied torque (T)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Equal"
+        },
+        {
+          "value": "B",
+          "label": "Directly proportional"
+        },
+        {
+          "value": "C",
+          "label": "Unrelated"
+        },
+        {
+          "value": "D",
+          "label": "Inversely proportional (P = T / R)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For a given applied torque, precession rate is inversely proportional to gyroscopic rigidity: P = T/R. A more rigid, faster-spinning or higher-inertia gyro precesses more slowly under the same torque."
+    },
+    {
+      "id": 84,
+      "section": 5,
+      "question": "When an external force is applied to the rim of a spinning gyro rotor, the resulting precession acts:",
+      "options": [
+        {
+          "value": "A",
+          "label": "90° behind the direction of rotation"
+        },
+        {
+          "value": "B",
+          "label": "At the point of application"
+        },
+        {
+          "value": "C",
+          "label": "90° ahead in the direction of rotation"
+        },
+        {
+          "value": "D",
+          "label": "180° opposite"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For a spinning gyro, an applied torque produces precession approximately 90° ahead in the direction of rotor rotation, rather than movement directly at the point where the force is applied. The direction depends on the spin direction and applied torque vector."
+    },
+    {
+      "id": 85,
+      "section": 5,
+      "question": "To maximize rigidity, a gyroscope rotor is designed with most of its mass concentrated:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Evenly in the case"
+        },
+        {
+          "value": "B",
+          "label": "On the gimbals"
+        },
+        {
+          "value": "C",
+          "label": "At the outer rim (periphery)"
+        },
+        {
+          "value": "D",
+          "label": "At the centre axle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Placing more rotor mass near the outer rim increases the moment of inertia because each mass element contributes in proportion to the square of its distance from the axis. This increases angular momentum and rigidity for a given spin speed."
+    },
+    {
+      "id": 86,
+      "section": 5,
+      "question": "Deviation of a gyroscope spin axis in the horizontal plane is called ______, whereas deviation in the vertical plane is called ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Variation; Deviation"
+        },
+        {
+          "value": "B",
+          "label": "Drift; Topple"
+        },
+        {
+          "value": "C",
+          "label": "Precession; Rigidity"
+        },
+        {
+          "value": "D",
+          "label": "Topple; Drift"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gyro drift is a change in the spin axis direction within the horizontal plane; topple is a change in the vertical plane. These terms describe different components of apparent or real gyro movement."
+    },
+    {
+      "id": 87,
+      "section": 5,
+      "question": "Real Wander of a gyroscope is caused by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Aircraft ground speed"
+        },
+        {
+          "value": "B",
+          "label": "Bearing friction, gimbal unbalance, and mechanical imperfections"
+        },
+        {
+          "value": "C",
+          "label": "Latitude changes"
+        },
+        {
+          "value": "D",
+          "label": "Earth's rotation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Real wander is caused by imperfections in the instrument, such as bearing friction, gimbal imbalance and mechanical defects. It is distinct from apparent wander caused by the Earth's rotation."
+    },
+    {
+      "id": 88,
+      "section": 5,
+      "question": "Apparent Drift due to Earth's rotation is given by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15° × sin(Lat) / hr"
+        },
+        {
+          "value": "B",
+          "label": "30° × sin(Lat) / hr"
+        },
+        {
+          "value": "C",
+          "label": "15° × cos(Lat) / hr"
+        },
+        {
+          "value": "D",
+          "label": "15° × tan(Lat) / hr"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The apparent horizontal drift rate due to Earth rotation is 15° × sin(latitude) per hour. It is zero at the Equator and reaches 15° per hour at the poles."
+    },
+    {
+      "id": 89,
+      "section": 5,
+      "question": "Due to Apparent Drift in the Northern Hemisphere, an uncorrected Directional Gyro heading will:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Remain constant"
+        },
+        {
+          "value": "B",
+          "label": "Decrease at 15° × cos(Lat) / hr"
+        },
+        {
+          "value": "C",
+          "label": "Increase at 15° × sin(Lat) / hr"
+        },
+        {
+          "value": "D",
+          "label": "Decrease at 15° × sin(Lat) / hr"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the Northern Hemisphere, an uncorrected free directional gyro appears to drift west relative to the Earth, so its indicated heading decreases at 15° × sin(latitude) per hour. This is apparent drift, not a physical turning of the gyro rotor."
+    },
+    {
+      "id": 90,
+      "section": 5,
+      "question": "At 30°N latitude, the Apparent Drift of a free gyro is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15°/hr"
+        },
+        {
+          "value": "B",
+          "label": "13°/hr"
+        },
+        {
+          "value": "C",
+          "label": "7.5°/hr"
+        },
+        {
+          "value": "D",
+          "label": "0°/hr"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At 30°N, apparent drift = 15° × sin 30° = 15° × 0.5 = 7.5° per hour. The sine of latitude determines the horizontal component of Earth's rotation."
+    },
+    {
+      "id": 91,
+      "section": 5,
+      "question": "Apparent Topple of a vertical-axis gyro is given by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15° × tan(Lat) / hr"
+        },
+        {
+          "value": "B",
+          "label": "15° × sin(Lat) / hr"
+        },
+        {
+          "value": "C",
+          "label": "15° × cos(Lat) / hr"
+        },
+        {
+          "value": "D",
+          "label": "Zero at the Equator"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Apparent topple of a vertical-axis gyro varies as 15° × cos(latitude) per hour. It is greatest at the Equator, where cos 0° = 1, and reduces toward zero at the poles."
+    },
+    {
+      "id": 92,
+      "section": 5,
+      "question": "Where is Apparent Topple maximum (15°/hr) and Apparent Drift zero?",
+      "options": [
+        {
+          "value": "A",
+          "label": "At the Poles"
+        },
+        {
+          "value": "B",
+          "label": "At 60° latitude"
+        },
+        {
+          "value": "C",
+          "label": "At 45° latitude"
+        },
+        {
+          "value": "D",
+          "label": "At the Equator"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At the Equator, apparent drift is zero because sin 0° = 0, while apparent topple is maximum because cos 0° = 1. The maximum value is 15° per hour in the simplified model."
+    },
+    {
+      "id": 93,
+      "section": 5,
+      "question": "A Free (Space) Gyro has:",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 gimbals (3 planes of freedom)"
+        },
+        {
+          "value": "B",
+          "label": "1 gimbal"
+        },
+        {
+          "value": "C",
+          "label": "3 gimbals"
+        },
+        {
+          "value": "D",
+          "label": "No gimbals"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A free space gyro has two gimbals, giving the rotor three degrees of freedom and allowing its spin axis to remain fixed in inertial space, subject to real and apparent wander."
+    },
+    {
+      "id": 94,
+      "section": 5,
+      "question": "Which type of gyroscope is used in a Directional Gyro Indicator (DGI) / Heading Indicator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tied Gyro"
+        },
+        {
+          "value": "B",
+          "label": "Free Gyro"
+        },
+        {
+          "value": "C",
+          "label": "Rate Gyro"
+        },
+        {
+          "value": "D",
+          "label": "Earth Gyro"
+        }
+      ],
+      "answer": "A",
+      "explanation": "This question bank follows the supplied syllabus convention that the DGI/heading indicator uses a tied gyro. Terminology varies between training references and instrument designs, with many texts describing a heading indicator as a free or controlled gyro. Follow the terminology prescribed by your DGCA instructor for this item."
+    },
+    {
+      "id": 95,
+      "section": 5,
+      "question": "Which type of gyroscope is used in an Artificial Horizon (Attitude Indicator)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Free Gyro"
+        },
+        {
+          "value": "B",
+          "label": "Rate Integrating Gyro"
+        },
+        {
+          "value": "C",
+          "label": "Rate Gyro"
+        },
+        {
+          "value": "D",
+          "label": "Earth Gyro (controlled by Earth's gravity)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An artificial horizon uses an earth gyro, with a control system that references the local vertical under gravity. The gyro provides a stable attitude reference so pitch and bank can be displayed relative to the horizon."
+    },
+    {
+      "id": 96,
+      "section": 5,
+      "question": "Which type of gyroscope is used in a Turn & Slip Indicator (TSI)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Space Gyro"
+        },
+        {
+          "value": "B",
+          "label": "Rate Gyro (1 degree of freedom)"
+        },
+        {
+          "value": "C",
+          "label": "Tied Gyro"
+        },
+        {
+          "value": "D",
+          "label": "Earth Gyro"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A turn-and-slip indicator uses a rate gyro with one degree of freedom. It responds to the aircraft's rate of turn, while the slip indicator shows whether the aircraft is slipping or skidding."
+    },
+    {
+      "id": 97,
+      "section": 5,
+      "question": "Which type of gyroscope is used to keep the stable platform horizontal in an Inertial Navigation System (INS)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rate Integrating Gyro"
+        },
+        {
+          "value": "B",
+          "label": "Mechanical Compass"
+        },
+        {
+          "value": "C",
+          "label": "Rate Gyro"
+        },
+        {
+          "value": "D",
+          "label": "Free Gyro"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An INS stable platform uses gyros to maintain a reference orientation and accelerometers to sense aircraft acceleration. Rate-integrating gyros are used in the conventional platform arrangement described by this syllabus item."
+    },
+    {
+      "id": 98,
+      "section": 5,
+      "question": "The rotor of a Turn & Slip Indicator (TSI) typically spins at approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "4,500 RPM"
+        },
+        {
+          "value": "B",
+          "label": "24,000 RPM"
+        },
+        {
+          "value": "C",
+          "label": "450 RPM"
+        },
+        {
+          "value": "D",
+          "label": "100 RPM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The question bank's stated approximate rotor speed for a conventional turn-and-slip indicator is 4,500 rpm. Actual rotor speeds vary by instrument model and manufacturer, so treat this as the typical syllabus value rather than a universal specification."
+    },
+    {
+      "id": 99,
+      "section": 5,
+      "question": "A pivoted ring assembly that supports a gyroscope and allows it to move freely is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dash-pot"
+        },
+        {
+          "value": "B",
+          "label": "Gimbal"
+        },
+        {
+          "value": "C",
+          "label": "Metering unit"
+        },
+        {
+          "value": "D",
+          "label": "Pendulum"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A gimbal is a pivoted supporting ring that allows a gyroscope to rotate about an axis while maintaining its mounting arrangement. Multiple gimbals provide the degrees of freedom required for a free gyro."
+    },
+    {
+      "id": 100,
+      "section": 5,
+      "question": "Which property explains why a directional gyro tends to maintain its heading reference while the aircraft turns around it?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Drift"
+        },
+        {
+          "value": "B",
+          "label": "Rigidity in space"
+        },
+        {
+          "value": "C",
+          "label": "Topple"
+        },
+        {
+          "value": "D",
+          "label": "Precession"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rigidity in space is the property that makes a directional gyro resist changes to the direction of its spin axis. As the aircraft turns around the instrument, the gyro provides a stable reference against which the aircraft's heading change can be indicated."
+    },
+    {
+      "id": 101,
+      "section": 6,
+      "question": "An Inertial Navigation System (INS) determines aircraft velocity and position by continuously measuring and integrating:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic flux"
+        },
+        {
+          "value": "B",
+          "label": "VOR radials"
+        },
+        {
+          "value": "C",
+          "label": "Static pressure"
+        },
+        {
+          "value": "D",
+          "label": "Aircraft acceleration"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An INS uses accelerometers to measure specific force (aircraft acceleration) along its axes. After correcting for gravity and platform attitude, the system integrates acceleration to obtain velocity and integrates velocity to obtain position."
+    },
+    {
+      "id": 102,
+      "section": 6,
+      "question": "In an INS, the output of the accelerometer is fed into two integrators in series. The first integrator outputs ______ and the second outputs ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altitude; Climb rate"
+        },
+        {
+          "value": "B",
+          "label": "Heading; Track"
+        },
+        {
+          "value": "C",
+          "label": "Velocity; Distance"
+        },
+        {
+          "value": "D",
+          "label": "Distance; Velocity"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Acceleration is integrated once with respect to time to obtain velocity. Integrating velocity a second time gives displacement or distance travelled. The sequence is acceleration → velocity → position/displacement."
+    },
+    {
+      "id": 103,
+      "section": 6,
+      "question": "Inside a pendulous INS accelerometer, the electrical current sent to the torque motor to restore the pendulum to its null position is proportional to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Altitude"
+        },
+        {
+          "value": "B",
+          "label": "True Airspeed"
+        },
+        {
+          "value": "C",
+          "label": "Acceleration"
+        },
+        {
+          "value": "D",
+          "label": "Temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pendulous accelerometer uses a torque motor to keep the pendulum at its null position. The feedback current required to balance the applied inertial force is proportional to the acceleration being measured, within the instrument's operating range."
+    },
+    {
+      "id": 104,
+      "section": 6,
+      "question": "Which of the following is a BOUNDED error in an INS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Azimuth gyro wander"
+        },
+        {
+          "value": "B",
+          "label": "2nd-stage integrator error"
+        },
+        {
+          "value": "C",
+          "label": "Initial azimuth misalignment"
+        },
+        {
+          "value": "D",
+          "label": "Platform tilt due to initial misalignment"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Initial platform tilt causes a bounded error in the direction of the measured acceleration: it introduces a small gravity component into the horizontal accelerometer channel. The resulting error is bounded/oscillatory in the simplified Schuler-tuned system, unlike gyro azimuth wander that can accumulate track error."
+    },
+    {
+      "id": 105,
+      "section": 6,
+      "question": "Which of the following causes an UNBOUNDED (cumulative) track error in an INS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Wander of the azimuth gyro"
+        },
+        {
+          "value": "B",
+          "label": "1st-stage integrator error"
+        },
+        {
+          "value": "C",
+          "label": "Magnetic variation"
+        },
+        {
+          "value": "D",
+          "label": "Schuler damping"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Azimuth gyro wander rotates the INS platform's reference direction away from the intended north reference. This heading misalignment causes horizontal acceleration to be resolved along incorrect axes and can produce a cumulative, unbounded track-position error."
+    },
+    {
+      "id": 106,
+      "section": 6,
+      "question": "What is the Schuler Damping Period used to bound platform tilt oscillations in an INS / IRS?",
+      "options": [
+        {
+          "value": "A",
+          "label": "15 minutes"
+        },
+        {
+          "value": "B",
+          "label": "120 minutes"
+        },
+        {
+          "value": "C",
+          "label": "60 minutes"
+        },
+        {
+          "value": "D",
+          "label": "84.4 minutes"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Schuler period is approximately 84.4 minutes. Schuler tuning makes a platform behave as though it were suspended from the Earth's centre, causing tilt errors to oscillate with this period rather than grow without bound."
+    },
+    {
+      "id": 107,
+      "section": 6,
+      "question": "During Gyro-Compassing (ALIGN mode), the aircraft must remain:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Climbing at 1000 fpm"
+        },
+        {
+          "value": "B",
+          "label": "Stationary and level so gyros sense only Earth's rotation"
+        },
+        {
+          "value": "C",
+          "label": "Taxiing slowly"
+        },
+        {
+          "value": "D",
+          "label": "Pointing Magnetic North"
+        }
+      ],
+      "answer": "B",
+      "explanation": "During gyro-compassing alignment, the aircraft must remain stationary and level. The gyros then sense the Earth's rotation without contamination from aircraft movement, allowing the system to establish its orientation relative to true north and the local vertical."
+    },
+    {
+      "id": 108,
+      "section": 6,
+      "question": "How long does the INS Gyro-Compassing alignment phase typically take, and to what accuracy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Instantaneous"
+        },
+        {
+          "value": "B",
+          "label": "30 mins, 1'"
+        },
+        {
+          "value": "C",
+          "label": "6–10 mins, 6 minutes of arc"
+        },
+        {
+          "value": "D",
+          "label": "1–2 mins, 1°"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The bank's stated alignment time is approximately 6–10 minutes with an accuracy of about 6 minutes of arc. Actual alignment time and achieved accuracy vary substantially with INS/IRS model, latitude, temperature and alignment procedure; use the aircraft manual for operational values."
+    },
+    {
+      "id": 109,
+      "section": 6,
+      "question": "If the INS navigation computer fails in flight, which backup mode still provides Heading, Roll, and Pitch information?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ATT REF (Attitude Reference)"
+        },
+        {
+          "value": "B",
+          "label": "OFF"
+        },
+        {
+          "value": "C",
+          "label": "STBY"
+        },
+        {
+          "value": "D",
+          "label": "ALIGN"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ATT REF mode can retain or provide attitude information such as heading reference, roll and pitch even when the navigation computer function is unavailable. It does not provide the full navigation solution, position and velocity outputs of a functioning INS."
+    },
+    {
+      "id": 110,
+      "section": 6,
+      "question": "In the event of an aircraft electrical power failure, the INS internal battery supplies power for approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "5 minutes"
+        },
+        {
+          "value": "B",
+          "label": "15 minutes"
+        },
+        {
+          "value": "C",
+          "label": "60 minutes"
+        },
+        {
+          "value": "D",
+          "label": "3 hours"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The question bank specifies an internal battery endurance of approximately 15 minutes. This is equipment-dependent; actual backup power availability and duration must be confirmed from the aircraft system documentation."
+    },
+    {
+      "id": 111,
+      "section": 6,
+      "question": "An INS cannot accept a manual waypoint/position change of more than ______ in latitude:",
+      "options": [
+        {
+          "value": "A",
+          "label": "5°"
+        },
+        {
+          "value": "B",
+          "label": "10°"
+        },
+        {
+          "value": "C",
+          "label": "45°"
+        },
+        {
+          "value": "D",
+          "label": "1°"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The question bank gives 10° as the maximum manual latitude change accepted by the INS. This is a system-specific limitation, not a universal property of all inertial navigation systems."
+    },
+    {
+      "id": 112,
+      "section": 6,
+      "question": "The formula for Transport Wander (TW) in degrees per hour is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "(GS × sin Lat) / 60"
+        },
+        {
+          "value": "B",
+          "label": "15 × tan Lat"
+        },
+        {
+          "value": "C",
+          "label": "(GS × cos Lat) / 60"
+        },
+        {
+          "value": "D",
+          "label": "(GS × tan Lat) / 60"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Transport wander is the apparent change in the local north reference as an aircraft moves over the curved Earth. For an east-west component of ground speed, the simplified rate is (GS × tan latitude) / 60 degrees per hour when GS is in knots."
+    },
+    {
+      "id": 113,
+      "section": 6,
+      "question": "An aircraft flies due East at 30°N with a Ground Speed of 300 kts. Calculate Transport Wander (tan 30° = 0.577):",
+      "options": [
+        {
+          "value": "A",
+          "label": "7.50°/hr"
+        },
+        {
+          "value": "B",
+          "label": "5.00°/hr"
+        },
+        {
+          "value": "C",
+          "label": "1.50°/hr"
+        },
+        {
+          "value": "D",
+          "label": "2.89°/hr"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Transport wander = (GS × tan latitude) / 60 = (300 × 0.577) / 60 ≈ 2.885°/hr, or 2.89°/hr. Keep units consistent: knots divided by 60 converts nautical miles per hour into the per-minute form used by this rule."
+    },
+    {
+      "id": 114,
+      "section": 6,
+      "question": "An aircraft flying at GS 400 kts experiences a Transport Wander of 6.67°/hr. What is its latitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "45°"
+        },
+        {
+          "value": "B",
+          "label": "30°"
+        },
+        {
+          "value": "C",
+          "label": "60°"
+        },
+        {
+          "value": "D",
+          "label": "0°"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rearrange the transport-wander formula: tan latitude = (TW × 60) / GS = (6.67 × 60) / 400 ≈ 1.0005. The latitude whose tangent is approximately 1 is 45°."
+    },
+    {
+      "id": 115,
+      "section": 6,
+      "question": "Total Drift of a gyroscope is equal to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Real Drift ± Apparent Drift ± Transport Wander"
+        },
+        {
+          "value": "B",
+          "label": "Real Drift only"
+        },
+        {
+          "value": "C",
+          "label": "Apparent Drift × Transport Wander"
+        },
+        {
+          "value": "D",
+          "label": "Variation + Deviation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Total gyro drift combines real drift, apparent drift due to Earth rotation and transport wander due to aircraft movement over the Earth. The algebraic signs depend on direction and convention, so each component must be applied with its correct direction."
+    },
+    {
+      "id": 116,
+      "section": 6,
+      "question": "A standard Rate 1 turn is ______ per second, and a Rate 2 turn is ______ per second:",
+      "options": [
+        {
+          "value": "A",
+          "label": "6°/s; 12°/s"
+        },
+        {
+          "value": "B",
+          "label": "3°/s; 9°/s"
+        },
+        {
+          "value": "C",
+          "label": "3°/s; 6°/s"
+        },
+        {
+          "value": "D",
+          "label": "1°/s; 2°/s"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A Rate 1 turn is 3° per second, or 180° per minute. A Rate 2 turn is twice that rate, 6° per second or 360° per minute."
+    },
+    {
+      "id": 117,
+      "section": 6,
+      "question": "Using the rule of thumb [BA = (TAS / 10) + 7], what Bank Angle is required for a Rate 1 turn at TAS 400 kts?",
+      "options": [
+        {
+          "value": "A",
+          "label": "40°"
+        },
+        {
+          "value": "B",
+          "label": "47°"
+        },
+        {
+          "value": "C",
+          "label": "37°"
+        },
+        {
+          "value": "D",
+          "label": "27°"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Using the stated rule: bank angle = (TAS/10) + 7 = (400/10) + 7 = 47°. This is a rule-of-thumb estimate for a Rate 1 turn; actual required bank also depends on speed and coordinated-turn dynamics."
+    },
+    {
+      "id": 118,
+      "section": 6,
+      "question": "During a turn, if the bank angle is too steep for the airspeed and the ball falls to the inside of the turn, the aircraft is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slipping"
+        },
+        {
+          "value": "B",
+          "label": "Skidding"
+        },
+        {
+          "value": "C",
+          "label": "Coordinated"
+        },
+        {
+          "value": "D",
+          "label": "Stalling"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A slip occurs when the aircraft is banked too steeply for the rate of turn, so the aircraft slides toward the inside of the turn. The ball moves to the inside, indicating the need for appropriate rudder correction toward the ball."
+    },
+    {
+      "id": 119,
+      "section": 6,
+      "question": "During a turn, if the ball swings to the outside of the turn, the aircraft is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slipping"
+        },
+        {
+          "value": "B",
+          "label": "Skidding"
+        },
+        {
+          "value": "C",
+          "label": "Level"
+        },
+        {
+          "value": "D",
+          "label": "Climbing"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A skid occurs when the aircraft's rate of turn is too high for the bank angle, causing the aircraft to swing outward. The ball moves to the outside of the turn; excessive rudder is a common cause."
+    },
+    {
+      "id": 120,
+      "section": 6,
+      "question": "To correct a slip or skid on the Turn & Slip Indicator, the pilot applies rudder using the rule:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Opposite the ball"
+        },
+        {
+          "value": "B",
+          "label": "Reduce throttle"
+        },
+        {
+          "value": "C",
+          "label": "\"Step on the Ball\""
+        },
+        {
+          "value": "D",
+          "label": "Pull back on the stick"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The standard rule is 'step on the ball': apply rudder on the same side as the ball to centre it. This corrects the yaw/slip-skid indication, but pilots must also maintain appropriate bank and coordinated control."
+    },
+    {
+      "id": 121,
+      "section": 7,
+      "question": "VOR (VHF Omnidirectional Range) operates in which frequency band?",
+      "options": [
+        {
+          "value": "A",
+          "label": "108.0–117.95 MHz"
+        },
+        {
+          "value": "B",
+          "label": "118.0–136.975 MHz"
+        },
+        {
+          "value": "C",
+          "label": "960–1215 MHz"
+        },
+        {
+          "value": "D",
+          "label": "190–535 kHz"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR operates in the VHF navigation band from 108.0 to 117.95 MHz. The band is shared with ILS localiser frequencies in the lower portion, so channel allocation and frequency pairing are controlled to prevent interference."
+    },
+    {
+      "id": 122,
+      "section": 7,
+      "question": "The maximum line-of-sight reception range (in NM) of a VOR is given by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.23 × (√H1 + √H2)"
+        },
+        {
+          "value": "B",
+          "label": "√(H1 × H2)"
+        },
+        {
+          "value": "C",
+          "label": "1.23 × (H1 + H2)"
+        },
+        {
+          "value": "D",
+          "label": "60 × (H1 + H2)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The approximate radio horizon range in nautical miles is 1.23 × (√H1 + √H2), with both antenna heights in feet above the relevant surface. The square-root relationship comes from line-of-sight geometry over a curved Earth; terrain and atmospheric refraction affect actual reception."
+    },
+    {
+      "id": 123,
+      "section": 7,
+      "question": "A VOR station is at 100 ft MSL and an aircraft is at 10,000 ft MSL. What is the maximum theoretical reception range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "100 NM"
+        },
+        {
+          "value": "B",
+          "label": "123 NM"
+        },
+        {
+          "value": "C",
+          "label": "135.3 NM"
+        },
+        {
+          "value": "D",
+          "label": "246 NM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Use range = 1.23 × (√H1 + √H2) = 1.23 × (√100 + √10,000) = 1.23 × (10 + 100) = 135.3 NM. The result is a theoretical line-of-sight range, not a guaranteed service range."
+    },
+    {
+      "id": 124,
+      "section": 7,
+      "question": "A VOR station is at sea level (0 ft) and an aircraft cruises at FL 160 (16,000 ft, √16000 ≈ 126.5). Approximate range is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "196.8 NM"
+        },
+        {
+          "value": "B",
+          "label": "126.5 NM"
+        },
+        {
+          "value": "C",
+          "label": "80 NM"
+        },
+        {
+          "value": "D",
+          "label": "155.6 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For a sea-level VOR and aircraft at 16,000 ft, the approximate range is 1.23 × √16,000 = 1.23 × 126.5 ≈ 155.6 NM. The VOR height is zero, so its square-root term contributes nothing."
+    },
+    {
+      "id": 125,
+      "section": 7,
+      "question": "A Designated Operational Coverage (DOC) of 50/25000 published in the AIP means:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Range is 25 NM up to 50,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "Protected from co-frequency interference within 50 NM up to 25,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "Frequency is 50 MHz"
+        },
+        {
+          "value": "D",
+          "label": "Minimum altitude is 25,000 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A DOC notation of 50/25000 indicates the protected service volume is intended to provide protection against co-channel interference within 50 NM up to 25,000 ft, subject to the published service-volume specification. It does not mean the station's frequency is 50 MHz."
+    },
+    {
+      "id": 126,
+      "section": 7,
+      "question": "VOR radials are always referenced to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Magnetic North at the VOR station"
+        },
+        {
+          "value": "B",
+          "label": "Compass North"
+        },
+        {
+          "value": "C",
+          "label": "True North"
+        },
+        {
+          "value": "D",
+          "label": "Grid North"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VOR radials are magnetic bearings measured FROM the station. They are referenced to the magnetic north at the VOR site, so local magnetic variation and station alignment are relevant."
+    },
+    {
+      "id": 127,
+      "section": 7,
+      "question": "On a VOR receiver, the desired radial or its reciprocal is selected using the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "OBS (Omni Bearing Selector)"
+        },
+        {
+          "value": "B",
+          "label": "Transponder"
+        },
+        {
+          "value": "C",
+          "label": "Altimeter sub-scale"
+        },
+        {
+          "value": "D",
+          "label": "Heading bug"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The OBS (Omni Bearing Selector) selects the desired VOR course or radial. The receiver compares the selected course with the station's reference signals and drives the course deviation indicator and TO/FROM flag."
+    },
+    {
+      "id": 128,
+      "section": 7,
+      "question": "The TO/FROM indicator on a VOR depends on:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ground speed"
+        },
+        {
+          "value": "B",
+          "label": "The track selected on the OBS and the aircraft's position relative to the VOR"
+        },
+        {
+          "value": "C",
+          "label": "Wind direction"
+        },
+        {
+          "value": "D",
+          "label": "Aircraft heading only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The TO/FROM indication is determined by the selected OBS course and the aircraft's position relative to the VOR. It does not depend on aircraft heading, wind or groundspeed; the flag indicates whether the selected course would take the aircraft toward or away from the station."
+    },
+    {
+      "id": 129,
+      "section": 7,
+      "question": "If an aircraft is located on the 090° radial (due East of the VOR) and the pilot sets 270° on the OBS, the TO/FROM indicator will show:",
+      "options": [
+        {
+          "value": "A",
+          "label": "OFF"
+        },
+        {
+          "value": "B",
+          "label": "FROM"
+        },
+        {
+          "value": "C",
+          "label": "TO"
+        },
+        {
+          "value": "D",
+          "label": "LEFT"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The aircraft is on the 090° radial, east of the station. Setting 270° selects the reciprocal inbound course toward the VOR, so the indicator shows TO. The radial identifies position from the station; the inbound course is its reciprocal."
+    },
+    {
+      "id": 130,
+      "section": 7,
+      "question": "If an aircraft is located on the 090° radial and the pilot sets 090° on the OBS, the TO/FROM indicator will show:",
+      "options": [
+        {
+          "value": "A",
+          "label": "OFF"
+        },
+        {
+          "value": "B",
+          "label": "RIGHT"
+        },
+        {
+          "value": "C",
+          "label": "FROM"
+        },
+        {
+          "value": "D",
+          "label": "TO"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The aircraft is on the 090° radial and the OBS is set to 090°. That selected course lies outbound from the station along the aircraft's radial, so the flag indicates FROM."
+    },
+    {
+      "id": 131,
+      "section": 7,
+      "question": "Does changing the aircraft's heading (while remaining at the same position) change the TO/FROM indication on a VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only in the Southern Hemisphere"
+        },
+        {
+          "value": "B",
+          "label": "Yes, always"
+        },
+        {
+          "value": "C",
+          "label": "Only above 10,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "No, VOR indications are independent of aircraft heading"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Changing aircraft heading while remaining at the same position does not change the VOR TO/FROM indication. The flag is based on the selected OBS course and the aircraft's location relative to the station, not the direction the nose points."
+    },
+    {
+      "id": 132,
+      "section": 7,
+      "question": "Which of the following is NOT a standard operational use of VOR?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Homing and holding"
+        },
+        {
+          "value": "B",
+          "label": "Measuring True Airspeed"
+        },
+        {
+          "value": "C",
+          "label": "En-route airways navigation"
+        },
+        {
+          "value": "D",
+          "label": "Position fixing"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VOR provides bearing/course information for navigation, including airway tracking, homing, holding and position fixing. It does not measure true airspeed; airspeed requires air-data sensing from pitot-static and temperature inputs."
+    },
+    {
+      "id": 133,
+      "section": 7,
+      "question": "Because VOR uses VHF radio waves, its propagation is strictly:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ground wave following Earth's curvature"
+        },
+        {
+          "value": "B",
+          "label": "Line-of-sight (space wave)"
+        },
+        {
+          "value": "C",
+          "label": "Skywave"
+        },
+        {
+          "value": "D",
+          "label": "Satellite relay"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VOR uses VHF signals, which propagate primarily by line of sight (space wave). Unlike low-frequency ground-wave systems, VHF signals do not follow the Earth's curvature over long distances; reception is limited by antenna height, terrain and propagation conditions."
+    },
+    {
+      "id": 134,
+      "section": 7,
+      "question": "An aircraft is on the 180° radial. What magnetic track must be selected on the OBS to fly directly TO the VOR station?",
+      "options": [
+        {
+          "value": "A",
+          "label": "180°"
+        },
+        {
+          "value": "B",
+          "label": "270°"
+        },
+        {
+          "value": "C",
+          "label": "090°"
+        },
+        {
+          "value": "D",
+          "label": "360° (000°)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The aircraft is on the 180° radial, meaning it is south of the station. To fly directly TO the VOR, the pilot must track north on 360°/000°, the reciprocal of the radial."
+    },
+    {
+      "id": 135,
+      "section": 7,
+      "question": "What is the reciprocal of the 045° radial?",
+      "options": [
+        {
+          "value": "A",
+          "label": "090°"
+        },
+        {
+          "value": "B",
+          "label": "135°"
+        },
+        {
+          "value": "C",
+          "label": "315°"
+        },
+        {
+          "value": "D",
+          "label": "225°"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The reciprocal bearing is 180° opposite. 045° + 180° = 225°, so the reciprocal of the 045° radial is 225°."
+    },
+    {
+      "id": 136,
+      "section": 7,
+      "question": "Directly overhead a VOR station, the aircraft passes through the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tropopause"
+        },
+        {
+          "value": "B",
+          "label": "Transition Layer"
+        },
+        {
+          "value": "C",
+          "label": "Cone of Confusion (where TO/FROM flips)"
+        },
+        {
+          "value": "D",
+          "label": "ITCZ"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Directly overhead a VOR, the geometry causes the received radial/course information to become unreliable and the TO/FROM indication may change. This region is commonly called the cone of confusion; the CDI may fluctuate or show an OFF flag."
+    },
+    {
+      "id": 137,
+      "section": 7,
+      "question": "If the aircraft is on the 270° radial and the pilot sets 360° on the OBS, the TO/FROM flag will be:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Strongly FROM"
+        },
+        {
+          "value": "B",
+          "label": "Ambiguous / OFF (90° from radial)"
+        },
+        {
+          "value": "C",
+          "label": "Flashing red"
+        },
+        {
+          "value": "D",
+          "label": "Strongly TO"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The aircraft is on the 270° radial and the OBS is set to 360°, which is 90° away from the aircraft's radial. The receiver cannot provide a meaningful TO/FROM sense at this right-angle geometry, so the flag may be ambiguous or OFF."
+    },
+    {
+      "id": 138,
+      "section": 7,
+      "question": "Two VOR stations are used simultaneously to obtain a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Density altitude"
+        },
+        {
+          "value": "B",
+          "label": "QNH setting"
+        },
+        {
+          "value": "C",
+          "label": "Cross-cut position fix"
+        },
+        {
+          "value": "D",
+          "label": "Ground speed check"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Two VOR bearings can be plotted from their respective stations. Their intersection provides a cross-cut position fix, improving position determination compared with relying on a single radial."
+    },
+    {
+      "id": 139,
+      "section": 7,
+      "question": "If a VOR station's DOC is 100/40000, at 120 NM and FL 350 the pilot may experience:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Possible co-frequency interference from another station"
+        },
+        {
+          "value": "B",
+          "label": "Guaranteed interference-free reception"
+        },
+        {
+          "value": "C",
+          "label": "Zero signal"
+        },
+        {
+          "value": "D",
+          "label": "Reversed radials"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The DOC is 100 NM up to 40,000 ft. At 120 NM and FL350, the aircraft is outside the protected range, so co-frequency interference from another station may occur even if a signal is still received."
+    },
+    {
+      "id": 140,
+      "section": 7,
+      "question": "Increasing aircraft altitude from 4,900 ft to 10,000 ft (with VOR at sea level) increases the theoretical VOR range by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "12.3 NM"
+        },
+        {
+          "value": "B",
+          "label": "70 NM"
+        },
+        {
+          "value": "C",
+          "label": "100 NM"
+        },
+        {
+          "value": "D",
+          "label": "36.9 NM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At sea level, the theoretical range at 4,900 ft is 1.23 × √4,900 = 1.23 × 70 = 86.1 NM. At 10,000 ft it is 1.23 × 100 = 123 NM. Increase = 36.9 NM."
+    },
+    {
+      "id": 141,
+      "section": 8,
+      "question": "The distance in Nautical Miles along a meridian between 10°N and 25°N is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "900 NM"
+        },
+        {
+          "value": "B",
+          "label": "600 NM"
+        },
+        {
+          "value": "C",
+          "label": "1,500 NM"
+        },
+        {
+          "value": "D",
+          "label": "15 NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "One minute of latitude is approximately one nautical mile. The difference from 10°N to 25°N is 15 degrees = 15 × 60 = 900 minutes of latitude, so the meridional distance is approximately 900 NM."
+    },
+    {
+      "id": 142,
+      "section": 8,
+      "question": "The East-West distance (Departure) along 60°N between 010°E and 020°E (cos 60° = 0.5) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "300 NM"
+        },
+        {
+          "value": "B",
+          "label": "150 NM"
+        },
+        {
+          "value": "C",
+          "label": "520 NM"
+        },
+        {
+          "value": "D",
+          "label": "600 NM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Departure is the east-west distance along a parallel. It equals difference in longitude in minutes multiplied by cos(latitude). The longitude difference is 10° = 600 minutes; at 60°N, cos 60° = 0.5, so departure = 600 × 0.5 = 300 NM."
+    },
+    {
+      "id": 143,
+      "section": 8,
+      "question": "Which formula correctly gives the Distance to Point of Equal Time (DPET / DCP)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "DPET = (D × H) / (D + H)"
+        },
+        {
+          "value": "B",
+          "label": "DPET = (E × O × H) / (O + H)"
+        },
+        {
+          "value": "C",
+          "label": "DPET = (D × O) / (O + H)"
+        },
+        {
+          "value": "D",
+          "label": "DPET = (D × H) / (O + H)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For a Point of Equal Time measured as distance from the departure point, set time to continue to destination equal to time to return: (D − x)/H = x/O. Solving gives x = (D × O)/(O + H). The formula currently printed in this question, (D × H)/(O + H), gives the distance from the destination to the PET, not from departure. The answer-key formula should therefore be interpreted carefully."
+    },
+    {
+      "id": 144,
+      "section": 8,
+      "question": "Total route distance is 600 NM, Outbound GS (O) = 200 kts, Homebound GS (H) = 300 kts. Calculate DPET:",
+      "options": [
+        {
+          "value": "A",
+          "label": "300 NM"
+        },
+        {
+          "value": "B",
+          "label": "400 NM"
+        },
+        {
+          "value": "C",
+          "label": "360 NM"
+        },
+        {
+          "value": "D",
+          "label": "240 NM"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Using the bank's printed formula gives 600 × 300/(200 + 300) = 360 NM, which is the distance from the destination to the equal-time point. The distance from departure is 600 − 360 = 240 NM. The equal-time point is therefore reached after 240/200 = 1.2 hours (1 hr 12 min). The current keyed answer C (360 NM) is the distance from destination, so the question should clarify its reference point."
+    },
+    {
+      "id": 145,
+      "section": 8,
+      "question": "In Question 144 (DPET = 360 NM, O = 200 kts), what is the Time to PET (TPET)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 hr 30 mins"
+        },
+        {
+          "value": "B",
+          "label": "1 hr 12 mins"
+        },
+        {
+          "value": "C",
+          "label": "1 hr 48 mins"
+        },
+        {
+          "value": "D",
+          "label": "2 hrs 00 mins"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The bank's keyed 360 NM is measured from the destination, not from departure. Time from departure to the actual PET is 240 NM ÷ 200 kt = 1.2 hours (1 hr 12 min). The currently keyed 1 hr 48 min results from incorrectly treating 360 NM as the outbound distance. This item and its answer key need correction before being used for exam revision."
+    },
+    {
+      "id": 146,
+      "section": 8,
+      "question": "In still air (O = H), the Point of Equal Time (PET) is located:",
+      "options": [
+        {
+          "value": "A",
+          "label": "At departure"
+        },
+        {
+          "value": "B",
+          "label": "Exactly halfway along the route (D / 2)"
+        },
+        {
+          "value": "C",
+          "label": "At the destination"
+        },
+        {
+          "value": "D",
+          "label": "At one-third of the route"
+        }
+      ],
+      "answer": "B",
+      "explanation": "When outbound and homebound ground speeds are equal (still air, or equal wind components), the PET lies halfway along the route. The time to continue to destination then equals the time to return to departure."
+    },
+    {
+      "id": 147,
+      "section": 8,
+      "question": "How does a headwind outbound (meaning a tailwind homebound) affect the position of the PET?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No effect"
+        },
+        {
+          "value": "B",
+          "label": "Eliminates the PET"
+        },
+        {
+          "value": "C",
+          "label": "Moves it closer to departure"
+        },
+        {
+          "value": "D",
+          "label": "Moves it further toward destination (into the wind)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A headwind outbound increases the time required to reach each point, while the corresponding tailwind homebound shortens the return time. The equal-time point therefore moves farther toward the destination, into the outbound wind."
+    },
+    {
+      "id": 148,
+      "section": 8,
+      "question": "Which formula correctly gives the Distance to Point of No Return (DPNR / DPSR)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "(D × H) / (O + H)"
+        },
+        {
+          "value": "B",
+          "label": "(E × H) / (O + H)"
+        },
+        {
+          "value": "C",
+          "label": "(E × O) / (O + H)"
+        },
+        {
+          "value": "D",
+          "label": "(E × O × H) / (O + H)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The distance to the Point of No Return depends on safe endurance and both ground speeds. The formula for distance from departure is DPNR = (E × O × H)/(O + H), where E is safe endurance, O outbound GS and H homebound GS."
+    },
+    {
+      "id": 149,
+      "section": 8,
+      "question": "Safe Endurance (E) = 4 hrs, Outbound GS (O) = 240 kts, Homebound GS (H) = 160 kts. Calculate Time to PNR (TPNR):",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 hrs 00 mins"
+        },
+        {
+          "value": "B",
+          "label": "2 hrs 24 mins (2.4 hrs)"
+        },
+        {
+          "value": "C",
+          "label": "1 hr 36 mins (1.6 hrs)"
+        },
+        {
+          "value": "D",
+          "label": "3 hrs 00 mins"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Time to PNR is TPNR = E × H/(O + H). Substituting E=4 h, H=160 kt and O=240 kt gives 4×160/400 = 1.6 h, or 1 hour 36 minutes. This is the maximum time outbound before the remaining endurance is just enough to return."
+    },
+    {
+      "id": 150,
+      "section": 8,
+      "question": "Using the data in Question 149 (TPNR = 1.6 hrs, O = 240 kts), calculate the Distance to PNR (DPNR):",
+      "options": [
+        {
+          "value": "A",
+          "label": "320 NM"
+        },
+        {
+          "value": "B",
+          "label": "384 NM"
+        },
+        {
+          "value": "C",
+          "label": "480 NM"
+        },
+        {
+          "value": "D",
+          "label": "256 NM"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DPNR = TPNR × outbound GS = 1.6 h × 240 kt = 384 NM. Distance equals speed multiplied by time, with hours and knots giving nautical miles."
+    },
+    {
+      "id": 151,
+      "section": 8,
+      "question": "Does any wind (headwind or tailwind) ever INCREASE the Distance to PNR compared to still air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "No, any wind component reduces DPNR (still air gives max DPNR)"
+        },
+        {
+          "value": "B",
+          "label": "Yes, a tailwind increases DPNR"
+        },
+        {
+          "value": "C",
+          "label": "Yes, a headwind increases DPNR"
+        },
+        {
+          "value": "D",
+          "label": "Only crosswinds increase DPNR"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a fixed safe endurance and route conditions, still air gives the maximum DPNR. A wind component changes outbound and homebound ground speeds asymmetrically and reduces the distance that can be reached while preserving enough endurance to return safely."
+    },
+    {
+      "id": 152,
+      "section": 8,
+      "question": "Using the 1-in-60 rule, if an aircraft is 6 NM right of track after flying 120 NM, the Track Error (TE) angle is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "6° R"
+        },
+        {
+          "value": "B",
+          "label": "2° R"
+        },
+        {
+          "value": "C",
+          "label": "9° R"
+        },
+        {
+          "value": "D",
+          "label": "3° R"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Using the 1-in-60 rule, track error angle ≈ (off-track distance × 60)/distance flown = (6 × 60)/120 = 3°. The aircraft is right of track, so the track error is 3° right."
+    },
+    {
+      "id": 153,
+      "section": 8,
+      "question": "In Question 152 (6 NM right of track, 120 NM gone), if 60 NM remain to the destination, what is the Closing Angle (CA)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "6°"
+        },
+        {
+          "value": "B",
+          "label": "3°"
+        },
+        {
+          "value": "C",
+          "label": "12°"
+        },
+        {
+          "value": "D",
+          "label": "9°"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Closing angle = (off-track distance × 60)/distance remaining = (6 × 60)/60 = 6°. This is the additional angle required to regain the destination track from the present position."
+    },
+    {
+      "id": 154,
+      "section": 8,
+      "question": "Combining Questions 152 and 153, what total heading correction must the pilot apply to fly directly to the destination?",
+      "options": [
+        {
+          "value": "A",
+          "label": "9° Right"
+        },
+        {
+          "value": "B",
+          "label": "9° Left"
+        },
+        {
+          "value": "C",
+          "label": "3° Left"
+        },
+        {
+          "value": "D",
+          "label": "6° Left"
+        }
+      ],
+      "answer": "B",
+      "explanation": "To reach the destination, correct for both the existing 3° track error and the 6° closing angle. Total correction is 9° toward the track, which lies left of the aircraft's current track, so apply 9° left."
+    },
+    {
+      "id": 155,
+      "section": 8,
+      "question": "Using the Rate of Descent formula [RoD = (Angle × GS × 100) / 60], what RoD is needed for a 3° glideslope at GS 120 kts?",
+      "options": [
+        {
+          "value": "A",
+          "label": "600 fpm"
+        },
+        {
+          "value": "B",
+          "label": "400 fpm"
+        },
+        {
+          "value": "C",
+          "label": "500 fpm"
+        },
+        {
+          "value": "D",
+          "label": "750 fpm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rate of descent = (glide angle × groundspeed × 100)/60 = (3 × 120 × 100)/60 = 600 ft/min. This is the standard approximate calculation for a 3° glide path."
+    },
+    {
+      "id": 156,
+      "section": 8,
+      "question": "For a standard 3° glideslope, the quick rule of thumb for Rate of Descent (in fpm) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "10 × GS"
+        },
+        {
+          "value": "B",
+          "label": "5 × GS"
+        },
+        {
+          "value": "C",
+          "label": "3 × GS"
+        },
+        {
+          "value": "D",
+          "label": "GS / 2"
+        }
+      ],
+      "answer": "B",
+      "explanation": "For a 3° glide path, the common quick rule is rate of descent in ft/min ≈ 5 × groundspeed in knots. At 120 kt this gives about 600 ft/min; this is a mental rule of thumb and assumes a normal 3° path."
+    },
+    {
+      "id": 157,
+      "section": 8,
+      "question": "What height should an aircraft be at 5 NM from touchdown on a 3° glideslope (using Height = Angle × Range × 100)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "1,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "1,500 ft"
+        },
+        {
+          "value": "D",
+          "label": "3,000 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Height above the runway on a 3° path is approximately angle × distance in NM × 100. At 5 NM: 3 × 5 × 100 = 1,500 ft. This assumes the reference point is the touchdown zone and ignores threshold crossing height."
+    },
+    {
+      "id": 158,
+      "section": 8,
+      "question": "An aircraft travels 180 NM in 45 minutes. What is its Ground Speed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "270 kts"
+        },
+        {
+          "value": "B",
+          "label": "180 kts"
+        },
+        {
+          "value": "C",
+          "label": "240 kts"
+        },
+        {
+          "value": "D",
+          "label": "210 kts"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ground speed = distance ÷ time. 45 minutes is 0.75 hour, so GS = 180 NM ÷ 0.75 h = 240 kt."
+    },
+    {
+      "id": 159,
+      "section": 8,
+      "question": "The Prime Meridian (0° Longitude) passes through:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Paris"
+        },
+        {
+          "value": "B",
+          "label": "New York"
+        },
+        {
+          "value": "C",
+          "label": "Mumbai"
+        },
+        {
+          "value": "D",
+          "label": "Greenwich, London"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Prime Meridian is the zero-degree longitude line passing through Greenwich, in London. Longitude is measured east and west from this reference meridian."
+    },
+    {
+      "id": 160,
+      "section": 8,
+      "question": "At what latitude is 1 minute of Longitude equal to 1 Nautical Mile?",
+      "options": [
+        {
+          "value": "A",
+          "label": "At 45° latitude"
+        },
+        {
+          "value": "B",
+          "label": "At the Equator (0°) only"
+        },
+        {
+          "value": "C",
+          "label": "At all latitudes"
+        },
+        {
+          "value": "D",
+          "label": "At the Poles"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At the Equator, one minute of longitude is approximately one nautical mile because the parallel has the same circumference as a meridian great circle. At other latitudes, east-west distance per minute is reduced by cos(latitude)."
+    },
+    {
+      "id": 161,
+      "section": 9,
+      "question": "The true shape of the Earth is an Oblate Spheroid with a compression ratio of approximately:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1 / 500"
+        },
+        {
+          "value": "B",
+          "label": "1 / 297 (approx. 1/300)"
+        },
+        {
+          "value": "C",
+          "label": "1 / 100"
+        },
+        {
+          "value": "D",
+          "label": "1 / 60"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Earth is slightly flattened at the poles and bulges at the Equator, so it is an oblate spheroid rather than a perfect sphere. The flattening (compression) is approximately 1/297, commonly rounded to about 1/300."
+    },
+    {
+      "id": 162,
+      "section": 9,
+      "question": "Viewed from above the North Pole, the Earth rotates:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Clockwise (East to West)"
+        },
+        {
+          "value": "B",
+          "label": "It does not rotate"
+        },
+        {
+          "value": "C",
+          "label": "Anti-clockwise (West to East)"
+        },
+        {
+          "value": "D",
+          "label": "North to South"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Viewed from above the North Pole, Earth rotates anticlockwise, from west to east. This eastward rotation is why the Sun appears to move from east to west across the sky."
+    },
+    {
+      "id": 163,
+      "section": 9,
+      "question": "The Earth's polar axis is inclined at ______ from the perpendicular to its orbital plane:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15°"
+        },
+        {
+          "value": "B",
+          "label": "45°"
+        },
+        {
+          "value": "C",
+          "label": "66½°"
+        },
+        {
+          "value": "D",
+          "label": "23½°"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Earth's rotational axis is tilted about 23.5° from the perpendicular to the plane of its orbit (the ecliptic). Equivalently, the axis is about 66.5° to the plane of the ecliptic itself."
+    },
+    {
+      "id": 164,
+      "section": 9,
+      "question": "Which circle on Earth is BOTH a Great Circle and a Rhumb Line?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Equator"
+        },
+        {
+          "value": "B",
+          "label": "Tropic of Cancer"
+        },
+        {
+          "value": "C",
+          "label": "45°N Parallel"
+        },
+        {
+          "value": "D",
+          "label": "Arctic Circle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Equator is a great circle because its plane passes through Earth's centre, dividing the Earth into two equal hemispheres. It is also a rhumb line because it crosses every meridian at a constant angle of 90°."
+    },
+    {
+      "id": 165,
+      "section": 9,
+      "question": "A line on Earth's surface that cuts all meridians at the same constant true angle is called a:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Great Circle"
+        },
+        {
+          "value": "B",
+          "label": "Rhumb Line (Loxodrome)"
+        },
+        {
+          "value": "C",
+          "label": "Agonic Line"
+        },
+        {
+          "value": "D",
+          "label": "Small Circle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A rhumb line, or loxodrome, cuts all meridians at the same constant angle. It is therefore a constant-bearing track, appearing as a straight line on a Mercator chart, though it is generally longer than the corresponding great-circle route."
+    },
+    {
+      "id": 166,
+      "section": 9,
+      "question": "The difference between Geographic (Geodetic) Latitude and Geocentric Latitude is maximum at:",
+      "options": [
+        {
+          "value": "A",
+          "label": "0° (Equator)"
+        },
+        {
+          "value": "B",
+          "label": "45° Latitude"
+        },
+        {
+          "value": "C",
+          "label": "23½° Latitude"
+        },
+        {
+          "value": "D",
+          "label": "90° (Poles)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Geographic (geodetic) latitude is measured relative to the normal to the reference ellipsoid, while geocentric latitude is measured from the Earth's centre. Their difference is greatest at about 45° latitude and zero at the Equator and poles."
+    },
+    {
+      "id": 167,
+      "section": 9,
+      "question": "According to ICAO, 1 Nautical Mile is exactly equal to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,000 m"
+        },
+        {
+          "value": "B",
+          "label": "1,609 m"
+        },
+        {
+          "value": "C",
+          "label": "1,852 m (6,080 ft)"
+        },
+        {
+          "value": "D",
+          "label": "5,280 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The nautical mile is defined as exactly 1,852 metres. It is approximately 6,076 feet; the common rounded aviation value 6,080 ft is not the exact SI conversion."
+    },
+    {
+      "id": 168,
+      "section": 9,
+      "question": "The formula for Convergency between two meridians is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ch Long × sin(Mean Lat)"
+        },
+        {
+          "value": "B",
+          "label": "Ch Long × cos(Mean Lat)"
+        },
+        {
+          "value": "C",
+          "label": "½ × Ch Long × sin(Mean Lat)"
+        },
+        {
+          "value": "D",
+          "label": "Ch Lat × sin(Long)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Meridian convergence is the angular difference between meridians as they approach the poles. For a small change in longitude, convergence is approximately change in longitude multiplied by sin(mean latitude)."
+    },
+    {
+      "id": 169,
+      "section": 9,
+      "question": "Conversion Angle (CA) is equal to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 × Convergency"
+        },
+        {
+          "value": "B",
+          "label": "Departure / 60"
+        },
+        {
+          "value": "C",
+          "label": "Convergency"
+        },
+        {
+          "value": "D",
+          "label": "½ × Convergency"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Conversion angle is half the meridian convergence. It is used when converting between a great-circle direction and the corresponding rhumb-line direction over a limited route segment."
+    },
+    {
+      "id": 170,
+      "section": 9,
+      "question": "On a standard Mercator chart in the Northern Hemisphere, a Great Circle track:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Appears as a straight line"
+        },
+        {
+          "value": "B",
+          "label": "Spirals into the South Pole"
+        },
+        {
+          "value": "C",
+          "label": "Curves convex to the North Pole (concave to the Equator)"
+        },
+        {
+          "value": "D",
+          "label": "Curves toward the Equator"
+        }
+      ],
+      "answer": "C",
+      "explanation": "On a Mercator chart, a great-circle route generally appears as a curved line, except for the Equator and meridians. In the Northern Hemisphere, the great-circle track bows toward the pole relative to the straight rhumb-line representation, giving the curvature described in the option."
+    },
+    {
+      "id": 171,
+      "section": 9,
+      "question": "Lines on a chart connecting places of ZERO magnetic variation are called ______, while lines of EQUAL variation are called ______:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Agonic lines; Isogonals"
+        },
+        {
+          "value": "B",
+          "label": "Isobars; Isotherms"
+        },
+        {
+          "value": "C",
+          "label": "Meridians; Parallels"
+        },
+        {
+          "value": "D",
+          "label": "Isogonals; Agonic lines"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Agonic lines join locations with zero magnetic variation. Isogonals join locations having equal magnetic variation. Both are shown on magnetic variation charts."
+    },
+    {
+      "id": 172,
+      "section": 9,
+      "question": "True Heading is 100° and Variation is 5° East. Using \"Variation East, Magnetic Least\", what is the Magnetic Heading?",
+      "options": [
+        {
+          "value": "A",
+          "label": "105°"
+        },
+        {
+          "value": "B",
+          "label": "095°"
+        },
+        {
+          "value": "C",
+          "label": "100°"
+        },
+        {
+          "value": "D",
+          "label": "090°"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Using 'Variation East, Magnetic Least', subtract easterly variation from true heading to obtain magnetic heading. 100° true − 5°E = 095° magnetic."
+    },
+    {
+      "id": 173,
+      "section": 9,
+      "question": "On a Standard Mercator projection, scale is correct at the Equator and expands away from the Equator as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "tan(Lat)"
+        },
+        {
+          "value": "B",
+          "label": "sin(Lat)"
+        },
+        {
+          "value": "C",
+          "label": "cos(Lat)"
+        },
+        {
+          "value": "D",
+          "label": "sec(Lat)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mercator chart scale increases with latitude by the factor sec(latitude). Scale is true at the Equator and expands progressively toward the poles, which is why high-latitude areas are greatly enlarged."
+    },
+    {
+      "id": 174,
+      "section": 9,
+      "question": "Which projection touches the reduced Earth along a selected Datum Meridian (DM)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transverse Mercator"
+        },
+        {
+          "value": "B",
+          "label": "Oblique Mercator"
+        },
+        {
+          "value": "C",
+          "label": "Lambert's Conformal"
+        },
+        {
+          "value": "D",
+          "label": "Standard Mercator"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A Transverse Mercator projection is a cylindrical projection rotated so that its cylinder is tangent to the reduced Earth along a selected central or datum meridian. Scale is most accurate near that meridian."
+    },
+    {
+      "id": 175,
+      "section": 9,
+      "question": "Which cylindrical projection touches the reduced Earth along a selected Great Circle of Tangency (constant scale within 500 NM)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Oblique Mercator"
+        },
+        {
+          "value": "B",
+          "label": "Transverse Mercator"
+        },
+        {
+          "value": "C",
+          "label": "Standard Mercator"
+        },
+        {
+          "value": "D",
+          "label": "Polar Stereographic"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Oblique Mercator projection uses a cylinder tangent along a selected great-circle line, making it useful for routes that run obliquely across the geographic grid. Distortion is smallest near the line of tangency."
+    },
+    {
+      "id": 176,
+      "section": 9,
+      "question": "On a Lambert's Conformal Conic chart, scale is correct at the:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Poles"
+        },
+        {
+          "value": "B",
+          "label": "Parallel of Origin only"
+        },
+        {
+          "value": "C",
+          "label": "Equator"
+        },
+        {
+          "value": "D",
+          "label": "Two Standard Parallels (contracts between them, expands outside)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Lambert Conformal Conic charts are commonly constructed with two standard parallels. Scale is true along those parallels; it contracts between them and expands outside them in the standard secant construction."
+    },
+    {
+      "id": 177,
+      "section": 9,
+      "question": "On a Lambert's Conformal chart, Chart Convergence is constant and equals:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ch Lat × cos(Long)"
+        },
+        {
+          "value": "B",
+          "label": "Ch Long × sin(Parallel of Origin)"
+        },
+        {
+          "value": "C",
+          "label": "Zero"
+        },
+        {
+          "value": "D",
+          "label": "Ch Long"
+        }
+      ],
+      "answer": "B",
+      "explanation": "On a Lambert Conformal Conic chart, chart convergence is proportional to the change in longitude multiplied by the sine of the parallel of origin (the cone constant for the simplified syllabus formula). This makes meridians converge toward the cone apex."
+    },
+    {
+      "id": 178,
+      "section": 9,
+      "question": "On a Polar Stereographic projection, the light source (point of projection) is located at:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Infinity"
+        },
+        {
+          "value": "B",
+          "label": "The centre of the Earth"
+        },
+        {
+          "value": "C",
+          "label": "The Equator"
+        },
+        {
+          "value": "D",
+          "label": "The opposite Pole"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the polar stereographic projection, the projection point is at the opposite pole from the pole being mapped. The plane is tangent at the mapped pole and rays from the opposite pole project the surface onto the plane."
+    },
+    {
+      "id": 179,
+      "section": 9,
+      "question": "On a Polar Stereographic chart, Chart Convergence at ALL points equals:",
+      "options": [
+        {
+          "value": "A",
+          "label": "½ × Ch Long"
+        },
+        {
+          "value": "B",
+          "label": "Ch Long × sin(45°)"
+        },
+        {
+          "value": "C",
+          "label": "Ch Long"
+        },
+        {
+          "value": "D",
+          "label": "Zero"
+        }
+      ],
+      "answer": "C",
+      "explanation": "On a polar stereographic chart, chart convergence equals the change in longitude. Meridians are straight radial lines meeting at the pole, so a longitude difference is represented directly as the angle between them."
+    },
+    {
+      "id": 180,
+      "section": 9,
+      "question": "On a Polar Stereographic chart, scale expands away from the Pole as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "cos(Lat)"
+        },
+        {
+          "value": "B",
+          "label": "sin(co-lat)"
+        },
+        {
+          "value": "C",
+          "label": "sec2(co-lat / 2)"
+        },
+        {
+          "value": "D",
+          "label": "sec(Lat)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The polar stereographic scale factor increases away from the pole according to sec²(co-latitude/2) in the formula used by this bank. The co-latitude is 90° minus latitude; the expression accounts for increasing distortion farther from the point of tangency."
+    },
+    {
+      "id": 181,
+      "section": 10,
+      "question": "Basic Empty Mass (BEM) includes the airframe, standard items, safety equipment, and:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Unusable fuel and oil"
+        },
+        {
+          "value": "B",
+          "label": "Passengers and baggage"
+        },
+        {
+          "value": "C",
+          "label": "Crew and catering"
+        },
+        {
+          "value": "D",
+          "label": "Usable fuel"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Basic Empty Mass includes the aircraft structure, installed equipment, standard items and safety equipment, plus unusable fuel and the specified operating fluids. It excludes usable fuel, payload and variable operating load. Exact definitions follow the aircraft's approved mass-and-balance documentation."
+    },
+    {
+      "id": 182,
+      "section": 10,
+      "question": "Dry Operating Mass (DOM) is equal to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "ZFM + FOB"
+        },
+        {
+          "value": "B",
+          "label": "BEM + Fuel on Board"
+        },
+        {
+          "value": "C",
+          "label": "BEM + Variable Load (crew, catering, potable water)"
+        },
+        {
+          "value": "D",
+          "label": "BEM + Payload"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dry Operating Mass is Basic Empty Mass plus the variable operating items required for the operation, such as crew, catering and potable water, as defined by the operator. It excludes traffic load and usable fuel."
+    },
+    {
+      "id": 183,
+      "section": 10,
+      "question": "Traffic Load (Payload) consists of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Crew and catering"
+        },
+        {
+          "value": "B",
+          "label": "Usable fuel only"
+        },
+        {
+          "value": "C",
+          "label": "Unusable fuel"
+        },
+        {
+          "value": "D",
+          "label": "Passengers, baggage, and cargo/freight"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Traffic load, or payload, consists of passengers, baggage and cargo/freight carried for the flight. Crew and operating items are part of the operating mass, while fuel is accounted for separately."
+    },
+    {
+      "id": 184,
+      "section": 10,
+      "question": "Fuel on Board (FOB) is the sum of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Taxi fuel + Unusable fuel"
+        },
+        {
+          "value": "B",
+          "label": "Trip (Flight/Burn-off) Fuel + Reserve Fuel"
+        },
+        {
+          "value": "C",
+          "label": "Payload + DOM"
+        },
+        {
+          "value": "D",
+          "label": "Reserve fuel only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fuel on Board is the total usable fuel carried for the flight. In this simplified breakdown it comprises trip (flight/burn-off) fuel plus reserve fuel. Taxi fuel is normally accounted for separately when converting ramp mass to take-off mass."
+    },
+    {
+      "id": 185,
+      "section": 10,
+      "question": "Useful Load is defined as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "DOM + Payload"
+        },
+        {
+          "value": "B",
+          "label": "Payload + Fuel on Board (FOB)"
+        },
+        {
+          "value": "C",
+          "label": "BEM + FOB"
+        },
+        {
+          "value": "D",
+          "label": "MTOM − MLM"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Useful load is the load available above the basic empty mass, commonly expressed as payload plus usable fuel. It represents the combined amount of fuel and traffic load that can be carried within the aircraft's mass limits."
+    },
+    {
+      "id": 186,
+      "section": 10,
+      "question": "Zero Fuel Mass (ZFM) is equal to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "BEM + Reserve Fuel"
+        },
+        {
+          "value": "B",
+          "label": "DOM + FOB"
+        },
+        {
+          "value": "C",
+          "label": "TOM + FOB"
+        },
+        {
+          "value": "D",
+          "label": "DOM + Payload"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Zero Fuel Mass equals Dry Operating Mass plus payload. It is the aircraft's mass excluding usable fuel, and it must not exceed the Maximum Zero Fuel Mass structural limit."
+    },
+    {
+      "id": 187,
+      "section": 10,
+      "question": "Take-Off Mass (TOM) is equal to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "ZFM + Fuel on Board (FOB)"
+        },
+        {
+          "value": "B",
+          "label": "Max Ramp Mass + Taxi Fuel"
+        },
+        {
+          "value": "C",
+          "label": "DOM + Payload"
+        },
+        {
+          "value": "D",
+          "label": "MLM − Trip Fuel"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Take-Off Mass is Zero Fuel Mass plus fuel remaining on board at take-off. Equivalently, it is Dry Operating Mass plus payload plus take-off fuel. Taxi fuel has already been consumed before the take-off roll."
+    },
+    {
+      "id": 188,
+      "section": 10,
+      "question": "The highest structural mass limit for ground manoeuvring, including start-up and taxi fuel, is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Max Ramp Mass (MRM)"
+        },
+        {
+          "value": "B",
+          "label": "RTOM"
+        },
+        {
+          "value": "C",
+          "label": "MTOM"
+        },
+        {
+          "value": "D",
+          "label": "MZFM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Maximum Ramp Mass is the highest permitted mass for ground manoeuvring, including start-up and taxi. It is normally higher than MTOM by the amount of taxi fuel allowed, subject to the aircraft's approved limitations."
+    },
+    {
+      "id": 189,
+      "section": 10,
+      "question": "Regulated Take-Off Mass (RTOM) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Always equal to MLM"
+        },
+        {
+          "value": "B",
+          "label": "The lower of MTOM and Performance Limited TOM"
+        },
+        {
+          "value": "C",
+          "label": "The higher of MTOM and Performance Limited TOM"
+        },
+        {
+          "value": "D",
+          "label": "Always equal to MZFM"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Regulated Take-Off Mass is the lower of the structural Maximum Take-Off Mass and the performance-limited take-off mass. The aircraft must satisfy both structural limits and the runway/obstacle/engine-out performance requirements."
+    },
+    {
+      "id": 190,
+      "section": 10,
+      "question": "To find the Allowed Take-Off Mass (TOM) for a payload calculation, you must take the LOWEST of:",
+      "options": [
+        {
+          "value": "A",
+          "label": "MRM, MLM, and BEM"
+        },
+        {
+          "value": "B",
+          "label": "MTOM, DOM, and FOB"
+        },
+        {
+          "value": "C",
+          "label": "RTOM, (MLM − Trip Fuel), and (MZFM − FOB)"
+        },
+        {
+          "value": "D",
+          "label": "RTOM, (MLM + Trip Fuel), and (MZFM + FOB)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The allowed take-off mass is the lowest applicable limit: RTOM, the landing-mass limit converted to a take-off limit (MLM + trip fuel), and the zero-fuel-mass limit converted to a take-off limit (MZFM + fuel on board). These limits are added because the aircraft burns fuel between take-off and landing and because ZFM excludes usable fuel."
+    },
+    {
+      "id": 191,
+      "section": 10,
+      "question": "Once Allowed TOM is found, Maximum Allowed Payload is calculated as:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Allowed TOM − (DOM + FOB)"
+        },
+        {
+          "value": "B",
+          "label": "Allowed TOM − DOM"
+        },
+        {
+          "value": "C",
+          "label": "Allowed TOM + FOB"
+        },
+        {
+          "value": "D",
+          "label": "MZFM − FOB"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Maximum allowed payload = allowed take-off mass − dry operating mass − fuel on board. Subtracting DOM and fuel leaves the mass available for passengers, baggage and cargo."
+    },
+    {
+      "id": 192,
+      "section": 10,
+      "question": "Given: DOM = 35,000 kg, RTOM = 65,000 kg, MLM = 58,000 kg, MZFM = 54,000 kg, Trip Fuel = 8,000 kg, Reserve Fuel = 3,000 kg. What is the Allowed TOM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "58,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "65,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "66,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "54,000 kg"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Calculate the three limits: RTOM = 65,000 kg; MLM + trip fuel = 58,000 + 8,000 = 66,000 kg; MZFM + FOB = 54,000 + 11,000 = 65,000 kg. The lowest is 65,000 kg, so that is the allowed take-off mass."
+    },
+    {
+      "id": 193,
+      "section": 10,
+      "question": "Using the data from Question 192 (Allowed TOM = 65,000 kg, DOM = 35,000 kg, FOB = 11,000 kg), what is the Maximum Allowed Payload?",
+      "options": [
+        {
+          "value": "A",
+          "label": "30,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "15,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "19,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "22,000 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Maximum payload = allowed TOM − DOM − FOB = 65,000 − 35,000 − 11,000 = 19,000 kg. This is the remaining mass available for traffic load after accounting for operating mass and fuel."
+    },
+    {
+      "id": 194,
+      "section": 10,
+      "question": "Given: DOM = 20,000 kg, MZFM = 32,000 kg, RTOM = 45,000 kg, MLM = 40,000 kg, Trip Fuel = 6,000 kg, Reserve = 2,000 kg. Which limit is most restrictive?",
+      "options": [
+        {
+          "value": "A",
+          "label": "MLM + Trip (46,000)"
+        },
+        {
+          "value": "B",
+          "label": "MZFM + FOB (40,000)"
+        },
+        {
+          "value": "C",
+          "label": "RTOM (45,000)"
+        },
+        {
+          "value": "D",
+          "label": "None"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Compare the limits: RTOM = 45,000 kg; MLM + trip fuel = 40,000 + 6,000 = 46,000 kg; MZFM + FOB = 32,000 + 8,000 = 40,000 kg. The most restrictive is the 40,000 kg MZFM-plus-fuel limit."
+    },
+    {
+      "id": 195,
+      "section": 10,
+      "question": "From Question 194 (Allowed TOM = 40,000 kg, DOM = 20,000 kg, FOB = 8,000 kg), calculate Maximum Payload:",
+      "options": [
+        {
+          "value": "A",
+          "label": "15,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "20,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "12,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "10,000 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Maximum payload = allowed TOM − DOM − FOB = 40,000 − 20,000 − 8,000 = 12,000 kg. This is the maximum traffic load that fits within the limiting take-off mass after operating mass and fuel are included."
+    },
+    {
+      "id": 196,
+      "section": 10,
+      "question": "Given: RTOM = 50,000 kg, MLM = 42,000 kg, Trip Fuel = 5,000 kg, MZFM = 44,000 kg, FOB = 7,000 kg. What is the Allowed TOM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "47,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "51,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "44,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "50,000 kg"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Calculate each take-off constraint: RTOM = 50,000 kg; MLM + trip fuel = 42,000 + 5,000 = 47,000 kg; MZFM + FOB = 44,000 + 7,000 = 51,000 kg. The lowest is 47,000 kg, which is the allowed TOM."
+    },
+    {
+      "id": 197,
+      "section": 10,
+      "question": "If an aircraft's TOM is 60,000 kg and Trip Fuel is 9,000 kg, its expected Landing Mass is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "54,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "48,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "69,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "51,000 kg"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Landing mass is take-off mass minus trip fuel burned during the flight. 60,000 − 9,000 = 51,000 kg. This assumes the stated trip fuel is the actual fuel burn and ignores any other mass changes."
+    },
+    {
+      "id": 198,
+      "section": 10,
+      "question": "Which mass limit is primarily affected by a wet runway, high ambient temperature, or high airfield elevation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "DOM"
+        },
+        {
+          "value": "B",
+          "label": "BEM"
+        },
+        {
+          "value": "C",
+          "label": "MZFM"
+        },
+        {
+          "value": "D",
+          "label": "Performance Limited TOM"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Performance-limited take-off mass is affected by runway condition, temperature, pressure altitude, wind, runway slope and obstacles. A wet runway, high temperature or high aerodrome elevation can reduce the allowable take-off mass even when structural limits remain unchanged."
+    },
+    {
+      "id": 199,
+      "section": 10,
+      "question": "If DOM = 40,000 kg and Payload = 12,000 kg, what is the aircraft's Zero Fuel Mass (ZFM)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "28,000 kg"
+        },
+        {
+          "value": "B",
+          "label": "40,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "52,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "64,000 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Zero Fuel Mass = Dry Operating Mass + payload = 40,000 + 12,000 = 52,000 kg. Usable fuel is excluded from ZFM; it is added afterward to obtain take-off mass."
+    },
+    {
+      "id": 200,
+      "section": 10,
+      "question": "If Max Ramp Mass is 65,500 kg and Taxi Fuel is 500 kg, the maximum mass at the start of the take-off roll (assuming MTOM ≥ 65,000 kg) is:",
+      "options": [
+        {
+          "value": "A",
+          "label": "64,500 kg"
+        },
+        {
+          "value": "B",
+          "label": "65,500 kg"
+        },
+        {
+          "value": "C",
+          "label": "65,000 kg"
+        },
+        {
+          "value": "D",
+          "label": "66,000 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Maximum mass at the start of the take-off roll is ramp mass minus taxi fuel: 65,500 − 500 = 65,000 kg. This is the take-off mass and must also be within the applicable MTOM and performance limits."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "SkyLead DGCA ATPL Question Bank",
+  "status": "complete",
+  "syllabusBasis": "DGCA CAR Section 7, Series B, Part VI, Issue III, 16 June 2011, Appendices A-E and clauses 2.1.6-2.1.8",
+  "questionTarget": 1550,
+  "answerFormat": "Four-option MCQ with one correct answer and a written explanation",
+  "answerDistributionTarget": "Balanced A/B/C/D with irregular sequences and no obvious repeating pattern",
+  "subjects": [
+    {
+      "id": "air-navigation",
+      "label": "Air Navigation",
+      "file": "atpl-air-navigation-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Appendix A"
+    },
+    {
+      "id": "aviation-meteorology",
+      "label": "Aviation Meteorology",
+      "file": "atpl-aviation-meteorology-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Appendix B"
+    },
+    {
+      "id": "air-regulations",
+      "label": "Air Regulations",
+      "file": "atpl-air-regulations-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Appendix D"
+    },
+    {
+      "id": "radio-aids-instruments",
+      "label": "Radio Aids & Instruments",
+      "file": "atpl-radio-aids-and-instruments-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Appendix C"
+    },
+    {
+      "id": "aircraft-engines",
+      "label": "Aircraft & Engines (Technical General)",
+      "file": "atpl-aircraft-and-engines-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Appendix E"
+    },
+    {
+      "id": "technical-performance",
+      "label": "Technical Performance",
+      "file": "atpl-technical-performance-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Clause 2.1.7; aircraft-specific performance data must be variant/manual dependent"
+    },
+    {
+      "id": "technical-specific-a320",
+      "label": "Technical Specific - Airbus A320-200 (CFM56)",
+      "file": "atpl-specific-a320.json",
+      "target": 50,
+      "completed": 50,
+      "status": "available",
+      "syllabus": "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6. Baseline: A320-214 / CFM56-5B. 50 original practice questions; independent type-rated instructor/SME validation outstanding."
+    },
+    {
+      "id": "technical-specific-b737",
+      "label": "Technical Specific - Boeing 737-800 NG (CFM56-7B)",
+      "file": "atpl-specific-b737.json",
+      "target": 50,
+      "completed": 50,
+      "status": "available",
+      "syllabus": "Baseline: Boeing 737-800 NG / CFM56-7B. 50 original practice items; aircraft/operator configuration details excluded unless verified. Independent type-rated instructor/SME validation outstanding."
+    },
+    {
+      "id": "technical-specific-atr72",
+      "label": "Technical Specific - ATR 72-600 (PW127M)",
+      "file": "atpl-specific-atr72.json",
+      "target": 50,
+      "completed": 50,
+      "status": "available",
+      "syllabus": "Baseline: ATR 72-600 / PW127M / Hamilton Standard 568F six-blade propeller. 50 original practice items; PW127XT-M differences and operator-specific details excluded. Independent type-rated instructor/SME validation outstanding."
+    },
+    {
+      "id": "rtr-a",
+      "label": "RTR (A)",
+      "file": "atpl-rtr-a-question-bank.json",
+      "target": 200,
+      "completed": 200,
+      "status": "available",
+      "syllabus": "Clause 2.1.8; practical aural/visual signal exercises need separate visual/audio formats"
+    }
+  ],
+  "notes": [
+    "All listed bank files are original supplementary student practice material. They are not DGCA-issued examination papers and are not endorsed by DGCA.",
+    "Question-count target: 1,550 across 10 subjects. This count is not a claim of full factual validation.",
+    "Structural QA checks question counts, sequential IDs, four options, answer-key validity, explanations and section coverage.",
+    "Independent instructor/SME factual validation remains outstanding for all subjects. Aircraft-specific banks require type-rated instructor validation against exact aircraft effectivity and approved manuals.",
+    "Air Regulations requires further content review: many explanations use repetitive boilerplate, and every date-sensitive Indian legal statement must be checked against the Gazette and current DGCA publications.",
+    "Radio Aids & Instruments requires further content review: repeated explanations were detected across 183 questions; rewrite rationales to address each question specifically before treating the bank as quality-approved.",
+    "Aircraft & Engines has 200 structurally valid questions, but its topic distribution needs subject-matter review to ensure Appendix E breadth and depth.",
+    "RTR(A) is a written practice bank only. It does not replace the separate DGCA practical radiotelephony examination.",
+    "Technical Specific baselines: A320-214/CFM56-5B; Boeing 737-800 NG/CFM56-7B; ATR 72-600/PW127M. These are study baselines, not assumptions that all aircraft of each model share identical fit or modifications.",
+    "Do not invent or infer aircraft limitations, memory items, switch positions, ECAM/EICAS actions, performance figures, dispatch criteria or operator procedures. Use current approved FCOM/AFM/QRH and applicable operator documentation."
+  ]
+}

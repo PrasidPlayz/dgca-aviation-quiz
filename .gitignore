@@ -1,0 +1,12 @@
+# Owner-controlled signing material. Never commit private keys.
+skylead-content-signing-key.pem
+skylead-content-signing-key-*.pem
+*.jks
+*.keystore
+keystore.properties
+
+# Operating-system and editor noise.
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

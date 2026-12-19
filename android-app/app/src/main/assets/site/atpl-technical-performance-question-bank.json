@@ -1,0 +1,5407 @@
+{
+  "title": "DGCA ATPL Technical Performance",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "status": "complete",
+  "plannedQuestions": 200,
+  "questionsCompleted": 200,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, Issue III, clause 2.1.7: Technical Performance",
+    "General performance principles; aircraft-specific chart values and limitations intentionally excluded"
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Take-off Performance",
+      "start": 1,
+      "end": 7
+    },
+    {
+      "id": 2,
+      "title": "Climb Performance",
+      "start": 8,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Landing Performance",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "id": 4,
+      "title": "Obstacle & Engine-Out Performance",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "id": 5,
+      "title": "Performance Factors & Planning",
+      "start": 16,
+      "end": 20
+    },
+    {
+      "id": 6,
+      "title": "Cruise Performance",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "id": 7,
+      "title": "Climb Performance (En-route & Engine-out)",
+      "start": 26,
+      "end": 29
+    },
+    {
+      "id": 8,
+      "title": "Descent & Approach Performance",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "id": 9,
+      "title": "Runway & Surface Performance",
+      "start": 34,
+      "end": 36
+    },
+    {
+      "id": 10,
+      "title": "Mass, Balance & Performance Planning",
+      "start": 37,
+      "end": 40
+    },
+    {
+      "id": 11,
+      "title": "Operational Calculations & Performance Margins",
+      "start": 41,
+      "end": 60
+    },
+    {
+      "id": 12,
+      "title": "Aerodynamic Performance",
+      "start": 61,
+      "end": 65
+    },
+    {
+      "id": 13,
+      "title": "Climb & Descent Performance",
+      "start": 66,
+      "end": 70
+    },
+    {
+      "id": 14,
+      "title": "Cruise, Range & Endurance",
+      "start": 71,
+      "end": 75
+    },
+    {
+      "id": 15,
+      "title": "Mass, Fuel & Operational Performance",
+      "start": 76,
+      "end": 80
+    },
+    {
+      "id": 16,
+      "title": "Declared Runway Distances",
+      "start": 81,
+      "end": 88
+    },
+    {
+      "id": 17,
+      "title": "Take-off Performance & Rejected Take-off",
+      "start": 89,
+      "end": 98
+    },
+    {
+      "id": 18,
+      "title": "Climb, Obstacle & En-route Performance",
+      "start": 99,
+      "end": 106
+    },
+    {
+      "id": 19,
+      "title": "Landing Performance & Runway Conditions",
+      "start": 107,
+      "end": 114
+    },
+    {
+      "id": 20,
+      "title": "Performance Data, Charts & Operational Control",
+      "start": 115,
+      "end": 120
+    },
+    {
+      "id": 21,
+      "title": "Cruise Speed & Efficiency",
+      "start": 121,
+      "end": 128
+    },
+    {
+      "id": 22,
+      "title": "High-altitude & Buffet Performance",
+      "start": 129,
+      "end": 136
+    },
+    {
+      "id": 23,
+      "title": "Engine-out & Drift-down Performance",
+      "start": 137,
+      "end": 144
+    },
+    {
+      "id": 24,
+      "title": "Landing Energy, Braking & Reversers",
+      "start": 145,
+      "end": 152
+    },
+    {
+      "id": 25,
+      "title": "Performance Monitoring & Dispatch",
+      "start": 153,
+      "end": 160
+    },
+    {
+      "id": 26,
+      "title": "Climb & Descent Scheduling",
+      "start": 161,
+      "end": 168
+    },
+    {
+      "id": 27,
+      "title": "Payload, Range & Fuel Performance",
+      "start": 169,
+      "end": 176
+    },
+    {
+      "id": 28,
+      "title": "Aircraft Systems & Performance Penalties",
+      "start": 177,
+      "end": 184
+    },
+    {
+      "id": 29,
+      "title": "Turning Flight & Manoeuvre Performance",
+      "start": 185,
+      "end": 192
+    },
+    {
+      "id": 30,
+      "title": "Performance Calculations & Applied Scenarios",
+      "start": 193,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the principal effect of increasing take-off mass, with all other conditions unchanged?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Take-off distance always decreases"
+        },
+        {
+          "value": "B",
+          "label": "Take-off distance generally increases and climb performance generally decreases"
+        },
+        {
+          "value": "C",
+          "label": "V1 automatically increases by a fixed amount"
+        },
+        {
+          "value": "D",
+          "label": "Runway slope becomes irrelevant"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A heavier aircraft requires more lift and generally accelerates less readily for a given thrust and configuration. This usually increases take-off distance and reduces climb performance. The actual change depends on aircraft-specific performance data, atmosphere, runway and operating technique."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "How does a higher pressure altitude generally affect take-off performance when temperature and other factors are otherwise comparable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It reduces engine and aerodynamic performance, generally increasing take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "It increases air density"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on a turbine aircraft"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees a shorter ground roll"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Higher pressure altitude corresponds to lower ambient pressure and generally lower air density. Engine thrust or power and aerodynamic performance are affected, so take-off distance typically increases and climb capability decreases. Approved performance data must be used for the actual conditions."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the general effect of a headwind on take-off ground roll?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases the ground roll"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on take-off performance"
+        },
+        {
+          "value": "C",
+          "label": "It usually reduces the ground roll by increasing the airflow over the wing for a given groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "It reduces lift at every speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A headwind increases the airflow over the wing for a given groundspeed, allowing the aircraft to achieve the required airspeed at a lower groundspeed. This generally reduces ground roll and distance over the obstacle, subject to approved wind corrections and limits."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "Why is a tailwind generally detrimental to take-off distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It requires a higher groundspeed to achieve the required airspeed"
+        },
+        {
+          "value": "B",
+          "label": "It increases wing lift at a given groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "It reduces runway distance available"
+        },
+        {
+          "value": "D",
+          "label": "It increases the groundspeed required to achieve the target take-off airspeed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A tailwind means the aircraft must attain a higher groundspeed to reach the same airspeed relative to the surrounding air. This generally increases ground roll and take-off distance. Tailwind corrections and maximum permitted components are aircraft and operator specific."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What does accelerate-stop distance represent in a take-off performance context?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The distance required to climb to 35 ft after lift-off"
+        },
+        {
+          "value": "B",
+          "label": "The distance required to accelerate to the defined decision speed and stop using the prescribed procedure"
+        },
+        {
+          "value": "C",
+          "label": "The distance from brake release to the end of the runway regardless of stopping"
+        },
+        {
+          "value": "D",
+          "label": "The distance required to accelerate to cruise speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Accelerate-stop distance is the distance required to accelerate under the defined assumptions to the decision point and bring the aircraft to a stop using the prescribed rejected take-off procedure. Its calculation depends on aircraft certification basis, configuration, runway condition and performance assumptions."
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the purpose of V1 in the take-off performance framework?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is a decision speed associated with the latest point at which the defined rejected take-off action can be initiated and the aircraft stopped within the applicable distance"
+        },
+        {
+          "value": "B",
+          "label": "It is the minimum control speed in flight"
+        },
+        {
+          "value": "C",
+          "label": "It is the normal rotation speed for every aircraft"
+        },
+        {
+          "value": "D",
+          "label": "It is the maximum speed for extending flaps"
+        }
+      ],
+      "answer": "A",
+      "explanation": "V1 is a defined take-off decision speed within the certified performance framework. It is associated with the latest point at which the pilot must initiate the first action to reject the take-off and still be able to stop within the applicable accelerate-stop distance, under the assumptions used for the calculation."
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "topic": "Take-off Performance",
+      "question": "What is the main purpose of a balanced field concept?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure take-off mass equals landing mass"
+        },
+        {
+          "value": "B",
+          "label": "To make runway slope equal zero"
+        },
+        {
+          "value": "C",
+          "label": "To guarantee that every engine failure is harmless"
+        },
+        {
+          "value": "D",
+          "label": "To select conditions where accelerate-stop and accelerate-go distances are equal"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A balanced field is a performance planning concept in which accelerate-stop distance and accelerate-go distance are equal for the defined conditions. It is used in determining take-off performance limits. The concept does not mean that all runway or engine-failure scenarios have identical outcomes."
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "topic": "Climb Performance",
+      "question": "What is the general effect of increasing aircraft mass on climb gradient, all else being equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally increases climb gradient"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on climb gradient"
+        },
+        {
+          "value": "C",
+          "label": "It generally reduces climb gradient"
+        },
+        {
+          "value": "D",
+          "label": "It changes only the descent gradient"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Increasing mass raises the lift and thrust requirements for a given flight condition and generally reduces excess thrust or power available for climb. As a result, climb rate and climb gradient usually decrease. Actual performance depends on engine, configuration, altitude and atmospheric conditions."
+    },
+    {
+      "id": 9,
+      "section": 2,
+      "topic": "Climb Performance",
+      "question": "What does climb gradient describe?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical distance gained per unit of horizontal distance travelled"
+        },
+        {
+          "value": "B",
+          "label": "Time taken to reach a selected altitude"
+        },
+        {
+          "value": "C",
+          "label": "Change in indicated airspeed per minute"
+        },
+        {
+          "value": "D",
+          "label": "Engine thrust divided by aircraft mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Climb gradient expresses vertical distance gained relative to horizontal distance travelled, often as a percentage. It is distinct from rate of climb, which is vertical speed per unit time. Groundspeed therefore affects the relationship between rate of climb and climb gradient."
+    },
+    {
+      "id": 10,
+      "section": 2,
+      "topic": "Climb Performance",
+      "question": "Why can a higher temperature reduce turbine-engine take-off and climb performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hotter air always increases thrust"
+        },
+        {
+          "value": "B",
+          "label": "Hotter air is less dense and can reduce engine thrust and aerodynamic performance"
+        },
+        {
+          "value": "C",
+          "label": "Hotter air increases runway friction"
+        },
+        {
+          "value": "D",
+          "label": "Hotter air eliminates the effect of pressure altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Higher temperature reduces air density for a given pressure. This can reduce engine thrust and aerodynamic performance, increasing take-off distance and reducing climb capability. The magnitude and any engine-specific temperature effects must be taken from the approved performance material."
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "topic": "Landing Performance",
+      "question": "What is the general effect of increasing landing mass on landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces landing distance"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect if the runway is dry"
+        },
+        {
+          "value": "C",
+          "label": "It generally increases landing distance"
+        },
+        {
+          "value": "D",
+          "label": "It changes only the approach angle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A heavier aircraft has greater kinetic energy at a given speed and generally requires more energy to dissipate during landing. It also typically approaches at a higher speed. Landing distance therefore generally increases, subject to aircraft-specific procedures and performance data."
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "topic": "Landing Performance",
+      "question": "Why does a wet or contaminated runway generally increase landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases aerodynamic drag enough to shorten the landing roll"
+        },
+        {
+          "value": "B",
+          "label": "It increases the runway's declared distance"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for reverse thrust"
+        },
+        {
+          "value": "D",
+          "label": "Braking and tyre-runway friction may be reduced, and deceleration may be less effective"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Water, slush, snow or other contaminants can reduce tyre-runway friction and impair braking effectiveness. Contamination may also affect directional control and spray ingestion. Crews must use the applicable runway condition information and approved performance method."
+    },
+    {
+      "id": 13,
+      "section": 3,
+      "topic": "Landing Performance",
+      "question": "What is the purpose of a landing distance assessment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To establish whether the available landing distance is sufficient for the aircraft and expected conditions"
+        },
+        {
+          "value": "B",
+          "label": "To calculate the aircraft's maximum range"
+        },
+        {
+          "value": "C",
+          "label": "To determine the navigation database cycle"
+        },
+        {
+          "value": "D",
+          "label": "To replace the approach briefing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A landing distance assessment compares the distance required under the expected landing conditions with the landing distance available. It should account for mass, configuration, wind, runway condition, slope and the applicable regulatory or operator safety factors."
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "topic": "Obstacle & Engine-Out Performance",
+      "question": "What is the purpose of an engine-out net flight path in multi-engine performance planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To show the normal all-engines operating cruise profile"
+        },
+        {
+          "value": "B",
+          "label": "To provide a conservative path for assessing obstacle clearance after the defined engine failure case"
+        },
+        {
+          "value": "C",
+          "label": "To determine the aircraft's cabin altitude"
+        },
+        {
+          "value": "D",
+          "label": "To calculate the runway's declared landing distance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The net flight path is a conservatively adjusted performance path used in assessing obstacle clearance following the defined engine failure case. It incorporates prescribed margins or reductions from gross performance. The applicable definitions and corrections depend on the aircraft certification and operating rules."
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "topic": "Obstacle & Engine-Out Performance",
+      "question": "What is the general purpose of drift-down performance analysis for a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To calculate the normal climb to cruise level"
+        },
+        {
+          "value": "B",
+          "label": "To determine the minimum speed for flap extension"
+        },
+        {
+          "value": "C",
+          "label": "To calculate the landing flare height"
+        },
+        {
+          "value": "D",
+          "label": "To determine the descent and subsequent flight capability following an engine failure at altitude"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Drift-down analysis determines how an aircraft is expected to descend after an engine failure at altitude and the level at which it can continue under the defined conditions. It supports route and terrain clearance planning. Aircraft-specific engine-out data and procedures are essential."
+    },
+    {
+      "id": 16,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the general effect of a runway slope that rises in the take-off direction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It usually reduces take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on acceleration"
+        },
+        {
+          "value": "C",
+          "label": "It usually increases take-off distance"
+        },
+        {
+          "value": "D",
+          "label": "It affects landing distance only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An uphill runway slope opposes acceleration and generally increases take-off distance. A downhill slope tends to assist acceleration, subject to approved corrections and limits. The actual performance effect must be taken from the aircraft's approved data and the runway information."
+    },
+    {
+      "id": 17,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the general relationship between aircraft weight and specific air range, all else being equal and within the same cruise regime?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A heavier aircraft always achieves higher specific air range"
+        },
+        {
+          "value": "B",
+          "label": "A heavier aircraft generally achieves lower specific air range"
+        },
+        {
+          "value": "C",
+          "label": "Weight has no effect on specific air range"
+        },
+        {
+          "value": "D",
+          "label": "Specific air range is determined only by wind direction"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Specific range is distance travelled per unit of fuel. It improves when the aircraft operates at a more fuel-efficient combination of speed, altitude, mass and engine setting. Higher fuel flow without a proportionate increase in distance, headwind or additional drag reduces specific range."
+    },
+    {
+      "id": 18,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the purpose of a brake energy limit in rejected take-off performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the brakes can absorb the energy generated during the stop without exceeding approved limits"
+        },
+        {
+          "value": "B",
+          "label": "To ensure the tyres reach their maximum speed"
+        },
+        {
+          "value": "C",
+          "label": "To calculate the aircraft's cruise fuel flow"
+        },
+        {
+          "value": "D",
+          "label": "To determine the minimum climb gradient"
+        }
+      ],
+      "answer": "A",
+      "explanation": "During a high-speed rejected take-off, the brakes must absorb substantial kinetic energy. Brake energy limits protect against excessive temperatures, damage and fire risk. The aircraft's performance material specifies the applicable limits, cooling requirements and any subsequent restrictions."
+    },
+    {
+      "id": 19,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "What is the general purpose of a cost index in airline flight management?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure runway friction"
+        },
+        {
+          "value": "B",
+          "label": "To calculate the aircraft's maximum structural mass"
+        },
+        {
+          "value": "C",
+          "label": "To represent the trade-off between time-related operating cost and fuel cost in speed optimisation"
+        },
+        {
+          "value": "D",
+          "label": "To determine the transponder code"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A cost index is used by an FMS to balance time-related costs against fuel costs when selecting an economic speed profile. A higher or lower value changes the relative importance of time and fuel. The cost index is an operator input and does not override aircraft limitations."
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "topic": "Performance Factors & Planning",
+      "question": "Why must aircraft performance calculations use the actual runway condition and current environmental data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because the aircraft's type certificate changes every day"
+        },
+        {
+          "value": "B",
+          "label": "Because runway length is not published"
+        },
+        {
+          "value": "C",
+          "label": "Because performance tables are independent of configuration"
+        },
+        {
+          "value": "D",
+          "label": "Because performance depends on variables such as mass, pressure, temperature, wind, slope and surface condition"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Aircraft performance is sensitive to mass, configuration, pressure altitude, temperature, wind, runway slope and surface condition. Using stale or assumed values can invalidate the result. Crews must use current information and the approved performance method for the aircraft and operation."
+    },
+    {
+      "id": 21,
+      "section": 6,
+      "topic": "Cruise Performance",
+      "question": "For a given aircraft mass and configuration in level flight, what is the significance of the speed for maximum lift-to-drag ratio?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It corresponds to the condition of maximum aerodynamic efficiency in terms of lift relative to drag"
+        },
+        {
+          "value": "B",
+          "label": "It is always the maximum operating speed"
+        },
+        {
+          "value": "C",
+          "label": "It is the speed for minimum engine temperature"
+        },
+        {
+          "value": "D",
+          "label": "It is the speed at which lift becomes zero"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The speed for maximum lift-to-drag ratio corresponds to the condition of greatest aerodynamic efficiency in terms of lift produced per unit drag. It is a useful theoretical reference for range and glide considerations, although actual jet and propeller aircraft operating schedules depend on propulsion and operational constraints."
+    },
+    {
+      "id": 22,
+      "section": 6,
+      "topic": "Cruise Performance",
+      "question": "What is the general effect of increasing aircraft mass on the speed for maximum lift-to-drag ratio in a given configuration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally decreases to zero"
+        },
+        {
+          "value": "B",
+          "label": "It generally increases"
+        },
+        {
+          "value": "C",
+          "label": "It remains exactly unchanged"
+        },
+        {
+          "value": "D",
+          "label": "It becomes equal to VMO"
+        }
+      ],
+      "answer": "B",
+      "explanation": "For the same configuration and atmospheric conditions, a heavier aircraft generally requires a higher speed to achieve the same lift coefficient. The speed associated with maximum lift-to-drag ratio therefore generally increases with the square root of weight, subject to the aircraft's aerodynamic characteristics."
+    },
+    {
+      "id": 23,
+      "section": 6,
+      "topic": "Cruise Performance",
+      "question": "What is the general effect of flying at a higher altitude on true airspeed for the same indicated airspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "True airspeed generally decreases to zero"
+        },
+        {
+          "value": "B",
+          "label": "True airspeed remains exactly equal to indicated airspeed"
+        },
+        {
+          "value": "C",
+          "label": "True airspeed generally increases as air density decreases"
+        },
+        {
+          "value": "D",
+          "label": "True airspeed is determined only by wind"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For a given indicated airspeed, true airspeed generally increases as air density decreases with altitude. The relationship is affected by compressibility at higher speeds, so pilots and performance systems use the appropriate calibrated and true airspeed calculations."
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "topic": "Cruise Performance",
+      "question": "What is the purpose of a buffet boundary on an aircraft performance or manoeuvre envelope chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate the fuel tank capacity"
+        },
+        {
+          "value": "B",
+          "label": "To show the maximum cabin differential pressure only"
+        },
+        {
+          "value": "C",
+          "label": "To identify the radio navigation range"
+        },
+        {
+          "value": "D",
+          "label": "To identify a limit associated with aerodynamic buffet at low or high speed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buffet boundaries identify conditions where aerodynamic flow separation or shock-related effects can produce buffet. At low speed, buffet may be associated with approaching stall; at high Mach number, shock-induced separation may cause high-speed buffet. The margins depend on mass, altitude and load factor."
+    },
+    {
+      "id": 25,
+      "section": 6,
+      "topic": "Cruise Performance",
+      "question": "Why does maximum operating Mach number become an important limitation at high altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because magnetic variation increases with altitude"
+        },
+        {
+          "value": "B",
+          "label": "Because compressibility effects and high-speed buffet margins become increasingly relevant"
+        },
+        {
+          "value": "C",
+          "label": "Because fuel density becomes zero"
+        },
+        {
+          "value": "D",
+          "label": "Because the aircraft loses all lift above the tropopause"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At high altitude, the margin between low-speed stall buffet and high-speed Mach buffet can narrow. Maximum operating Mach limits help keep the aircraft within its approved high-speed envelope and protect against compressibility effects and associated handling or structural concerns."
+    },
+    {
+      "id": 26,
+      "section": 7,
+      "topic": "Climb Performance (En-route & Engine-out)",
+      "question": "What is the difference between rate of climb and climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rate of climb is vertical speed; climb gradient is vertical gain relative to horizontal distance"
+        },
+        {
+          "value": "B",
+          "label": "They are identical quantities expressed in different units"
+        },
+        {
+          "value": "C",
+          "label": "Rate of climb is measured in nautical miles per hour; gradient in degrees of bank"
+        },
+        {
+          "value": "D",
+          "label": "Climb gradient is the rate of fuel consumption"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rate of climb measures vertical speed, such as feet per minute. Climb gradient measures vertical distance gained relative to horizontal distance travelled, often expressed as a percentage. Groundspeed links the two, so a given rate of climb produces a lower gradient at higher groundspeed."
+    },
+    {
+      "id": 27,
+      "section": 7,
+      "topic": "Climb Performance (En-route & Engine-out)",
+      "question": "If an aircraft maintains the same rate of climb but its groundspeed increases, what happens to climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases"
+        },
+        {
+          "value": "B",
+          "label": "It remains unchanged"
+        },
+        {
+          "value": "C",
+          "label": "It becomes equal to the angle of bank"
+        },
+        {
+          "value": "D",
+          "label": "It decreases"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Climb gradient is vertical speed divided by horizontal speed over the ground. If rate of climb stays constant while groundspeed increases, the aircraft gains less height per unit of ground distance, so the climb gradient decreases."
+    },
+    {
+      "id": 28,
+      "section": 7,
+      "topic": "Climb Performance (En-route & Engine-out)",
+      "question": "Why is the second-segment climb requirement important in multi-engine transport aircraft performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It measures the normal cruise descent rate"
+        },
+        {
+          "value": "B",
+          "label": "It determines the aircraft's maximum landing mass"
+        },
+        {
+          "value": "C",
+          "label": "It assesses climb capability after take-off with the critical engine inoperative under a defined configuration"
+        },
+        {
+          "value": "D",
+          "label": "It is used only for single-engine piston aircraft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The second segment is a defined part of the take-off flight path after lift-off and gear retraction, with the critical engine inoperative and specified configuration and speed conditions. It assesses whether the aircraft can achieve the required climb performance while clearing obstacles."
+    },
+    {
+      "id": 29,
+      "section": 7,
+      "topic": "Climb Performance (En-route & Engine-out)",
+      "question": "What is the general purpose of a take-off flight path obstacle analysis?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To determine whether the aircraft's defined flight path clears relevant obstacles with required margins"
+        },
+        {
+          "value": "B",
+          "label": "To calculate the aircraft's cabin service ceiling"
+        },
+        {
+          "value": "C",
+          "label": "To select the navigation database provider"
+        },
+        {
+          "value": "D",
+          "label": "To determine the runway lighting intensity"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Obstacle analysis compares the applicable take-off flight path with terrain and obstacles along the departure path, applying required margins and corrections. It must use the approved aircraft performance data, correct obstacle information and the operational rules applicable to the flight."
+    },
+    {
+      "id": 30,
+      "section": 8,
+      "topic": "Descent & Approach Performance",
+      "question": "What is the main performance purpose of speed brakes or flight spoilers in descent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase lift at all speeds"
+        },
+        {
+          "value": "B",
+          "label": "To increase drag and help manage descent path or speed"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the aircraft's weight"
+        },
+        {
+          "value": "D",
+          "label": "To increase engine thrust automatically"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Speed brakes or flight spoilers increase drag, allowing the aircraft to manage speed and descent path without relying solely on increased thrust or excessive pitch changes. Their use is subject to aircraft-specific limitations, configuration restrictions and handling considerations."
+    },
+    {
+      "id": 31,
+      "section": 8,
+      "topic": "Descent & Approach Performance",
+      "question": "Why may a go-around require a separate performance assessment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A go-around always uses less thrust than approach"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft is no longer subject to mass limitations"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft must achieve the required climb performance in the go-around configuration and conditions"
+        },
+        {
+          "value": "D",
+          "label": "Landing distance available becomes the only relevant parameter"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A go-around requires the aircraft to transition from approach to a climb, often with configuration changes and potentially high mass. Performance depends on engine thrust, aircraft configuration, temperature, altitude and obstacle environment. Approved go-around procedures and performance data must be followed."
+    },
+    {
+      "id": 32,
+      "section": 8,
+      "topic": "Descent & Approach Performance",
+      "question": "What is the effect of a tailwind on landing ground distance, all else being equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally reduces landing ground distance"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "It increases runway friction"
+        },
+        {
+          "value": "D",
+          "label": "It generally increases landing ground distance because groundspeed at touchdown is higher"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A tailwind increases groundspeed for a given airspeed. The aircraft therefore has greater kinetic energy at touchdown and generally requires more distance to decelerate. Approved wind corrections and maximum tailwind limits must be applied."
+    },
+    {
+      "id": 33,
+      "section": 8,
+      "topic": "Descent & Approach Performance",
+      "question": "Why can a higher approach speed increase landing distance significantly?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Kinetic energy increases with the square of speed"
+        },
+        {
+          "value": "B",
+          "label": "Kinetic energy decreases as speed increases"
+        },
+        {
+          "value": "C",
+          "label": "Touchdown speed has no relation to energy"
+        },
+        {
+          "value": "D",
+          "label": "The landing gear absorbs all additional energy without effect"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kinetic energy is proportional to the square of speed. A relatively small increase in approach or touchdown speed can therefore produce a substantial increase in energy that must be dissipated during landing, increasing the required stopping distance."
+    },
+    {
+      "id": 34,
+      "section": 9,
+      "topic": "Runway & Surface Performance",
+      "question": "What is the general effect of a downhill runway on take-off acceleration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always prevents the aircraft from rotating"
+        },
+        {
+          "value": "B",
+          "label": "It tends to assist acceleration and may reduce take-off distance"
+        },
+        {
+          "value": "C",
+          "label": "It increases rolling resistance in every case"
+        },
+        {
+          "value": "D",
+          "label": "It has no possible performance effect"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A downhill slope generally assists acceleration because gravity has a component in the direction of the take-off run. The effect depends on slope magnitude, runway condition and aircraft performance assumptions, and only approved corrections should be used."
+    },
+    {
+      "id": 35,
+      "section": 9,
+      "topic": "Runway & Surface Performance",
+      "question": "Why can standing water on a runway create a hydroplaning risk?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases tyre friction without limit"
+        },
+        {
+          "value": "B",
+          "label": "It makes anti-skid systems unnecessary"
+        },
+        {
+          "value": "C",
+          "label": "It affects only aircraft with nosewheel steering"
+        },
+        {
+          "value": "D",
+          "label": "A water film can reduce tyre contact with the runway surface and impair braking and directional control"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hydroplaning occurs when water pressure or a water film reduces effective tyre contact with the runway. This can significantly impair braking and directional control. Risk depends on speed, tyre condition, water depth, tread and runway texture."
+    },
+    {
+      "id": 36,
+      "section": 9,
+      "topic": "Runway & Surface Performance",
+      "question": "What is the purpose of runway condition reporting in performance calculations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To report only the runway's magnetic bearing"
+        },
+        {
+          "value": "B",
+          "label": "To determine the aircraft's maximum cruise altitude"
+        },
+        {
+          "value": "C",
+          "label": "To provide information about surface condition that affects braking and directional control"
+        },
+        {
+          "value": "D",
+          "label": "To replace the aircraft's mass and balance calculation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Runway condition reports provide information about contaminants and expected braking or directional-control effects. This information is used with the applicable performance method to determine whether take-off or landing can be conducted safely within approved limits."
+    },
+    {
+      "id": 37,
+      "section": 10,
+      "topic": "Mass, Balance & Performance Planning",
+      "question": "How does a forward centre of gravity generally affect the tailplane force required in conventional aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always eliminates tailplane loading"
+        },
+        {
+          "value": "B",
+          "label": "It generally requires a greater tail-down force, increasing the wing lift requirement"
+        },
+        {
+          "value": "C",
+          "label": "It reduces the wing lift requirement to zero"
+        },
+        {
+          "value": "D",
+          "label": "It has no effect on trim or stability"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A forward centre of gravity generally increases the nose-down moment that must be balanced by the tailplane, often requiring greater tail-down force. This increases the total lift required from the wing and may affect trim drag and performance. Exact effects depend on aircraft design."
+    },
+    {
+      "id": 38,
+      "section": 10,
+      "topic": "Mass, Balance & Performance Planning",
+      "question": "Why is landing mass often lower than take-off mass in performance planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel is normally consumed during the flight, reducing aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft loses structural mass during cruise"
+        },
+        {
+          "value": "C",
+          "label": "Passenger mass is automatically removed in flight"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's maximum landing mass increases during descent"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fuel burn normally reduces aircraft mass between take-off and landing. Landing performance must be calculated using the expected landing mass, while ensuring it does not exceed the aircraft's maximum landing mass and that all other applicable limits are met."
+    },
+    {
+      "id": 39,
+      "section": 10,
+      "topic": "Mass, Balance & Performance Planning",
+      "question": "Why should performance calculations be repeated when actual conditions differ materially from the original plan?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because performance charts are valid for only one minute"
+        },
+        {
+          "value": "B",
+          "label": "Because the aircraft's type design changes with weather"
+        },
+        {
+          "value": "C",
+          "label": "Because changes in mass, temperature, wind, runway condition or configuration can change the required distances and margins"
+        },
+        {
+          "value": "D",
+          "label": "Because recalculation changes the runway length"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Performance results are valid only for the inputs and assumptions used. Material changes in mass, temperature, wind, runway condition, slope or configuration can change take-off or landing distances and obstacle margins, so the crew must update the calculation using approved data."
+    },
+    {
+      "id": 40,
+      "section": 10,
+      "topic": "Mass, Balance & Performance Planning",
+      "question": "What is the safest source for aircraft-specific take-off and landing performance figures?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A generic online calculator with no aircraft identification"
+        },
+        {
+          "value": "B",
+          "label": "A performance table from a different aircraft type"
+        },
+        {
+          "value": "C",
+          "label": "A value remembered from a previous flight"
+        },
+        {
+          "value": "D",
+          "label": "The approved aircraft flight manual or operator-approved performance system for the exact aircraft configuration"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Aircraft-specific performance must come from the approved flight manual, performance manual or operator-approved system applicable to the exact aircraft and configuration. Generic figures or data from another variant can be unsafe because performance depends on design, engine, modifications and operating assumptions."
+    },
+    {
+      "id": 41,
+      "section": 11,
+      "topic": "Take-off Performance",
+      "question": "An aircraft covers 1,800 m during the accelerate-stop calculation from brake release to a full stop. What does this distance represent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The distance required to accelerate to the decision point and stop using the applicable rejected-take-off procedure"
+        },
+        {
+          "value": "B",
+          "label": "The distance from the runway threshold to the first exit"
+        },
+        {
+          "value": "C",
+          "label": "The distance required to accelerate to V2 only"
+        },
+        {
+          "value": "D",
+          "label": "The distance from lift-off to the screen height"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Accelerate-stop distance includes the ground distance to accelerate to the relevant decision speed and the distance required to bring the aircraft to a stop after a rejected take-off, under the assumptions of the applicable performance standard."
+    },
+    {
+      "id": 42,
+      "section": 11,
+      "topic": "Take-off Performance",
+      "question": "What is the purpose of a balanced field length concept?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To compare landing distance with runway width"
+        },
+        {
+          "value": "B",
+          "label": "To relate accelerate-stop distance and accelerate-go distance under defined conditions"
+        },
+        {
+          "value": "C",
+          "label": "To ensure all aircraft use the same decision speed"
+        },
+        {
+          "value": "D",
+          "label": "To calculate the aircraft's maximum range"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A balanced field condition occurs when the accelerate-stop and accelerate-go distances are equal for the defined assumptions. It is a performance planning concept, not a substitute for the approved aircraft data."
+    },
+    {
+      "id": 43,
+      "section": 11,
+      "topic": "Take-off Performance",
+      "question": "If an aircraft's take-off run available (TORA) is shorter than the required take-off distance, what is the correct planning conclusion?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The take-off may continue if the runway is dry"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft may use a higher thrust setting without recalculation"
+        },
+        {
+          "value": "C",
+          "label": "The take-off is not permissible using that calculation and configuration"
+        },
+        {
+          "value": "D",
+          "label": "The shortfall can be ignored if the headwind is strong"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The available declared distance must meet the applicable required distance and margins. A pilot cannot disregard a shortfall; a revised configuration or runway may be considered only using approved performance procedures."
+    },
+    {
+      "id": 44,
+      "section": 11,
+      "topic": "Take-off Performance",
+      "question": "What is the general effect of a headwind on take-off ground roll, all else equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases ground roll by reducing airspeed"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on ground roll"
+        },
+        {
+          "value": "C",
+          "label": "It always allows a lower take-off mass"
+        },
+        {
+          "value": "D",
+          "label": "It generally reduces the ground roll by increasing the airflow over the wing for a given groundspeed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A headwind increases the aircraft's airspeed relative to the ground speed during the take-off run, generally reducing the ground distance needed to reach the required airspeed. Actual credit is limited by approved performance rules."
+    },
+    {
+      "id": 45,
+      "section": 11,
+      "topic": "Take-off Performance",
+      "question": "What is the general effect of an uphill runway slope on take-off acceleration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally reduces acceleration and increases the distance required"
+        },
+        {
+          "value": "B",
+          "label": "It generally increases acceleration"
+        },
+        {
+          "value": "C",
+          "label": "It changes only the aircraft's centre of gravity"
+        },
+        {
+          "value": "D",
+          "label": "It eliminates the effect of wind"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An uphill slope opposes acceleration, so the aircraft generally requires more distance to reach the required speed. The magnitude must be taken from approved performance data."
+    },
+    {
+      "id": 46,
+      "section": 11,
+      "topic": "Climb Performance",
+      "question": "A climb gradient is 3%. Approximately how many feet does the aircraft gain over 1,000 ft of horizontal distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "300 ft"
+        },
+        {
+          "value": "B",
+          "label": "30 ft"
+        },
+        {
+          "value": "C",
+          "label": "3 ft"
+        },
+        {
+          "value": "D",
+          "label": "3000 ft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A 3% gradient is 3 ft of vertical gain per 100 ft horizontally. Over 1,000 ft, the gain is approximately 30 ft, assuming the gradient is maintained."
+    },
+    {
+      "id": 47,
+      "section": 11,
+      "topic": "Climb Performance",
+      "question": "An aircraft climbs 600 ft while covering 2 NM horizontally. What is the approximate climb gradient in percent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "About 0.49%"
+        },
+        {
+          "value": "B",
+          "label": "About 9.5%"
+        },
+        {
+          "value": "C",
+          "label": "About 4.9%"
+        },
+        {
+          "value": "D",
+          "label": "About 0.95%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Two nautical miles equal 12,152 ft approximately. Climb gradient = vertical gain ÷ horizontal distance × 100 = 600 ÷ 12,152 × 100 ≈ 4.94%. The closest answer is 4.9%."
+    },
+    {
+      "id": 48,
+      "section": 11,
+      "topic": "Climb Performance",
+      "question": "What does a net flight path account for in performance planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The maximum possible climb path with no adjustments"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's actual path recorded by GPS"
+        },
+        {
+          "value": "C",
+          "label": "The runway slope correction"
+        },
+        {
+          "value": "D",
+          "label": "A prescribed reduction from the gross flight path to provide a conservative operational path"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Net flight path is derived by applying specified performance adjustments to gross flight path data. It is used for obstacle clearance assessment under the applicable certification and operational rules."
+    },
+    {
+      "id": 49,
+      "section": 11,
+      "topic": "Climb Performance",
+      "question": "Why is climb gradient often more operationally relevant than rate of climb when assessing obstacle clearance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gradient relates height gained to horizontal distance travelled"
+        },
+        {
+          "value": "B",
+          "label": "Gradient is vertical speed per minute"
+        },
+        {
+          "value": "C",
+          "label": "Gradient is independent of groundspeed"
+        },
+        {
+          "value": "D",
+          "label": "Gradient is used only for cruise fuel planning"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rate of climb is vertical speed over time, while climb gradient is vertical gain per horizontal distance. Obstacle clearance depends on the aircraft's height relative to distance along the ground track."
+    },
+    {
+      "id": 50,
+      "section": 11,
+      "topic": "Landing Performance",
+      "question": "What is the principal effect of a tailwind on landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally reduces landing distance"
+        },
+        {
+          "value": "B",
+          "label": "It generally increases landing distance"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on landing distance"
+        },
+        {
+          "value": "D",
+          "label": "It always permits a higher approach speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A tailwind increases groundspeed for a given approach airspeed, increasing kinetic energy and the distance required to decelerate. The effect must be evaluated using approved landing performance data."
+    },
+    {
+      "id": 51,
+      "section": 11,
+      "topic": "Landing Performance",
+      "question": "Why is landing distance assessment sensitive to runway surface condition?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes only the aircraft's empty mass"
+        },
+        {
+          "value": "B",
+          "label": "It affects only taxi steering"
+        },
+        {
+          "value": "C",
+          "label": "Reduced friction or contamination can reduce braking effectiveness and increase stopping distance"
+        },
+        {
+          "value": "D",
+          "label": "It has no effect if anti-skid is installed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wet, contaminated or otherwise degraded surfaces can reduce tyre-runway friction and braking effectiveness. Aircraft-specific corrections and runway condition reporting must be applied."
+    },
+    {
+      "id": 52,
+      "section": 11,
+      "topic": "Landing Performance",
+      "question": "What is the purpose of a landing distance factor or operational margin?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To remove the need for touchdown planning"
+        },
+        {
+          "value": "B",
+          "label": "To guarantee a stop on any runway"
+        },
+        {
+          "value": "C",
+          "label": "To replace the aircraft flight manual"
+        },
+        {
+          "value": "D",
+          "label": "To provide an additional allowance beyond the calculated reference distance for the applicable operational standard"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Operational factors or margins account for defined uncertainties and operational conditions. The correct factor depends on the applicable regulation, operator procedure and aircraft data."
+    },
+    {
+      "id": 53,
+      "section": 11,
+      "topic": "Runway & Surface Performance",
+      "question": "How does a downhill runway slope generally affect landing roll?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It tends to increase landing roll because gravity acts along the direction of travel"
+        },
+        {
+          "value": "B",
+          "label": "It tends to reduce landing roll"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on landing roll"
+        },
+        {
+          "value": "D",
+          "label": "It always increases tyre friction"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A downhill slope tends to oppose deceleration by adding a component of gravity along the landing direction. The exact effect is determined from approved performance data."
+    },
+    {
+      "id": 54,
+      "section": 11,
+      "topic": "Runway & Surface Performance",
+      "question": "What is the purpose of a runway condition report in performance calculations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate the runway's magnetic bearing only"
+        },
+        {
+          "value": "B",
+          "label": "To communicate runway surface condition information relevant to braking and aircraft performance"
+        },
+        {
+          "value": "C",
+          "label": "To replace the ATIS"
+        },
+        {
+          "value": "D",
+          "label": "To provide aircraft engine condition data"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Runway condition reports provide standardised information about runway contamination and braking-related conditions. Crews use current reports with the aircraft's approved performance method."
+    },
+    {
+      "id": 55,
+      "section": 11,
+      "topic": "Performance Factors",
+      "question": "What is density altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Temperature altitude corrected for pressure"
+        },
+        {
+          "value": "B",
+          "label": "The height of the runway above sea level"
+        },
+        {
+          "value": "C",
+          "label": "Pressure altitude corrected for non-standard temperature"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's indicated altitude corrected for instrument error"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Density altitude expresses the altitude in the standard atmosphere at which the current air density would occur. Higher temperature generally raises density altitude and degrades aircraft performance."
+    },
+    {
+      "id": 56,
+      "section": 11,
+      "topic": "Performance Factors",
+      "question": "Why does high ambient temperature generally reduce piston-engine and turbine-engine performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Higher density increases air mass flow"
+        },
+        {
+          "value": "B",
+          "label": "Temperature affects only cabin comfort"
+        },
+        {
+          "value": "C",
+          "label": "Engine thrust is independent of air density"
+        },
+        {
+          "value": "D",
+          "label": "Lower air density reduces the mass of air available, with engine-specific effects on power or thrust"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hot air is less dense, reducing the mass of air entering the engine for a given volume. Engine power or thrust and aerodynamic performance are generally reduced, subject to engine design and control limits."
+    },
+    {
+      "id": 57,
+      "section": 11,
+      "topic": "Mass & Balance",
+      "question": "An aircraft has a mass of 5,000 kg and its centre of gravity is 2.0 m aft of datum. What is its moment about datum?",
+      "options": [
+        {
+          "value": "A",
+          "label": "10,000 kg·m"
+        },
+        {
+          "value": "B",
+          "label": "5,000 kg·m"
+        },
+        {
+          "value": "C",
+          "label": "2,500 kg·m"
+        },
+        {
+          "value": "D",
+          "label": "7,000 kg·m"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Moment equals mass multiplied by arm. Here 5,000 kg × 2.0 m = 10,000 kg·m, with the sign convention depending on the datum and direction."
+    },
+    {
+      "id": 58,
+      "section": 11,
+      "topic": "Mass & Balance",
+      "question": "A 100 kg load is moved 2 m aft in an aircraft. What is the change in total aircraft moment?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A decrease of 200 kg·m"
+        },
+        {
+          "value": "B",
+          "label": "An increase of 200 kg·m in aft moment"
+        },
+        {
+          "value": "C",
+          "label": "No change in moment"
+        },
+        {
+          "value": "D",
+          "label": "An increase of 100 kg·m"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The change in moment equals the moved mass multiplied by the distance moved: 100 kg × 2 m = 200 kg·m aft. Total aircraft mass is unchanged."
+    },
+    {
+      "id": 59,
+      "section": 11,
+      "topic": "Cruise Performance",
+      "question": "What is the usual effect of increasing aircraft mass on the optimum cruise altitude, all else being equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally raises optimum altitude"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on optimum altitude"
+        },
+        {
+          "value": "C",
+          "label": "It generally lowers the optimum cruise altitude"
+        },
+        {
+          "value": "D",
+          "label": "It always lowers optimum cruise speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A heavier aircraft generally has a higher optimum cruise speed and a lower optimum altitude for a given engine and atmospheric condition. Actual optimum altitude must be obtained from the applicable aircraft performance data."
+    },
+    {
+      "id": 60,
+      "section": 11,
+      "topic": "Performance Planning",
+      "question": "Why should performance data be interpolated only as permitted by the approved manual?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because interpolation is always prohibited"
+        },
+        {
+          "value": "B",
+          "label": "Because any estimate is acceptable if conservative"
+        },
+        {
+          "value": "C",
+          "label": "Because performance data are independent of configuration"
+        },
+        {
+          "value": "D",
+          "label": "Because interpolation outside permitted limits or between unsuitable data points can produce invalid results"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Approved performance data specify whether and how interpolation may be performed. Extrapolation or inappropriate interpolation can create unsupported performance figures and unsafe margins."
+    },
+    {
+      "id": 61,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "In steady level flight, what condition must exist between lift and weight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift must equal weight"
+        },
+        {
+          "value": "B",
+          "label": "Lift must be twice the weight"
+        },
+        {
+          "value": "C",
+          "label": "Drag must equal weight"
+        },
+        {
+          "value": "D",
+          "label": "Thrust must equal lift"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In steady, unaccelerated level flight, vertical forces balance: lift equals weight. This does not mean drag equals weight; in the horizontal axis, thrust balances drag."
+    },
+    {
+      "id": 62,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "For a conventional aircraft in steady level flight, what happens to induced drag as speed is reduced while weight and configuration remain constant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It decreases in proportion to speed"
+        },
+        {
+          "value": "B",
+          "label": "It remains constant"
+        },
+        {
+          "value": "C",
+          "label": "It generally increases"
+        },
+        {
+          "value": "D",
+          "label": "It becomes zero at the stall"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At lower speed the wing must operate at a higher lift coefficient to support the same weight. Induced drag therefore rises, approximately with the square of lift coefficient in the relevant regime."
+    },
+    {
+      "id": 63,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "What is the aerodynamic significance of the lift-to-drag ratio (L/D)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It measures the ratio of thrust to weight"
+        },
+        {
+          "value": "B",
+          "label": "It expresses aerodynamic efficiency for a given flight condition"
+        },
+        {
+          "value": "C",
+          "label": "It is the ratio of fuel flow to range"
+        },
+        {
+          "value": "D",
+          "label": "It indicates the maximum operating Mach number"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Lift-to-drag ratio compares useful aerodynamic lift with drag. A higher L/D means less drag is required to support a given lift, representing greater aerodynamic efficiency at that condition."
+    },
+    {
+      "id": 64,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "An aircraft in steady level flight has 40 kN of thrust available and 32 kN of thrust required. What is the excess thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "72 kN"
+        },
+        {
+          "value": "B",
+          "label": "32 kN"
+        },
+        {
+          "value": "C",
+          "label": "40 kN"
+        },
+        {
+          "value": "D",
+          "label": "8 kN"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Excess thrust is thrust available minus thrust required: 40 kN − 32 kN = 8 kN. In a simplified steady climb analysis, excess thrust is available to overcome the component of weight along the flight path."
+    },
+    {
+      "id": 65,
+      "section": 12,
+      "topic": "Aerodynamic Performance",
+      "question": "For a jet aircraft, which condition generally corresponds to maximum endurance in level flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The speed for minimum thrust required"
+        },
+        {
+          "value": "B",
+          "label": "The speed for maximum lift-to-drag ratio in all cases"
+        },
+        {
+          "value": "C",
+          "label": "Maximum operating Mach"
+        },
+        {
+          "value": "D",
+          "label": "The speed for maximum parasite drag"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a jet aircraft, maximum endurance in level flight is associated with minimum thrust required, because this minimises the thrust and approximately fuel flow required to remain airborne, subject to engine fuel-consumption characteristics and operating limits."
+    },
+    {
+      "id": 66,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "In a steady climb at constant speed, what primarily provides the energy to gain height?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A reduction in aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "An increase in parasite drag"
+        },
+        {
+          "value": "C",
+          "label": "Excess power or thrust above that required for level flight"
+        },
+        {
+          "value": "D",
+          "label": "The vertical component of lift alone"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In a steady climb, excess power or thrust is used to overcome the component of weight along the flight path and increase potential energy. The precise relationship depends on whether performance is expressed in power or thrust terms."
+    },
+    {
+      "id": 67,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "If the rate of climb is 900 ft/min and groundspeed is 180 kt, what is the approximate climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3.0%"
+        },
+        {
+          "value": "B",
+          "label": "5.0%"
+        },
+        {
+          "value": "C",
+          "label": "7.5%"
+        },
+        {
+          "value": "D",
+          "label": "10.0%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At 180 kt the aircraft travels 3 NM per minute, or 18,228 ft/min. Gradient = 900 ÷ 18,228 × 100 ≈ 4.94%, approximately 5.0%."
+    },
+    {
+      "id": 68,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "What is the usual effect of increasing altitude on the climb rate of a normally aspirated piston aircraft, assuming no other changes?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases indefinitely"
+        },
+        {
+          "value": "B",
+          "label": "It remains constant"
+        },
+        {
+          "value": "C",
+          "label": "It is determined only by runway slope"
+        },
+        {
+          "value": "D",
+          "label": "It generally decreases as available engine power falls"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A normally aspirated piston engine generally produces less power as altitude increases because the air mass inducted decreases. The aircraft's excess power and rate of climb therefore generally reduce with altitude."
+    },
+    {
+      "id": 69,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "During a constant-speed descent, what does reducing thrust below that required for level flight generally do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It creates a net force component along the descent path and permits descent"
+        },
+        {
+          "value": "B",
+          "label": "It increases the aircraft's mass"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates drag"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees a constant descent angle regardless of speed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "With thrust reduced below the level-flight requirement, the aircraft can descend while converting potential energy into kinetic energy and overcoming drag. A constant speed or path still requires appropriate control and energy management."
+    },
+    {
+      "id": 70,
+      "section": 13,
+      "topic": "Climb & Descent Performance",
+      "question": "What is the purpose of a drift-down ceiling after an engine failure at altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The highest altitude at which all engines can cruise"
+        },
+        {
+          "value": "B",
+          "label": "The altitude at which the aircraft first becomes pressurised"
+        },
+        {
+          "value": "C",
+          "label": "The level at which the aircraft can maintain level flight under the defined engine-out condition"
+        },
+        {
+          "value": "D",
+          "label": "The altitude at which maximum cruise speed is reached"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The drift-down ceiling is the altitude at which the aircraft can just maintain level flight under the specified engine-out condition, after descending from the altitude at which the failure occurred. Actual values are aircraft and condition specific."
+    },
+    {
+      "id": 71,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "What does specific air range express?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel consumed per unit of time"
+        },
+        {
+          "value": "B",
+          "label": "Distance travelled through the air per unit of fuel consumed"
+        },
+        {
+          "value": "C",
+          "label": "Ground distance per unit of elapsed time"
+        },
+        {
+          "value": "D",
+          "label": "Altitude gained per unit of fuel"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Specific air range is distance travelled through the air per unit of fuel. It differs from ground range because wind changes groundspeed without changing the aircraft's air-relative distance rate."
+    },
+    {
+      "id": 72,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "For a given fuel quantity, what is the distinction between range and endurance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Range is time airborne; endurance is distance covered"
+        },
+        {
+          "value": "B",
+          "label": "Both describe the same quantity"
+        },
+        {
+          "value": "C",
+          "label": "Range is fuel flow; endurance is specific fuel consumption"
+        },
+        {
+          "value": "D",
+          "label": "Range is distance travelled; endurance is time airborne"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Range describes distance covered, while endurance describes time airborne. The condition that maximises one does not necessarily maximise the other."
+    },
+    {
+      "id": 73,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "For a jet aircraft, which aerodynamic condition is associated with maximum still-air range in the simplified idealised case?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum lift-to-drag ratio"
+        },
+        {
+          "value": "B",
+          "label": "Minimum lift coefficient"
+        },
+        {
+          "value": "C",
+          "label": "Maximum drag"
+        },
+        {
+          "value": "D",
+          "label": "Minimum thrust available"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the simplified jet range model, maximum still-air range is associated with the speed for maximum lift-to-drag ratio. Real operating schedules also account for engine specific fuel consumption, mass change, altitude, Mach limits and operational constraints."
+    },
+    {
+      "id": 74,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "A flight covers 600 NM in 2 hours. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "200 kt"
+        },
+        {
+          "value": "B",
+          "label": "250 kt"
+        },
+        {
+          "value": "C",
+          "label": "300 kt"
+        },
+        {
+          "value": "D",
+          "label": "350 kt"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Average groundspeed equals distance divided by time: 600 NM ÷ 2 h = 300 kt."
+    },
+    {
+      "id": 75,
+      "section": 14,
+      "topic": "Cruise, Range & Endurance",
+      "question": "If the same aircraft maintains the same airspeed but encounters a stronger headwind, what happens to still-air range and ground range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Both necessarily increase"
+        },
+        {
+          "value": "B",
+          "label": "Still-air range is unchanged by wind alone, while ground range decreases"
+        },
+        {
+          "value": "C",
+          "label": "Still-air range decreases but ground range is unchanged"
+        },
+        {
+          "value": "D",
+          "label": "Neither is affected"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A headwind reduces groundspeed for a given true airspeed, reducing distance over the ground for a given fuel endurance. It does not by itself change the aircraft's still-air range, which is measured relative to the air mass."
+    },
+    {
+      "id": 76,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "An aircraft has 8,000 kg of usable fuel and burns 2,000 kg per hour. Ignoring reserves and unusable fuel, what is the endurance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 hours"
+        },
+        {
+          "value": "B",
+          "label": "3 hours"
+        },
+        {
+          "value": "C",
+          "label": "5 hours"
+        },
+        {
+          "value": "D",
+          "label": "4 hours"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Endurance is fuel quantity divided by fuel flow: 8,000 kg ÷ 2,000 kg/h = 4 hours. Operational planning must separately account for reserves, contingency fuel and other applicable requirements."
+    },
+    {
+      "id": 77,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "An aircraft's mass decreases during cruise as fuel is burned. What is the general effect on the lift required in steady level flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The required lift decreases with aircraft weight"
+        },
+        {
+          "value": "B",
+          "label": "The required lift increases"
+        },
+        {
+          "value": "C",
+          "label": "The required lift remains fixed at maximum take-off mass"
+        },
+        {
+          "value": "D",
+          "label": "Lift becomes independent of mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In steady level flight, lift balances weight. As fuel burn reduces aircraft mass, weight and therefore the lift required for level flight decrease, assuming no acceleration or vertical manoeuvre."
+    },
+    {
+      "id": 78,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "Why can an aft centre of gravity improve cruise performance in some conventional aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases induced drag"
+        },
+        {
+          "value": "B",
+          "label": "It removes the need for a tailplane"
+        },
+        {
+          "value": "C",
+          "label": "It can reduce the tail-down force and associated trim drag"
+        },
+        {
+          "value": "D",
+          "label": "It increases aircraft weight"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An aft CG can reduce the tail-down force required to balance the aircraft, reducing the extra lift and trim drag associated with that force. The permissible CG range and handling/stability limits remain controlling."
+    },
+    {
+      "id": 79,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "A flight's planned trip fuel is 5,400 kg for a 3-hour sector. What is the average planned trip fuel flow?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1,200 kg/h"
+        },
+        {
+          "value": "B",
+          "label": "1,800 kg/h"
+        },
+        {
+          "value": "C",
+          "label": "2,000 kg/h"
+        },
+        {
+          "value": "D",
+          "label": "2,400 kg/h"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Average trip fuel flow is trip fuel divided by flight time: 5,400 kg ÷ 3 h = 1,800 kg/h. This is an average planning value, not a constant instantaneous engine fuel flow."
+    },
+    {
+      "id": 80,
+      "section": 15,
+      "topic": "Mass, Fuel & Operational Performance",
+      "question": "Why must a crew avoid using a generic aircraft performance figure in place of the approved data for the aircraft being operated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Generic figures always include larger safety margins"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft performance is independent of variant"
+        },
+        {
+          "value": "C",
+          "label": "Generic figures are acceptable if the aircraft has the same number of engines"
+        },
+        {
+          "value": "D",
+          "label": "Performance varies with aircraft design, engine, configuration, mass and approved assumptions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Performance depends on the exact aircraft model and variant, engine fit, configuration, mass, atmosphere, runway and certification assumptions. The approved AFM/performance manual or operator-approved system for the aircraft must be used."
+    },
+    {
+      "id": 81,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "Which declared distance represents the runway length available for the take-off run?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Accelerate-stop distance available (ASDA)"
+        },
+        {
+          "value": "B",
+          "label": "Take-off run available (TORA)"
+        },
+        {
+          "value": "C",
+          "label": "Landing distance available (LDA)"
+        },
+        {
+          "value": "D",
+          "label": "Take-off distance available (TODA)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "TORA is the runway length declared available and suitable for the ground run of an aeroplane taking off. It excludes any clearway or stopway."
+    },
+    {
+      "id": 82,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "Which declared distance includes TORA plus any declared clearway?",
+      "options": [
+        {
+          "value": "A",
+          "label": "ASDA"
+        },
+        {
+          "value": "B",
+          "label": "TODA"
+        },
+        {
+          "value": "C",
+          "label": "LDA"
+        },
+        {
+          "value": "D",
+          "label": "TORA"
+        }
+      ],
+      "answer": "B",
+      "explanation": "TODA is TORA plus any declared clearway. A clearway is an area beyond the runway, under specified control, over which an aeroplane may make part of its initial climb."
+    },
+    {
+      "id": 83,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "Which declared distance includes TORA plus any declared stopway?",
+      "options": [
+        {
+          "value": "A",
+          "label": "LDA"
+        },
+        {
+          "value": "B",
+          "label": "TODA"
+        },
+        {
+          "value": "C",
+          "label": "TORA"
+        },
+        {
+          "value": "D",
+          "label": "ASDA"
+        }
+      ],
+      "answer": "D",
+      "explanation": "ASDA is TORA plus any declared stopway. A stopway is intended to support stopping during a rejected take-off, subject to its declared characteristics."
+    },
+    {
+      "id": 84,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "What is the declared distance intended for the landing ground run and landing roll?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TODA"
+        },
+        {
+          "value": "B",
+          "label": "ASDA"
+        },
+        {
+          "value": "C",
+          "label": "LDA"
+        },
+        {
+          "value": "D",
+          "label": "TORA"
+        }
+      ],
+      "answer": "C",
+      "explanation": "LDA is the runway length declared available and suitable for the landing ground run. It is not interchangeable with TORA, TODA or ASDA."
+    },
+    {
+      "id": 85,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "A runway has TORA 2,400 m and a declared clearway 300 m. What is TODA, assuming no other restrictions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2,100 m"
+        },
+        {
+          "value": "B",
+          "label": "2,400 m"
+        },
+        {
+          "value": "C",
+          "label": "3,000 m"
+        },
+        {
+          "value": "D",
+          "label": "2,700 m"
+        }
+      ],
+      "answer": "D",
+      "explanation": "TODA = TORA + clearway = 2,400 + 300 = 2,700 m. This declared-distance calculation does not prove the aircraft can use the full distance under its performance limitations."
+    },
+    {
+      "id": 86,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "A runway has TORA 2,500 m and stopway 150 m. What is ASDA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2,650 m"
+        },
+        {
+          "value": "B",
+          "label": "2,500 m"
+        },
+        {
+          "value": "C",
+          "label": "2,350 m"
+        },
+        {
+          "value": "D",
+          "label": "2,800 m"
+        }
+      ],
+      "answer": "A",
+      "explanation": "ASDA = TORA + stopway = 2,500 + 150 = 2,650 m, assuming the declared stopway is available for the operation."
+    },
+    {
+      "id": 87,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "If a displaced threshold reduces the runway available for landing, which declared distance is directly affected?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TORA"
+        },
+        {
+          "value": "B",
+          "label": "LDA"
+        },
+        {
+          "value": "C",
+          "label": "ASDA"
+        },
+        {
+          "value": "D",
+          "label": "TODA"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A displaced threshold reduces the runway length available for landing, so LDA is reduced. Other declared distances may be separately declared and must be checked."
+    },
+    {
+      "id": 88,
+      "section": 16,
+      "topic": "Declared Runway Distances",
+      "question": "Why must pilots check declared distances for the specific runway direction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They are always identical in both directions"
+        },
+        {
+          "value": "B",
+          "label": "They apply only to instrument approaches"
+        },
+        {
+          "value": "C",
+          "label": "They depend only on aircraft mass"
+        },
+        {
+          "value": "D",
+          "label": "They can differ by direction because of thresholds, stopways, clearways and other runway features"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Declared distances can differ by runway direction because thresholds, stopways, clearways and physical limitations may not be symmetrical. Use current aerodrome information."
+    },
+    {
+      "id": 89,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "What is the main purpose of accelerate-stop distance in performance planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To determine the distance required to accelerate and then stop following a rejected take-off"
+        },
+        {
+          "value": "B",
+          "label": "To calculate climb distance to 1,500 ft"
+        },
+        {
+          "value": "C",
+          "label": "To determine landing ground roll"
+        },
+        {
+          "value": "D",
+          "label": "To calculate cruise fuel consumption"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Accelerate-stop distance represents the distance required to accelerate to the relevant decision speed and then stop after a rejected take-off, under applicable assumptions."
+    },
+    {
+      "id": 90,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "In a balanced-field concept, what is balanced?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TORA and LDA"
+        },
+        {
+          "value": "B",
+          "label": "Climb distance and cruise distance"
+        },
+        {
+          "value": "C",
+          "label": "Accelerate-stop distance and accelerate-go distance"
+        },
+        {
+          "value": "D",
+          "label": "TODA and taxi distance"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In the simplified balanced-field concept, accelerate-stop distance equals accelerate-go distance for the selected decision speed and conditions. Operational calculations use approved data."
+    },
+    {
+      "id": 91,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "For a given aircraft and configuration, what is the likely effect of increasing take-off mass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "It generally increases take-off distance and reduces climb performance"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect if thrust is unchanged"
+        },
+        {
+          "value": "D",
+          "label": "It only changes landing distance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Greater mass generally requires more lift and energy, increasing take-off distance and reducing acceleration and climb performance, all else equal."
+    },
+    {
+      "id": 92,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "Why can a wet or contaminated runway increase accelerate-stop distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases engine thrust"
+        },
+        {
+          "value": "B",
+          "label": "It reduces aircraft mass"
+        },
+        {
+          "value": "C",
+          "label": "It guarantees higher tyre friction"
+        },
+        {
+          "value": "D",
+          "label": "It can reduce braking effectiveness and directional control margins"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Water, slush, snow or other contamination can reduce tyre-runway friction and braking effectiveness, increasing stopping distance. Apply approved corrections."
+    },
+    {
+      "id": 93,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "A take-off calculation gives a required distance greater than the applicable available distance. What is the correct operational conclusion?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The take-off is not permitted under those assumptions; reduce mass or change conditions and recalculate"
+        },
+        {
+          "value": "B",
+          "label": "Use the published distance as an approximate target"
+        },
+        {
+          "value": "C",
+          "label": "Continue if the runway looks dry"
+        },
+        {
+          "value": "D",
+          "label": "Ignore the result if the aircraft has two engines"
+        }
+      ],
+      "answer": "A",
+      "explanation": "If required performance exceeds the applicable available distance, the take-off cannot be accepted on that basis. Reassess using approved procedures and data."
+    },
+    {
+      "id": 94,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "Why is V1 not simply a speed at which the aircraft is guaranteed to stop?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because it is based only on tyre speed"
+        },
+        {
+          "value": "B",
+          "label": "Because it is the minimum control speed in flight"
+        },
+        {
+          "value": "C",
+          "label": "Because it is an operational decision speed tied to accelerate-stop/continue assumptions, not a promise of stopping from any point or condition"
+        },
+        {
+          "value": "D",
+          "label": "Because it is always equal to VR"
+        }
+      ],
+      "answer": "C",
+      "explanation": "V1 is defined within the approved take-off performance framework. It does not guarantee a stop regardless of reaction, delay, runway condition or technique."
+    },
+    {
+      "id": 95,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "What is the usual performance consequence of a strong headwind during take-off, all else equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases the required ground distance"
+        },
+        {
+          "value": "B",
+          "label": "It generally reduces the ground distance needed to reach the required airspeed"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect on ground speed"
+        },
+        {
+          "value": "D",
+          "label": "It increases density altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A headwind means the aircraft reaches a given airspeed at a lower groundspeed, generally reducing take-off ground distance. Approved data account for wind within permitted limits."
+    },
+    {
+      "id": 96,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "Why should a tailwind correction not be extrapolated beyond the limits in an aircraft performance manual?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Tailwind has no effect above 10 kt"
+        },
+        {
+          "value": "B",
+          "label": "The correction is always linear at every speed"
+        },
+        {
+          "value": "C",
+          "label": "It affects only taxi fuel"
+        },
+        {
+          "value": "D",
+          "label": "The approved data and certification assumptions define the permitted wind range and correction method"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Performance corrections are validated for defined ranges and assumptions. Extrapolating beyond approved data can produce unsafe estimates."
+    },
+    {
+      "id": 97,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "What is the principal reason for using a defined take-off flap setting from the performance calculation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It establishes the aerodynamic configuration used to derive speeds, distances and climb capability"
+        },
+        {
+          "value": "B",
+          "label": "It always gives the shortest possible landing distance"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for trim"
+        },
+        {
+          "value": "D",
+          "label": "It makes runway slope irrelevant"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Flap setting changes lift, drag, acceleration and climb performance. Speeds and calculations are valid only for the configuration specified by approved data."
+    },
+    {
+      "id": 98,
+      "section": 17,
+      "topic": "Take-off Performance & Rejected Take-off",
+      "question": "If an engine failure is assumed at the critical point in a multi-engine take-off calculation, what must the continued take-off satisfy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Only that the aircraft becomes airborne"
+        },
+        {
+          "value": "B",
+          "label": "Only that the aircraft can maintain runway heading"
+        },
+        {
+          "value": "C",
+          "label": "The applicable scheduled climb and obstacle-clearance requirements"
+        },
+        {
+          "value": "D",
+          "label": "Only that the remaining engine reaches maximum thrust"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The continued take-off case must meet applicable regulatory and approved performance requirements, including scheduled climb capability and obstacle clearance."
+    },
+    {
+      "id": 99,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "What does climb gradient express?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical distance gained per unit of horizontal distance"
+        },
+        {
+          "value": "B",
+          "label": "Time required to climb one thousand feet"
+        },
+        {
+          "value": "C",
+          "label": "Rate of fuel consumption during climb"
+        },
+        {
+          "value": "D",
+          "label": "True airspeed divided by vertical speed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Climb gradient is the ratio of vertical gain to horizontal distance travelled, commonly expressed as a percentage. It differs from rate of climb."
+    },
+    {
+      "id": 100,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "An aircraft gains 600 ft over a horizontal distance of 2 NM. Approximately what is its climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2.0%"
+        },
+        {
+          "value": "B",
+          "label": "3.0%"
+        },
+        {
+          "value": "C",
+          "label": "4.9%"
+        },
+        {
+          "value": "D",
+          "label": "6.0%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Two nautical miles are approximately 12,152 ft. Gradient = 600 ÷ 12,152 × 100 ≈ 4.94%, or about 4.9%."
+    },
+    {
+      "id": 101,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "Why is the net flight path used in some take-off obstacle-clearance assessments?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It assumes maximum climb performance with no margins"
+        },
+        {
+          "value": "B",
+          "label": "It represents the aircraft's actual ground track"
+        },
+        {
+          "value": "C",
+          "label": "It accounts for wind only"
+        },
+        {
+          "value": "D",
+          "label": "It applies prescribed performance margins to the gross flight path for obstacle assessment"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The net flight path is derived from the gross flight path after prescribed reductions or margins. It supports obstacle-clearance assessment under applicable rules."
+    },
+    {
+      "id": 102,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "What is the effect of increasing pressure altitude on a normally aspirated piston engine's available power, generally?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Available power increases without limit"
+        },
+        {
+          "value": "B",
+          "label": "Available power decreases as air density falls"
+        },
+        {
+          "value": "C",
+          "label": "Available power remains exactly constant"
+        },
+        {
+          "value": "D",
+          "label": "Only propeller efficiency changes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A normally aspirated piston engine receives less air mass as density decreases with altitude, reducing available power. Exact effects depend on engine design."
+    },
+    {
+      "id": 103,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "Which change generally improves climb gradient, assuming other factors remain constant?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increasing aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "Increasing drag"
+        },
+        {
+          "value": "C",
+          "label": "Reducing aircraft mass"
+        },
+        {
+          "value": "D",
+          "label": "Reducing available thrust"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Reducing mass generally improves excess thrust or excess power relative to requirement, improving climb capability. Actual results depend on configuration and conditions."
+    },
+    {
+      "id": 104,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "Why can a climb schedule based on indicated airspeed require a higher true airspeed at altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because air density is lower, so a given IAS corresponds to a higher TAS"
+        },
+        {
+          "value": "B",
+          "label": "Because indicated airspeed automatically increases with altitude"
+        },
+        {
+          "value": "C",
+          "label": "Because Mach number is always constant"
+        },
+        {
+          "value": "D",
+          "label": "Because wind speed is included in IAS"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a given calibrated/indicated airspeed in the subsonic regime, lower air density generally corresponds to higher true airspeed. Compressibility and instrument corrections apply."
+    },
+    {
+      "id": 105,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "What is the main performance concern when an aircraft is required to clear an obstacle after take-off?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's cabin temperature"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft's cruise range only"
+        },
+        {
+          "value": "C",
+          "label": "The colour of runway markings"
+        },
+        {
+          "value": "D",
+          "label": "The available climb path and required obstacle-clearance margin"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Obstacle clearance depends on scheduled climb path, configuration, mass, environmental conditions and the applicable obstacle assessment method."
+    },
+    {
+      "id": 106,
+      "section": 18,
+      "topic": "Climb, Obstacle & En-route Performance",
+      "question": "A climb rate is 900 ft/min at a groundspeed of 180 kt. What is the approximate climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3.0%"
+        },
+        {
+          "value": "B",
+          "label": "5.0%"
+        },
+        {
+          "value": "C",
+          "label": "7.5%"
+        },
+        {
+          "value": "D",
+          "label": "9.0%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "180 kt equals 3 NM/min, or about 18,228 ft/min horizontally. Gradient = 900 ÷ 18,228 × 100 ≈ 4.94%, about 5.0%."
+    },
+    {
+      "id": 107,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "What is the main distinction between landing distance and landing ground roll?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Landing ground roll includes the airborne approach segment"
+        },
+        {
+          "value": "B",
+          "label": "Landing distance is always shorter than ground roll"
+        },
+        {
+          "value": "C",
+          "label": "Landing distance may include the airborne distance from a defined screen height to touchdown plus the ground roll, as defined by applicable data"
+        },
+        {
+          "value": "D",
+          "label": "They are interchangeable terms in every manual"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Landing distance definitions depend on certification and operational rules. In common transport-category planning, distance from a defined screen height to full stop includes airborne and ground portions, with prescribed factors applied as required."
+    },
+    {
+      "id": 108,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "Which factor generally increases landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A lower landing mass"
+        },
+        {
+          "value": "B",
+          "label": "A strong headwind"
+        },
+        {
+          "value": "C",
+          "label": "A longer available runway"
+        },
+        {
+          "value": "D",
+          "label": "A higher approach speed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A higher approach speed increases kinetic energy to be dissipated and generally increases landing distance. Use approved target speeds and performance methods."
+    },
+    {
+      "id": 109,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "Why can a tailwind increase landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases groundspeed at a given airspeed"
+        },
+        {
+          "value": "B",
+          "label": "It reduces touchdown groundspeed"
+        },
+        {
+          "value": "C",
+          "label": "It increases runway friction"
+        },
+        {
+          "value": "D",
+          "label": "It reduces kinetic energy"
+        }
+      ],
+      "answer": "A",
+      "explanation": "With a tailwind, groundspeed is higher at a given airspeed, increasing distance travelled while decelerating. Approved data specify permitted wind corrections."
+    },
+    {
+      "id": 110,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "What is the likely effect of a downhill runway slope on landing stopping distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always shortens the distance"
+        },
+        {
+          "value": "B",
+          "label": "It generally increases the distance required to stop"
+        },
+        {
+          "value": "C",
+          "label": "It affects only take-off performance"
+        },
+        {
+          "value": "D",
+          "label": "It has no effect on deceleration"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A downhill slope adds a gravity component in the direction of travel, generally making deceleration less effective. Use approved slope corrections."
+    },
+    {
+      "id": 111,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "Why is touchdown point control important to landing performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes the aircraft's certified maximum mass"
+        },
+        {
+          "value": "B",
+          "label": "It determines the runway's declared TORA"
+        },
+        {
+          "value": "C",
+          "label": "Touching down farther along the runway leaves less distance for the landing roll and stop"
+        },
+        {
+          "value": "D",
+          "label": "It changes the runway's elevation"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Landing performance assumes touchdown within a defined zone. A long touchdown consumes available runway and can invalidate the planned stopping margin."
+    },
+    {
+      "id": 112,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "How does a higher landing mass generally affect landing distance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It generally increases landing distance because more energy must be dissipated"
+        },
+        {
+          "value": "B",
+          "label": "It always reduces landing distance"
+        },
+        {
+          "value": "C",
+          "label": "It affects only climb performance"
+        },
+        {
+          "value": "D",
+          "label": "It has no effect when reverse thrust is fitted"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Higher mass increases approach speed requirements and kinetic energy, generally increasing landing distance. Exact corrections depend on aircraft and approved data."
+    },
+    {
+      "id": 113,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "What does a runway condition code communicate in the runway condition reporting system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft's braking action measured by its own wheels"
+        },
+        {
+          "value": "B",
+          "label": "The runway's declared take-off distance"
+        },
+        {
+          "value": "C",
+          "label": "The airport's elevation"
+        },
+        {
+          "value": "D",
+          "label": "A standardised assessment of runway surface condition and associated braking performance"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A runway condition code is a standardised assessment of runway surface condition used to support operational performance decisions. Apply the aircraft/operator method and consider other reports."
+    },
+    {
+      "id": 114,
+      "section": 19,
+      "topic": "Landing Performance & Runway Conditions",
+      "question": "If landing distance required exceeds landing distance available, what should the crew do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Land because the runway is paved"
+        },
+        {
+          "value": "B",
+          "label": "Do not accept the landing plan; reassess conditions, mass, runway or alternate using approved procedures"
+        },
+        {
+          "value": "C",
+          "label": "Assume reverse thrust will make up the difference"
+        },
+        {
+          "value": "D",
+          "label": "Use take-off distance instead"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A plan with required landing distance greater than LDA is not acceptable under applicable planning criteria. Reassess using approved data and a suitable alternative."
+    },
+    {
+      "id": 115,
+      "section": 20,
+      "topic": "Performance Data, Charts & Operational Control",
+      "question": "What is the correct first step when using an aircraft performance chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Select a nearby chart and interpolate all missing variables"
+        },
+        {
+          "value": "B",
+          "label": "Ignore chart notes if the graph is clear"
+        },
+        {
+          "value": "C",
+          "label": "Identify the exact aircraft/engine/configuration and confirm the chart's assumptions and limitations"
+        },
+        {
+          "value": "D",
+          "label": "Use the same chart for all variants in a family"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Performance charts are aircraft- and configuration-specific. Confirm variant, engine, configuration, mass, atmosphere, runway assumptions, notes and limits."
+    },
+    {
+      "id": 116,
+      "section": 20,
+      "topic": "Performance Data, Charts & Operational Control",
+      "question": "Why should crews avoid extrapolating beyond the limits of a performance chart?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The relationship may not remain valid outside the chart's validated range"
+        },
+        {
+          "value": "B",
+          "label": "Extrapolation always produces a conservative result"
+        },
+        {
+          "value": "C",
+          "label": "The chart is only illustrative"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's mass becomes irrelevant"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The chart's range reflects validated data and assumptions. Outside it, relationships may be nonlinear or unsupported, producing invalid results."
+    },
+    {
+      "id": 117,
+      "section": 20,
+      "topic": "Performance Data, Charts & Operational Control",
+      "question": "What is the purpose of interpolation between two adjacent chart values?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To replace the aircraft flight manual"
+        },
+        {
+          "value": "B",
+          "label": "To invent a more favourable result"
+        },
+        {
+          "value": "C",
+          "label": "To remove the need to check chart limits"
+        },
+        {
+          "value": "D",
+          "label": "To estimate a value between published data points using the chart's permitted method"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Interpolation estimates a value between known data points. Use it only where the chart or manual permits and within the published range."
+    },
+    {
+      "id": 118,
+      "section": 20,
+      "topic": "Performance Data, Charts & Operational Control",
+      "question": "Why is anti-ice or engine/airframe bleed use included when required by performance data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes the runway's declared distance"
+        },
+        {
+          "value": "B",
+          "label": "It can reduce available engine thrust or increase drag, affecting performance"
+        },
+        {
+          "value": "C",
+          "label": "It changes aircraft registration"
+        },
+        {
+          "value": "D",
+          "label": "It affects only cabin comfort"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Engine and airframe anti-ice or bleed-air demand can affect available thrust, fuel flow and/or aerodynamic drag. Apply corrections specified by approved data."
+    },
+    {
+      "id": 119,
+      "section": 20,
+      "topic": "Performance Data, Charts & Operational Control",
+      "question": "Why is a performance calculation invalid if it uses the wrong pressure altitude or temperature?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressure altitude and temperature do not affect performance"
+        },
+        {
+          "value": "B",
+          "label": "Only wind matters for take-off"
+        },
+        {
+          "value": "C",
+          "label": "They affect air density and engine/aerodynamic performance, so the calculated result may be wrong"
+        },
+        {
+          "value": "D",
+          "label": "They affect only altimeter readings"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pressure altitude and temperature influence density, engine output, lift, drag and speeds. Incorrect inputs can materially distort performance results."
+    },
+    {
+      "id": 120,
+      "section": 20,
+      "topic": "Performance Data, Charts & Operational Control",
+      "question": "What is the safest treatment of a performance value missing from approved data?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Do not invent or extrapolate it; obtain approved guidance or revise the operation"
+        },
+        {
+          "value": "B",
+          "label": "Assume it is the same as another aircraft variant"
+        },
+        {
+          "value": "C",
+          "label": "Use an internet forum estimate"
+        },
+        {
+          "value": "D",
+          "label": "Use the most favourable adjacent value"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Missing data must not be guessed. Obtain approved manufacturer/operator guidance or change the plan so it is supported by valid performance data."
+    },
+    {
+      "id": 121,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "For a jet aircraft in steady level flight, what does the term specific air range describe?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel consumed per nautical mile over the ground"
+        },
+        {
+          "value": "B",
+          "label": "Air distance travelled per unit of fuel consumed"
+        },
+        {
+          "value": "C",
+          "label": "Time aloft per unit of payload"
+        },
+        {
+          "value": "D",
+          "label": "Rate of climb per unit of thrust"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Specific air range expresses air distance travelled per unit of fuel consumed. Ground range additionally reflects wind; the exact optimum depends on aircraft, mass, altitude and operating constraints."
+    },
+    {
+      "id": 122,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "For a propeller aircraft, which speed is commonly associated with maximum endurance in a simplified steady-level-flight model?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The speed for minimum power required"
+        },
+        {
+          "value": "B",
+          "label": "The speed for maximum parasite drag"
+        },
+        {
+          "value": "C",
+          "label": "The speed for maximum lift coefficient at all weights"
+        },
+        {
+          "value": "D",
+          "label": "The speed for maximum true airspeed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "For a propeller aircraft in the simplified model, maximum endurance occurs near minimum power required. Real aircraft procedures use approved speed schedules and account for engine and propeller characteristics."
+    },
+    {
+      "id": 123,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "What is the usual effect of increasing cruise altitude on true airspeed at a constant Mach number, within the troposphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TAS decreases in direct proportion to pressure"
+        },
+        {
+          "value": "B",
+          "label": "TAS is always unchanged"
+        },
+        {
+          "value": "C",
+          "label": "TAS generally decreases as the speed of sound decreases with temperature"
+        },
+        {
+          "value": "D",
+          "label": "TAS becomes equal to groundspeed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At a constant Mach number, TAS equals Mach multiplied by local speed of sound. In the troposphere, falling temperature with altitude generally reduces the speed of sound and thus TAS at the same Mach."
+    },
+    {
+      "id": 124,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "Why does a jet aircraft's optimum cruise altitude often increase as its mass decreases during flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft must fly faster to maintain lift"
+        },
+        {
+          "value": "B",
+          "label": "The engine stops producing thrust at low mass"
+        },
+        {
+          "value": "C",
+          "label": "The buffet margin always becomes zero"
+        },
+        {
+          "value": "D",
+          "label": "Lower mass can permit efficient flight at a higher altitude while retaining required margins"
+        }
+      ],
+      "answer": "D",
+      "explanation": "As fuel is burned and mass falls, the aircraft may be able to climb to a more efficient altitude while maintaining thrust, buffet and operational margins. The actual step-climb schedule is aircraft-specific."
+    },
+    {
+      "id": 125,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "What is the likely effect of a headwind on still-air specific air range?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It directly changes the aircraft's aerodynamic efficiency"
+        },
+        {
+          "value": "B",
+          "label": "It does not change still-air specific air range by itself, but reduces ground distance covered per unit fuel"
+        },
+        {
+          "value": "C",
+          "label": "It increases TAS automatically"
+        },
+        {
+          "value": "D",
+          "label": "It removes the need to consider fuel reserves"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A headwind reduces groundspeed for a given airspeed, so ground distance per unit fuel falls. It does not by itself change the aircraft's still-air aerodynamic specific range."
+    },
+    {
+      "id": 126,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "Why might a flight plan use a cost index rather than simply maximum-range cruise?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To balance time-related costs against fuel costs according to the operator's priorities"
+        },
+        {
+          "value": "B",
+          "label": "To maximise aircraft mass"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate the effect of wind"
+        },
+        {
+          "value": "D",
+          "label": "To select the highest permitted altitude in all conditions"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A cost index balances time-related operating costs against fuel costs. Higher values generally favour time savings, while lower values favour fuel economy; exact speed and altitude schedules are aircraft/operator-specific."
+    },
+    {
+      "id": 127,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "If an aircraft burns 3,600 kg of fuel over 4 hours, what is its average fuel flow?",
+      "options": [
+        {
+          "value": "A",
+          "label": "600 kg/h"
+        },
+        {
+          "value": "B",
+          "label": "800 kg/h"
+        },
+        {
+          "value": "C",
+          "label": "900 kg/h"
+        },
+        {
+          "value": "D",
+          "label": "1,200 kg/h"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Average fuel flow = fuel used ÷ time = 3,600 kg ÷ 4 h = 900 kg/h. It is an average over the period, not a constant instantaneous flow."
+    },
+    {
+      "id": 128,
+      "section": 21,
+      "topic": "Cruise Speed & Efficiency",
+      "question": "What is the main reason a cruise performance calculation must account for aircraft mass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mass affects only the cabin load"
+        },
+        {
+          "value": "B",
+          "label": "Mass determines the runway declared distance"
+        },
+        {
+          "value": "C",
+          "label": "Mass has no influence once at cruise altitude"
+        },
+        {
+          "value": "D",
+          "label": "Mass changes lift required, drag and the speed/altitude for efficient cruise"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Aircraft mass affects the lift required in level flight and therefore induced drag and optimum cruise conditions. Use the approved performance schedule for the actual mass."
+    },
+    {
+      "id": 129,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "What is the coffin corner in high-altitude flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The region where low-speed buffet boundary and high-speed buffet boundary converge"
+        },
+        {
+          "value": "B",
+          "label": "The point where fuel temperature reaches freezing"
+        },
+        {
+          "value": "C",
+          "label": "The altitude where the aircraft's landing gear must be lowered"
+        },
+        {
+          "value": "D",
+          "label": "The point where Mach number becomes zero"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At high altitude, the low-speed buffet boundary and high-speed Mach buffet boundary can approach one another, narrowing the usable speed range. Aircraft-specific limits and margins apply."
+    },
+    {
+      "id": 130,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "What does buffet margin represent in high-altitude cruise planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between take-off and landing mass"
+        },
+        {
+          "value": "B",
+          "label": "The available runway length after touchdown"
+        },
+        {
+          "value": "C",
+          "label": "The separation between the operating condition and a relevant buffet boundary"
+        },
+        {
+          "value": "D",
+          "label": "The difference between cabin and outside temperature"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Buffet margin is the separation between the aircraft's operating point and a buffet boundary. It is important because the available speed envelope can narrow at high altitude."
+    },
+    {
+      "id": 131,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "Why can turbulence be more operationally significant near the upper altitude limit?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always increases maximum structural mass"
+        },
+        {
+          "value": "B",
+          "label": "It can cause rapid changes in angle of attack and load factor when speed and buffet margins are small"
+        },
+        {
+          "value": "C",
+          "label": "It reduces the aircraft's weight"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees recovery to a lower Mach number"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Near the upper altitude limit, speed and buffet margins may be narrow. Turbulence can cause abrupt changes in angle of attack and load factor, so crews must follow turbulence and altitude limitations."
+    },
+    {
+      "id": 132,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "What is the general relationship between Mach number and indicated airspeed at high altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They are always numerically equal"
+        },
+        {
+          "value": "B",
+          "label": "IAS increases whenever Mach increases"
+        },
+        {
+          "value": "C",
+          "label": "Mach is measured relative to the ground"
+        },
+        {
+          "value": "D",
+          "label": "A given Mach can correspond to a relatively low IAS because air density is low"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At high altitude, low air density means a given true airspeed and Mach can correspond to a comparatively low indicated airspeed. Compressibility and instrument corrections also matter."
+    },
+    {
+      "id": 133,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "Why is maximum operating Mach number (MMO) not interchangeable with maximum operating IAS (VMO)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "MMO is a Mach limit and VMO is an indicated-airspeed limit; the controlling limit changes with altitude"
+        },
+        {
+          "value": "B",
+          "label": "Both are always the same value expressed differently"
+        },
+        {
+          "value": "C",
+          "label": "VMO applies only on the ground"
+        },
+        {
+          "value": "D",
+          "label": "MMO is a maximum engine RPM"
+        }
+      ],
+      "answer": "A",
+      "explanation": "VMO is an indicated-airspeed limit and MMO is a Mach limit. Depending on altitude, one or the other may be the controlling speed restriction."
+    },
+    {
+      "id": 134,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "What can happen if an aircraft climbs above its performance ceiling for the current mass and conditions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It automatically gains excess thrust"
+        },
+        {
+          "value": "B",
+          "label": "It can maintain any commanded vertical speed"
+        },
+        {
+          "value": "C",
+          "label": "It may be unable to maintain level flight or the required performance margin"
+        },
+        {
+          "value": "D",
+          "label": "Its stall speed becomes zero"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Above the applicable ceiling, available thrust or power may be insufficient to maintain level flight or required margins. Respect the aircraft's current performance and operating limitations."
+    },
+    {
+      "id": 135,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "What is the usual effect of icing on aircraft performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always improves lift and reduces drag"
+        },
+        {
+          "value": "B",
+          "label": "It can degrade lift, increase drag and raise stall speed"
+        },
+        {
+          "value": "C",
+          "label": "It affects only the pitot-static instruments"
+        },
+        {
+          "value": "D",
+          "label": "It reduces aircraft mass enough to improve climb"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ice accretion can alter aerofoil shape, reduce maximum lift, increase drag and raise stall speed. Performance and handling penalties can be severe; follow aircraft-specific icing procedures."
+    },
+    {
+      "id": 136,
+      "section": 22,
+      "topic": "High-altitude & Buffet Performance",
+      "question": "Why should an aircraft not be deliberately operated close to a buffet boundary merely to improve fuel economy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because fuel flow is independent of altitude"
+        },
+        {
+          "value": "B",
+          "label": "Because buffet boundaries apply only during descent"
+        },
+        {
+          "value": "C",
+          "label": "Because the aircraft cannot experience turbulence at cruise"
+        },
+        {
+          "value": "D",
+          "label": "Because it erodes the margin for manoeuvre and disturbances and may violate required operating margins"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Operating too close to a buffet boundary leaves little tolerance for turbulence, manoeuvres or atmospheric changes. Required margins and approved speed schedules take precedence over theoretical efficiency."
+    },
+    {
+      "id": 137,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "What is the purpose of a drift-down procedure following an engine failure at cruise in a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To descend to an altitude where the aircraft can sustain flight on the remaining engine(s)"
+        },
+        {
+          "value": "B",
+          "label": "To maintain the original cruise altitude at any cost"
+        },
+        {
+          "value": "C",
+          "label": "To maximise cabin pressure differential"
+        },
+        {
+          "value": "D",
+          "label": "To increase the failed engine's thrust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Drift-down identifies the descent to a level at which the aircraft can maintain the required flight condition with the remaining engine(s), subject to terrain and obstacle considerations."
+    },
+    {
+      "id": 138,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "Which factor is particularly important when selecting an engine-out route at high terrain?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cabin service schedule"
+        },
+        {
+          "value": "B",
+          "label": "Paint scheme"
+        },
+        {
+          "value": "C",
+          "label": "Terrain clearance along the drift-down and subsequent route"
+        },
+        {
+          "value": "D",
+          "label": "The number of passenger windows"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The route must account for terrain clearance during drift-down and at the attainable engine-out altitude. The aircraft's approved engine-out performance and escape procedures are essential."
+    },
+    {
+      "id": 139,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "What is the usual effect of losing one engine on the climb capability of a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always doubles climb rate"
+        },
+        {
+          "value": "B",
+          "label": "It reduces available thrust or power and normally reduces climb capability"
+        },
+        {
+          "value": "C",
+          "label": "It has no effect if autopilot is engaged"
+        },
+        {
+          "value": "D",
+          "label": "It reduces drag to zero"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Losing an engine reduces total available thrust or power and may add asymmetric drag. The aircraft's climb capability is reduced and may become a descent, depending on mass and conditions."
+    },
+    {
+      "id": 140,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "Why can the best engine-out speed differ from the normal all-engines operating cruise speed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is selected only to match cabin altitude"
+        },
+        {
+          "value": "B",
+          "label": "It is always the aircraft's maximum speed"
+        },
+        {
+          "value": "C",
+          "label": "It is based only on passenger comfort"
+        },
+        {
+          "value": "D",
+          "label": "It balances engine-out lift/drag, control and climb or descent performance"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Engine-out speed schedules account for aerodynamic efficiency, controllability and the performance objective, such as drift-down or level flight. Use the aircraft-specific approved schedule."
+    },
+    {
+      "id": 141,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "A twin-engine aircraft has an engine-out ceiling below its planned cruise altitude. What should the flight plan consider?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The route, terrain clearance, drift-down path and ability to reach a safe altitude"
+        },
+        {
+          "value": "B",
+          "label": "Only the planned arrival time"
+        },
+        {
+          "value": "C",
+          "label": "Only the service ceiling with both engines operating"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's maximum landing mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The engine-out ceiling and drift-down path determine whether terrain and obstacle clearance can be maintained after an engine failure. Route planning must consider the approved engine-out scenario."
+    },
+    {
+      "id": 142,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "Why does asymmetric thrust after an engine failure create additional performance considerations?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases fuel density"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates yawing moment"
+        },
+        {
+          "value": "C",
+          "label": "It creates a yawing moment and may require rudder input, adding drag"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees a higher climb gradient"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Asymmetric thrust creates a yawing moment. Corrective rudder and sideslip/control effects can add drag and reduce performance, so engine-out schedules and procedures are aircraft-specific."
+    },
+    {
+      "id": 143,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "What is the purpose of an engine-out net flight path in applicable performance assessments?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To predict the aircraft's exact path in every atmospheric condition"
+        },
+        {
+          "value": "B",
+          "label": "To provide a conservatively adjusted flight path for obstacle-clearance assessment"
+        },
+        {
+          "value": "C",
+          "label": "To calculate normal all-engines cruise fuel"
+        },
+        {
+          "value": "D",
+          "label": "To determine cabin differential pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A net flight path applies prescribed performance margins to the gross path for obstacle-clearance assessment. It is not a prediction of the exact trajectory in every condition."
+    },
+    {
+      "id": 144,
+      "section": 23,
+      "topic": "Engine-out & Drift-down Performance",
+      "question": "Why must an engine-out performance assessment use the correct engine failure assumption and configuration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because all engine-out cases have identical performance"
+        },
+        {
+          "value": "B",
+          "label": "Because configuration affects only cabin comfort"
+        },
+        {
+          "value": "C",
+          "label": "Because the failed engine always produces residual thrust"
+        },
+        {
+          "value": "D",
+          "label": "Because thrust available, drag and aircraft controllability depend on the specific failure and configuration assumptions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Engine-out performance depends on the assumed failure, engine rating, aircraft configuration, speed, mass and procedure. The applicable approved data must be used."
+    },
+    {
+      "id": 145,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "Why does landing kinetic energy rise rapidly with groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Kinetic energy is proportional to the square of speed"
+        },
+        {
+          "value": "B",
+          "label": "Kinetic energy is proportional only to aircraft length"
+        },
+        {
+          "value": "C",
+          "label": "Kinetic energy is independent of speed"
+        },
+        {
+          "value": "D",
+          "label": "Kinetic energy is proportional to speed cubed in all cases"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kinetic energy is one-half mass multiplied by speed squared. A modest increase in touchdown groundspeed can therefore produce a substantial increase in energy that the brakes and other deceleration devices must dissipate."
+    },
+    {
+      "id": 146,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "What is the principal role of wheel brakes during landing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase lift"
+        },
+        {
+          "value": "B",
+          "label": "To maintain cruise speed"
+        },
+        {
+          "value": "C",
+          "label": "To dissipate kinetic energy and reduce groundspeed after touchdown"
+        },
+        {
+          "value": "D",
+          "label": "To control cabin pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wheel brakes convert kinetic energy into heat and reduce wheel speed and aircraft groundspeed. Brake capability, temperature and runway friction affect stopping performance."
+    },
+    {
+      "id": 147,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "Why may brake temperature remain high after the aircraft has stopped?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because the aircraft is still accelerating"
+        },
+        {
+          "value": "B",
+          "label": "Because heat generated during braking takes time to conduct and dissipate"
+        },
+        {
+          "value": "C",
+          "label": "Because the parking brake creates engine thrust"
+        },
+        {
+          "value": "D",
+          "label": "Because runway slope heats the tyres"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Braking converts kinetic energy into heat in the brake assemblies. Heat then conducts and dissipates over time, so brake temperatures may peak or remain elevated after stopping."
+    },
+    {
+      "id": 148,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "What is brake fade?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An increase in braking effectiveness as brakes heat"
+        },
+        {
+          "value": "B",
+          "label": "A reduction in runway length after landing"
+        },
+        {
+          "value": "C",
+          "label": "A change in aircraft mass during taxi"
+        },
+        {
+          "value": "D",
+          "label": "A reduction in braking effectiveness associated with excessive brake temperature or related effects"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Brake fade refers to reduced braking effectiveness associated with excessive temperature or related physical effects. Aircraft procedures specify brake-energy limits, cooling and inspection requirements."
+    },
+    {
+      "id": 149,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "Why should reverse thrust not normally be treated as a substitute for required wheel-braking performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Its effectiveness and availability depend on aircraft, engine, runway and operating conditions, and approved calculations specify its credit"
+        },
+        {
+          "value": "B",
+          "label": "It always provides the same deceleration on every runway"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for runway condition reports"
+        },
+        {
+          "value": "D",
+          "label": "It is guaranteed to operate after every landing"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Reverse-thrust effectiveness varies with aircraft type, engine, speed, runway condition and restrictions. Only take credit where approved performance data and procedures explicitly permit it."
+    },
+    {
+      "id": 150,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "What is the likely effect of a long, high-speed taxi after a landing involving heavy braking?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It cools the brakes immediately"
+        },
+        {
+          "value": "B",
+          "label": "It reduces brake wear to zero"
+        },
+        {
+          "value": "C",
+          "label": "It may delay brake cooling and can increase thermal stress or fire risk if limits are exceeded"
+        },
+        {
+          "value": "D",
+          "label": "It changes the aircraft's certified approach speed"
+        }
+      ],
+      "answer": "C",
+      "explanation": "High brake temperatures can persist after landing. Taxiing and stopping practices must follow aircraft guidance because heat soak, cooling airflow and component limits influence risk."
+    },
+    {
+      "id": 151,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "Why is autobrake selection part of landing performance planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes the runway's declared LDA"
+        },
+        {
+          "value": "B",
+          "label": "It provides a defined deceleration target or braking schedule, subject to system and runway conditions"
+        },
+        {
+          "value": "C",
+          "label": "It replaces the need for correct approach speed"
+        },
+        {
+          "value": "D",
+          "label": "It guarantees a stop at a fixed distance in all conditions"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Autobrake systems provide selected deceleration or braking logic, but actual stopping distance still depends on touchdown speed, runway condition, system availability and approved procedures."
+    },
+    {
+      "id": 152,
+      "section": 24,
+      "topic": "Landing Energy, Braking & Reversers",
+      "question": "What should be done if a brake temperature or brake-energy limitation is exceeded?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Continue normal operations because the aircraft has stopped"
+        },
+        {
+          "value": "B",
+          "label": "Use maximum reverse thrust during taxi"
+        },
+        {
+          "value": "C",
+          "label": "Ignore it if no warning light remains"
+        },
+        {
+          "value": "D",
+          "label": "Follow the aircraft maintenance/operating procedure, including any cooling, inspection or reporting requirements"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Brake-energy and temperature exceedances may require cooling time, inspection or maintenance action. Follow the aircraft-specific procedure rather than assuming normal serviceability."
+    },
+    {
+      "id": 153,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "Why should actual take-off performance be compared with planned assumptions when significant differences arise?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To identify incorrect inputs or degraded aircraft/runway performance and reassess operational margins"
+        },
+        {
+          "value": "B",
+          "label": "To replace the aircraft flight manual"
+        },
+        {
+          "value": "C",
+          "label": "To make the runway longer"
+        },
+        {
+          "value": "D",
+          "label": "To eliminate the need for dispatch calculations"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Comparing actual conditions with planning assumptions can reveal changes in mass, wind, temperature, runway condition or aircraft status. Significant deviations require reassessment under approved procedures."
+    },
+    {
+      "id": 154,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "What is the effect of a higher-than-forecast outside air temperature on take-off performance, all else equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It improves air density and shortens take-off distance"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect below 10,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "It generally reduces air density and can degrade acceleration, thrust and climb performance"
+        },
+        {
+          "value": "D",
+          "label": "It changes only the altimeter setting"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Higher temperature generally reduces air density, which can reduce engine performance and aerodynamic capability and increase take-off distance. Use actual conditions and approved corrections."
+    },
+    {
+      "id": 155,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "Why must an aircraft's MEL/CDL status be considered in performance calculations when applicable?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes the published runway dimensions"
+        },
+        {
+          "value": "B",
+          "label": "Certain inoperative equipment or configuration changes can impose performance penalties or restrictions"
+        },
+        {
+          "value": "C",
+          "label": "It determines the ATIS frequency"
+        },
+        {
+          "value": "D",
+          "label": "It affects only passenger seating"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An MEL or CDL item may impose dispatch conditions, performance penalties, speed restrictions or configuration changes. Apply the exact approved dispatch and performance instructions."
+    },
+    {
+      "id": 156,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "What is the purpose of a performance-limited take-off mass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is always equal to the aircraft's structural maximum take-off mass"
+        },
+        {
+          "value": "B",
+          "label": "It is determined only by passenger count"
+        },
+        {
+          "value": "C",
+          "label": "It is the mass at which cruise fuel flow becomes zero"
+        },
+        {
+          "value": "D",
+          "label": "It is the maximum mass permitted by the applicable take-off performance constraints for the conditions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Performance-limited take-off mass is constrained by runway, obstacle, climb, brake-energy and environmental conditions, and may be lower than structural maximum take-off mass."
+    },
+    {
+      "id": 157,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "If the runway is shortened by a temporary work area, what must be done before departure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Use the revised declared distances and recalculate performance for the affected runway direction"
+        },
+        {
+          "value": "B",
+          "label": "Assume the original TORA remains valid"
+        },
+        {
+          "value": "C",
+          "label": "Subtract the work area from LDA only"
+        },
+        {
+          "value": "D",
+          "label": "Use the opposite runway's distances without checking"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Temporary works can change available runway distances and operational restrictions. Use current declared distances and redo the applicable performance calculation for the intended runway."
+    },
+    {
+      "id": 158,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "Why can an engine deterioration trend matter to aircraft performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes the runway's magnetic bearing"
+        },
+        {
+          "value": "B",
+          "label": "It increases aircraft payload automatically"
+        },
+        {
+          "value": "C",
+          "label": "It may reduce available thrust or increase fuel consumption relative to nominal assumptions"
+        },
+        {
+          "value": "D",
+          "label": "It changes the pressure altitude"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Engine deterioration can affect thrust or power output and fuel consumption. Aircraft/operator performance systems may account for engine condition or require maintenance action."
+    },
+    {
+      "id": 159,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "What is the safest response when a performance application produces an unexpected or implausible result?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Use it if the result is within the screen display"
+        },
+        {
+          "value": "B",
+          "label": "Verify inputs, aircraft/configuration selection, software status and approved cross-check procedures before relying on it"
+        },
+        {
+          "value": "C",
+          "label": "Change inputs until the result becomes favourable"
+        },
+        {
+          "value": "D",
+          "label": "Ignore the result and use memory"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Unexpected outputs require verification of inputs, selected aircraft/configuration, database and software status, and prescribed cross-checks. Do not manipulate inputs to obtain a desired answer."
+    },
+    {
+      "id": 160,
+      "section": 25,
+      "topic": "Performance Monitoring & Dispatch",
+      "question": "Why is the dispatch performance calculation not a guarantee of the exact aircraft trajectory?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because performance calculations never use aircraft data"
+        },
+        {
+          "value": "B",
+          "label": "Because aircraft mass is not included"
+        },
+        {
+          "value": "C",
+          "label": "Because runway length is not measured"
+        },
+        {
+          "value": "D",
+          "label": "Because calculations rely on defined assumptions, tolerances and conditions that may differ from actual operation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Performance calculations are based on approved assumptions and defined conditions. Actual aircraft response, atmosphere, wind and runway state can vary, so crews must monitor conditions and retain margins."
+    },
+    {
+      "id": 161,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "In a steady descent at constant airspeed and configuration, what is the primary force balance along the flight path?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift equals drag and thrust equals weight"
+        },
+        {
+          "value": "B",
+          "label": "Weight component along the path is balanced by the net aerodynamic and thrust forces"
+        },
+        {
+          "value": "C",
+          "label": "Lift must be zero"
+        },
+        {
+          "value": "D",
+          "label": "Thrust must always be greater than drag"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In a steady descent, forces resolve along and perpendicular to the flight path. The component of weight along the path contributes to the balance with thrust and drag; lift primarily balances the perpendicular component."
+    },
+    {
+      "id": 162,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "What is the main operational purpose of a managed descent profile?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To achieve a planned vertical path while respecting speed, altitude and energy constraints"
+        },
+        {
+          "value": "B",
+          "label": "To maximise descent rate at all times"
+        },
+        {
+          "value": "C",
+          "label": "To avoid using air traffic control clearances"
+        },
+        {
+          "value": "D",
+          "label": "To maintain maximum thrust throughout descent"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A managed descent aims to follow a planned vertical profile while meeting speed and altitude constraints and managing energy. ATC clearances and aircraft-specific procedures remain controlling."
+    },
+    {
+      "id": 163,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "An aircraft descends 6,000 ft at a constant 1,000 ft/min. How long does the descent take, ignoring level-offs?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3 min"
+        },
+        {
+          "value": "B",
+          "label": "4 min"
+        },
+        {
+          "value": "C",
+          "label": "5 min"
+        },
+        {
+          "value": "D",
+          "label": "6 min"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Time = altitude to lose ÷ rate of descent = 6,000 ft ÷ 1,000 ft/min = 6 minutes, ignoring acceleration, deceleration and level-offs."
+    },
+    {
+      "id": 164,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "Why can a high-speed descent require more distance to decelerate before approach?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because drag always becomes zero"
+        },
+        {
+          "value": "B",
+          "label": "Because aircraft mass increases during descent"
+        },
+        {
+          "value": "C",
+          "label": "Because kinetic energy rises with the square of speed and deceleration is limited"
+        },
+        {
+          "value": "D",
+          "label": "Because pressure altitude increases"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kinetic energy is proportional to speed squared. A higher initial speed requires more energy dissipation and distance to slow, subject to drag, speedbrake and aircraft limitations."
+    },
+    {
+      "id": 165,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "What is the likely effect of extending speedbrakes in an aircraft approved for their use?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases drag and can increase the descent rate or reduce speed, subject to limitations"
+        },
+        {
+          "value": "B",
+          "label": "It increases lift without changing drag"
+        },
+        {
+          "value": "C",
+          "label": "It reduces aircraft mass"
+        },
+        {
+          "value": "D",
+          "label": "It increases engine thrust automatically"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Speedbrakes increase drag and can help manage speed or descent path. Their use is subject to aircraft-specific speed, configuration, altitude and handling limitations."
+    },
+    {
+      "id": 166,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "Why should crews avoid using a high descent rate as the only means of correcting an excessive energy state?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because descent rate does not affect altitude"
+        },
+        {
+          "value": "B",
+          "label": "Because high descent rates always reduce fuel burn"
+        },
+        {
+          "value": "C",
+          "label": "Because the aircraft's mass becomes irrelevant"
+        },
+        {
+          "value": "D",
+          "label": "Because speed, configuration, passenger comfort, terrain and ATC constraints also matter"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Energy management must consider speed, configuration, terrain, passenger comfort, structural and operational limits, and ATC constraints. A steep descent alone may not safely resolve excess energy."
+    },
+    {
+      "id": 167,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "What is the relationship between rate of descent and descent gradient at a fixed groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They are unrelated"
+        },
+        {
+          "value": "B",
+          "label": "A greater rate of descent produces a steeper descent gradient"
+        },
+        {
+          "value": "C",
+          "label": "A greater rate of descent produces a shallower descent gradient"
+        },
+        {
+          "value": "D",
+          "label": "Gradient depends only on outside temperature"
+        }
+      ],
+      "answer": "B",
+      "explanation": "At a fixed groundspeed, increasing vertical speed increases the ratio of vertical distance to horizontal distance, producing a steeper descent gradient."
+    },
+    {
+      "id": 168,
+      "section": 26,
+      "topic": "Climb & Descent Scheduling",
+      "question": "At a fixed rate of descent, how does a tailwind affect the horizontal distance covered while descending through a given altitude band?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "It reduces true airspeed to zero"
+        },
+        {
+          "value": "C",
+          "label": "It increases groundspeed, so more horizontal distance is covered for the same vertical gradient relationship"
+        },
+        {
+          "value": "D",
+          "label": "It changes the published glide angle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At a fixed vertical rate, a tailwind increases groundspeed. The aircraft therefore covers more horizontal distance during the same time needed to descend through the specified altitude band."
+    },
+    {
+      "id": 169,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "What does a payload-range diagram generally illustrate?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The relationship between payload carried and achievable range under stated assumptions"
+        },
+        {
+          "value": "B",
+          "label": "The relationship between runway width and tyre pressure"
+        },
+        {
+          "value": "C",
+          "label": "The cabin pressure schedule"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft's maximum bank angle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A payload-range diagram shows trade-offs between payload and range, subject to structural, fuel-volume and performance limits. It is based on defined assumptions for the aircraft."
+    },
+    {
+      "id": 170,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "If an aircraft is already at its maximum take-off mass, what is generally required to carry additional payload?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase fuel beyond tank capacity"
+        },
+        {
+          "value": "B",
+          "label": "Ignore the structural mass limit"
+        },
+        {
+          "value": "C",
+          "label": "Use a higher cruise Mach number"
+        },
+        {
+          "value": "D",
+          "label": "Reduce another mass component, commonly fuel, while ensuring required fuel and reserves remain available"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At a mass limit, additional payload requires reducing another component such as fuel, subject to minimum fuel, reserves, route, alternate and operational requirements. Structural limits cannot be ignored."
+    },
+    {
+      "id": 171,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "Why is maximum zero-fuel mass (MZFM) a separate structural limitation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is the maximum landing mass after reverse thrust"
+        },
+        {
+          "value": "B",
+          "label": "It limits the aircraft's mass excluding usable fuel, protecting structural loading assumptions"
+        },
+        {
+          "value": "C",
+          "label": "It is the same as maximum taxi mass"
+        },
+        {
+          "value": "D",
+          "label": "It applies only to empty aircraft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "MZFM limits aircraft mass excluding usable fuel. It protects structural assumptions, including wing bending loads, and is distinct from take-off and landing mass limits."
+    },
+    {
+      "id": 172,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "An aircraft's planned trip fuel is 7,200 kg and average trip fuel flow is 1,800 kg/h. What is the planned trip time at that average flow?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2 h"
+        },
+        {
+          "value": "B",
+          "label": "3 h"
+        },
+        {
+          "value": "C",
+          "label": "4 h"
+        },
+        {
+          "value": "D",
+          "label": "5 h"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Time = fuel ÷ average fuel flow = 7,200 kg ÷ 1,800 kg/h = 4 hours. This is a simple average-flow calculation, not a substitute for a route fuel plan."
+    },
+    {
+      "id": 173,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "Why does carrying additional fuel not always increase achievable range in direct proportion to fuel mass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Additional fuel increases aircraft mass, which increases fuel required to carry that fuel and may encounter structural or tank limits"
+        },
+        {
+          "value": "B",
+          "label": "Fuel has no mass"
+        },
+        {
+          "value": "C",
+          "label": "Engine efficiency always doubles"
+        },
+        {
+          "value": "D",
+          "label": "Range is independent of mass"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Additional fuel increases take-off and cruise mass, increasing lift and drag and consuming some of the extra fuel to transport itself. Structural and tank-capacity limits also apply."
+    },
+    {
+      "id": 174,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "What is the effect of an unexpected headwind on the fuel required to reach a fixed destination, all else equal?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces fuel required"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect if planned TAS is unchanged"
+        },
+        {
+          "value": "C",
+          "label": "It increases the aircraft's still-air range"
+        },
+        {
+          "value": "D",
+          "label": "It generally increases time en route and may increase fuel required"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A headwind reduces groundspeed, increasing time to cover a fixed ground distance. This can increase trip fuel and may require replanning or additional fuel margin."
+    },
+    {
+      "id": 175,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "What does the term reserve fuel represent in flight planning?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel intended only for taxi"
+        },
+        {
+          "value": "B",
+          "label": "Fuel carried for specified contingency, alternate, final reserve and other required purposes under applicable rules"
+        },
+        {
+          "value": "C",
+          "label": "Fuel that may always be used for discretionary speed increases"
+        },
+        {
+          "value": "D",
+          "label": "Fuel remaining after the aircraft is parked"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Reserve fuel is carried for defined contingencies and regulatory/operator requirements, such as alternate and final reserve fuel. Exact components and quantities depend on applicable rules and operation."
+    },
+    {
+      "id": 176,
+      "section": 27,
+      "topic": "Payload, Range & Fuel Performance",
+      "question": "Why should the crew not treat the planned fuel at destination as an amount available for routine discretionary use?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because destination fuel is not measured"
+        },
+        {
+          "value": "B",
+          "label": "Because fuel quantity has no relation to aircraft mass"
+        },
+        {
+          "value": "C",
+          "label": "Because required reserves and operational contingencies must remain protected"
+        },
+        {
+          "value": "D",
+          "label": "Because the aircraft cannot land with fuel remaining"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Planned destination fuel must be managed against required reserves and contingencies. Discretionary use can erode legal and safety margins and must comply with fuel policy and procedures."
+    },
+    {
+      "id": 177,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "How can operating engine anti-ice affect take-off performance on some aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It may reduce available thrust or alter performance assumptions, requiring the prescribed correction"
+        },
+        {
+          "value": "B",
+          "label": "It always increases thrust"
+        },
+        {
+          "value": "C",
+          "label": "It removes all runway contamination"
+        },
+        {
+          "value": "D",
+          "label": "It changes declared runway length"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Engine anti-ice can affect engine bleed demand and available thrust on some designs. Apply aircraft-specific performance correction and limitations; effects vary by type."
+    },
+    {
+      "id": 178,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "Why may airframe anti-ice or de-icing system use affect aircraft performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces aircraft mass"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates induced drag"
+        },
+        {
+          "value": "C",
+          "label": "It guarantees a lower stall speed"
+        },
+        {
+          "value": "D",
+          "label": "It can add drag or impose operating limitations, depending on the system and aircraft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Airframe ice protection systems and residual ice can affect drag, lift and operating limits. Exact performance penalties and procedures are aircraft-specific."
+    },
+    {
+      "id": 179,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "What is the performance significance of an open or improperly secured external access panel or door?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It improves aerodynamic efficiency"
+        },
+        {
+          "value": "B",
+          "label": "It may cause additional drag or other operational hazards and must be handled under approved procedures"
+        },
+        {
+          "value": "C",
+          "label": "It increases maximum take-off mass"
+        },
+        {
+          "value": "D",
+          "label": "It has no possible aerodynamic effect"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An unsecured panel or door can create drag, damage or other hazards. Aircraft dispatch and performance must follow approved inspection, maintenance and operating procedures."
+    },
+    {
+      "id": 180,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "Why can an aircraft configuration change such as landing gear extension materially affect descent performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It reduces all drag to zero"
+        },
+        {
+          "value": "B",
+          "label": "It changes only cabin lighting"
+        },
+        {
+          "value": "C",
+          "label": "It substantially increases drag, affecting descent rate, speed and energy management"
+        },
+        {
+          "value": "D",
+          "label": "It increases the runway's LDA"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Landing gear extension produces significant drag on many aircraft, affecting descent and deceleration. Respect gear speed limits and aircraft-specific procedures."
+    },
+    {
+      "id": 181,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "What is the likely effect of operating with a required aerodynamic surface not in its normal configuration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift and drag characteristics may change, invalidating normal performance assumptions"
+        },
+        {
+          "value": "B",
+          "label": "Performance remains identical in every case"
+        },
+        {
+          "value": "C",
+          "label": "Only the aircraft's registration changes"
+        },
+        {
+          "value": "D",
+          "label": "It always improves climb"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Flap, slat, spoiler or other aerodynamic-surface configuration changes can alter lift, drag and control characteristics. Use applicable abnormal or non-normal performance data."
+    },
+    {
+      "id": 182,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "Why can a damaged or degraded propeller reduce aircraft performance?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases the aircraft's certified payload"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees lower vibration"
+        },
+        {
+          "value": "C",
+          "label": "It reduces air density"
+        },
+        {
+          "value": "D",
+          "label": "It can reduce propulsive efficiency and introduce vibration or additional drag"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Propeller damage or degradation can reduce efficiency and create vibration or aerodynamic penalties. Follow maintenance and flight manual instructions."
+    },
+    {
+      "id": 183,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "What is the performance relevance of a generator or electrical-system failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces aerodynamic drag"
+        },
+        {
+          "value": "B",
+          "label": "It may require shedding loads or using an alternate configuration, with any associated limitations assessed under approved procedures"
+        },
+        {
+          "value": "C",
+          "label": "It directly increases wing lift"
+        },
+        {
+          "value": "D",
+          "label": "It changes the runway declared distance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Electrical failures can require load shedding or changes to system configuration. Any resulting performance or operational limitations must be assessed using approved abnormal procedures."
+    },
+    {
+      "id": 184,
+      "section": 28,
+      "topic": "Aircraft Systems & Performance Penalties",
+      "question": "Why should crews consider the effect of a failed pressurisation system on aircraft altitude selection?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because it changes the aircraft's maximum take-off mass"
+        },
+        {
+          "value": "B",
+          "label": "Because it improves engine thrust"
+        },
+        {
+          "value": "C",
+          "label": "Because cabin altitude and oxygen requirements may constrain the safe and permitted flight level"
+        },
+        {
+          "value": "D",
+          "label": "Because it changes the aircraft's wing area"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A pressurisation failure can require descent to an altitude compatible with oxygen equipment and applicable procedures. This may alter terrain clearance, fuel and route planning."
+    },
+    {
+      "id": 185,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "In a coordinated level turn, what happens to load factor as bank angle increases?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It increases"
+        },
+        {
+          "value": "B",
+          "label": "It decreases to zero"
+        },
+        {
+          "value": "C",
+          "label": "It remains exactly one at every bank angle"
+        },
+        {
+          "value": "D",
+          "label": "It depends only on outside air temperature"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In a coordinated level turn, load factor increases with bank angle according to n = 1/cos(bank). Greater load factor increases the lift required."
+    },
+    {
+      "id": 186,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "In a level coordinated turn at 60 degrees of bank, what is the approximate load factor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.0 g"
+        },
+        {
+          "value": "B",
+          "label": "1.4 g"
+        },
+        {
+          "value": "C",
+          "label": "1.7 g"
+        },
+        {
+          "value": "D",
+          "label": "2.0 g"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Load factor n = 1/cos 60° = 1/0.5 = 2.0. This assumes a coordinated level turn and neglects transient effects."
+    },
+    {
+      "id": 187,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "How does stall speed change with increased load factor in a manoeuvre?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It decreases in proportion to load factor"
+        },
+        {
+          "value": "B",
+          "label": "It remains unchanged"
+        },
+        {
+          "value": "C",
+          "label": "It increases with the square root of load factor"
+        },
+        {
+          "value": "D",
+          "label": "It becomes independent of mass"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Stall speed in a manoeuvre is approximately the wings-level stall speed multiplied by the square root of load factor, assuming unchanged configuration and conditions."
+    },
+    {
+      "id": 188,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "If load factor increases to 4 g, by what factor does stall speed increase compared with 1 g, assuming unchanged configuration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.5"
+        },
+        {
+          "value": "B",
+          "label": "2.0"
+        },
+        {
+          "value": "C",
+          "label": "2.5"
+        },
+        {
+          "value": "D",
+          "label": "4.0"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Stall speed scales approximately with the square root of load factor. √4 = 2, so stall speed doubles under the stated simplified assumptions."
+    },
+    {
+      "id": 189,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "Why does a steep turn require more lift than straight-and-level flight at the same mass?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The vertical component of lift is reduced by bank, so total lift must increase to support weight"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft weight increases instantly"
+        },
+        {
+          "value": "C",
+          "label": "Drag becomes zero in a turn"
+        },
+        {
+          "value": "D",
+          "label": "The engine thrust vector always points vertically"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Banking tilts the lift vector. Its vertical component must still balance weight in a level turn, so total lift and load factor increase."
+    },
+    {
+      "id": 190,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "What is the likely effect of increasing load factor on induced drag?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It always reduces induced drag"
+        },
+        {
+          "value": "B",
+          "label": "It has no effect on induced drag"
+        },
+        {
+          "value": "C",
+          "label": "It changes only parasite drag"
+        },
+        {
+          "value": "D",
+          "label": "It generally increases induced drag because greater lift is required"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Higher load factor requires greater lift. For a given configuration and speed, this generally increases induced drag and required thrust or power."
+    },
+    {
+      "id": 191,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "Why is manoeuvring speed not a guarantee that the aircraft cannot be damaged by every possible control input?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It is a maximum cruise speed"
+        },
+        {
+          "value": "B",
+          "label": "It guarantees immunity to turbulence"
+        },
+        {
+          "value": "C",
+          "label": "It is based on defined assumptions and does not protect against all combinations of gusts, repeated inputs or abrupt manoeuvres"
+        },
+        {
+          "value": "D",
+          "label": "It applies only while parked"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Manoeuvring speed is based on specific certification assumptions and does not guarantee protection from all gusts, repeated or abrupt control inputs, or every loading condition."
+    },
+    {
+      "id": 192,
+      "section": 29,
+      "topic": "Turning Flight & Manoeuvre Performance",
+      "question": "What is the main performance consequence of a coordinated turn at higher bank angle while maintaining altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lower lift requirement and lower induced drag"
+        },
+        {
+          "value": "B",
+          "label": "Higher load factor, greater lift requirement and generally greater induced drag"
+        },
+        {
+          "value": "C",
+          "label": "No change in lift requirement"
+        },
+        {
+          "value": "D",
+          "label": "A guaranteed increase in climb rate"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Increasing bank in a level coordinated turn increases load factor and required lift. Induced drag generally rises, increasing required power or thrust."
+    },
+    {
+      "id": 193,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "An aircraft covers 420 NM in 1.5 hours. What is its average groundspeed?",
+      "options": [
+        {
+          "value": "A",
+          "label": "280 kt"
+        },
+        {
+          "value": "B",
+          "label": "300 kt"
+        },
+        {
+          "value": "C",
+          "label": "315 kt"
+        },
+        {
+          "value": "D",
+          "label": "360 kt"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Average groundspeed = distance ÷ time = 420 NM ÷ 1.5 h = 280 kt."
+    },
+    {
+      "id": 194,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "An aircraft's TAS is 240 kt and a constant headwind component is 40 kt. What is groundspeed, assuming wind directly along track?",
+      "options": [
+        {
+          "value": "A",
+          "label": "160 kt"
+        },
+        {
+          "value": "B",
+          "label": "180 kt"
+        },
+        {
+          "value": "C",
+          "label": "200 kt"
+        },
+        {
+          "value": "D",
+          "label": "280 kt"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Groundspeed = TAS minus headwind = 240 − 40 = 200 kt, assuming the wind is directly along the track."
+    },
+    {
+      "id": 195,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "A climb requires 12 minutes at an average rate of 750 ft/min. What altitude gain is achieved?",
+      "options": [
+        {
+          "value": "A",
+          "label": "6,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "7,500 ft"
+        },
+        {
+          "value": "C",
+          "label": "8,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "9,000 ft"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Altitude gain = rate × time = 750 ft/min × 12 min = 9,000 ft, assuming a constant average rate."
+    },
+    {
+      "id": 196,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "An aircraft descends 4,500 ft over 15 NM. What is the approximate descent gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3.0%"
+        },
+        {
+          "value": "B",
+          "label": "4.9%"
+        },
+        {
+          "value": "C",
+          "label": "5.5%"
+        },
+        {
+          "value": "D",
+          "label": "6.5%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "15 NM is approximately 91,140 ft. Gradient = 4,500 ÷ 91,140 × 100 ≈ 4.94%, or about 4.9%."
+    },
+    {
+      "id": 197,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "An aircraft uses 2,700 kg of fuel over 3 hours. At the same average fuel flow, how much fuel would be used over 5 hours?",
+      "options": [
+        {
+          "value": "A",
+          "label": "3,600 kg"
+        },
+        {
+          "value": "B",
+          "label": "4,000 kg"
+        },
+        {
+          "value": "C",
+          "label": "4,500 kg"
+        },
+        {
+          "value": "D",
+          "label": "5,400 kg"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Average fuel flow = 2,700 ÷ 3 = 900 kg/h. Over 5 hours, fuel used = 900 × 5 = 4,500 kg, assuming the same average flow."
+    },
+    {
+      "id": 198,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "A runway has a TORA of 2,100 m and a clearway of 250 m. What is TODA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2,350 m"
+        },
+        {
+          "value": "B",
+          "label": "2,100 m"
+        },
+        {
+          "value": "C",
+          "label": "1,850 m"
+        },
+        {
+          "value": "D",
+          "label": "2,600 m"
+        }
+      ],
+      "answer": "A",
+      "explanation": "TODA = TORA + clearway = 2,100 + 250 = 2,350 m, assuming the clearway is declared and available for that runway direction."
+    },
+    {
+      "id": 199,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "An aircraft gains 750 ft over 3 NM. Approximately what is the climb gradient?",
+      "options": [
+        {
+          "value": "A",
+          "label": "2.0%"
+        },
+        {
+          "value": "B",
+          "label": "4.1%"
+        },
+        {
+          "value": "C",
+          "label": "3.0%"
+        },
+        {
+          "value": "D",
+          "label": "5.0%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Three nautical miles are approximately 18,228 ft. Gradient = 750 ÷ 18,228 × 100 ≈ 4.12%, or about 4.1%."
+    },
+    {
+      "id": 200,
+      "section": 30,
+      "topic": "Performance Calculations & Applied Scenarios",
+      "question": "What is the most defensible basis for accepting a performance calculation before flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A result remembered from a similar aircraft"
+        },
+        {
+          "value": "B",
+          "label": "A generic online performance table"
+        },
+        {
+          "value": "C",
+          "label": "A value selected to fit the available runway"
+        },
+        {
+          "value": "D",
+          "label": "Current approved data for the exact aircraft/configuration, verified inputs and applicable operating margins"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A valid performance decision requires approved data for the actual aircraft and configuration, accurate current inputs, applicable corrections and operating margins. Generic figures or remembered values are not substitutes."
+    }
+  ],
+  "notes": [
+    "Original practice questions, not official DGCA examination questions.",
+    "This bank covers general performance principles only. Numerical performance questions must use verified charts and data for the exact aircraft variant and approved operating assumptions.",
+    "QA note: repeated section title disambiguated. This bank covers generic performance principles only; no aircraft-specific speeds, limits or chart values are invented. Bank remains in_progress pending expansion and technical review.",
+    "Starter-set content audit 16 December 2026: corrected Q4's tailwind distractor so it describes the increase in groundspeed needed to attain the target airspeed; corrected Q47's answer options and explanation alignment (600 ft over 2 NM is approximately 4.94%). Structural checks on the 60-question starter set found 60 items, four distinct option labels per question, valid answer keys, explanations on all questions, unique stems and balanced answer positions (15 each A/B/C/D). Further subject-matter review and expansion remain in progress.",
+    "Expansion batch 16 December 2026: added questions 61-80 covering aerodynamic efficiency, drag, excess thrust, climb gradient calculations, engine-out drift-down, jet range/endurance, wind effects, fuel endurance, mass reduction and CG/trim effects. Calculations were independently checked; aircraft-specific numerical limits remain excluded. The DGCA clause 2.1.7 defines the paper as performance of the aircraft and its systems and applies to heavy aircraft over 5,700 kg MTOW or twin-engine aeroplanes. Structural QA and balance check performed after addition.",
+    "Technical Performance expansion: questions 81-120 add declared runway distances (TORA/TODA/ASDA/LDA), accelerate-stop and balanced-field concepts, take-off mass/wind/surface effects, climb gradient and obstacle assessment, landing distance and runway condition reporting, and approved performance chart use. Structural QA passed at 120 questions; answer positions are balanced at 30 each A/B/C/D. Numerical calculations were checked. Aircraft-specific performance values remain excluded unless supported by applicable approved aircraft data.",
+    "Technical Performance expansion: questions 121-160 add cruise efficiency and cost index, high-altitude speed/buffet margins, engine-out drift-down and obstacle considerations, landing kinetic energy/brake thermal performance, and dispatch/performance monitoring. Structural QA passed at 160 questions; answer positions are balanced at 40 each A/B/C/D. Aircraft-specific speeds, limitations and chart values are intentionally not invented.",
+    "Technical Performance completion update 16 December 2026: completed questions 81-200. Final 200-question structural QA: sequential IDs 1-200, 30 section ranges, four distinct options per question, valid answer keys, written explanations on every item, no duplicate question stems, and balanced answer positions (50 each A/B/C/D). Numerical calculations in the expansion batches were checked. Content covers declared distances, take-off/landing performance, climb and obstacle clearance, cruise efficiency, high-altitude buffet margins, engine-out drift-down, brake energy, payload-range, aircraft-system penalties, manoeuvre performance and applied calculations. The bank is original supplementary MCQ practice, not an official DGCA examination paper. Aircraft-specific speeds, limitations and chart values are not invented; approved aircraft data remain necessary for real operations. Independent instructor/SME factual sign-off is recommended."
+  ],
+  "contentReviewStatus": "structural_checks_passed; numerical and factual instructor/SME sign-off outstanding"
+}

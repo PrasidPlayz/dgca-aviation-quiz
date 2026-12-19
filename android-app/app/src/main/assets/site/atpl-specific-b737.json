@@ -1,0 +1,1384 @@
+{
+  "title": "DGCA ATPL Technical Specific - Boeing 737-800 NG (CFM56-7B)",
+  "aircraftConfiguration": "Boeing 737-800 NG baseline with CFM56-7B engine family. Engine rating, winglet fit, modification status and operator-specific equipment are not assumed.",
+  "durationMinutes": 60,
+  "passPercent": 70,
+  "status": "complete",
+  "plannedQuestions": 50,
+  "questionsCompleted": 50,
+  "sourceBasis": [
+    "DGCA CAR Section 7, Series B, Part VI, clause 2.1.6.",
+    "Original student practice material based on broad aircraft-system architecture and manufacturer family-level descriptions.",
+    "No proprietary manuals or examination papers reproduced. No unverified limitations, memory items, switch positions, performance figures, dispatch rules or operator procedures are included.",
+    "Use current approved aircraft documentation for exact aircraft effectivity and operational procedures; independent type-rated instructor/SME validation remains outstanding."
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Aircraft Architecture & Flight Deck",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": 2,
+      "title": "Flight Controls",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "id": 3,
+      "title": "Hydraulic & Landing Gear Systems",
+      "start": 11,
+      "end": 15
+    },
+    {
+      "id": 4,
+      "title": "Electrical Power",
+      "start": 16,
+      "end": 20
+    },
+    {
+      "id": 5,
+      "title": "Engines & Fuel",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "id": 6,
+      "title": "Pneumatic & Pressurisation",
+      "start": 26,
+      "end": 30
+    },
+    {
+      "id": 7,
+      "title": "Fire & Ice Protection",
+      "start": 31,
+      "end": 35
+    },
+    {
+      "id": 8,
+      "title": "Avionics & Autoflight",
+      "start": 36,
+      "end": 40
+    },
+    {
+      "id": 9,
+      "title": "Instruments & Indications",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "id": 10,
+      "title": "Integrated Technical Scenarios",
+      "start": 46,
+      "end": 50
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which control interface is characteristic of the 737NG flight deck?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Conventional control columns and control wheels"
+        },
+        {
+          "value": "B",
+          "label": "Independent Airbus-style side-sticks"
+        },
+        {
+          "value": "C",
+          "label": "A single centre joystick"
+        },
+        {
+          "value": "D",
+          "label": "A yoke mechanically linked to both pilots' seats"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The 737NG uses conventional control columns and control wheels, unlike side-stick fly-by-wire flight decks.",
+      "id": 1,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck"
+    },
+    {
+      "question": "What is the principal purpose of the 737NG overhead panel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To display the primary navigation map only"
+        },
+        {
+          "value": "B",
+          "label": "To replace the flight management computer"
+        },
+        {
+          "value": "C",
+          "label": "To provide passenger entertainment controls"
+        },
+        {
+          "value": "D",
+          "label": "To group controls and indications for many aircraft systems"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The overhead panel groups controls and indications for electrical, hydraulic, fuel, pneumatic and other systems.",
+      "id": 2,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck"
+    },
+    {
+      "question": "Which statement best describes the 737NG primary flight-control architecture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All primary controls are exclusively fly-by-wire"
+        },
+        {
+          "value": "B",
+          "label": "The autopilot directly moves the pilot seats"
+        },
+        {
+          "value": "C",
+          "label": "Conventional mechanical control linkages with hydraulic power assistance for major surfaces"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft has no mechanical control path"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 737NG retains conventional mechanical control linkages, with hydraulic power assistance for major flight-control surfaces.",
+      "id": 3,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck"
+    },
+    {
+      "question": "What is the purpose of the electronic flight instrument system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To generate hydraulic pressure"
+        },
+        {
+          "value": "B",
+          "label": "To distribute cabin oxygen"
+        },
+        {
+          "value": "C",
+          "label": "To replace all standby instruments"
+        },
+        {
+          "value": "D",
+          "label": "To present primary flight and navigation information electronically"
+        }
+      ],
+      "answer": "D",
+      "explanation": "EFIS presents flight and navigation data on electronic displays. Standby instruments and independent sources remain important.",
+      "id": 4,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck"
+    },
+    {
+      "question": "Why must a 737-800's exact configuration be identified for technical study?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Every 737-800 has identical equipment and procedures"
+        },
+        {
+          "value": "B",
+          "label": "Only cabin layout changes between aircraft"
+        },
+        {
+          "value": "C",
+          "label": "Engine fit, equipment options and modifications can affect system details"
+        },
+        {
+          "value": "D",
+          "label": "The model number defines every operator procedure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Engine fit, equipment options and modifications can affect details. This bank uses a CFM56-7B baseline.",
+      "id": 5,
+      "section": 1,
+      "topic": "Aircraft Architecture & Flight Deck"
+    },
+    {
+      "question": "Which surfaces provide principal roll control on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Elevators only"
+        },
+        {
+          "value": "B",
+          "label": "Ailerons, with spoilers also contributing"
+        },
+        {
+          "value": "C",
+          "label": "Rudder only"
+        },
+        {
+          "value": "D",
+          "label": "Leading-edge slats"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ailerons provide primary roll control, while flight spoilers can augment roll control.",
+      "id": 6,
+      "section": 2,
+      "topic": "Flight Controls"
+    },
+    {
+      "question": "What is the primary function of the elevator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control pitch about the lateral axis"
+        },
+        {
+          "value": "B",
+          "label": "Control yaw about the vertical axis"
+        },
+        {
+          "value": "C",
+          "label": "Control roll about the longitudinal axis"
+        },
+        {
+          "value": "D",
+          "label": "Control engine thrust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The elevators primarily control pitch by changing aerodynamic force on the tail.",
+      "id": 7,
+      "section": 2,
+      "topic": "Flight Controls"
+    },
+    {
+      "question": "What is the primary function of the rudder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control cabin differential pressure"
+        },
+        {
+          "value": "B",
+          "label": "Extend the landing gear"
+        },
+        {
+          "value": "C",
+          "label": "Vary wing camber"
+        },
+        {
+          "value": "D",
+          "label": "Control yaw and directional movement"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The rudder controls yaw and supports directional control, including in asymmetric-thrust conditions.",
+      "id": 8,
+      "section": 2,
+      "topic": "Flight Controls"
+    },
+    {
+      "question": "What is the general purpose of speed-trim augmentation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control propeller blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Provide pitch-trim assistance under defined operating conditions"
+        },
+        {
+          "value": "C",
+          "label": "Replace the elevator feel system"
+        },
+        {
+          "value": "D",
+          "label": "Set nose-wheel steering angle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Speed trim is a stability-augmentation function that can provide pitch-trim assistance under defined conditions.",
+      "id": 9,
+      "section": 2,
+      "topic": "Flight Controls"
+    },
+    {
+      "question": "What does the stabilizer trim system adjust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The horizontal stabilizer setting to help balance pitch forces"
+        },
+        {
+          "value": "B",
+          "label": "Engine bypass ratio"
+        },
+        {
+          "value": "C",
+          "label": "Rudder travel only"
+        },
+        {
+          "value": "D",
+          "label": "Hydraulic reservoir pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Stabilizer trim changes the tailplane setting and helps reduce sustained control force.",
+      "id": 10,
+      "section": 2,
+      "topic": "Flight Controls"
+    },
+    {
+      "question": "How many principal hydraulic systems are installed on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "One common system"
+        },
+        {
+          "value": "B",
+          "label": "Three systems named Green, Blue and Yellow"
+        },
+        {
+          "value": "C",
+          "label": "Two systems, A and B, plus a standby system"
+        },
+        {
+          "value": "D",
+          "label": "Four systems numbered 1 through 4"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 737NG has hydraulic systems A and B and a standby system, with distinct service assignments.",
+      "id": 11,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems"
+    },
+    {
+      "question": "What is a key purpose of the standby hydraulic system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pressurise the cabin"
+        },
+        {
+          "value": "B",
+          "label": "Provide alternate hydraulic power to selected functions"
+        },
+        {
+          "value": "C",
+          "label": "Supply fuel to both engines"
+        },
+        {
+          "value": "D",
+          "label": "Cool electrical generators"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The standby system can provide hydraulic power to selected functions under specified conditions.",
+      "id": 12,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems"
+    },
+    {
+      "question": "What does the landing gear control system manage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine ignition timing"
+        },
+        {
+          "value": "B",
+          "label": "Cabin temperature schedules"
+        },
+        {
+          "value": "C",
+          "label": "Gear extension, retraction, sequencing and indications"
+        },
+        {
+          "value": "D",
+          "label": "Flight director bars"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The landing gear system manages movement, sequencing and associated indications.",
+      "id": 13,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems"
+    },
+    {
+      "question": "What is the purpose of nose-wheel steering?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pitch control in flight"
+        },
+        {
+          "value": "B",
+          "label": "Cabin pressure scheduling"
+        },
+        {
+          "value": "C",
+          "label": "Directional control during ground manoeuvring"
+        },
+        {
+          "value": "D",
+          "label": "Wing leading-edge device control"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nose-wheel steering assists directional control during taxi and other ground operations.",
+      "id": 14,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems"
+    },
+    {
+      "question": "What does anti-skid protection help prevent?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All wheel rotation after touchdown"
+        },
+        {
+          "value": "B",
+          "label": "Wheel lock during braking"
+        },
+        {
+          "value": "C",
+          "label": "Cabin depressurisation"
+        },
+        {
+          "value": "D",
+          "label": "Automatic speed-brake deployment in cruise"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Anti-skid modulates braking to reduce wheel-lock tendency and improve directional control.",
+      "id": 15,
+      "section": 3,
+      "topic": "Hydraulic & Landing Gear Systems"
+    },
+    {
+      "question": "Which sources normally provide main AC generation on the 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine-driven generators and an APU generator"
+        },
+        {
+          "value": "B",
+          "label": "Aircraft batteries only"
+        },
+        {
+          "value": "C",
+          "label": "Hydraulic pumps"
+        },
+        {
+          "value": "D",
+          "label": "Pitot-static system"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Engine-driven generators provide normal AC power; the APU generator can provide another source when available.",
+      "id": 16,
+      "section": 4,
+      "topic": "Electrical Power"
+    },
+    {
+      "question": "What is the principal role of aircraft batteries?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Supply all normal high-load AC services indefinitely"
+        },
+        {
+          "value": "B",
+          "label": "Pressurise hydraulic reservoirs"
+        },
+        {
+          "value": "C",
+          "label": "Supply backup DC power to selected essential loads"
+        },
+        {
+          "value": "D",
+          "label": "Drive engine compressors"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Batteries support selected DC and standby functions, not the entire aircraft load indefinitely.",
+      "id": 17,
+      "section": 4,
+      "topic": "Electrical Power"
+    },
+    {
+      "question": "What does a transformer-rectifier unit do?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Converts hydraulic pressure to frequency"
+        },
+        {
+          "value": "B",
+          "label": "Converts AC electrical power to DC"
+        },
+        {
+          "value": "C",
+          "label": "Converts fuel flow into thrust"
+        },
+        {
+          "value": "D",
+          "label": "Converts DC into pneumatic pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A transformer-rectifier converts AC input into DC output for the aircraft DC system.",
+      "id": 18,
+      "section": 4,
+      "topic": "Electrical Power"
+    },
+    {
+      "question": "Why are electrical buses separated into groups?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To connect every load to one unprotected source"
+        },
+        {
+          "value": "B",
+          "label": "To distribute power and support load management and fault isolation"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate circuit protection"
+        },
+        {
+          "value": "D",
+          "label": "To make all faults affect every system"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bus architecture distributes power and supports protection, isolation and reconfiguration.",
+      "id": 19,
+      "section": 4,
+      "topic": "Electrical Power"
+    },
+    {
+      "question": "What is the purpose of circuit breakers?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Protect circuits against excessive current"
+        },
+        {
+          "value": "B",
+          "label": "Increase generator voltage beyond design"
+        },
+        {
+          "value": "C",
+          "label": "Regulate fuel temperature"
+        },
+        {
+          "value": "D",
+          "label": "Move primary flight controls"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Circuit breakers protect wiring and equipment against overcurrent. Resetting them is governed by approved procedures.",
+      "id": 20,
+      "section": 4,
+      "topic": "Electrical Power"
+    },
+    {
+      "question": "Which engine family is the baseline for this 737-800 bank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "PW127M"
+        },
+        {
+          "value": "B",
+          "label": "Trent 700"
+        },
+        {
+          "value": "C",
+          "label": "GE90"
+        },
+        {
+          "value": "D",
+          "label": "CFM56-7B"
+        }
+      ],
+      "answer": "D",
+      "explanation": "This study baseline is the 737-800 NG powered by the CFM56-7B family.",
+      "id": 21,
+      "section": 5,
+      "topic": "Engines & Fuel"
+    },
+    {
+      "question": "What type of engine is the CFM56-7B?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Free-turbine turboprop"
+        },
+        {
+          "value": "B",
+          "label": "Supercharged piston engine"
+        },
+        {
+          "value": "C",
+          "label": "Helicopter turboshaft"
+        },
+        {
+          "value": "D",
+          "label": "High-bypass turbofan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The CFM56-7B is a high-bypass turbofan designed for the 737NG family.",
+      "id": 22,
+      "section": 5,
+      "topic": "Engines & Fuel"
+    },
+    {
+      "question": "What is the fan's principal contribution in a high-bypass turbofan?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Accelerates substantial airflow around the engine core to produce thrust"
+        },
+        {
+          "value": "B",
+          "label": "Operates landing gear doors"
+        },
+        {
+          "value": "C",
+          "label": "Generates cabin oxygen chemically"
+        },
+        {
+          "value": "D",
+          "label": "Acts as the engine oil pump"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The large fan accelerates a substantial airflow around the core, contributing significantly to thrust.",
+      "id": 23,
+      "section": 5,
+      "topic": "Engines & Fuel"
+    },
+    {
+      "question": "Why is fuel stored in multiple tanks?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To eliminate fuel pumps"
+        },
+        {
+          "value": "B",
+          "label": "To provide storage and support fuel feed and aircraft balance requirements"
+        },
+        {
+          "value": "C",
+          "label": "To cool the cabin directly"
+        },
+        {
+          "value": "D",
+          "label": "To control hydraulic pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The tank arrangement supports fuel storage and feed management; exact sequencing is configuration-specific.",
+      "id": 24,
+      "section": 5,
+      "topic": "Engines & Fuel"
+    },
+    {
+      "question": "What is the general purpose of engine fuel shutoff capability?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increase fan blade angle"
+        },
+        {
+          "value": "B",
+          "label": "Isolate fuel supply to an engine when required by approved procedure"
+        },
+        {
+          "value": "C",
+          "label": "Supply hydraulic power to the rudder"
+        },
+        {
+          "value": "D",
+          "label": "Control APU starter speed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fuel shutoff capability allows the engine fuel supply to be isolated when required.",
+      "id": 25,
+      "section": 5,
+      "topic": "Engines & Fuel"
+    },
+    {
+      "id": 26,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "What is the purpose of the pneumatic isolation valves?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They regulate wheel brake pressure"
+        },
+        {
+          "value": "B",
+          "label": "They control fuel tank venting"
+        },
+        {
+          "value": "C",
+          "label": "They provide direct elevator actuation"
+        },
+        {
+          "value": "D",
+          "label": "They allow sections of the pneumatic manifold to be isolated"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Isolation valves allow portions of a pneumatic system to be separated for system management or fault isolation."
+    },
+    {
+      "id": 27,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "What is the general function of the engine bleed-air pressure regulation system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Set the engine thrust rating"
+        },
+        {
+          "value": "B",
+          "label": "Regulate cabin outflow directly"
+        },
+        {
+          "value": "C",
+          "label": "Control generator frequency"
+        },
+        {
+          "value": "D",
+          "label": "Control the pressure of air supplied from the engine compressor"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bleed-air regulation manages the pressure supplied to pneumatic users. Exact schedules and protections depend on aircraft configuration."
+    },
+    {
+      "id": 28,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "How is cabin pressure principally controlled on a pressurised 737NG?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By changing engine fan diameter"
+        },
+        {
+          "value": "B",
+          "label": "By adjusting landing gear door position"
+        },
+        {
+          "value": "C",
+          "label": "By regulating the outflow of cabin air"
+        },
+        {
+          "value": "D",
+          "label": "By varying fuel tank pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cabin pressure is controlled principally by regulating the rate at which conditioned air leaves the pressure vessel."
+    },
+    {
+      "id": 29,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "What is the purpose of an auxiliary power unit in relation to aircraft services?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It replaces both engines in flight"
+        },
+        {
+          "value": "B",
+          "label": "It provides primary flight-control commands"
+        },
+        {
+          "value": "C",
+          "label": "It supplies hydraulic pressure directly to every actuator"
+        },
+        {
+          "value": "D",
+          "label": "It can provide electrical power and pneumatic air when available and permitted"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The APU can provide electrical and pneumatic services subject to its operating envelope and aircraft configuration."
+    },
+    {
+      "id": 30,
+      "section": 6,
+      "topic": "Pneumatic & Pressurisation",
+      "question": "Why should bleed-air source selection be understood as a system interaction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It changes the aircraft's wing sweep"
+        },
+        {
+          "value": "B",
+          "label": "It determines transponder code"
+        },
+        {
+          "value": "C",
+          "label": "It affects pneumatic supply availability and can influence engine operating conditions"
+        },
+        {
+          "value": "D",
+          "label": "It changes the landing gear geometry"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pneumatic source selection affects the supply to users and interacts with engine and APU operation."
+    },
+    {
+      "id": 31,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of the engine fire handle or equivalent fire control interface?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It controls normal engine thrust"
+        },
+        {
+          "value": "B",
+          "label": "It resets all aircraft circuit breakers"
+        },
+        {
+          "value": "C",
+          "label": "It provides a means to isolate selected engine services and activate fire protection functions as designed"
+        },
+        {
+          "value": "D",
+          "label": "It changes the flight director mode"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The fire control interface supports isolation and fire-protection functions. The exact actions must be taken from the approved checklist."
+    },
+    {
+      "id": 32,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of an overheat detection system in a designated equipment zone?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Measure fuel density"
+        },
+        {
+          "value": "B",
+          "label": "Alert the crew when sensed temperature exceeds a monitored condition"
+        },
+        {
+          "value": "C",
+          "label": "Control wing flap position"
+        },
+        {
+          "value": "D",
+          "label": "Regulate cabin audio volume"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Overheat detection alerts the crew to excessive temperature in protected zones."
+    },
+    {
+      "id": 33,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of a fire bottle pressure indication?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide information about the extinguishing agent container's condition"
+        },
+        {
+          "value": "B",
+          "label": "Indicate engine thrust"
+        },
+        {
+          "value": "C",
+          "label": "Show cabin altitude"
+        },
+        {
+          "value": "D",
+          "label": "Measure hydraulic actuator travel"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pressure indication helps monitor the condition of the extinguishing agent container and system."
+    },
+    {
+      "id": 34,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "What is the purpose of the wing leading-edge slats?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Control yaw directly"
+        },
+        {
+          "value": "B",
+          "label": "Regulate engine bleed pressure"
+        },
+        {
+          "value": "C",
+          "label": "Modify the wing leading-edge shape to improve low-speed lift characteristics"
+        },
+        {
+          "value": "D",
+          "label": "Act as the primary speed brake"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Leading-edge slats alter the wing section and improve low-speed lift characteristics."
+    },
+    {
+      "id": 35,
+      "section": 7,
+      "topic": "Fire & Ice Protection",
+      "question": "Why is ice protection treated as a performance and safety issue?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ice always improves lift"
+        },
+        {
+          "value": "B",
+          "label": "Ice affects only cabin comfort"
+        },
+        {
+          "value": "C",
+          "label": "Ice has no effect on sensors"
+        },
+        {
+          "value": "D",
+          "label": "Ice can change aerodynamic shape, increase drag and degrade control or engine operation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ice accretion can degrade aerodynamics, engine operation and sensor reliability."
+    },
+    {
+      "id": 36,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "What does the flight management system's navigation database contain?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Engine fire bottle pressure limits only"
+        },
+        {
+          "value": "B",
+          "label": "Coded navigation data such as waypoints, routes and procedures"
+        },
+        {
+          "value": "C",
+          "label": "Passenger seating information only"
+        },
+        {
+          "value": "D",
+          "label": "Hydraulic pipe routing only"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The navigation database contains coded navigation information and procedures, subject to currency and validation."
+    },
+    {
+      "id": 37,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "What is the purpose of the autopilot flight-control servos?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Generate navigation database updates"
+        },
+        {
+          "value": "B",
+          "label": "Apply commanded control inputs to the aircraft control system"
+        },
+        {
+          "value": "C",
+          "label": "Control cabin pressure directly"
+        },
+        {
+          "value": "D",
+          "label": "Supply fuel to the engines"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Autopilot servos apply control commands through the aircraft's flight-control architecture."
+    },
+    {
+      "id": 38,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "Why is mode awareness important when using autoflight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All modes command the same path"
+        },
+        {
+          "value": "B",
+          "label": "The autopilot ignores mode changes"
+        },
+        {
+          "value": "C",
+          "label": "Mode annunciations are maintenance-only"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft responds according to the active and armed guidance modes, not merely the selected target"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pilots must monitor active and armed modes because they determine how the autoflight system responds."
+    },
+    {
+      "id": 39,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "What is the purpose of an air data computer?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Generate hydraulic pressure"
+        },
+        {
+          "value": "B",
+          "label": "Measure engine vibration only"
+        },
+        {
+          "value": "C",
+          "label": "Process pitot-static and related sensor inputs into air-data parameters"
+        },
+        {
+          "value": "D",
+          "label": "Control fire extinguishing"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Air data computers process pressure and other sensor inputs to provide airspeed, altitude and related parameters."
+    },
+    {
+      "id": 40,
+      "section": 8,
+      "topic": "Avionics & Autoflight",
+      "question": "What is the purpose of the flight data recorder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Provide primary flight control"
+        },
+        {
+          "value": "B",
+          "label": "Record selected flight and system parameters for investigation and safety purposes"
+        },
+        {
+          "value": "C",
+          "label": "Control cabin pressure"
+        },
+        {
+          "value": "D",
+          "label": "Replace the cockpit voice recorder"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The flight data recorder stores selected parameters for safety investigation and monitoring."
+    },
+    {
+      "id": 41,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "An air-data indication disagrees with other flight references. What is the sound general principle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Average all readings automatically"
+        },
+        {
+          "value": "B",
+          "label": "Assume the highest reading is correct"
+        },
+        {
+          "value": "C",
+          "label": "Cross-check independent indications and use the approved unreliable-data procedure"
+        },
+        {
+          "value": "D",
+          "label": "Disconnect every probe immediately"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Disagreement requires cross-checking and the approved procedure for unreliable air-data indications."
+    },
+    {
+      "id": 42,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "Why should a crew monitor cabin altitude independently of aircraft altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cabin pressure can change independently because of pressurisation-system operation or failure"
+        },
+        {
+          "value": "B",
+          "label": "Cabin altitude always equals aircraft altitude"
+        },
+        {
+          "value": "C",
+          "label": "Cabin altitude measures terrain clearance"
+        },
+        {
+          "value": "D",
+          "label": "It is only a maintenance parameter"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cabin altitude is a separate pressure parameter and can diverge from aircraft altitude if pressurisation is abnormal."
+    },
+    {
+      "id": 43,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "An electrical source is lost. What is the key consideration for remaining loads?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Which buses and essential services remain supplied by the available sources"
+        },
+        {
+          "value": "B",
+          "label": "All loads are automatically unaffected"
+        },
+        {
+          "value": "C",
+          "label": "Only cabin lighting can remain powered"
+        },
+        {
+          "value": "D",
+          "label": "Hydraulic pressure determines AC frequency"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The remaining supply depends on bus architecture, source availability and load priorities."
+    },
+    {
+      "id": 44,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "A hydraulic system indication becomes abnormal. What should guide the crew's next actions?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A generic procedure from another 737 variant"
+        },
+        {
+          "value": "B",
+          "label": "An assumption that all hydraulic systems are identical"
+        },
+        {
+          "value": "C",
+          "label": "The last maintenance entry alone"
+        },
+        {
+          "value": "D",
+          "label": "The aircraft-specific approved checklist and the functions assigned to the affected system"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hydraulic system architecture and approved checklists determine the operational response."
+    },
+    {
+      "id": 45,
+      "section": 9,
+      "topic": "Instruments & Indications",
+      "question": "A fire warning appears during flight. Which general priority is correct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Troubleshoot by repeatedly resetting circuit breakers"
+        },
+        {
+          "value": "B",
+          "label": "Maintain aircraft control, confirm the alert as directed and apply the approved checklist"
+        },
+        {
+          "value": "C",
+          "label": "Ignore the warning until smoke is visible"
+        },
+        {
+          "value": "D",
+          "label": "Immediately shut down both engines"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fire warnings require disciplined checklist use and aircraft control; specific actions are not reproduced in this practice bank."
+    },
+    {
+      "id": 46,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "What is the main reason to verify engine sub-rating and modification status?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All sub-ratings have identical limits"
+        },
+        {
+          "value": "B",
+          "label": "Only paint scheme changes"
+        },
+        {
+          "value": "C",
+          "label": "Sub-rating affects passenger capacity only"
+        },
+        {
+          "value": "D",
+          "label": "Performance and system details can vary within the same engine family"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The engine family name alone does not establish the exact rating, modifications or applicable limitations."
+    },
+    {
+      "id": 47,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Why is the 737NG's standby hydraulic capability not equivalent to a third full normal system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It serves selected functions and is not a duplicate of all A and B system services"
+        },
+        {
+          "value": "B",
+          "label": "It powers every hydraulic consumer identically"
+        },
+        {
+          "value": "C",
+          "label": "It replaces both engine-driven pumps in all conditions"
+        },
+        {
+          "value": "D",
+          "label": "It is used only for cabin pressurisation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Standby hydraulic capability is limited to designated functions and should not be treated as a full duplicate system."
+    },
+    {
+      "id": 48,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "What is the purpose of the engine indication and crew alerting system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Present engine parameters and alert the crew to monitored abnormal conditions"
+        },
+        {
+          "value": "B",
+          "label": "Control the landing gear mechanically"
+        },
+        {
+          "value": "C",
+          "label": "Replace all navigation displays"
+        },
+        {
+          "value": "D",
+          "label": "Supply pneumatic air"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Engine indications and alerting support monitoring and crew awareness; they do not replace approved procedures."
+    },
+    {
+      "id": 49,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "Why is a 737-800 question bank not a substitute for an operator's FCOM and QRH?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The bank teaches general principles but cannot contain every aircraft effectivity and operator procedure"
+        },
+        {
+          "value": "B",
+          "label": "Question banks are legally controlling documents"
+        },
+        {
+          "value": "C",
+          "label": "All 737-800 aircraft have identical modifications"
+        },
+        {
+          "value": "D",
+          "label": "Operator procedures are optional"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Approved aircraft and operator manuals govern limitations and procedures for the specific aircraft."
+    },
+    {
+      "id": 50,
+      "section": 10,
+      "topic": "Integrated Technical Scenarios",
+      "question": "A crew sees a discrepancy between an indicated system state and expected operation. What is the safest study principle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Treat the indication as a cue to cross-check and follow the approved procedure"
+        },
+        {
+          "value": "B",
+          "label": "Assume the system is normal if no warning sounds"
+        },
+        {
+          "value": "C",
+          "label": "Select switches experimentally"
+        },
+        {
+          "value": "D",
+          "label": "Use an ATR procedure for comparison"
+        }
+      ],
+      "answer": "A",
+      "explanation": "System indications must be cross-checked and handled using the correct aircraft-specific procedure."
+    }
+  ],
+  "notes": [
+    "50 original supplementary Technical Specific MCQs for the stated baseline configuration. Broad system principles only; not a substitute for current approved FCOM/AFM/QRH or operator procedures.",
+    "Independent type-rated instructor/SME factual validation remains outstanding. Confirm aircraft effectivity, engine sub-rating, modification status and optional equipment before applying technical detail."
+  ],
+  "contentReviewStatus": "type_rated_instructor_validation_required; 50 original practice items"
+}

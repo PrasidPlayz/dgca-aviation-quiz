@@ -1,0 +1,5027 @@
+{
+  "title": "CPL Technical General",
+  "durationMinutes": 180,
+  "passPercent": 70,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Airframes and Aircraft Systems",
+      "start": 1,
+      "end": 70
+    },
+    {
+      "id": 2,
+      "title": "Powerplant: Piston and Gas Turbine Engines",
+      "start": 71,
+      "end": 140
+    },
+    {
+      "id": 3,
+      "title": "Principles of Flight and Flight Mechanics",
+      "start": 141,
+      "end": 200
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 1,
+      "question": "In a semi-monocoque fuselage structure, which structural members primarily resist bending loads along the longitudinal axis?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Gusset plates and shear webs"
+        },
+        {
+          "value": "B",
+          "label": "Skin panels alone"
+        },
+        {
+          "value": "C",
+          "label": "Formers and bulkheads"
+        },
+        {
+          "value": "D",
+          "label": "Longerons and stringers"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Longerons and stringers run longitudinally and carry primary fuselage bending loads; skin carries shear."
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "question": "What is the primary function of the web in an aircraft wing I-beam spar?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To resist vertical shear forces"
+        },
+        {
+          "value": "B",
+          "label": "To resist tensile bending loads on the upper surface"
+        },
+        {
+          "value": "C",
+          "label": "To transmit torsional drag loads to the fuselage"
+        },
+        {
+          "value": "D",
+          "label": "To maintain the aerodynamic contour of the airfoil"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Spar caps resist upper/lower bending (compression/tension), whereas the spar web resists vertical shear forces."
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "question": "Which type of structural failure occurs when a component is subjected to repeated cyclic stresses well below its ultimate tensile strength?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fatigue"
+        },
+        {
+          "value": "B",
+          "label": "Intergranular corrosion"
+        },
+        {
+          "value": "C",
+          "label": "Brinelling"
+        },
+        {
+          "value": "D",
+          "label": "Creep"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fatigue is progressive localized structural damage caused by cyclic loading well below ultimate tensile strength."
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "question": "A \"fail-safe\" aircraft structure is specifically designed so that:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Composite materials eliminate all stress concentrations"
+        },
+        {
+          "value": "B",
+          "label": "Alternative load paths carry the load if a primary structural member fails"
+        },
+        {
+          "value": "C",
+          "label": "No structural cracks can develop during the aircraft's certified service life"
+        },
+        {
+          "value": "D",
+          "label": "Every primary component is replaced at a fixed flight-hour life limit"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fail-safe structures use redundant, multiple load paths so adjacent elements carry the load if one fails."
+    },
+    {
+      "id": 5,
+      "section": 1,
+      "question": "Why are passenger cabin windows in pressurized transport aircraft designed with rounded corners?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To allow easier installation of rubber weather seals"
+        },
+        {
+          "value": "B",
+          "label": "To reduce aerodynamic form drag on the fuselage"
+        },
+        {
+          "value": "C",
+          "label": "To improve outward visibility for passengers"
+        },
+        {
+          "value": "D",
+          "label": "To prevent high stress concentrations and fatigue cracking"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sharp corners act as severe stress risers under cabin pressurization cycles; rounded corners distribute hoop stress."
+    },
+    {
+      "id": 6,
+      "section": 1,
+      "question": "What is the primary purpose of wing ribs in a stressed-skin wing construction?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent flutter by increasing wing torsional stiffness alone"
+        },
+        {
+          "value": "B",
+          "label": "To give the wing its airfoil shape and transmit skin loads to the spars"
+        },
+        {
+          "value": "C",
+          "label": "To house the main landing gear trunnion bearings"
+        },
+        {
+          "value": "D",
+          "label": "To carry the main bending loads from the wingtip to the root"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wing ribs maintain the airfoil cross-sectional profile and transfer aerodynamic skin loads into the spars."
+    },
+    {
+      "id": 7,
+      "section": 1,
+      "question": "Which aircraft structural zone is typically constructed as a true monocoque or heavy pressure dome to seal the pressurized cabin at the rear?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dorsal fin fairing"
+        },
+        {
+          "value": "B",
+          "label": "Rear pressure bulkhead"
+        },
+        {
+          "value": "C",
+          "label": "Center wing box"
+        },
+        {
+          "value": "D",
+          "label": "Forward avionic bay"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The rear pressure bulkhead seals the aft end of the pressurized cabin against internal pressure loads."
+    },
+    {
+      "id": 8,
+      "section": 1,
+      "question": "In composite aircraft structures, what is the primary role of the resin matrix?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To provide lightning strike conductivity without copper mesh"
+        },
+        {
+          "value": "B",
+          "label": "To reduce the curing temperature to room ambient conditions"
+        },
+        {
+          "value": "C",
+          "label": "To bind the fibers together, transfer shear loads, and protect fibers from damage"
+        },
+        {
+          "value": "D",
+          "label": "To carry the primary tensile loads"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fibers (carbon/glass/aramid) carry tensile loads; the epoxy resin matrix binds fibers, transfers shear, and protects them."
+    },
+    {
+      "id": 9,
+      "section": 1,
+      "question": "Which non-destructive testing (NDT) method is most effective for detecting delamination inside composite honeycomb panels?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ultrasonic inspection / tap testing"
+        },
+        {
+          "value": "B",
+          "label": "Dye penetrant inspection"
+        },
+        {
+          "value": "C",
+          "label": "Eddy current testing"
+        },
+        {
+          "value": "D",
+          "label": "Magnetic particle inspection"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ultrasonic testing and acoustic tap testing detect internal voids, debonding, and delamination in composites."
+    },
+    {
+      "id": 10,
+      "section": 1,
+      "question": "What is the purpose of a fuselage station (STA) numbering system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To identify electrical busbar locations"
+        },
+        {
+          "value": "B",
+          "label": "To measure vertical height above the ground line"
+        },
+        {
+          "value": "C",
+          "label": "To locate structural components longitudinally from a reference datum"
+        },
+        {
+          "value": "D",
+          "label": "To specify lateral distance from the aircraft centerline"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fuselage Stations (STA) measure longitudinal distance in inches aft from the manufacturer's reference datum."
+    },
+    {
+      "id": 11,
+      "section": 1,
+      "question": "In a constant-pressure (closed-center) hydraulic system, how is system pressure maintained when no actuators are operating?",
+      "options": [
+        {
+          "value": "A",
+          "label": "A variable-displacement pump reduces stroke to near zero, or an automatic cut-out valve unloads the pump"
+        },
+        {
+          "value": "B",
+          "label": "The pressure relief valve continuously dumps full pump flow to the reservoir"
+        },
+        {
+          "value": "C",
+          "label": "Fluid circulates freely back to the reservoir through an open selector valve"
+        },
+        {
+          "value": "D",
+          "label": "The engine-driven pump is mechanically unclutched from the accessory gearbox"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Closed-center constant-pressure systems use pressure-compensated variable-displacement pumps (or cut-out valves) to reduce flow to zero at target pressure."
+    },
+    {
+      "id": 12,
+      "section": 1,
+      "question": "What is the color of synthetic phosphate-ester hydraulic fluid (e.g., Skydrol) commonly used in modern commercial jet aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Purple"
+        },
+        {
+          "value": "B",
+          "label": "Red"
+        },
+        {
+          "value": "C",
+          "label": "Amber-yellow"
+        },
+        {
+          "value": "D",
+          "label": "Blue"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fire-resistant phosphate-ester hydraulic fluids (e.g., Skydrol) are dyed purple; mineral oil (MIL- PRF-5606) is red."
+    },
+    {
+      "id": 13,
+      "section": 1,
+      "question": "What is the primary function of a hydraulic accumulator?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool returning hydraulic fluid before it enters the reservoir"
+        },
+        {
+          "value": "B",
+          "label": "To boost reservoir air pressure during high-altitude flight"
+        },
+        {
+          "value": "C",
+          "label": "To store fluid under pressure, damp pressure surges, and supply emergency pressure"
+        },
+        {
+          "value": "D",
+          "label": "To filter metallic particles down to 3 microns"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Accumulators store hydraulic fluid under compressed nitrogen pressure to damp pump ripples and provide reserve pressure."
+    },
+    {
+      "id": 14,
+      "section": 1,
+      "question": "Why are hydraulic reservoirs on transport aircraft pressurized?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To operate the landing gear if the main pumps fail"
+        },
+        {
+          "value": "B",
+          "label": "To force fluid past clogged return filters"
+        },
+        {
+          "value": "C",
+          "label": "To keep hydraulic seals expanded during cold soak"
+        },
+        {
+          "value": "D",
+          "label": "To prevent pump cavitation at high altitudes where ambient pressure is low"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Reservoir pressurization (typically via bleed air or bootstrap) ensures positive inlet head and prevents pump cavitation at high altitude."
+    },
+    {
+      "id": 15,
+      "section": 1,
+      "question": "Which hydraulic valve ensures that essential flight systems retain priority if system pressure drops below a predetermined threshold?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Shuttle valve"
+        },
+        {
+          "value": "B",
+          "label": "Priority valve"
+        },
+        {
+          "value": "C",
+          "label": "Thermal relief valve"
+        },
+        {
+          "value": "D",
+          "label": "Restrictor check valve"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Priority valves cut off non-essential services if pressure falls below a set value, preserving pressure for flight controls."
+    },
+    {
+      "id": 16,
+      "section": 1,
+      "question": "A hydraulic fuse is installed in a brake or actuator line to:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Select between normal and alternate hydraulic sources"
+        },
+        {
+          "value": "B",
+          "label": "Allow free flow in one direction and metered flow in the opposite direction"
+        },
+        {
+          "value": "C",
+          "label": "Relieve excessive thermal expansion pressure"
+        },
+        {
+          "value": "D",
+          "label": "Shut off fluid flow if a downstream line ruptures and causes excessive flow rate"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A hydraulic fuse senses excessive flow volume/rate caused by a ruptured downstream line and closes to prevent fluid loss."
+    },
+    {
+      "id": 17,
+      "section": 1,
+      "question": "When checking the nitrogen pre-charge pressure on a hydraulic accumulator gauge, what must be done first to obtain an accurate reading?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Heat the accumulator to standard operating temperature"
+        },
+        {
+          "value": "B",
+          "label": "Deplete all hydraulic fluid pressure from the system"
+        },
+        {
+          "value": "C",
+          "label": "Pressurize the hydraulic system to 3,000 psi"
+        },
+        {
+          "value": "D",
+          "label": "Isolate the reservoir bleed air supply"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hydraulic fluid pressure must be completely bled to zero so the gauge reads only the nitrogen gas pre-charge pressure."
+    },
+    {
+      "id": 18,
+      "section": 1,
+      "question": "What is the function of a hydraulic shuttle valve?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate pump output pressure to a constant 3,000 psi"
+        },
+        {
+          "value": "B",
+          "label": "To isolate normal hydraulic pressure and automatically connect an alternate pressure source"
+        },
+        {
+          "value": "C",
+          "label": "To slow down the extension speed of the landing gear"
+        },
+        {
+          "value": "D",
+          "label": "To prevent backflow into the engine-driven pump case drain"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Shuttle valves automatically route alternate hydraulic or pneumatic pressure to an actuator (such as brakes or gear) when normal pressure fails."
+    },
+    {
+      "id": 19,
+      "section": 1,
+      "question": "What component in a retractable landing gear system prevents the gear from retracting while the aircraft is on the ground?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Squat switch (air/ground safety sensor)"
+        },
+        {
+          "value": "B",
+          "label": "Shimmy damper"
+        },
+        {
+          "value": "C",
+          "label": "Over-center drag brace"
+        },
+        {
+          "value": "D",
+          "label": "Torque links (torsion links)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The squat switch (weight-on-wheels sensor) prevents inadvertent gear retraction while the oleo strut is compressed on the ground."
+    },
+    {
+      "id": 20,
+      "section": 1,
+      "question": "How does an oleo-pneumatic shock strut absorb and dissipate landing impact energy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mechanical coil springs absorb impact, while air cools the strut"
+        },
+        {
+          "value": "B",
+          "label": "Rubber bungee cords stretch while hydraulic fluid locks the piston"
+        },
+        {
+          "value": "C",
+          "label": "Compressed nitrogen absorbs the shock, while oil forced through an orifice damps rebound oscillation"
+        },
+        {
+          "value": "D",
+          "label": "Oil compresses under high pressure, while nitrogen prevents corrosion"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hydraulic oil forced through a metering orifice absorbs/dissipates kinetic energy as heat, while compressed nitrogen acts as a pneumatic spring."
+    },
+    {
+      "id": 21,
+      "section": 1,
+      "question": "What is the purpose of torque links (scissor links) attached to the upper and lower cylinders of a landing gear oleo strut?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To keep the wheel aligned and prevent the inner piston from rotating inside the outer cylinder"
+        },
+        {
+          "value": "B",
+          "label": "To lock the landing gear in the down-and-locked position"
+        },
+        {
+          "value": "C",
+          "label": "To actuate the air/ground microswitch"
+        },
+        {
+          "value": "D",
+          "label": "To absorb vertical landing shock"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Torque (scissor) links prevent the lower oleo piston from rotating relative to the upper strut cylinder, keeping the wheels aligned."
+    },
+    {
+      "id": 22,
+      "section": 1,
+      "question": "Why are fusible plugs fitted into the wheels of large transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent over-inflation during servicing"
+        },
+        {
+          "value": "B",
+          "label": "To melt and deflate the tire safely if extreme brake heat causes dangerous tire pressure rise"
+        },
+        {
+          "value": "C",
+          "label": "To drain condensed moisture from inside the tire"
+        },
+        {
+          "value": "D",
+          "label": "To balance the wheel assembly at high rotational speeds"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fusible plugs contain a low-melting-point alloy that melts around 177–199 °C, deflating the tire safely before a catastrophic blowout."
+    },
+    {
+      "id": 23,
+      "section": 1,
+      "question": "How does an aircraft anti-skid braking system achieve maximum braking efficiency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By automatically deploying thrust reversers when brake temperature exceeds 300 °C"
+        },
+        {
+          "value": "B",
+          "label": "By applying maximum hydraulic pressure regardless of runway friction"
+        },
+        {
+          "value": "C",
+          "label": "By locking the wheels momentarily every second"
+        },
+        {
+          "value": "D",
+          "label": "By modulating brake hydraulic pressure to maintain wheel slip around 10–15% just short of a skid"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Peak tire-to-runway friction occurs at roughly 10–15% wheel slip; anti-skid modulates brake pressure just below the skid point."
+    },
+    {
+      "id": 24,
+      "section": 1,
+      "question": "What is the primary purpose of a nosewheel shimmy damper?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To damp rapid torsional oscillations of the nosewheel during taxi, takeoff, and landing"
+        },
+        {
+          "value": "B",
+          "label": "To provide hydraulic power for nosewheel steering"
+        },
+        {
+          "value": "C",
+          "label": "To absorb vertical nose-down pitching loads during hard braking"
+        },
+        {
+          "value": "D",
+          "label": "To center the nosewheel prior to retraction into the wheel well"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A hydraulic shimmy damper resists rapid high-frequency castering oscillations of the nosewheel assembly."
+    },
+    {
+      "id": 25,
+      "section": 1,
+      "question": "Why are aircraft tires on large jets inflated with dry nitrogen rather than compressed air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Nitrogen is lighter than air and reduces aircraft empty weight"
+        },
+        {
+          "value": "B",
+          "label": "Nitrogen reduces rolling friction on wet runways"
+        },
+        {
+          "value": "C",
+          "label": "Nitrogen does not expand with temperature changes"
+        },
+        {
+          "value": "D",
+          "label": "Nitrogen eliminates moisture and oxygen, preventing internal tire combustion and rim corrosion"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Dry nitrogen contains no oxygen or moisture, eliminating internal rubber oxidation/combustion under extreme brake heat and preventing rim corrosion."
+    },
+    {
+      "id": 26,
+      "section": 1,
+      "question": "What does a single red light on a retractable landing gear position indicator panel normally signify?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All gear legs are up and locked"
+        },
+        {
+          "value": "B",
+          "label": "All gear legs are down and locked"
+        },
+        {
+          "value": "C",
+          "label": "Anti-skid system is deactivated"
+        },
+        {
+          "value": "D",
+          "label": "Gear is in transit or unlocked (unsafe condition)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Three greens indicate down-and-locked; lights out indicates up-and-locked; red indicates gear in transit or unlocked/disagreement."
+    },
+    {
+      "id": 27,
+      "section": 1,
+      "question": "What is the function of the \"chines\" molded onto the shoulders of nosewheel tires on rear-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To indicate tread wear limits during pre-flight inspection"
+        },
+        {
+          "value": "B",
+          "label": "To deflect runway water spray outward away from engine intakes"
+        },
+        {
+          "value": "C",
+          "label": "To discharge static electricity upon touchdown"
+        },
+        {
+          "value": "D",
+          "label": "To improve lateral cornering grip on icy runways"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Chines are raised rubber deflectors on nose tires that throw standing runway water outward away from aft-mounted engine intakes."
+    },
+    {
+      "id": 28,
+      "section": 1,
+      "question": "In a fully powered irreversible flight control system, how does the pilot receive control force feedback?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Through balance tabs attached to the trailing edge of the control surface"
+        },
+        {
+          "value": "B",
+          "label": "Through hydraulic pressure feedback lines connected to the rudder pedals"
+        },
+        {
+          "value": "C",
+          "label": "Via an artificial feel unit programmed by airspeed (pitot-static) and/or stabilizer trim"
+        },
+        {
+          "value": "D",
+          "label": "Directly through aerodynamic hinge moments transmitted back up the control cables"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Because hydraulic actuators are irreversible, an artificial feel unit supplies synthetic stick resistance proportional to dynamic pressure (Q-feel) and/or stabilizer trim."
+    },
+    {
+      "id": 29,
+      "section": 1,
+      "question": "What is the purpose of a yaw damper on a swept-wing jet transport?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To limit rudder deflection at low airspeeds"
+        },
+        {
+          "value": "B",
+          "label": "To trim out asymmetric thrust following an engine failure"
+        },
+        {
+          "value": "C",
+          "label": "To automatically apply rudder inputs that suppress Dutch roll oscillations"
+        },
+        {
+          "value": "D",
+          "label": "To coordinate turns by deflecting the ailerons automatically"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The yaw damper senses yaw rate and applies small, rapid rudder inputs automatically to damp out Dutch roll oscillations."
+    },
+    {
+      "id": 30,
+      "section": 1,
+      "question": "How do \"flaperons\" function on an aircraft wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "They deploy only as speedbrakes during descent"
+        },
+        {
+          "value": "B",
+          "label": "They combine the functions of trailing-edge flaps and ailerons"
+        },
+        {
+          "value": "C",
+          "label": "They operate as leading-edge Krueger flaps during takeoff"
+        },
+        {
+          "value": "D",
+          "label": "They control pitch and roll simultaneously on delta-wing aircraft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Flaperons droop symmetrically to act as flaps for lift augmentation while deflecting differentially for roll control."
+    },
+    {
+      "id": 31,
+      "section": 1,
+      "question": "Why do many swept-wing transport aircraft utilize inboard (high-speed) and outboard (low-speed) ailerons?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Inboard ailerons only operate when the flaps are fully extended"
+        },
+        {
+          "value": "B",
+          "label": "Outboard ailerons act as elevators during Mach buffet"
+        },
+        {
+          "value": "C",
+          "label": "Inboard ailerons reduce induced drag during cruise"
+        },
+        {
+          "value": "D",
+          "label": "Outboard ailerons are locked out at high speeds to prevent aeroelastic wing twisting (aileron reversal)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At high airspeeds, outboard aileron deflection can twist the thin outer wing box aerodynamically, causing aileron reversal."
+    },
+    {
+      "id": 32,
+      "section": 1,
+      "question": "What is the function of a rudder ratio changer (rudder travel limiter) on high-speed transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase maximum rudder deflection as airspeed increases"
+        },
+        {
+          "value": "B",
+          "label": "To center the rudder trim automatically during landing"
+        },
+        {
+          "value": "C",
+          "label": "To disconnect the rudder pedals when the autopilot is engaged"
+        },
+        {
+          "value": "D",
+          "label": "To restrict maximum rudder deflection at high airspeeds to prevent excessive structural loads on the fin"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Rudder travel limiters progressively reduce maximum rudder deflection as airspeed increases to prevent structural overstress of the vertical fin."
+    },
+    {
+      "id": 33,
+      "section": 1,
+      "question": "In a Fly-By-Wire (FBW) flight control system, what is the primary advantage of flight envelope protection?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It prevents the aircraft from exceeding safe limits of angle of attack, load factor (G), and airspeed"
+        },
+        {
+          "value": "B",
+          "label": "It locks the control surfaces in neutral during severe turbulence"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates the need for hydraulic actuators"
+        },
+        {
+          "value": "D",
+          "label": "It allows the aircraft to fly without any pitot-static sensors"
+        }
+      ],
+      "answer": "A",
+      "explanation": "FBW normal-law flight envelope protection prevents the pilot from inadvertently exceeding AOA, G-load, pitch/bank, or VMO/MMO limits."
+    },
+    {
+      "id": 34,
+      "section": 1,
+      "question": "What is the purpose of a stick shaker in an aircraft stall warning system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To push the control column forward automatically at the stall"
+        },
+        {
+          "value": "B",
+          "label": "To test the autopilot servo motors before takeoff"
+        },
+        {
+          "value": "C",
+          "label": "To vibrate the control column as a tactile warning prior to reaching the stalling angle of attack"
+        },
+        {
+          "value": "D",
+          "label": "To alert the pilot of high-speed Mach tuck"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A stick shaker vibrates the control column prior to the aerodynamic stall as a mandatory artificial stall warning on swept-wing jets."
+    },
+    {
+      "id": 35,
+      "section": 1,
+      "question": "On a transport aircraft equipped with a Trimmable Horizontal Stabilizer (THS), pitch trim is achieved by:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Pumping fuel between the wingtip tanks"
+        },
+        {
+          "value": "B",
+          "label": "Changing the angle of incidence of the entire horizontal tailplane"
+        },
+        {
+          "value": "C",
+          "label": "Adjusting the spring tension in the control column"
+        },
+        {
+          "value": "D",
+          "label": "Deflecting a small tab on the trailing edge of the elevator"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A Trimmable Horizontal Stabilizer (THS) pivots the entire tailplane to provide powerful pitch trim across a wide CG and speed range."
+    },
+    {
+      "id": 36,
+      "section": 1,
+      "question": "In a pressurized aircraft, how is cabin altitude regulated during climb and cruise?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By opening the ram air emergency intake valve"
+        },
+        {
+          "value": "B",
+          "label": "By varying the amount of bleed air entering the air conditioning packs"
+        },
+        {
+          "value": "C",
+          "label": "By modulating the position of the outflow valve(s) to control the rate at which air escapes the cabin"
+        },
+        {
+          "value": "D",
+          "label": "By switching off one engine bleed air valve at cruising altitude"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Inflow from the packs is roughly constant; the pressurization controller modulates the outflow valve(s) to regulate cabin pressure."
+    },
+    {
+      "id": 37,
+      "section": 1,
+      "question": "What is the function of a positive pressure relief valve in a cabin pressurization system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent outside ambient pressure from exceeding cabin pressure during a rapid descent"
+        },
+        {
+          "value": "B",
+          "label": "To dump cabin pressure automatically upon touchdown"
+        },
+        {
+          "value": "C",
+          "label": "To prevent cabin differential pressure from exceeding the maximum structural design limit"
+        },
+        {
+          "value": "D",
+          "label": "To maintain cabin altitude at sea level up to FL410"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Positive pressure relief valves open automatically if the outflow valve fails closed, protecting the fuselage from structural over-pressurization."
+    },
+    {
+      "id": 38,
+      "section": 1,
+      "question": "What does \"cabin differential pressure\" mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between cockpit temperature and passenger cabin temperature"
+        },
+        {
+          "value": "B",
+          "label": "The difference between internal cabin pressure and external ambient atmospheric pressure"
+        },
+        {
+          "value": "C",
+          "label": "The rate of change of cabin altitude in feet per minute"
+        },
+        {
+          "value": "D",
+          "label": "The pressure drop across the air conditioning pack heat exchanger"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cabin differential pressure (ΔP) is internal cabin static pressure minus external ambient static pressure."
+    },
+    {
+      "id": 39,
+      "section": 1,
+      "question": "In an Air Cycle Machine (ACM) environmental control system, how is hot engine bleed air cooled below ambient temperature?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By routing it through uninsulated pipes in the lower cargo hold"
+        },
+        {
+          "value": "B",
+          "label": "By compressing it, cooling it in a heat exchanger, and expanding it across a turbine that drives the compressor"
+        },
+        {
+          "value": "C",
+          "label": "By mixing it directly with liquid nitrogen"
+        },
+        {
+          "value": "D",
+          "label": "By passing it through a Freon vapor-cycle evaporator"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An ACM (bootstrap cycle) compresses bleed air, cools it via ram air heat exchangers, and expands it across a turbine—extracting heat energy as shaft work."
+    },
+    {
+      "id": 40,
+      "section": 1,
+      "question": "What is the purpose of a negative pressure relief valve on a pressurized fuselage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent external atmospheric pressure from exceeding internal cabin pressure"
+        },
+        {
+          "value": "B",
+          "label": "To prevent cabin pressure from exceeding 8.6 psi above ambient"
+        },
+        {
+          "value": "C",
+          "label": "To vent smoke from the lavatory and galley areas"
+        },
+        {
+          "value": "D",
+          "label": "To control cabin climb rate during takeoff"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Negative pressure relief valves open inward if ambient pressure exceeds cabin pressure (e.g., during rapid unpressurized descent), preventing inward structural buckling."
+    },
+    {
+      "id": 41,
+      "section": 1,
+      "question": "At what approximate cabin altitude do passenger oxygen masks automatically deploy in commercial transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "8,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "25,000 ft"
+        },
+        {
+          "value": "C",
+          "label": "14,000 ft"
+        },
+        {
+          "value": "D",
+          "label": "10,000 ft"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Passenger oxygen masks drop automatically when cabin altitude reaches approximately 14,000 ft (typically 13,500–14,500 ft)."
+    },
+    {
+      "id": 42,
+      "section": 1,
+      "question": "Which component in an Air Cycle Machine removes condensed moisture from the cooled air before it enters the cabin distribution duct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Outflow valve"
+        },
+        {
+          "value": "B",
+          "label": "Primary heat exchanger"
+        },
+        {
+          "value": "C",
+          "label": "Trim air valve"
+        },
+        {
+          "value": "D",
+          "label": "Water separator"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The water separator coalesces and drains condensed water droplets downstream of the ACM cooling turbine before air enters the cabin."
+    },
+    {
+      "id": 43,
+      "section": 1,
+      "question": "Why are aircraft fuel tanks vented to the atmosphere?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To allow fuel vapors to escape freely during inverted flight"
+        },
+        {
+          "value": "B",
+          "label": "To cool the fuel by ram air evaporation"
+        },
+        {
+          "value": "C",
+          "label": "To equalize fuel quantities between left and right wing tanks"
+        },
+        {
+          "value": "D",
+          "label": "To prevent vacuum collapse as fuel is consumed and relieve pressure changes during climb and descent"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fuel tank vents (ram-air NACA scoops and surge tanks) equalize tank internal pressure with outside air during climb, descent, and fuel burn."
+    },
+    {
+      "id": 44,
+      "section": 1,
+      "question": "What is the primary purpose of baffle check valves inside an aircraft integral wing fuel tank?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To vent nitrogen-enriched air into the surge tank"
+        },
+        {
+          "value": "B",
+          "label": "To prevent fuel from surging outboard away from the boost pumps during maneuvers"
+        },
+        {
+          "value": "C",
+          "label": "To filter water contamination before fuel reaches the engine"
+        },
+        {
+          "value": "D",
+          "label": "To measure fuel temperature in the outer wing bays"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Baffle (flapper) check valves allow fuel to flow inward toward the collector box/boost pumps but prevent outward sloshing during turns."
+    },
+    {
+      "id": 45,
+      "section": 1,
+      "question": "How does a capacitance-type fuel quantity indicating system measure the mass of fuel in the tanks?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By weighing the wing deflection using strain gauges"
+        },
+        {
+          "value": "B",
+          "label": "By measuring the change in dielectric constant between fuel and air, which automatically compensates for fuel density variations"
+        },
+        {
+          "value": "C",
+          "label": "By counting turbine revolutions in the refueling manifold"
+        },
+        {
+          "value": "D",
+          "label": "By measuring float height and multiplying by a fixed fuel density"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fuel has roughly twice the dielectric constant of air; because fuel dielectric constant varies with density/temperature, capacitance probes measure true fuel mass."
+    },
+    {
+      "id": 46,
+      "section": 1,
+      "question": "What is the purpose of a fuel cross-feed valve in a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To jettison excess fuel prior to an overweight landing"
+        },
+        {
+          "value": "B",
+          "label": "To isolate the APU fuel supply line during ground refueling"
+        },
+        {
+          "value": "C",
+          "label": "To return warm fuel from the engine IDG oil cooler back to the center tank"
+        },
+        {
+          "value": "D",
+          "label": "To allow any engine to be fed from any tank and to correct lateral fuel imbalance"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Opening the cross-feed valve connects the left and right engine fuel manifolds so any tank can feed any engine to balance fuel load."
+    },
+    {
+      "id": 47,
+      "section": 1,
+      "question": "Why are submerged electric fuel boost pumps installed in aircraft fuel tanks?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To scavenge water from the bottom of the surge tank"
+        },
+        {
+          "value": "B",
+          "label": "To supply positive fuel pressure to the engine-driven pump inlet and prevent vapor lock at altitude"
+        },
+        {
+          "value": "C",
+          "label": "To heat the fuel above its freezing point"
+        },
+        {
+          "value": "D",
+          "label": "To atomize fuel inside the combustion chamber"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Submerged centrifugal boost pumps keep the fuel feed lines under positive pressure, preventing fuel boiling/vapor lock at low ambient pressures."
+    },
+    {
+      "id": 48,
+      "section": 1,
+      "question": "In a Nitrogen Generation System (NGS) / Fuel Tank Inerting System, why is nitrogen- enriched air pumped into the fuel tank ullage?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To pressurize the fuel tanks to 15 psi"
+        },
+        {
+          "value": "B",
+          "label": "To prevent microbial growth in Jet A-1 fuel"
+        },
+        {
+          "value": "C",
+          "label": "To reduce the oxygen concentration below the flammability limit (typically below 12%)"
+        },
+        {
+          "value": "D",
+          "label": "To lower the freezing point of the fuel"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Air Separation Modules supply Nitrogen-Enriched Air (NEA) to the fuel tank ullage to keep oxygen concentration below 12% and prevent tank explosions."
+    },
+    {
+      "id": 49,
+      "section": 1,
+      "question": "What is the approximate freezing point of standard Jet A-1 aviation turbine fuel?",
+      "options": [
+        {
+          "value": "A",
+          "label": "−47 °C"
+        },
+        {
+          "value": "B",
+          "label": "−20 °C"
+        },
+        {
+          "value": "C",
+          "label": "−40 °C"
+        },
+        {
+          "value": "D",
+          "label": "−60 °C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Standard Jet A-1 has a maximum freezing point of −47 °C (whereas Jet A is −40 °C)."
+    },
+    {
+      "id": 50,
+      "section": 1,
+      "question": "What is the fundamental difference between \"anti-icing\" and \"de-icing\" systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Anti-icing is used only on the ground; de-icing is used only in flight"
+        },
+        {
+          "value": "B",
+          "label": "Anti-icing prevents ice from forming; de-icing removes ice after it has accumulated"
+        },
+        {
+          "value": "C",
+          "label": "Anti-icing protects propellers; de-icing protects windshields"
+        },
+        {
+          "value": "D",
+          "label": "Anti-icing uses mechanical boots; de-icing uses hot bleed air"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Anti-icing operates continuously to prevent ice accretion; de-icing operates cyclically to shed ice that has already built up."
+    },
+    {
+      "id": 51,
+      "section": 1,
+      "question": "How do pneumatic rubber de-icing boots on wing leading edges remove ice?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By vibrating at ultrasonic frequencies continuously"
+        },
+        {
+          "value": "B",
+          "label": "By weeping glycol fluid through microscopic pores in the rubber"
+        },
+        {
+          "value": "C",
+          "label": "By heating the rubber surface electrically to 80 °C"
+        },
+        {
+          "value": "D",
+          "label": "By inflating rapidly to crack and shed accumulated ice, then deflating flush against the wing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pneumatic de-icing boots inflate with bleed air to break ice adhesion and shed it into the slipstream, then deflate via suction."
+    },
+    {
+      "id": 52,
+      "section": 1,
+      "question": "Why is a flight deck windshield typically heated continuously even in non-icing conditions at high altitude?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To keep the vinyl interlayer warm and pliable, maintaining bird-strike impact resistance"
+        },
+        {
+          "value": "B",
+          "label": "To warm the air entering the cockpit air conditioning vents"
+        },
+        {
+          "value": "C",
+          "label": "To reduce aerodynamic skin friction drag"
+        },
+        {
+          "value": "D",
+          "label": "To prevent cabin condensation on the outside surface"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Heating keeps the laminated polyvinyl butyral (PVB) interlayer ductile and resilient so the windshield resists shattering upon bird strike."
+    },
+    {
+      "id": 53,
+      "section": 1,
+      "question": "Which areas of a modern jet transport aircraft are most commonly protected by hot engine bleed air thermal anti-icing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Vertical stabilizer and rudder"
+        },
+        {
+          "value": "B",
+          "label": "Pitot heads and static ports"
+        },
+        {
+          "value": "C",
+          "label": "Main landing gear doors and wheel wells"
+        },
+        {
+          "value": "D",
+          "label": "Engine nacelle intake lips and wing leading-edge slats"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Engine nacelle cowls and wing leading-edge slats require high thermal energy and are typically heated by hot engine bleed air."
+    },
+    {
+      "id": 54,
+      "section": 1,
+      "question": "How does a modern integrated-drive generator (IDG) maintain a constant 400 Hz AC frequency despite varying engine RPM?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By slipping a mechanical friction clutch at high engine speeds"
+        },
+        {
+          "value": "B",
+          "label": "By converting AC to DC and back to AC using a transformer rectifier unit"
+        },
+        {
+          "value": "C",
+          "label": "Through an integrated hydraulic constant-speed drive (CSD) unit that governs generator shaft speed"
+        },
+        {
+          "value": "D",
+          "label": "By varying the number of magnetic poles inside the alternator"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An IDG combines a hydromechanical Constant Speed Drive (CSD) and an AC generator in one housing to maintain a constant 400 Hz output."
+    },
+    {
+      "id": 55,
+      "section": 1,
+      "question": "What is the standard electrical voltage and frequency of the primary AC power system on commercial transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "240 V single-phase AC, 50 Hz"
+        },
+        {
+          "value": "B",
+          "label": "115/200 V 3-phase AC, 400 Hz"
+        },
+        {
+          "value": "C",
+          "label": "28 V AC, 60 Hz"
+        },
+        {
+          "value": "D",
+          "label": "28 V 3-phase AC, 400 Hz"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Modern transport aircraft standardize on 115/200 V, 3-phase, 400 Hz AC power (400 Hz reduces transformer and motor weight)."
+    },
+    {
+      "id": 56,
+      "section": 1,
+      "question": "What is the function of a Transformer Rectifier Unit (TRU) in an aircraft electrical system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To regulate generator field excitation voltage"
+        },
+        {
+          "value": "B",
+          "label": "To synchronize two AC generators before paralleling them onto a common bus"
+        },
+        {
+          "value": "C",
+          "label": "To convert 28 V DC battery power into 115 V 400 Hz AC power"
+        },
+        {
+          "value": "D",
+          "label": "To step down 115 V AC and rectify it into 28 V DC power"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A TRU steps down 115 V AC via a transformer and converts it to 28 V DC via solid-state rectifiers."
+    },
+    {
+      "id": 57,
+      "section": 1,
+      "question": "What is the function of a Static Inverter on an aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To convert 3-phase AC power into 28 V DC"
+        },
+        {
+          "value": "B",
+          "label": "To convert DC power from the battery into 115 V 400 Hz AC power for essential instruments"
+        },
+        {
+          "value": "C",
+          "label": "To isolate a faulted generator bus from the main tie bus"
+        },
+        {
+          "value": "D",
+          "label": "To discharge static electricity from the trailing edges of the wings"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A static inverter converts 28 V DC battery power into 115 V 400 Hz AC to power critical flight instruments during an AC failure."
+    },
+    {
+      "id": 58,
+      "section": 1,
+      "question": "Why must two AC generators be synchronized in voltage, frequency, and phase sequence before closing the Bus Tie Breaker to parallel them?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure the Ram Air Turbine does not deploy automatically"
+        },
+        {
+          "value": "B",
+          "label": "To prevent battery overcharging"
+        },
+        {
+          "value": "C",
+          "label": "To prevent massive circulating currents and severe mechanical torque shock to the drives"
+        },
+        {
+          "value": "D",
+          "label": "To maintain cabin lighting brightness"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Paralleling out-of-phase or mismatched AC generators causes destructive circulating currents and severe mechanical shock to the CSD/IDG."
+    },
+    {
+      "id": 59,
+      "section": 1,
+      "question": "What is \"thermal runaway\" in a Nickel-Cadmium (Ni-Cd) aircraft battery?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Complete loss of battery voltage due to sulfation of the plates"
+        },
+        {
+          "value": "B",
+          "label": "Short-circuiting caused by overfilling with distilled water"
+        },
+        {
+          "value": "C",
+          "label": "Rapid freezing of the electrolyte at high altitude"
+        },
+        {
+          "value": "D",
+          "label": "A vicious cycle where rising cell temperature lowers internal resistance, drawing excessive charging current and generating further heat"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ni-Cd batteries have a negative temperature coefficient of resistance; overheating lowers internal resistance, drawing more current until failure."
+    },
+    {
+      "id": 60,
+      "section": 1,
+      "question": "In a split-bus AC electrical architecture, if one engine-driven generator fails in flight, what normally happens automatically?",
+      "options": [
+        {
+          "value": "A",
+          "label": "All non-essential galley loads remain powered while essential flight instruments shed"
+        },
+        {
+          "value": "B",
+          "label": "The main battery immediately powers the entire 115 V AC system for the remainder of the flight"
+        },
+        {
+          "value": "C",
+          "label": "The Bus Tie Breaker closes so the remaining operating generator powers both main AC buses, shedding non-essential loads if required"
+        },
+        {
+          "value": "D",
+          "label": "The failed generator automatically restarts using windmilling air"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In a split-bus system, the Bus Tie Breaker (BTB) closes automatically upon generator failure so the remaining generator feeds all essential buses."
+    },
+    {
+      "id": 61,
+      "section": 1,
+      "question": "What is the purpose of static wicks (static dischargers) mounted along the trailing edges of aircraft wings and tail surfaces?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To attract lightning strikes away from the radome"
+        },
+        {
+          "value": "B",
+          "label": "To damp high-frequency flutter on control surface trailing edges"
+        },
+        {
+          "value": "C",
+          "label": "To dissipate precipitation static charge smoothly into the atmosphere and prevent radio communication/navigation interference"
+        },
+        {
+          "value": "D",
+          "label": "To ground the airframe during refueling operations"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Static wicks provide sharp low-resistance discharge points so precipitation static drains quietly without causing VHF/NAV interference."
+    },
+    {
+      "id": 62,
+      "section": 1,
+      "question": "When an aircraft loses all main AC electrical power in flight, what emergency device extends into the airstream on many transport jets to supply hydraulic and/or electrical power?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Transformer Rectifier Unit (TRU)"
+        },
+        {
+          "value": "B",
+          "label": "Ram Air Turbine (RAT)"
+        },
+        {
+          "value": "C",
+          "label": "Auxiliary Power Unit (APU)"
+        },
+        {
+          "value": "D",
+          "label": "Constant Speed Drive (CSD)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Ram Air Turbine (RAT) deploys into the airstream automatically upon dual-engine or total AC/hydraulic failure to power essential controls and instruments."
+    },
+    {
+      "id": 63,
+      "section": 1,
+      "question": "What are the three essential elements of the fire triangle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel, oxygen, and heat (ignition source)"
+        },
+        {
+          "value": "B",
+          "label": "Fuel, nitrogen, and pressure"
+        },
+        {
+          "value": "C",
+          "label": "Bleed air, hydraulic fluid, and static electricity"
+        },
+        {
+          "value": "D",
+          "label": "Carbon dioxide, spark, and oil"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Combustion requires three elements simultaneously: fuel, an oxidizer (oxygen), and sufficient heat/ignition energy."
+    },
+    {
+      "id": 64,
+      "section": 1,
+      "question": "How does a continuous-loop pneumatic (gas-filled) fire detector system sense an engine nacelle fire?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By measuring the drop in electrical resistance of a ceramic core"
+        },
+        {
+          "value": "B",
+          "label": "By melting a low-temperature solder link"
+        },
+        {
+          "value": "C",
+          "label": "By detecting infrared radiation emitted by flames"
+        },
+        {
+          "value": "D",
+          "label": "Heating of the sensor tube increases internal gas pressure, closing a diaphragm pressure switch to trigger the alarm"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pneumatic loop detectors (e.g., Kidde/Systron-Donner) contain helium/hydrogen gas that expands when heated, closing an alarm pressure switch."
+    },
+    {
+      "id": 65,
+      "section": 1,
+      "question": "How does Halon (bromochlorodifluoromethane / bromotrifluoromethane) extinguish an aircraft engine fire?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By forming a thick aqueous foam blanket over the turbine"
+        },
+        {
+          "value": "B",
+          "label": "By cooling the engine core below 0 °C"
+        },
+        {
+          "value": "C",
+          "label": "By chemically interrupting the combustion chain reaction"
+        },
+        {
+          "value": "D",
+          "label": "By absorbing fuel vapors into a dry powder"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Halon agents extinguish fires rapidly by chemically scavenging free radicals and breaking the combustion chain reaction without leaving residue."
+    },
+    {
+      "id": 66,
+      "section": 1,
+      "question": "What type of fire detector is typically installed in aircraft cargo compartments and lavatories?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Bimetallic thermal switch"
+        },
+        {
+          "value": "B",
+          "label": "Photoelectric or ionization smoke detector"
+        },
+        {
+          "value": "C",
+          "label": "Ultraviolet optical flame sensor"
+        },
+        {
+          "value": "D",
+          "label": "Continuous thermocouple loop"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cargo holds and lavatories use photoelectric (light-scattering) or ionization smoke detectors rather than high-temperature thermal loops."
+    },
+    {
+      "id": 67,
+      "section": 1,
+      "question": "What happens immediately when the pilot pulls an engine fire handle on a modern transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The opposite engine automatically increases thrust to TO/GA"
+        },
+        {
+          "value": "B",
+          "label": "Fuel, hydraulic fluid, and bleed air to that engine are shut off, the generator is tripped, and the extinguisher squibs are armed"
+        },
+        {
+          "value": "C",
+          "label": "Both fire extinguisher bottles discharge automatically into the nacelle"
+        },
+        {
+          "value": "D",
+          "label": "Cabin pressure is dumped to ambient altitude"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pulling the fire handle isolates fuel, hydraulic, and bleed air valves, trips the generator field, and arms the fire bottle discharge squibs."
+    },
+    {
+      "id": 68,
+      "section": 1,
+      "question": "What type of oxygen system is used by the flight deck crew on commercial jet transport aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rebreather closed-circuit system"
+        },
+        {
+          "value": "B",
+          "label": "Liquid oxygen (LOX) open-loop system"
+        },
+        {
+          "value": "C",
+          "label": "Continuous-flow chemical oxygen generators"
+        },
+        {
+          "value": "D",
+          "label": "Diluter-demand / pressure-demand gaseous oxygen system"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Flight crew masks use diluter-demand gaseous oxygen (mixing cabin air with O2 at lower altitudes, 100% O2 above ~30,000 ft, and positive pressure above ~35,000–40,000 ft)."
+    },
+    {
+      "id": 69,
+      "section": 1,
+      "question": "How long do chemical oxygen generators in passenger overhead units typically supply oxygen once activated?",
+      "options": [
+        {
+          "value": "A",
+          "label": "60 to 90 minutes"
+        },
+        {
+          "value": "B",
+          "label": "3 to 5 minutes"
+        },
+        {
+          "value": "C",
+          "label": "12 to 22 minutes"
+        },
+        {
+          "value": "D",
+          "label": "3 hours"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sodium chlorate chemical oxygen candles burn for approximately 12 to 22 minutes—sufficient for an emergency descent to 10,000 ft."
+    },
+    {
+      "id": 70,
+      "section": 1,
+      "question": "Why must grease or oil never be used on oxygen system fittings, valves, or gauges?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Hydrocarbons in contact with high-pressure pure oxygen can ignite spontaneously and cause a violent explosion"
+        },
+        {
+          "value": "B",
+          "label": "Oil dissolves the aluminum tubing"
+        },
+        {
+          "value": "C",
+          "label": "Grease freezes solid at cruising altitude and jams the regulator"
+        },
+        {
+          "value": "D",
+          "label": "Oil contaminates the chemical oxygen candle Part II: Powerplant — Piston & Gas Turbine Engines (Questions 71 – 140)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Petroleum oil or grease reacts explosively when exposed to high-pressure oxygen; only approved oxygen-compatible lubricants (e.g., PTFE) may be used."
+    },
+    {
+      "id": 71,
+      "section": 2,
+      "question": "During which stroke of a four-stroke Otto cycle piston engine are both the intake and exhaust valves open simultaneously (valve overlap)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "At the end of the compression stroke and beginning of the power stroke"
+        },
+        {
+          "value": "B",
+          "label": "Mid-way through the power stroke"
+        },
+        {
+          "value": "C",
+          "label": "At bottom dead center (BDC) of the induction stroke"
+        },
+        {
+          "value": "D",
+          "label": "At the end of the exhaust stroke and beginning of the induction stroke"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Valve overlap occurs near Top Dead Center (TDC) between the end of the exhaust stroke and the start of the induction stroke."
+    },
+    {
+      "id": 72,
+      "section": 2,
+      "question": "What is the primary purpose of valve overlap in an aircraft piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce the compression ratio during starting"
+        },
+        {
+          "value": "B",
+          "label": "To prevent detonation at high manifold pressure"
+        },
+        {
+          "value": "C",
+          "label": "To improve volumetric efficiency by using exhaust gas inertia to scavenge burned gases and draw in fresh charge"
+        },
+        {
+          "value": "D",
+          "label": "To cool the spark plug electrodes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Exiting exhaust gases create a low-pressure scavenging effect that helps draw fresh fuel-air charge into the cylinder, improving volumetric efficiency."
+    },
+    {
+      "id": 73,
+      "section": 2,
+      "question": "What is \"detonation\" in a spark-ignition piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Ignition of the fuel-air charge by an incandescent carbon deposit before the spark plug fires"
+        },
+        {
+          "value": "B",
+          "label": "Spontaneous, explosive combustion of the unburned end-gas ahead of the flame front, causing extreme cylinder pressures and temperatures"
+        },
+        {
+          "value": "C",
+          "label": "Fuel burning inside the exhaust manifold due to an overly rich mixture"
+        },
+        {
+          "value": "D",
+          "label": "Normal progressive flame propagation across the combustion chamber"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Detonation is the instantaneous, violent auto-ignition of the remaining unburned end-gas ahead of the spark-initiated flame front."
+    },
+    {
+      "id": 74,
+      "section": 2,
+      "question": "Which combination of operating conditions is most likely to cause detonation in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Cold ambient air temperature and full rich mixture"
+        },
+        {
+          "value": "B",
+          "label": "High manifold pressure, low RPM, lean mixture, and high cylinder head temperature"
+        },
+        {
+          "value": "C",
+          "label": "Low manifold pressure, high RPM, and rich mixture"
+        },
+        {
+          "value": "D",
+          "label": "High altitude climb with carburetor heat selected OFF"
+        }
+      ],
+      "answer": "B",
+      "explanation": "High cylinder pressure (high MAP, low RPM) combined with high cylinder temperature and lean mixture promotes detonation."
+    },
+    {
+      "id": 75,
+      "section": 2,
+      "question": "What is \"pre-ignition\" in a piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Advancing the magneto timing by 25° before top dead center"
+        },
+        {
+          "value": "B",
+          "label": "Priming the cylinders with fuel before cranking the starter"
+        },
+        {
+          "value": "C",
+          "label": "Ignition of the fuel-air mixture by a hot spot (overheated valve, spark plug, or carbon deposit) prior to the normal spark"
+        },
+        {
+          "value": "D",
+          "label": "Firing both magnetos simultaneously"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pre-ignition occurs when a glowing hot spot ignites the mixture prematurely before the spark plug fires."
+    },
+    {
+      "id": 76,
+      "section": 2,
+      "question": "What is the stoichiometric air-fuel mass ratio for aviation gasoline (Avgas 100LL)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "20 : 1"
+        },
+        {
+          "value": "B",
+          "label": "15 : 1"
+        },
+        {
+          "value": "C",
+          "label": "8 : 1"
+        },
+        {
+          "value": "D",
+          "label": "12 : 1"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The chemically correct (stoichiometric) air-to-fuel ratio for complete combustion of aviation gasoline is approximately 15:1 by mass (14.7:1)."
+    },
+    {
+      "id": 77,
+      "section": 2,
+      "question": "Why is a slightly rich mixture (approx. 12:1 to 13:1) used during takeoff and high- power climb in an air-cooled piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To produce maximum power and provide internal cylinder cooling from the vaporization of excess fuel"
+        },
+        {
+          "value": "B",
+          "label": "To achieve minimum specific fuel consumption"
+        },
+        {
+          "value": "C",
+          "label": "To prevent spark plug fouling"
+        },
+        {
+          "value": "D",
+          "label": "To avoid carburetor icing at full throttle"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Best power occurs around 12.5:1; the excess fuel absorbs latent heat of vaporization, cooling the cylinders and preventing detonation."
+    },
+    {
+      "id": 78,
+      "section": 2,
+      "question": "As an aircraft climbs with a fixed-pitch propeller and without leaning the mixture, what happens to the fuel-air mixture?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It becomes progressively richer because air density decreases while fuel flow through the carburetor jets remains nearly constant"
+        },
+        {
+          "value": "B",
+          "label": "It remains constant at 15:1 automatically"
+        },
+        {
+          "value": "C",
+          "label": "It becomes progressively leaner due to lower fuel pressure"
+        },
+        {
+          "value": "D",
+          "label": "It becomes leaner until 10,000 ft and then richer"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A float carburetor meters fuel by volume flow rate; as air density decreases with altitude, the same volume of air contains less oxygen mass, enriching the mixture."
+    },
+    {
+      "id": 79,
+      "section": 2,
+      "question": "Under what atmospheric conditions is carburetor icing most likely to occur?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Exclusively when flying through freezing rain above FL200"
+        },
+        {
+          "value": "B",
+          "label": "Only when outside air temperature is below −15 °C in clear dry air"
+        },
+        {
+          "value": "C",
+          "label": "Only above +35 °C at full throttle"
+        },
+        {
+          "value": "D",
+          "label": "Outside air temperatures between −5 °C and +20 °C with high relative humidity or visible moisture"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Venturi pressure drop and fuel evaporation can lower carburetor throat temperature by up to 20– 30 °C, causing ice even at +20 °C OAT in moist air."
+    },
+    {
+      "id": 80,
+      "section": 2,
+      "question": "When carburetor heat is applied in an aircraft equipped with a fixed-pitch propeller, what is the initial indication on the tachometer (assuming carburetor ice is not present)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "An immediate increase in RPM"
+        },
+        {
+          "value": "B",
+          "label": "A slight drop in RPM because warm air is less dense and enriches the mixture"
+        },
+        {
+          "value": "C",
+          "label": "No change in RPM, but an increase in manifold pressure"
+        },
+        {
+          "value": "D",
+          "label": "A rapid rise in oil pressure"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Warm induction air is less dense, reducing engine power and causing an initial slight RPM drop (if ice is present, RPM subsequently rises as ice melts)."
+    },
+    {
+      "id": 81,
+      "section": 2,
+      "question": "Why are aircraft piston engines equipped with dual independent magneto ignition systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "So one magneto can power the cabin lights while the other fires the plugs"
+        },
+        {
+          "value": "B",
+          "label": "To allow the engine to run on either Avgas or Jet A-1"
+        },
+        {
+          "value": "C",
+          "label": "For ignition redundancy and improved combustion efficiency through dual flame fronts"
+        },
+        {
+          "value": "D",
+          "label": "To double the voltage sent to each spark plug"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dual magnetos provide complete ignition redundancy and ignite the charge from two plugs per cylinder for faster, more complete combustion."
+    },
+    {
+      "id": 82,
+      "section": 2,
+      "question": "During a pre-takeoff magneto check, selecting \"LEFT\" magneto grounds out the right magneto. What happens if the magneto ground wire (P-lead) becomes broken or disconnected?",
+      "options": [
+        {
+          "value": "A",
+          "label": "That magneto cannot be switched off and remains continuously \"live\" (hot)"
+        },
+        {
+          "value": "B",
+          "label": "The impulse coupling engages permanently"
+        },
+        {
+          "value": "C",
+          "label": "The engine stops immediately"
+        },
+        {
+          "value": "D",
+          "label": "Both magnetos fail simultaneously"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A magneto is switched OFF by grounding its primary circuit through the P-lead; a broken P-lead leaves the magneto permanently \"hot.\""
+    },
+    {
+      "id": 83,
+      "section": 2,
+      "question": "What is the function of an impulse coupling fitted to an aircraft magneto?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To synchronize the left and right magnetos"
+        },
+        {
+          "value": "B",
+          "label": "To prevent radio interference from high-tension leads"
+        },
+        {
+          "value": "C",
+          "label": "To advance spark timing at high cruise RPM"
+        },
+        {
+          "value": "D",
+          "label": "To retard spark timing and spin the magneto rotor rapidly during engine starting for a strong spark"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An impulse coupling winds up a spring during slow starter cranking and snaps the magneto rotor past the neutral position at TDC for a hot, retarded spark."
+    },
+    {
+      "id": 84,
+      "section": 2,
+      "question": "What is the primary purpose of a turbocharger or supercharger on an aircraft piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool the exhaust gases before they exit the tailpipe"
+        },
+        {
+          "value": "B",
+          "label": "To compress intake air and maintain sea-level manifold pressure (and rated power) up to critical altitude"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate the need for a constant-speed propeller"
+        },
+        {
+          "value": "D",
+          "label": "To reduce engine oil consumption at high RPM"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Supercharging/turbocharging compresses thin high-altitude air so the engine maintains sea-level manifold pressure up to its critical altitude."
+    },
+    {
+      "id": 85,
+      "section": 2,
+      "question": "How is a turbocharger driven, and how is boost pressure controlled?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Driven by a crankshaft gear; controlled by a carburetor throttle butterfly"
+        },
+        {
+          "value": "B",
+          "label": "Driven by exhaust gas energy; controlled by a wastegate valve that bypasses exhaust around the turbine"
+        },
+        {
+          "value": "C",
+          "label": "Driven by propeller slipstream; controlled by cowl flaps"
+        },
+        {
+          "value": "D",
+          "label": "Driven by an electric motor; controlled by a circuit breaker"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Exhaust gases spin the turbocharger turbine; the wastegate controls how much exhaust bypasses the turbine to regulate compressor boost."
+    },
+    {
+      "id": 86,
+      "section": 2,
+      "question": "What is the purpose of cowl flaps on an air-cooled piston engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase lift during short-field takeoffs"
+        },
+        {
+          "value": "B",
+          "label": "To direct warm air into the cabin heater"
+        },
+        {
+          "value": "C",
+          "label": "To regulate cooling airflow through the engine cowling and control cylinder head temperature"
+        },
+        {
+          "value": "D",
+          "label": "To prevent carburetor ice during descent"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cowl flaps vary the exit area of the engine cowling to control cooling airflow across the cylinder fins."
+    },
+    {
+      "id": 87,
+      "section": 2,
+      "question": "Why are propeller blades twisted from root to tip (washout)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent ice accumulation on the blade root"
+        },
+        {
+          "value": "B",
+          "label": "To reduce tip vortices during ground taxi"
+        },
+        {
+          "value": "C",
+          "label": "To allow the blades to feather automatically when oil pressure drops"
+        },
+        {
+          "value": "D",
+          "label": "To maintain an optimal, nearly constant angle of attack along the blade despite higher tangential velocity near the tip"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Blade rotational speed (ω·r) increases linearly from root to tip; twisting the blade to a finer pitch toward the tip maintains an efficient angle of attack along the span."
+    },
+    {
+      "id": 88,
+      "section": 2,
+      "question": "On a multi-engine piston aircraft with a constant-speed propeller, how is a propeller feathered in flight after an engine failure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "High-pressure governor oil drives the blades to minimum pitch (fine)"
+        },
+        {
+          "value": "B",
+          "label": "The pilot pulls the throttle lever fully aft past the detent"
+        },
+        {
+          "value": "C",
+          "label": "Aerodynamic twisting moment forces the blades into reverse pitch"
+        },
+        {
+          "value": "D",
+          "label": "Oil pressure is dumped from the propeller hub, allowing counterweights and a feathering spring to turn the blades edge-on to the airflow"
+        }
+      ],
+      "answer": "D",
+      "explanation": "On multi-engine piston aircraft, governor oil pressure drives blades toward fine pitch; releasing oil pressure allows counterweights and springs to feather the blades."
+    },
+    {
+      "id": 89,
+      "section": 2,
+      "question": "What is the correct sequence when reducing power on an aircraft equipped with a constant-speed propeller?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Reduce manifold pressure first, then reduce RPM"
+        },
+        {
+          "value": "B",
+          "label": "Reduce RPM first, then reduce manifold pressure"
+        },
+        {
+          "value": "C",
+          "label": "Lean the mixture first, then reduce RPM"
+        },
+        {
+          "value": "D",
+          "label": "Close cowl flaps first, then reduce manifold pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Always reduce manifold pressure before RPM (and increase RPM before manifold pressure) to avoid high cylinder pressures (BMEP) at low RPM."
+    },
+    {
+      "id": 90,
+      "section": 2,
+      "question": "What is \"propeller slip\" (geometric pitch minus effective pitch)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The difference between the theoretical distance a propeller should advance in one revolution and the actual distance it advances"
+        },
+        {
+          "value": "B",
+          "label": "The twisting of a wooden propeller blade under high torque"
+        },
+        {
+          "value": "C",
+          "label": "The loss of governor oil pressure during aerobatic maneuvers"
+        },
+        {
+          "value": "D",
+          "label": "The asymmetric blade effect during high-alpha climbs"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Propeller slip is the difference between geometric pitch (theoretical advance per revolution) and effective pitch (actual forward distance traveled)."
+    },
+    {
+      "id": 91,
+      "section": 2,
+      "question": "Which thermodynamic cycle describes the operation of an aircraft gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Carnot cycle (isothermal expansion)"
+        },
+        {
+          "value": "B",
+          "label": "Diesel cycle (constant-pressure compression ignition)"
+        },
+        {
+          "value": "C",
+          "label": "Otto cycle (constant-volume combustion)"
+        },
+        {
+          "value": "D",
+          "label": "Brayton cycle (constant-pressure continuous combustion)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Gas turbines operate on the continuous-flow, constant-pressure Brayton cycle (intake, compression, constant-pressure combustion, expansion/exhaust)."
+    },
+    {
+      "id": 92,
+      "section": 2,
+      "question": "What is the primary aerodynamic function of a subsonic jet engine air intake duct?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To accelerate airflow to supersonic speed before the first compressor stage"
+        },
+        {
+          "value": "B",
+          "label": "To cool the turbine blades using bypass air"
+        },
+        {
+          "value": "C",
+          "label": "To decelerate incoming air smoothly and convert kinetic energy into static pressure (ram recovery) with minimal turbulence"
+        },
+        {
+          "value": "D",
+          "label": "To mix fuel with ambient air before compression"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A subsonic intake acts as a divergent diffuser, slowing air velocity and raising static pressure smoothly ahead of the compressor face."
+    },
+    {
+      "id": 93,
+      "section": 2,
+      "question": "In an axial-flow compressor stage, what happens to the air as it passes through a rotor row followed by a stator row?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rotor increases air velocity and static pressure; stator diffuses velocity into additional static pressure and straightens flow"
+        },
+        {
+          "value": "B",
+          "label": "Rotor extracts energy from the air to drive the accessory gearbox"
+        },
+        {
+          "value": "C",
+          "label": "Rotor decreases static pressure; stator accelerates airflow"
+        },
+        {
+          "value": "D",
+          "label": "Both rotor and stator decrease air temperature and static pressure"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rotor blades impart kinetic energy and raise static pressure; stator vanes act as diffusers to convert velocity into pressure and align air for the next rotor."
+    },
+    {
+      "id": 94,
+      "section": 2,
+      "question": "Why does the cross-sectional annular area of an axial-flow compressor decrease from front to rear?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To save weight on the rear turbine casing"
+        },
+        {
+          "value": "B",
+          "label": "To allow room for the external bypass duct"
+        },
+        {
+          "value": "C",
+          "label": "To accelerate axial air velocity to Mach 1.5 at the combustor inlet"
+        },
+        {
+          "value": "D",
+          "label": "To maintain a nearly constant axial air velocity as air density increases with rising pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "By the continuity equation (ṁ = ρ·A·V), as air density (ρ) increases through compression, flow area (A) must taper down to keep axial velocity (V) constant."
+    },
+    {
+      "id": 95,
+      "section": 2,
+      "question": "What is the primary advantage of a multi-spool (twin-spool or triple-spool) axial compressor over a single-spool compressor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Each spool can rotate at its own optimum aerodynamic speed, permitting much higher overall pressure ratios without compressor stall"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates the need for a combustion chamber"
+        },
+        {
+          "value": "C",
+          "label": "It requires only one turbine stage"
+        },
+        {
+          "value": "D",
+          "label": "It allows the engine to operate without lubricating oil"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Splitting the compressor into independent LP and HP spools lets the front stages run slower and rear stages faster, avoiding surge at high pressure ratios."
+    },
+    {
+      "id": 96,
+      "section": 2,
+      "question": "What is \"compressor stall\" in an axial-flow gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Mechanical seizure of the compressor shaft bearings"
+        },
+        {
+          "value": "B",
+          "label": "Flameout of the combustor during heavy rain"
+        },
+        {
+          "value": "C",
+          "label": "Breakdown of smooth airflow over the compressor airfoils caused by excessive angle of attack"
+        },
+        {
+          "value": "D",
+          "label": "Overspeed of the low-pressure N1 fan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Compressor stall is aerodynamic boundary layer separation on compressor rotor/stator airfoils when local angle of attack exceeds the critical limit."
+    },
+    {
+      "id": 97,
+      "section": 2,
+      "question": "Which devices are incorporated into axial-flow compressors to prevent surge and stall during starting and low-RPM operation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Thrust reverser blocker doors and afterburners"
+        },
+        {
+          "value": "B",
+          "label": "Variable Inlet Guide Vanes (VIGVs), Variable Stator Vanes (VSVs), and Compressor Bleed Valves"
+        },
+        {
+          "value": "C",
+          "label": "Constant-speed propeller governors and wastegates"
+        },
+        {
+          "value": "D",
+          "label": "Flame holders and fuel heaters"
+        }
+      ],
+      "answer": "B",
+      "explanation": "VIGVs/VSVs optimize airflow incidence angles onto rotor blades, while compressor bleed valves vent excess air at low RPM to prevent rear-stage choking and front-stage stall."
+    },
+    {
+      "id": 98,
+      "section": 2,
+      "question": "What is the function of the diffuser section located between the compressor outlet and the combustion chamber?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To mix engine oil with compressor bleed air"
+        },
+        {
+          "value": "B",
+          "label": "To reduce axial air velocity and increase static pressure so the flame can remain stable in the combustor"
+        },
+        {
+          "value": "C",
+          "label": "To increase air velocity to prevent flashback"
+        },
+        {
+          "value": "D",
+          "label": "To extract power for the hydraulic pumps"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The combustor diffuser slows high-velocity compressor discharge air (~150 m/s) to ~25–30 m/s so the flame is not blown out."
+    },
+    {
+      "id": 99,
+      "section": 2,
+      "question": "Approximately what percentage of the total airflow entering a gas turbine combustion chamber is used for primary combustion, and what happens to the remainder?",
+      "options": [
+        {
+          "value": "A",
+          "label": "80% for combustion; 20% for cabin pressurization"
+        },
+        {
+          "value": "B",
+          "label": "100% is burned stoichiometrically at 15:1"
+        },
+        {
+          "value": "C",
+          "label": "50% for combustion; 50% bypassed directly to the exhaust nozzle"
+        },
+        {
+          "value": "D",
+          "label": "20–25% for primary combustion; 75–80% for cooling the flame tube and diluting gas temperature before the turbine"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Only ~20–25% of core air burns stoichiometrically in the primary zone; ~75–80% cools the liner walls and dilutes gas temperature to protect the turbine."
+    },
+    {
+      "id": 100,
+      "section": 2,
+      "question": "Why is an annular combustion chamber widely used in modern turbofan engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It provides compact length, uniform temperature distribution, low pressure loss, and high combustion efficiency"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates the need for high-energy igniters"
+        },
+        {
+          "value": "C",
+          "label": "It requires only a single fuel nozzle"
+        },
+        {
+          "value": "D",
+          "label": "It is the cheapest design to repair individually without removing the engine"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An annular combustor eliminates inter-connector tubes, minimizes pressure drop and frontal area, and yields uniform exit temperature."
+    },
+    {
+      "id": 101,
+      "section": 2,
+      "question": "What is the primary limiting factor for maximum thrust and thermal efficiency in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Diameter of the exhaust tailpipe"
+        },
+        {
+          "value": "B",
+          "label": "Maximum fuel pump delivery pressure"
+        },
+        {
+          "value": "C",
+          "label": "Ambient air humidity at sea level"
+        },
+        {
+          "value": "D",
+          "label": "Turbine Entry Temperature (TET) / Exhaust Gas Temperature (EGT) metallurgical limits of the turbine blades"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Maximum gas turbine thermal efficiency and thrust are bounded by the metallurgical temperature limit of the HP Nozzle Guide Vanes and turbine blades."
+    },
+    {
+      "id": 102,
+      "section": 2,
+      "question": "How are modern high-pressure (HP) turbine blades protected against gas temperatures that exceed the melting point of the blade alloy?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By circulating synthetic lubricating oil through the turbine disk"
+        },
+        {
+          "value": "B",
+          "label": "By spraying water-methanol continuously onto the blades"
+        },
+        {
+          "value": "C",
+          "label": "By internal air cooling passages and film-cooling holes supplied by compressor bleed air, plus thermal barrier coatings"
+        },
+        {
+          "value": "D",
+          "label": "By constructing the blades out of pure aluminum"
+        }
+      ],
+      "answer": "C",
+      "explanation": "HP turbine blades use internal serpentine cooling channels, laser-drilled film-cooling holes, single-crystal superalloys, and ceramic thermal barrier coatings."
+    },
+    {
+      "id": 103,
+      "section": 2,
+      "question": "What is \"creep\" in relation to gas turbine blades?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Slow rotation of the fan in a light wind on the apron"
+        },
+        {
+          "value": "B",
+          "label": "Permanent, progressive elongation of turbine blades caused by prolonged exposure to high centrifugal stress and extreme temperature"
+        },
+        {
+          "value": "C",
+          "label": "Slippage of the compressor disk on the drive shaft"
+        },
+        {
+          "value": "D",
+          "label": "Gradual buildup of carbon deposits on fuel nozzles"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Creep is slow, permanent plastic stretching of turbine blades under extreme centrifugal load and high temperature over many operating hours."
+    },
+    {
+      "id": 104,
+      "section": 2,
+      "question": "In an impulse-reaction turbine stage, how does the Nozzle Guide Vane (NGV) row prepare the hot gas for the rotor blades?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It accelerates the hot gas and directs it onto the rotor blades at the optimal angle"
+        },
+        {
+          "value": "B",
+          "label": "It decreases gas velocity and increases static pressure"
+        },
+        {
+          "value": "C",
+          "label": "It removes swirl so the gas exits axially"
+        },
+        {
+          "value": "D",
+          "label": "It mixes bypass air with core exhaust"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nozzle Guide Vanes form convergent passages that accelerate hot gas and impart swirl at the optimum angle onto the turbine rotor blades."
+    },
+    {
+      "id": 105,
+      "section": 2,
+      "question": "What is the function of the exhaust cone and struts behind the low-pressure turbine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To inject fuel for thrust augmentation"
+        },
+        {
+          "value": "B",
+          "label": "To straighten swirling exhaust gases into axial flow and diffuse velocity smoothly"
+        },
+        {
+          "value": "C",
+          "label": "To cool the low-pressure turbine shaft bearings"
+        },
+        {
+          "value": "D",
+          "label": "To compress the exhaust gas before it enters the propelling nozzle"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The exhaust cone and radial struts straighten residual turbine swirl into axial flow and diffuse velocity before the propelling nozzle."
+    },
+    {
+      "id": 106,
+      "section": 2,
+      "question": "What is \"Bypass Ratio\" in a turbofan engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The ratio of N1 fan speed to N2 core speed"
+        },
+        {
+          "value": "B",
+          "label": "The ratio of fuel flow to core airflow"
+        },
+        {
+          "value": "C",
+          "label": "The ratio of the mass airflow passing through the cold bypass duct to the mass airflow passing through the hot engine core"
+        },
+        {
+          "value": "D",
+          "label": "The ratio of compressor discharge pressure to ambient pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bypass ratio = Cold bypass mass airflow ÷ Hot core mass airflow (modern turbofans typically range from 5:1 to over 12:1)."
+    },
+    {
+      "id": 107,
+      "section": 2,
+      "question": "Why does a high-bypass turbofan engine achieve superior propulsive efficiency and lower noise at subsonic cruise speeds compared to a pure turbojet?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It accelerates a small mass of air to an extremely high exhaust velocity"
+        },
+        {
+          "value": "B",
+          "label": "It accelerates a large mass of air by a relatively small velocity increment, and the slower cold bypass sheath reduces exhaust jet noise"
+        },
+        {
+          "value": "C",
+          "label": "It burns fuel at a much lower combustion temperature"
+        },
+        {
+          "value": "D",
+          "label": "It operates without a turbine section"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Propulsive efficiency is highest when jet exhaust velocity is close to aircraft velocity; moving a large air mass slowly produces thrust efficiently and quietly."
+    },
+    {
+      "id": 108,
+      "section": 2,
+      "question": "On a high-bypass turbofan engine, approximately what percentage of total takeoff thrust is produced by the fan (bypass airflow)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "75–85%"
+        },
+        {
+          "value": "B",
+          "label": "98–100%"
+        },
+        {
+          "value": "C",
+          "label": "15–20%"
+        },
+        {
+          "value": "D",
+          "label": "40–45%"
+        }
+      ],
+      "answer": "A",
+      "explanation": "On high-bypass turbofans, the large front fan generates roughly 75–85% of total takeoff thrust."
+    },
+    {
+      "id": 109,
+      "section": 2,
+      "question": "What does Engine Pressure Ratio (EPR) measure on a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The ratio of ambient pressure to cabin pressure"
+        },
+        {
+          "value": "B",
+          "label": "The ratio of HP compressor outlet pressure to LP compressor inlet pressure"
+        },
+        {
+          "value": "C",
+          "label": "The ratio of turbine discharge total pressure to compressor inlet total pressure"
+        },
+        {
+          "value": "D",
+          "label": "The ratio of fuel pressure to oil pressure"
+        }
+      ],
+      "answer": "C",
+      "explanation": "EPR is the ratio of total pressure at the turbine exhaust (Pt7) to total pressure at the compressor inlet (Pt2)."
+    },
+    {
+      "id": 110,
+      "section": 2,
+      "question": "Which primary thrust parameter is displayed on modern high-bypass turbofan engines such as the CFM56 and GE90?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Fuel flow in liters per minute"
+        },
+        {
+          "value": "B",
+          "label": "Oil temperature in degrees Celsius"
+        },
+        {
+          "value": "C",
+          "label": "Manifold Absolute Pressure (MAP)"
+        },
+        {
+          "value": "D",
+          "label": "Low-pressure rotor speed (N1 percentage RPM)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Because the fan produces ~80% of total thrust, N1 (% RPM of the low-pressure fan shaft) is the primary thrust setting indicator on CF6/CFM56/GE90 engines."
+    },
+    {
+      "id": 111,
+      "section": 2,
+      "question": "What is a \"hung start\" (false start) during gas turbine engine starting?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The engine fails to light off within the specified time limit"
+        },
+        {
+          "value": "B",
+          "label": "EGT exceeds maximum redline limit immediately after light-off"
+        },
+        {
+          "value": "C",
+          "label": "The engine lights off normally, but RPM stagnates below self-sustaining idle speed while EGT rises"
+        },
+        {
+          "value": "D",
+          "label": "The starter motor fails to engage the accessory gearbox"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In a hung start, light-off occurs but the engine fails to accelerate to self-sustaining idle speed due to insufficient starter assist or compressor damage."
+    },
+    {
+      "id": 112,
+      "section": 2,
+      "question": "What is a \"hot start\" on a gas turbine engine, and what is the immediate corrective action?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Oil temperature is below 0 °C; advance thrust lever to idle"
+        },
+        {
+          "value": "B",
+          "label": "Starter air pressure is too high; turn off the igniters immediately"
+        },
+        {
+          "value": "C",
+          "label": "EGT rises rapidly toward or beyond the maximum start limit; immediately shut off fuel (fuel control switch to CUTOFF) while continuing to motor the engine"
+        },
+        {
+          "value": "D",
+          "label": "Starting the engine when outside air temperature exceeds 40 °C; increase throttle to full"
+        }
+      ],
+      "answer": "C",
+      "explanation": "During a hot start, an overly rich fuel-air mixture causes EGT to spike toward redline; shutting off fuel while keeping the starter engaged cools the turbine."
+    },
+    {
+      "id": 113,
+      "section": 2,
+      "question": "Why are gas turbine ignition systems supplied with continuous ignition during takeoff, landing, heavy rain, and severe turbulence?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To keep the starter air valve open"
+        },
+        {
+          "value": "B",
+          "label": "To ensure immediate relight in the event of water ingestion or airflow distortion causing a flameout"
+        },
+        {
+          "value": "C",
+          "label": "To reduce specific fuel consumption"
+        },
+        {
+          "value": "D",
+          "label": "To increase maximum turbine entry temperature"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Continuous ignition prevents flameout during critical flight phases or when ingesting heavy rain, slush, or turbulent air."
+    },
+    {
+      "id": 114,
+      "section": 2,
+      "question": "What is the function of a Fuel-Cooled Oil Cooler (FCOC) in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To cool the fuel using cold engine oil"
+        },
+        {
+          "value": "B",
+          "label": "To cool cabin bleed air before it enters the packs"
+        },
+        {
+          "value": "C",
+          "label": "To mix lubricating oil into the jet fuel for combustion"
+        },
+        {
+          "value": "D",
+          "label": "To cool the hot engine lubricating oil while simultaneously warming the fuel to prevent ice crystal formation in the fuel filter"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The FCOC transfers heat from hot engine oil into cold jet fuel, cooling the oil and preventing water in the fuel from freezing on the fuel filter."
+    },
+    {
+      "id": 115,
+      "section": 2,
+      "question": "What type of lubricating oil is used in modern aircraft gas turbine engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Low-viscosity synthetic ester-based oil"
+        },
+        {
+          "value": "B",
+          "label": "Ashless dispersant aviation piston oil"
+        },
+        {
+          "value": "C",
+          "label": "Straight mineral oil (SAE 50)"
+        },
+        {
+          "value": "D",
+          "label": "Phosphate-ester hydraulic fluid"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gas turbines require low-viscosity synthetic ester oils (e.g., MIL-PRF-23699) capable of withstanding high bearing temperatures without coking."
+    },
+    {
+      "id": 116,
+      "section": 2,
+      "question": "In a dry-sump gas turbine lubrication system, why is the scavenge pump capacity greater than the pressure pump capacity?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To ensure all aerated, expanded oil is completely evacuated from the bearing sumps back to the oil tank"
+        },
+        {
+          "value": "B",
+          "label": "To lubricate the constant-speed propeller"
+        },
+        {
+          "value": "C",
+          "label": "To maintain 500 psi inside the oil tank"
+        },
+        {
+          "value": "D",
+          "label": "To divert excess oil to the hydraulic reservoir"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Returning scavenge oil contains entrained air and foam, increasing its volume; larger scavenge pumps ensure bearing sumps do not flood."
+    },
+    {
+      "id": 117,
+      "section": 2,
+      "question": "What is the purpose of magnetic chip detectors installed in the scavenge lines of a gas turbine lubrication system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To measure oil viscosity"
+        },
+        {
+          "value": "B",
+          "label": "To trap ferrous metal particles and provide early warning of bearing or gear wear"
+        },
+        {
+          "value": "C",
+          "label": "To demagnetize the main rotor shafts"
+        },
+        {
+          "value": "D",
+          "label": "To control the oil bypass valve"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Magnetic chip detectors capture ferrous wear debris in the scavenge oil lines for early detection of bearing or gear degradation."
+    },
+    {
+      "id": 118,
+      "section": 2,
+      "question": "How do cascade-type thrust reversers on a high-bypass turbofan engine produce reverse thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By reversing the direction of rotation of the N1 fan"
+        },
+        {
+          "value": "B",
+          "label": "Blocker doors close off the bypass duct while translating cowls expose cascade vanes that redirect cold fan air forward and outward"
+        },
+        {
+          "value": "C",
+          "label": "By reversing the pitch of the fan blades"
+        },
+        {
+          "value": "D",
+          "label": "By closing the core exhaust nozzle completely"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Translating cowls slide aft, deploying blocker doors across the bypass duct and uncovering cascade vanes that deflect fan air forward."
+    },
+    {
+      "id": 119,
+      "section": 2,
+      "question": "Why is reverse thrust stowed when aircraft groundspeed slows below approximately 60–80 knots during landing rollout?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To prevent the nosewheel from lifting off the runway"
+        },
+        {
+          "value": "B",
+          "label": "Wheel brakes lose effectiveness above 80 knots"
+        },
+        {
+          "value": "C",
+          "label": "To prevent re-ingestion of hot exhaust gases (causing compressor stall) and foreign object damage (FOD) from runway debris"
+        },
+        {
+          "value": "D",
+          "label": "Because the hydraulic pumps shut down below 60 knots"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At low forward speeds, reversed airflow can curl forward into the engine intake, causing hot-gas re-ingestion, compressor stall, and FOD ingestion."
+    },
+    {
+      "id": 120,
+      "section": 2,
+      "question": "What is the primary role of a Full Authority Digital Engine Control (FADEC) system?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To actuate the landing gear doors"
+        },
+        {
+          "value": "B",
+          "label": "To control cabin pressurization and air conditioning"
+        },
+        {
+          "value": "C",
+          "label": "To provide backup hydraulic pressure when the EDP fails"
+        },
+        {
+          "value": "D",
+          "label": "To manage all aspects of engine operation—fuel metering, start sequencing, VSV scheduling, and N1/EGT exceedance protection—without mechanical backup"
+        }
+      ],
+      "answer": "D",
+      "explanation": "FADEC is a dual-channel digital computer with full authority over fuel scheduling, start/relight, VSVs, bleed valves, and exceedance protection."
+    },
+    {
+      "id": 121,
+      "section": 2,
+      "question": "How is a modern FADEC electronic engine controller normally powered during engine operation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By a hydraulic motor"
+        },
+        {
+          "value": "B",
+          "label": "By the Ram Air Turbine"
+        },
+        {
+          "value": "C",
+          "label": "By a dedicated Permanent Magnet Alternator (PMA) driven by the engine accessory gearbox, with aircraft electrical power as backup"
+        },
+        {
+          "value": "D",
+          "label": "Exclusively by the aircraft main battery"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Once the engine reaches ~10–15% RPM, an engine-driven Permanent Magnet Alternator (PMA) powers the FADEC independently of aircraft buses."
+    },
+    {
+      "id": 122,
+      "section": 2,
+      "question": "What does \"flat rating\" of a gas turbine engine mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum takeoff thrust is held constant up to a specified ambient temperature (e.g., ISA +15 °C) to stay within structural/gearbox limits, above which thrust decreases to protect EGT limits"
+        },
+        {
+          "value": "B",
+          "label": "Fuel flow is locked at a flat rate during cruise"
+        },
+        {
+          "value": "C",
+          "label": "The engine is restricted to subsonic speeds only"
+        },
+        {
+          "value": "D",
+          "label": "The engine produces identical thrust at all altitudes from sea level to FL450"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Flat rating caps maximum thrust below the corner point temperature (e.g., ISA +15 °C) to protect mechanical/structural limits; above it, thrust falls to protect EGT."
+    },
+    {
+      "id": 123,
+      "section": 2,
+      "question": "How does an increase in ambient air temperature (at constant pressure altitude) affect gas turbine engine thrust?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Thrust increases while EGT decreases"
+        },
+        {
+          "value": "B",
+          "label": "Thrust remains unaffected by ambient temperature"
+        },
+        {
+          "value": "C",
+          "label": "Thrust increases because warm air expands faster"
+        },
+        {
+          "value": "D",
+          "label": "Thrust decreases (above flat-rated temperature) because lower air density reduces mass airflow through the engine"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Higher ambient temperature lowers air density, reducing mass airflow (ṁ) through the engine and requiring fuel reduction to stay within EGT limits."
+    },
+    {
+      "id": 124,
+      "section": 2,
+      "question": "What is the primary purpose of an Auxiliary Power Unit (APU) on a commercial airliner?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To pump fuel from the wing tanks to the center tank"
+        },
+        {
+          "value": "B",
+          "label": "To supply pneumatic bleed air (for main engine starting and air conditioning) and electrical power independently of ground equipment"
+        },
+        {
+          "value": "C",
+          "label": "To pressurize the main landing gear oleo struts"
+        },
+        {
+          "value": "D",
+          "label": "To provide primary propulsion thrust during takeoff"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The APU is a small tail-mounted gas turbine driving an AC generator and supplying pneumatic bleed air for main engine start and packs."
+    },
+    {
+      "id": 125,
+      "section": 2,
+      "question": "In a turboprop engine, how is the majority of the total power output delivered?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Approximately 85–90% as shaft horsepower driving the propeller and 10–15% as residual jet thrust"
+        },
+        {
+          "value": "B",
+          "label": "90% as exhaust jet thrust and 10% to the propeller"
+        },
+        {
+          "value": "C",
+          "label": "50% as jet thrust and 50% as bleed air"
+        },
+        {
+          "value": "D",
+          "label": "100% through the accessory gearbox"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In a turboprop, the turbine extracts nearly all gas energy (~85–90%) to turn the propeller, leaving ~10–15% as residual exhaust thrust."
+    },
+    {
+      "id": 126,
+      "section": 2,
+      "question": "What is the \"Beta range\" of propeller operation on a turboprop aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Automatic feathering mode following an engine flameout"
+        },
+        {
+          "value": "B",
+          "label": "Ground taxi and reverse-thrust regime where the power lever directly controls propeller blade pitch angle (including flat and negative pitch)"
+        },
+        {
+          "value": "C",
+          "label": "Takeoff power setting with water-methanol injection"
+        },
+        {
+          "value": "D",
+          "label": "High-altitude cruise regime controlled by the propeller governor"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In Beta mode (ground operation), the power lever directly schedules blade pitch from fine positive through flat (zero thrust) into reverse pitch."
+    },
+    {
+      "id": 127,
+      "section": 2,
+      "question": "Why is a reduction gearbox required between the turbine shaft and the propeller on a turboprop engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because the gas turbine operates efficiently at very high RPM (15,000–40,000 RPM) whereas the propeller must turn slowly (1,000–2,000 RPM) to avoid supersonic tip losses"
+        },
+        {
+          "value": "B",
+          "label": "To prevent compressor surge during landing"
+        },
+        {
+          "value": "C",
+          "label": "To increase propeller RPM above 30,000 RPM"
+        },
+        {
+          "value": "D",
+          "label": "To reverse the direction of turbine rotation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A high-ratio epicyclic or spur reduction gearbox steps down ~30,000 turbine RPM to ~1,000– 1,500 propeller RPM to avoid supersonic tip drag."
+    },
+    {
+      "id": 128,
+      "section": 2,
+      "question": "What is the advantage of a \"free-turbine\" turboprop engine over a \"fixed-shaft\" (single-shaft) turboprop engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It cannot experience a hot start"
+        },
+        {
+          "value": "B",
+          "label": "The power turbine driving the propeller is mechanically independent of the gas generator, reducing starter torque load and allowing optimal propeller RPM across power settings"
+        },
+        {
+          "value": "C",
+          "label": "It uses a centrifugal compressor exclusively"
+        },
+        {
+          "value": "D",
+          "label": "It has no reduction gearbox"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In a free-turbine engine (e.g., PT6A), the power turbine is gas-coupled only, so the starter only spins the lightweight gas generator during start."
+    },
+    {
+      "id": 129,
+      "section": 2,
+      "question": "What happens to Specific Fuel Consumption (SFC) of a jet aircraft as flight altitude increases up to the tropopause at constant Mach number?",
+      "options": [
+        {
+          "value": "A",
+          "label": "SFC doubles every 10,000 ft"
+        },
+        {
+          "value": "B",
+          "label": "SFC increases significantly"
+        },
+        {
+          "value": "C",
+          "label": "SFC decreases because colder ambient air improves thermal efficiency (higher pressure ratio) and lower air density reduces drag"
+        },
+        {
+          "value": "D",
+          "label": "SFC remains completely unchanged"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Lower ambient temperature at altitude increases Carnot/Brayton cycle thermal efficiency, reducing Specific Fuel Consumption (fuel flow per unit thrust)."
+    },
+    {
+      "id": 130,
+      "section": 2,
+      "question": "What is the function of a Duplex (dual-orifice) fuel nozzle in a gas turbine combustor?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To drain unburned fuel overboard after engine shutdown"
+        },
+        {
+          "value": "B",
+          "label": "To measure fuel flow rate electronically"
+        },
+        {
+          "value": "C",
+          "label": "To ensure fine fuel atomization across both low fuel flows (primary orifice at start/idle) and high fuel flows (primary + main orifice at high power)"
+        },
+        {
+          "value": "D",
+          "label": "To inject two different types of fuel simultaneously"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Duplex nozzles use a small primary orifice for fine atomization at low fuel pressure and open a secondary main orifice at higher fuel pressures."
+    },
+    {
+      "id": 131,
+      "section": 2,
+      "question": "Why are labyrinth seals widely used around rotating shafts and turbine tips in gas turbine engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To minimize air or oil leakage across pressure boundaries without physical rubbing contact at high rotational speeds"
+        },
+        {
+          "value": "B",
+          "label": "To absorb axial thrust loads from the fan"
+        },
+        {
+          "value": "C",
+          "label": "To filter metallic debris from the scavenge oil"
+        },
+        {
+          "value": "D",
+          "label": "To lock the rotor shaft during maintenance"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Labyrinth seals use concentric knife-edge fins running close to a soft abradable land to create tortuous pressure drops without friction."
+    },
+    {
+      "id": 132,
+      "section": 2,
+      "question": "What is the purpose of an \"Active Clearance Control\" (ACC) system on modern turbofan engines?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To maintain minimum ground clearance between the nacelle and runway"
+        },
+        {
+          "value": "B",
+          "label": "To direct cool air onto the turbine casing during cruise, shrinking the casing to minimize blade-tip clearance and improve fuel efficiency"
+        },
+        {
+          "value": "C",
+          "label": "To adjust the clearance of the main landing gear doors"
+        },
+        {
+          "value": "D",
+          "label": "To regulate the gap between the starter motor and accessory gearbox"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ACC modulates cool fan air onto the HP/LP turbine cases during cruise to shrink the casing diameter and minimize tip leakage losses."
+    },
+    {
+      "id": 133,
+      "section": 2,
+      "question": "What causes a \"wet start\" in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Starting the engine during a heavy tropical rainstorm"
+        },
+        {
+          "value": "B",
+          "label": "Fuel is introduced into the combustor during start, but ignition fails to occur, leaving unburned fuel inside the combustion chamber and exhaust"
+        },
+        {
+          "value": "C",
+          "label": "Water contamination in the synthetic engine oil"
+        },
+        {
+          "value": "D",
+          "label": "Condensation inside the air intake duct"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A wet start occurs when fuel is supplied during cranking without light-off (indicated by rising fuel flow with no EGT rise or N2 acceleration)."
+    },
+    {
+      "id": 134,
+      "section": 2,
+      "question": "Following a wet start, what procedure must be performed before attempting another engine start?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Dry-motor (crank) the engine with fuel and ignition OFF to clear unburned fuel vapors and prevent a tailpipe fire"
+        },
+        {
+          "value": "B",
+          "label": "Switch off the battery master switch for 30 minutes"
+        },
+        {
+          "value": "C",
+          "label": "Discharge one fire extinguisher bottle into the intake"
+        },
+        {
+          "value": "D",
+          "label": "Immediately re-engage ignition and advance the thrust lever to full"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dry-motoring (cranking with fuel and ignition OFF) purges raw fuel vapors from the combustor and tailpipe so the next start does not cause a tailpipe fire."
+    },
+    {
+      "id": 135,
+      "section": 2,
+      "question": "How does a centrifugal-flow compressor increase air pressure?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By cooling the intake air with liquid oxygen"
+        },
+        {
+          "value": "B",
+          "label": "By burning fuel ahead of the impeller"
+        },
+        {
+          "value": "C",
+          "label": "By passing air through 14 alternating rows of rotating and stationary airfoils"
+        },
+        {
+          "value": "D",
+          "label": "A rotating impeller accelerates air radially outward by centrifugal force, and a stationary diffuser converts that kinetic energy into static pressure"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In a centrifugal compressor, the impeller imparts radial velocity (roughly half the pressure rise) and the diffuser converts velocity into static pressure."
+    },
+    {
+      "id": 136,
+      "section": 2,
+      "question": "Where is engine bleed air normally extracted for aircraft air conditioning and anti- icing systems?",
+      "options": [
+        {
+          "value": "A",
+          "label": "From intermediate and/or high-pressure stages of the engine compressor"
+        },
+        {
+          "value": "B",
+          "label": "From the combustion chamber primary zone"
+        },
+        {
+          "value": "C",
+          "label": "From the oil tank breather vent"
+        },
+        {
+          "value": "D",
+          "label": "From the exhaust nozzle downstream of the low-pressure turbine"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bleed air is tapped from intermediate (IP) and high-pressure (HP) compressor stages prior to fuel injection in the combustion chamber."
+    },
+    {
+      "id": 137,
+      "section": 2,
+      "question": "What happens to net jet thrust when an aircraft accelerates from standstill to takeoff speed (assuming constant mass airflow and exhaust velocity)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Net thrust increases linearly with forward speed"
+        },
+        {
+          "value": "B",
+          "label": "Net thrust is independent of aircraft forward velocity"
+        },
+        {
+          "value": "C",
+          "label": "Net thrust initially decreases slightly due to increasing intake momentum drag (m · V0) before ram recovery offsets the loss at higher speeds"
+        },
+        {
+          "value": "D",
+          "label": "Net thrust drops to zero at 100 knots"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Net thrust F = ṁ(Vj − V0); as forward velocity V0 rises from zero, momentum drag (ṁ·V0) initially reduces net thrust slightly until ram pressure rises."
+    },
+    {
+      "id": 138,
+      "section": 2,
+      "question": "What is the function of the \"Auto-Throttle\" (A/THR) system in cruise and approach?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To deploy speedbrakes whenever airspeed exceeds VMO"
+        },
+        {
+          "value": "B",
+          "label": "To control pitch attitude using the horizontal stabilizer"
+        },
+        {
+          "value": "C",
+          "label": "To shut down an engine automatically during a bird strike"
+        },
+        {
+          "value": "D",
+          "label": "To automatically modulate engine thrust (N1 or EPR) to maintain a selected airspeed/Mach number or target thrust rating"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Auto-throttle modulates engine thrust levers automatically to hold target airspeed, Mach number, or climb/idle thrust modes."
+    },
+    {
+      "id": 139,
+      "section": 2,
+      "question": "What is \"windmilling\" in a gas turbine engine?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Operating the engine with the fan blades feathered"
+        },
+        {
+          "value": "B",
+          "label": "Running the engine at maximum reverse thrust on the ground"
+        },
+        {
+          "value": "C",
+          "label": "Crosswind takeoff with asymmetric thrust"
+        },
+        {
+          "value": "D",
+          "label": "Rotation of the engine rotors caused solely by ram air flowing through an unpowered engine in flight"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Windmilling is the aerodynamic rotation of an unlit engine's rotors driven by ram air during flight."
+    },
+    {
+      "id": 140,
+      "section": 2,
+      "question": "Why must engine oil pressure be monitored closely during windmilling flight after an in-flight engine shutdown?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Windmilling generates excessive oil pressure that bursts the oil cooler"
+        },
+        {
+          "value": "B",
+          "label": "Windmilling pumps hydraulic fluid into the oil tank"
+        },
+        {
+          "value": "C",
+          "label": "Windmilling rotates the rotors at low RPM, which may provide limited lubrication to main shaft bearings"
+        },
+        {
+          "value": "D",
+          "label": "Windmilling causes the APU to shut down Part III: Principles of Flight (Questions 141 – 200)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Low windmilling RPM drives the engine-mounted oil pump slowly, so pilots monitor oil pressure and respect windmilling airspeed/altitude limits."
+    },
+    {
+      "id": 141,
+      "section": 3,
+      "question": "According to Bernoulli's theorem for steady, incompressible, inviscid flow along a streamline, when airflow velocity increases through a Venturi throat:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Static pressure increases and dynamic pressure decreases"
+        },
+        {
+          "value": "B",
+          "label": "Both static pressure and total pressure increase"
+        },
+        {
+          "value": "C",
+          "label": "Air density doubles while dynamic pressure remains zero"
+        },
+        {
+          "value": "D",
+          "label": "Static pressure decreases and dynamic pressure increases, while total pressure remains constant"
+        }
+      ],
+      "answer": "D",
+      "explanation": "By Bernoulli's equation (Pstatic + ½ρV2 = Ptotal), increasing velocity V raises dynamic pressure and lowers static pressure proportionally."
+    },
+    {
+      "id": 142,
+      "section": 3,
+      "question": "How is \"Angle of Attack\" (α) defined?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The angle between the wing chord line and the undisturbed relative airflow"
+        },
+        {
+          "value": "B",
+          "label": "The angle between the wing chord line and the fuselage longitudinal datum"
+        },
+        {
+          "value": "C",
+          "label": "The angle between the wing chord line and the horizontal horizon"
+        },
+        {
+          "value": "D",
+          "label": "The upward angle of the wings relative to the lateral axis"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Angle of Attack (α) is the aerodynamic angle between the airfoil chord line and the oncoming undisturbed relative airflow."
+    },
+    {
+      "id": 143,
+      "section": 3,
+      "question": "On a positively cambered subsonic airfoil, as Angle of Attack increases within the normal unstalled flight range, how does the Center of Pressure (CP) move?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Forward toward the leading edge"
+        },
+        {
+          "value": "B",
+          "label": "Remains fixed at 50% chord"
+        },
+        {
+          "value": "C",
+          "label": "Moves spanwise toward the wingtip"
+        },
+        {
+          "value": "D",
+          "label": "Aft toward the trailing edge"
+        }
+      ],
+      "answer": "A",
+      "explanation": "On a positively cambered subsonic airfoil, increasing AOA shifts the Center of Pressure forward up to the stalling angle (then sharply aft at the stall)."
+    },
+    {
+      "id": 144,
+      "section": 3,
+      "question": "Where is the Aerodynamic Center (AC) of a subsonic airfoil typically located?",
+      "options": [
+        {
+          "value": "A",
+          "label": "At the leading edge (0% chord)"
+        },
+        {
+          "value": "B",
+          "label": "At approximately 25% of the Mean Aerodynamic Chord (quarter-chord point)"
+        },
+        {
+          "value": "C",
+          "label": "At the trailing edge (100% chord)"
+        },
+        {
+          "value": "D",
+          "label": "At 50% of the Mean Aerodynamic Chord"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Aerodynamic Center (point where pitching moment coefficient Cm remains constant with AOA) lies near the 25% chord in subsonic flight."
+    },
+    {
+      "id": 145,
+      "section": 3,
+      "question": "In steady, unaccelerated level flight, if Indicated Airspeed (IAS) is doubled while maintaining level flight, how must the Lift Coefficient (CL) change?",
+      "options": [
+        {
+          "value": "A",
+          "label": "CL remains unchanged"
+        },
+        {
+          "value": "B",
+          "label": "CL must be quadrupled"
+        },
+        {
+          "value": "C",
+          "label": "CL must be reduced to one-quarter (1/4) of its original value"
+        },
+        {
+          "value": "D",
+          "label": "CL must be doubled"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Since L = ½ρV2·S·CL, maintaining constant lift when IAS doubles (V2 quadruples) requires reducing CL to 1/4 of its initial value."
+    },
+    {
+      "id": 146,
+      "section": 3,
+      "question": "What is the primary cause of Induced Drag (vortex drag) on a finite three- dimensional wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Skin friction roughness along the fuselage"
+        },
+        {
+          "value": "B",
+          "label": "Spanwise pressure equalization around the wingtips creating wingtip vortices and downwash, tilting the lift vector aft"
+        },
+        {
+          "value": "C",
+          "label": "Shock waves forming at transonic Mach numbers"
+        },
+        {
+          "value": "D",
+          "label": "Interference between the wing root and engine pylons"
+        }
+      ],
+      "answer": "B",
+      "explanation": "High-pressure air under the wing spills around the wingtips to the low-pressure upper surface, generating vortices and downwash that tilt the lift vector aft."
+    },
+    {
+      "id": 147,
+      "section": 3,
+      "question": "How does Induced Drag vary with Indicated Airspeed (IAS) in steady level flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Induced drag is inversely proportional to V2 (highest at low speeds and high angles of attack)"
+        },
+        {
+          "value": "B",
+          "label": "Induced drag is independent of airspeed"
+        },
+        {
+          "value": "C",
+          "label": "Induced drag is zero below VS1"
+        },
+        {
+          "value": "D",
+          "label": "Induced drag is proportional to V2"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Induced drag varies inversely with the square of IAS (Di 1/V2), dominating total drag at slow ∝ speeds and high angles of attack."
+    },
+    {
+      "id": 148,
+      "section": 3,
+      "question": "At what airspeed does Total Drag reach its minimum value (VMD) in straight-and- level flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Where Parasite Drag equals zero"
+        },
+        {
+          "value": "B",
+          "label": "At maximum operating speed VMO"
+        },
+        {
+          "value": "C",
+          "label": "At the stalling speed VS0"
+        },
+        {
+          "value": "D",
+          "label": "Where Induced Drag equals Parasite Drag (corresponding to maximum Lift-to-Drag ratio, L/Dmax)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Total drag (Di + Dp) is minimized at VMD where induced drag equals parasite drag, yielding the maximum Lift-to-Drag ratio (L/Dmax)."
+    },
+    {
+      "id": 149,
+      "section": 3,
+      "question": "How do winglets installed on aircraft wingtips improve aerodynamic efficiency?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By increasing parasite skin friction drag"
+        },
+        {
+          "value": "B",
+          "label": "By increasing critical Mach number by 0.15"
+        },
+        {
+          "value": "C",
+          "label": "By diffusing and weakening wingtip vortices, thereby reducing downwash and induced drag"
+        },
+        {
+          "value": "D",
+          "label": "By acting as vertical rudders during engine-out flight"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Winglets reduce spanwise flow and diffuse wingtip vortices, reducing downwash and induced drag without greatly increasing wing root bending."
+    },
+    {
+      "id": 150,
+      "section": 3,
+      "question": "When an aircraft flies into \"ground effect\" (within one wingspan of the runway surface), what aerodynamic changes occur at a constant Angle of Attack?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Upwash and downwash are restricted, wingtip vortices are weakened, induced drag decreases, and lift increases"
+        },
+        {
+          "value": "B",
+          "label": "Center of pressure shifts sharply aft, causing a severe nose-up pitch"
+        },
+        {
+          "value": "C",
+          "label": "Downwash increases, induced drag increases, and lift decreases"
+        },
+        {
+          "value": "D",
+          "label": "Parasite drag doubles and stalling angle increases to 30°"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Within ~1 wingspan of the ground, the surface blocks downward vortex development, reducing downwash and induced drag while increasing lift at the same AOA."
+    },
+    {
+      "id": 151,
+      "section": 3,
+      "question": "What physically causes an aerodynamic stall on an airfoil?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Exceeding the critical angle of attack, causing the boundary layer to separate from the upper surface with a sudden loss of lift and surge in drag"
+        },
+        {
+          "value": "B",
+          "label": "Engine thrust dropping below total drag"
+        },
+        {
+          "value": "C",
+          "label": "Airflow over the upper surface becoming supersonic"
+        },
+        {
+          "value": "D",
+          "label": "Airspeed falling below a fixed number regardless of aircraft weight or load factor"
+        }
+      ],
+      "answer": "A",
+      "explanation": "An aerodynamic stall occurs whenever the critical angle of attack (~15–18°) is exceeded, causing boundary layer separation regardless of airspeed or attitude."
+    },
+    {
+      "id": 152,
+      "section": 3,
+      "question": "If an aircraft's clean 1G level-flight stalling speed is 100 knots IAS, what is its stalling speed in a coordinated level turn at 60° bank angle (load factor n = 2.0 G)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "120 knots IAS"
+        },
+        {
+          "value": "B",
+          "label": "100 knots IAS"
+        },
+        {
+          "value": "C",
+          "label": "141 knots IAS (100 × √2)"
+        },
+        {
+          "value": "D",
+          "label": "200 knots IAS"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VS(turn) = VS(1G) × √n; at 60° bank, load factor n = 1/cos(60°) = 2.0, so VS = 100 × √2 ≈ 141.4 knots."
+    },
+    {
+      "id": 153,
+      "section": 3,
+      "question": "How does extending trailing-edge Fowler flaps affect an airfoil's CLmax and critical angle of attack?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Decreases CLmax and increases stalling speed"
+        },
+        {
+          "value": "B",
+          "label": "Leaves CLmax unchanged while reducing profile drag"
+        },
+        {
+          "value": "C",
+          "label": "Increases both CLmax and critical angle of attack"
+        },
+        {
+          "value": "D",
+          "label": "Increases CLmax (by increasing wing area and camber) while slightly decreasing the critical angle of attack"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Trailing-edge flaps increase camber and wing area, boosting CLmax to lower stall speed, while slightly reducing the critical stalling AOA."
+    },
+    {
+      "id": 154,
+      "section": 3,
+      "question": "How do leading-edge slats increase the maximum lift coefficient (CLmax) of a wing?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By creating a shock wave on the upper surface"
+        },
+        {
+          "value": "B",
+          "label": "By opening a slot that directs high-energy air from the lower surface onto the upper surface, re- energizing the boundary layer and delaying separation to a higher critical angle of attack"
+        },
+        {
+          "value": "C",
+          "label": "By reducing wing chord length"
+        },
+        {
+          "value": "D",
+          "label": "By decreasing effective camber"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Slats duct high-energy air from beneath the leading edge over the upper surface, delaying boundary layer separation to a higher critical AOA (~22–25°)."
+    },
+    {
+      "id": 155,
+      "section": 3,
+      "question": "Why are wings designed with \"washout\" (a decrease in angle of incidence from wing root to wingtip)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To increase wingtip vortex strength"
+        },
+        {
+          "value": "B",
+          "label": "To ensure the wing root stalls first, preserving aileron roll control and providing natural aerodynamic buffet warning before full stall"
+        },
+        {
+          "value": "C",
+          "label": "To eliminate dihedral effect"
+        },
+        {
+          "value": "D",
+          "label": "To ensure the wingtip stalls before the wing root"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Geometric or aerodynamic washout gives the wingtips a lower incidence angle than the root so the root stalls first, preserving aileron authority."
+    },
+    {
+      "id": 156,
+      "section": 3,
+      "question": "What is the primary purpose of \"vortex generators\" mounted in rows ahead of control surfaces or flaps?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To mix high-energy free-stream air into the boundary layer, delaying airflow separation and improving control effectiveness"
+        },
+        {
+          "value": "B",
+          "label": "To reduce parasite drag at low speeds"
+        },
+        {
+          "value": "C",
+          "label": "To generate additional lift during takeoff"
+        },
+        {
+          "value": "D",
+          "label": "To dissipate static electricity"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Vortex generators create small trailing vortices that draw high-momentum free-stream air down into the boundary layer to delay separation."
+    },
+    {
+      "id": 157,
+      "section": 3,
+      "question": "Even a thin layer of frost or rime ice on the upper surface of a wing prior to takeoff is hazardous because it:",
+      "options": [
+        {
+          "value": "A",
+          "label": "Disrupts smooth boundary layer airflow, drastically increasing drag and causing premature stall at a lower angle of attack and higher airspeed"
+        },
+        {
+          "value": "B",
+          "label": "Blocks the pitot-static ports"
+        },
+        {
+          "value": "C",
+          "label": "Adds excessive structural weight that exceeds maximum takeoff mass"
+        },
+        {
+          "value": "D",
+          "label": "Prevents the landing gear from retracting"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Even fine frost roughens the upper surface boundary layer, triggering premature flow separation, high drag, and a dangerously higher stall speed."
+    },
+    {
+      "id": 158,
+      "section": 3,
+      "question": "What does \"positive static longitudinal stability\" mean?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The aircraft oscillates indefinitely with increasing amplitude"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft remains at whatever new pitch attitude it is placed in"
+        },
+        {
+          "value": "C",
+          "label": "When disturbed in pitch, the aircraft develops an initial aerodynamic restoring moment that tends to return it toward its original equilibrium attitude"
+        },
+        {
+          "value": "D",
+          "label": "When disturbed in pitch, the aircraft continues to pitch further away from its trimmed attitude"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Positive static stability means the initial aerodynamic tendency following a disturbance is to generate a restoring force/moment back toward equilibrium."
+    },
+    {
+      "id": 159,
+      "section": 3,
+      "question": "For an aircraft to possess positive static longitudinal stability, where must the Center of Gravity (CG) be located relative to the Neutral Point (stick-fixed aerodynamic center of the whole aircraft)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Exactly at the trailing edge of the horizontal stabilizer"
+        },
+        {
+          "value": "B",
+          "label": "Forward of the Neutral Point"
+        },
+        {
+          "value": "C",
+          "label": "Aft of the Neutral Point"
+        },
+        {
+          "value": "D",
+          "label": "Directly above the main landing gear"
+        }
+      ],
+      "answer": "B",
+      "explanation": "For positive static longitudinal stability, the CG must lie ahead of the Neutral Point (the distance between them is the Static Margin)."
+    },
+    {
+      "id": 160,
+      "section": 3,
+      "question": "How does moving the Center of Gravity (CG) toward the aft limit affect aircraft longitudinal stability and control?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Increases longitudinal stability and requires higher stick forces per G"
+        },
+        {
+          "value": "B",
+          "label": "Increases stalling speed and cruise fuel burn"
+        },
+        {
+          "value": "C",
+          "label": "Prevents the aircraft from rotating on takeoff"
+        },
+        {
+          "value": "D",
+          "label": "Decreases longitudinal stability and reduces stick force per G (making the aircraft lighter and more sensitive in pitch)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Moving the CG aft reduces the Static Margin, decreasing longitudinal stability and reducing stick force per G (if aft of the neutral point, the aircraft becomes unstable)."
+    },
+    {
+      "id": 161,
+      "section": 3,
+      "question": "What is \"Dutch roll\" in a swept-wing aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Rapid wing drop during a high-speed stall"
+        },
+        {
+          "value": "B",
+          "label": "A divergent spiral dive when directional stability is too strong"
+        },
+        {
+          "value": "C",
+          "label": "A coupled lateral-directional oscillation combining rolling and yawing motions out of phase, occurring when lateral (dihedral) stability is strong relative to directional (weathercock) stability"
+        },
+        {
+          "value": "D",
+          "label": "A pure pitching oscillation caused by elevator trim runaway"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dutch roll is a combined yaw-roll oscillation occurring on swept-wing aircraft when dihedral effect is strong compared to weathercock directional stability."
+    },
+    {
+      "id": 162,
+      "section": 3,
+      "question": "How does wing dihedral contribute to lateral static stability?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Following a roll disturbance and sideslip, the lower (advancing) wing experiences a higher effective angle of attack than the upper wing, generating a rolling moment that levels the wings"
+        },
+        {
+          "value": "B",
+          "label": "It eliminates adverse aileron yaw"
+        },
+        {
+          "value": "C",
+          "label": "It increases yaw damping during turns"
+        },
+        {
+          "value": "D",
+          "label": "It lowers the critical Mach number"
+        }
+      ],
+      "answer": "A",
+      "explanation": "When a wing drops and the aircraft sideslips toward the low wing, dihedral increases the effective AOA on the lower wing, generating a righting roll moment."
+    },
+    {
+      "id": 163,
+      "section": 3,
+      "question": "What causes \"adverse aileron yaw\" when rolling into a turn?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The downward-deflected aileron on the rising wing creates more induced drag than the upward- deflected aileron on the descending wing, yawing the nose opposite to the roll"
+        },
+        {
+          "value": "B",
+          "label": "Airflow blanketing of the vertical stabilizer"
+        },
+        {
+          "value": "C",
+          "label": "Gyroscopic precession of the propeller"
+        },
+        {
+          "value": "D",
+          "label": "Asymmetric thrust from the engines"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The downgoing aileron increases lift and induced drag on the rising wing, pulling the nose away from the direction of turn."
+    },
+    {
+      "id": 164,
+      "section": 3,
+      "question": "Which aerodynamic design features are used to minimize adverse aileron yaw?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Trim tabs and anti-balance tabs"
+        },
+        {
+          "value": "B",
+          "label": "Differential ailerons, Frise ailerons, and roll spoilers"
+        },
+        {
+          "value": "C",
+          "label": "Mass balance weights and horn balances"
+        },
+        {
+          "value": "D",
+          "label": "Wing fences and stall strips"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Differential ailerons (greater upward travel), Frise ailerons (leading edge protruding into lower airflow), and roll spoilers equalize drag to counter adverse yaw."
+    },
+    {
+      "id": 165,
+      "section": 3,
+      "question": "What is the primary purpose of mass balancing a flight control surface?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce pilot stick forces during high-G maneuvers"
+        },
+        {
+          "value": "B",
+          "label": "To increase maximum control deflection angle"
+        },
+        {
+          "value": "C",
+          "label": "To bring the control surface's center of gravity forward toward or onto its hinge line, preventing aeroelastic flutter"
+        },
+        {
+          "value": "D",
+          "label": "To trim the aircraft hands-off in cruise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mass balance weights placed ahead of the hinge line align the surface's CG with its hinge axis, preventing inertial coupling and aeroelastic flutter."
+    },
+    {
+      "id": 166,
+      "section": 3,
+      "question": "How does a \"servo tab\" assist the pilot in moving a large primary control surface?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It moves in the same direction as the primary control surface to increase aerodynamic drag"
+        },
+        {
+          "value": "B",
+          "label": "The pilot's control input moves the tab in the opposite direction, and the resulting aerodynamic force on the tab deflects the main control surface"
+        },
+        {
+          "value": "C",
+          "label": "It locks the control surface during ground gust conditions"
+        },
+        {
+          "value": "D",
+          "label": "It is operated solely by an electric trim motor"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The pilot moves the servo tab directly; aerodynamic pressure on the deflected tab then pivots the large primary control surface with minimal pilot effort."
+    },
+    {
+      "id": 167,
+      "section": 3,
+      "question": "How is \"Mach number\" (M) defined?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The ratio of Calibrated Airspeed (CAS) to sea-level speed of sound"
+        },
+        {
+          "value": "B",
+          "label": "The ratio of True Airspeed (TAS) to the local speed of sound (a)"
+        },
+        {
+          "value": "C",
+          "label": "The ratio of groundspeed to local speed of sound"
+        },
+        {
+          "value": "D",
+          "label": "The ratio of Indicated Airspeed (IAS) to True Airspeed (TAS)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mach number M = TAS ÷ a, where 'a' is the local speed of sound at the aircraft's flight altitude."
+    },
+    {
+      "id": 168,
+      "section": 3,
+      "question": "On what atmospheric property does the local speed of sound depend?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Air density and relative humidity only"
+        },
+        {
+          "value": "B",
+          "label": "Ambient air pressure only"
+        },
+        {
+          "value": "C",
+          "label": "Aircraft altitude regardless of temperature"
+        },
+        {
+          "value": "D",
+          "label": "Absolute ambient air temperature (proportional to √T in Kelvin)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In an ideal gas, the speed of sound is a = √(γ·R·T), depending solely on absolute ambient temperature (T in Kelvin)."
+    },
+    {
+      "id": 169,
+      "section": 3,
+      "question": "When an aircraft climbs at a constant Indicated Airspeed (IAS) in the troposphere (where temperature decreases with altitude), what happens to True Airspeed (TAS) and Mach number?",
+      "options": [
+        {
+          "value": "A",
+          "label": "TAS remains constant while Mach number decreases"
+        },
+        {
+          "value": "B",
+          "label": "Both TAS and Mach number decrease"
+        },
+        {
+          "value": "C",
+          "label": "TAS increases (due to falling air density) and Mach number increases even faster (due to both higher TAS and lower local speed of sound)"
+        },
+        {
+          "value": "D",
+          "label": "Both TAS and Mach number remain constant"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Climbing at constant IAS increases TAS (lower density); because temperature falls in the troposphere, the speed of sound also drops, so Mach rises rapidly."
+    },
+    {
+      "id": 170,
+      "section": 3,
+      "question": "How is \"Critical Mach Number\" (MCRIT) defined?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The Mach number at which shock-induced stall occurs"
+        },
+        {
+          "value": "B",
+          "label": "The Mach number at which the entire aircraft is flying at Mach 1.0"
+        },
+        {
+          "value": "C",
+          "label": "The lowest free-stream Mach number at which local airflow over some part of the aircraft (typically the upper wing camber) first reaches Mach 1.0"
+        },
+        {
+          "value": "D",
+          "label": "The maximum certified operating Mach number (MMO)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "MCRIT is the free-stream Mach number at which local accelerated airflow over the thickest/cambered part of the wing first reaches sonic speed (M = 1.0)."
+    },
+    {
+      "id": 171,
+      "section": 3,
+      "question": "Why are high-speed transport aircraft designed with swept-back wings?",
+      "options": [
+        {
+          "value": "A",
+          "label": "To reduce induced drag at low landing speeds"
+        },
+        {
+          "value": "B",
+          "label": "To eliminate the need for leading-edge slats"
+        },
+        {
+          "value": "C",
+          "label": "To increase maximum lift coefficient (CLmax) in clean configuration"
+        },
+        {
+          "value": "D",
+          "label": "To increase Critical Mach Number (MCRIT) and delay the onset of wave drag rise, since only the airflow component perpendicular to the leading edge determines compressibility effects"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sweeping the wing by angle Λ reduces the chordwise velocity component by cos Λ, raising MCRIT and delaying transonic wave drag rise."
+    },
+    {
+      "id": 172,
+      "section": 3,
+      "question": "What aerodynamic phenomenon causes \"Mach tuck\" (a nose-down pitching tendency) as a swept-wing aircraft accelerates past MCRIT into the transonic regime?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Shock-induced boundary layer separation on the wing root/inboard section reduces lift forward, shifting the Center of Pressure aft and reducing downwash on the tailplane"
+        },
+        {
+          "value": "B",
+          "label": "Forward movement of the center of pressure"
+        },
+        {
+          "value": "C",
+          "label": "Sudden increase in engine thrust at high altitude"
+        },
+        {
+          "value": "D",
+          "label": "Excessive upward deflection of the elevator"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Inboard shock-induced separation on a swept wing causes a loss of forward lift (aft CP shift) and reduced tailplane downwash, pitching the nose down."
+    },
+    {
+      "id": 173,
+      "section": 3,
+      "question": "How does a \"Mach trim\" system automatically counteract Mach tuck?",
+      "options": [
+        {
+          "value": "A",
+          "label": "By adjusting the horizontal stabilizer (or elevator) nose-up as Mach number increases above a threshold"
+        },
+        {
+          "value": "B",
+          "label": "By extending the speedbrakes slightly"
+        },
+        {
+          "value": "C",
+          "label": "By reducing engine thrust automatically above M 0.80"
+        },
+        {
+          "value": "D",
+          "label": "By pumping fuel forward to the nose tank"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mach trim senses increasing Mach number and automatically trims the horizontal stabilizer slightly nose-up to preserve positive speed stability."
+    },
+    {
+      "id": 174,
+      "section": 3,
+      "question": "What is the primary aerodynamic benefit of a \"supercritical airfoil\" used on modern jet transports?",
+      "options": [
+        {
+          "value": "A",
+          "label": "It requires no aft camber"
+        },
+        {
+          "value": "B",
+          "label": "Its rounded upper surface generates strong shock waves at M 0.65"
+        },
+        {
+          "value": "C",
+          "label": "It eliminates wingtip vortices completely"
+        },
+        {
+          "value": "D",
+          "label": "Its flattened upper surface delays and weakens shock wave formation, allowing a thicker wing section and higher cruising Mach number before wave drag rise"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Supercritical airfoils feature a flat upper camber to weaken shock waves and aft loading, allowing higher cruise Mach and thicker fuel-carrying wings."
+    },
+    {
+      "id": 175,
+      "section": 3,
+      "question": "What is \"coffin corner\" (aerodynamic ceiling) in high-altitude jet flight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The lowest altitude at which the autopilot can be engaged"
+        },
+        {
+          "value": "B",
+          "label": "The altitude where cabin differential pressure reaches zero"
+        },
+        {
+          "value": "C",
+          "label": "The altitude where low-speed stall buffet IAS and high-speed Mach buffet (MMO) converge, leaving a very narrow speed margin"
+        },
+        {
+          "value": "D",
+          "label": "The corner of the V-n diagram representing negative G load limit"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At the aerodynamic ceiling (\"coffin corner\"), minimum speed (low-speed stall) and maximum speed (Mach buffet) meet at a single speed."
+    },
+    {
+      "id": 176,
+      "section": 3,
+      "question": "What happens across a normal shock wave in supersonic flow?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Airflow decelerates abruptly from supersonic to subsonic, while static pressure, temperature, and density increase and total pressure decreases"
+        },
+        {
+          "value": "B",
+          "label": "Total pressure increases without any entropy loss"
+        },
+        {
+          "value": "C",
+          "label": "Airflow turns 90° parallel to the shock front"
+        },
+        {
+          "value": "D",
+          "label": "Velocity increases to hypersonic speed while static pressure drops"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Across a normal shock wave, supersonic flow drops abruptly to subsonic with a sharp rise in static pressure, density, and temperature, and a loss of total pressure."
+    },
+    {
+      "id": 177,
+      "section": 3,
+      "question": "What are \"wing fences\" (boundary layer fences) installed on the upper surface of swept wings?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Spoilers used exclusively on the ground"
+        },
+        {
+          "value": "B",
+          "label": "Devices used to attach wing walkers during maintenance"
+        },
+        {
+          "value": "C",
+          "label": "Structural ribs protruding above the wing to mount fuel tanks"
+        },
+        {
+          "value": "D",
+          "label": "Chordwise vertical plates that block spanwise outward flow of the boundary layer, delaying tip stall and pitch-up"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wing fences block spanwise boundary layer drift toward the swept wingtips, preventing premature tip stall and nose-up pitch instability."
+    },
+    {
+      "id": 178,
+      "section": 3,
+      "question": "On a V-n (flight envelope) gust and maneuvering diagram, what is \"Maneuvering Speed\" (VA)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The maximum speed with flaps fully extended"
+        },
+        {
+          "value": "B",
+          "label": "The never-exceed speed in smooth air"
+        },
+        {
+          "value": "C",
+          "label": "The maximum speed at which full, abrupt deflection of a primary flight control will cause the aircraft to stall before exceeding its positive limit load factor"
+        },
+        {
+          "value": "D",
+          "label": "The speed for best angle of climb"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Below VA, the wing stalls before reaching the positive structural limit load factor (+2.5 G on transport jets), protecting the airframe from overstress."
+    },
+    {
+      "id": 179,
+      "section": 3,
+      "question": "How does a decrease in aircraft gross weight affect Maneuvering Speed (VA)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "VA increases at lighter weights"
+        },
+        {
+          "value": "B",
+          "label": "VA remains constant regardless of weight"
+        },
+        {
+          "value": "C",
+          "label": "VA equals VMO at minimum weight"
+        },
+        {
+          "value": "D",
+          "label": "VA decreases at lighter weights because the aircraft stalls at a lower airspeed for a given load factor"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VA = VS1 × √nlimit; at lighter aircraft weights, VS1 is lower, so VA decreases proportionally."
+    },
+    {
+      "id": 180,
+      "section": 3,
+      "question": "What is the standard positive and negative limit load factor range for a large transport category aircraft (CS-25 / FAR 25) in clean configuration?",
+      "options": [
+        {
+          "value": "A",
+          "label": "+6.0 G to −3.0 G"
+        },
+        {
+          "value": "B",
+          "label": "+3.8 G to −1.52 G"
+        },
+        {
+          "value": "C",
+          "label": "+2.5 G to −1.0 G"
+        },
+        {
+          "value": "D",
+          "label": "+4.4 G to −1.76 G"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Large transport category aircraft (FAR/CS-25) are certified to a clean maneuvering limit load factor of +2.5 G to −1.0 G (with a 1.5 ultimate safety factor)."
+    },
+    {
+      "id": 181,
+      "section": 3,
+      "question": "In a steady, unaccelerated climb at climb angle γ, how does Lift compare to Aircraft Weight?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Lift is greater than Weight (L = W / cos γ)"
+        },
+        {
+          "value": "B",
+          "label": "Lift equals Thrust plus Drag"
+        },
+        {
+          "value": "C",
+          "label": "Lift equals zero during a steady climb"
+        },
+        {
+          "value": "D",
+          "label": "Lift is slightly less than Weight (L = W · cos γ) because thrust supports part of the aircraft's weight"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In a steady climb at angle γ, forces perpendicular to flight path balance: L = W·cos γ (slightly less than W), while Thrust balances Drag + W·sin γ."
+    },
+    {
+      "id": 182,
+      "section": 3,
+      "question": "What determines the maximum rate of climb of an aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum excess power (Power Available minus Power Required)"
+        },
+        {
+          "value": "B",
+          "label": "Minimum drag speed (VMD)"
+        },
+        {
+          "value": "C",
+          "label": "Maximum excess thrust (T − D)"
+        },
+        {
+          "value": "D",
+          "label": "Maximum operating Mach number (MMO)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rate of Climb = (Power Available − Power Required) ÷ Weight; maximum climb rate occurs at VY where excess power is greatest."
+    },
+    {
+      "id": 183,
+      "section": 3,
+      "question": "What determines the best angle of climb (VX) for a jet aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum excess thrust (T − D), which occurs near minimum drag speed (VMD) for a jet with constant thrust"
+        },
+        {
+          "value": "B",
+          "label": "Best glide speed with flaps extended"
+        },
+        {
+          "value": "C",
+          "label": "Maximum excess power"
+        },
+        {
+          "value": "D",
+          "label": "Minimum power speed (VMP)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Climb angle sin γ = (Thrust − Drag) ÷ Weight; best climb angle VX occurs where excess thrust (T − D) is maximum (at VMD for a constant-thrust jet)."
+    },
+    {
+      "id": 184,
+      "section": 3,
+      "question": "In a power-off glide in still air, which airspeed gives the maximum gliding distance (flattest glide angle)?",
+      "options": [
+        {
+          "value": "A",
+          "label": "1.1 VS1"
+        },
+        {
+          "value": "B",
+          "label": "Maximum flap extended speed (VFE)"
+        },
+        {
+          "value": "C",
+          "label": "Minimum sink speed (VMP)"
+        },
+        {
+          "value": "D",
+          "label": "Best Lift-to-Drag ratio speed (VMD)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Glide angle cot γ = L/D; flying at VMD (L/Dmax) produces the flattest glide gradient and maximum still-air gliding distance."
+    },
+    {
+      "id": 185,
+      "section": 3,
+      "question": "How does an increase in aircraft gross weight affect the best glide angle (and maximum still-air glide range) when flown at the appropriate higher VMD?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum glide range is significantly reduced"
+        },
+        {
+          "value": "B",
+          "label": "The aircraft must fly at a lower IAS to achieve L/Dmax"
+        },
+        {
+          "value": "C",
+          "label": "Maximum glide range remains unchanged (since L/Dmax is independent of weight), though the aircraft glides faster and has a higher sink rate"
+        },
+        {
+          "value": "D",
+          "label": "Maximum glide range doubles"
+        }
+      ],
+      "answer": "C",
+      "explanation": "L/Dmax depends only on aerodynamic configuration, not weight; a heavier aircraft glides the same horizontal distance if flown at its higher VMD."
+    },
+    {
+      "id": 186,
+      "section": 3,
+      "question": "How does a headwind affect best glide speed and still-air glide angle?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Extending full flaps maximizes glide distance into a headwind"
+        },
+        {
+          "value": "B",
+          "label": "Wind has no effect on ground glide distance"
+        },
+        {
+          "value": "C",
+          "label": "Ground distance increases; the pilot should slow down to VS1"
+        },
+        {
+          "value": "D",
+          "label": "Glide distance over the ground decreases; to maximize ground distance in a headwind, the pilot should increase IAS slightly above still-air VMD"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Flying slightly faster into a headwind reduces exposure time to the wind component, maximizing ground distance covered per foot of altitude lost."
+    },
+    {
+      "id": 187,
+      "section": 3,
+      "question": "What is \"Minimum Control Speed in the Air\" (VMCA) on a multi-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The maximum speed at which the landing gear can be extended"
+        },
+        {
+          "value": "B",
+          "label": "The minimum speed at which the aircraft can lift off the runway"
+        },
+        {
+          "value": "C",
+          "label": "The minimum flight speed at which directional control can be maintained (with a maximum 5° bank toward the operating engine) when the critical engine suddenly fails at takeoff power"
+        },
+        {
+          "value": "D",
+          "label": "The stalling speed with one engine inoperative and flaps retracted"
+        }
+      ],
+      "answer": "C",
+      "explanation": "VMCA is the minimum airborne speed at which full rudder (with ≤ 5° bank into the live engine) can hold heading after critical engine failure."
+    },
+    {
+      "id": 188,
+      "section": 3,
+      "question": "On a twin-engine propeller aircraft where both propellers rotate clockwise (viewed from the cockpit), which engine is the \"critical engine\" and why?",
+      "options": [
+        {
+          "value": "A",
+          "label": "The right engine, because its descending blade is closer to the fuselage"
+        },
+        {
+          "value": "B",
+          "label": "Both engines are equally critical"
+        },
+        {
+          "value": "C",
+          "label": "The left engine, because it drives the single hydraulic pump"
+        },
+        {
+          "value": "D",
+          "label": "The left engine, because the right engine's descending blade has a longer yawing moment arm from the aircraft CG (P-factor)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "On clockwise-rotating twins, the right engine's downward-moving blade is farther from the fuselage centerline, giving it a larger yawing arm if the left engine fails."
+    },
+    {
+      "id": 189,
+      "section": 3,
+      "question": "How does a rearward (aft) Center of Gravity position affect VMCA?",
+      "options": [
+        {
+          "value": "A",
+          "label": "VMCA is unaffected by CG position"
+        },
+        {
+          "value": "B",
+          "label": "VMCA decreases because the aircraft is lighter"
+        },
+        {
+          "value": "C",
+          "label": "VMCA drops to zero at the aft CG limit"
+        },
+        {
+          "value": "D",
+          "label": "VMCA increases because the moment arm from the CG to the vertical stabilizer/rudder is shortened, reducing rudder yawing effectiveness"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An aft CG shortens the rudder's lever arm about the CG, requiring higher airspeed (higher VMCA) to generate enough rudder yawing moment."
+    },
+    {
+      "id": 190,
+      "section": 3,
+      "question": "How does an increase in density altitude (hot, high airfield) affect VMCA on a normally aspirated twin-engine aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "VMCA decreases because the operating engine produces less thrust, creating a smaller asymmetric yawing moment"
+        },
+        {
+          "value": "B",
+          "label": "VMCA remains fixed at sea-level value"
+        },
+        {
+          "value": "C",
+          "label": "VMCA increases significantly"
+        },
+        {
+          "value": "D",
+          "label": "VMCA exceeds VNE"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Higher density altitude reduces power output of an unsupercharged engine, lowering asymmetric yawing torque and thus lowering VMCA."
+    },
+    {
+      "id": 191,
+      "section": 3,
+      "question": "For a propeller-driven aircraft, what speed maximizes Specific Air Range (SAR — nautical air miles per kg of fuel) in still air?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Best Lift-to-Drag ratio speed (VMD)"
+        },
+        {
+          "value": "B",
+          "label": "Minimum power speed (VMP)"
+        },
+        {
+          "value": "C",
+          "label": "Maximum level flight speed"
+        },
+        {
+          "value": "D",
+          "label": "1.32 VMD"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Because propeller power required is lowest per unit distance at minimum drag, best specific range for a piston/turboprop occurs at VMD (L/Dmax)."
+    },
+    {
+      "id": 192,
+      "section": 3,
+      "question": "For a jet transport aircraft, how does the maximum range cruise speed compare to VMD?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Maximum range speed is equal to VS1"
+        },
+        {
+          "value": "B",
+          "label": "Maximum range speed is equal to VMP (below VMD)"
+        },
+        {
+          "value": "C",
+          "label": "Maximum range speed is faster than VMD (approximately 1.32 VMD, where Drag/Velocity is minimized)"
+        },
+        {
+          "value": "D",
+          "label": "Maximum range speed is independent of drag"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Because jet fuel flow is proportional to Thrust (Drag) rather than Power, jet range is maximized where D/V is minimum (~1.32 VMD)."
+    },
+    {
+      "id": 193,
+      "section": 3,
+      "question": "What speed provides maximum endurance (longest time airborne on a given fuel quantity) for a jet aircraft?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Minimum drag speed (VMD, corresponding to L/Dmax), where thrust required—and thus fuel flow —is lowest"
+        },
+        {
+          "value": "B",
+          "label": "Maximum operating speed (VMO)"
+        },
+        {
+          "value": "C",
+          "label": "1.32 VMD"
+        },
+        {
+          "value": "D",
+          "label": "Minimum power speed (VMP)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Jet fuel flow depends on thrust required; minimum fuel flow per hour (maximum endurance) occurs at minimum drag speed VMD."
+    },
+    {
+      "id": 194,
+      "section": 3,
+      "question": "In a coordinated level turn at a constant True Airspeed (TAS), how does increasing the bank angle affect Turn Radius and Rate of Turn?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Both turn radius and rate of turn remain constant"
+        },
+        {
+          "value": "B",
+          "label": "Turn radius increases and rate of turn decreases"
+        },
+        {
+          "value": "C",
+          "label": "Turn radius decreases and rate of turn increases"
+        },
+        {
+          "value": "D",
+          "label": "Turn radius increases while rate of turn increases"
+        }
+      ],
+      "answer": "C",
+      "explanation": "At constant TAS, increasing bank angle increases horizontal centripetal force, tightening turn radius (R = V2 / g·tan φ) and increasing turn rate (ω = g·tan φ / V)."
+    },
+    {
+      "id": 195,
+      "section": 3,
+      "question": "If two aircraft fly coordinated level turns at the same bank angle (e.g., 30°), but Aircraft B flies at twice the True Airspeed of Aircraft A, how does Aircraft B's turn radius compare?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Twice the turn radius"
+        },
+        {
+          "value": "B",
+          "label": "Half the turn radius"
+        },
+        {
+          "value": "C",
+          "label": "Four times the turn radius (since R = V2 / (g · tan φ))"
+        },
+        {
+          "value": "D",
+          "label": "Same turn radius"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Turn radius is proportional to V2 at a constant bank angle; doubling TAS increases turn radius by a factor of 22 = 4."
+    },
+    {
+      "id": 196,
+      "section": 3,
+      "question": "What is \"aquaplaning\" (dynamic hydroplaning) on a wet runway?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Anti-skid valves lock the main wheels permanently"
+        },
+        {
+          "value": "B",
+          "label": "A wedge of standing water lifts the tire completely off the runway surface, reducing tire friction and braking/steering effectiveness to near zero"
+        },
+        {
+          "value": "C",
+          "label": "Braking efficiency increases due to water cooling the brake pads"
+        },
+        {
+          "value": "D",
+          "label": "Reverse thrust deflects water into the wheel wells"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dynamic hydroplaning occurs when hydrodynamic water pressure exceeds tire inflation pressure, lifting the tire onto a film of water."
+    },
+    {
+      "id": 197,
+      "section": 3,
+      "question": "Using the standard dynamic aquaplaning formula VP = 9 × √P (where P is tire inflation pressure in psi), at what approximate groundspeed will a tire inflated to 144 psi begin to hydroplane?",
+      "options": [
+        {
+          "value": "A",
+          "label": "72 knots"
+        },
+        {
+          "value": "B",
+          "label": "96 knots"
+        },
+        {
+          "value": "C",
+          "label": "144 knots"
+        },
+        {
+          "value": "D",
+          "label": "108 knots"
+        }
+      ],
+      "answer": "D",
+      "explanation": "VP = 9 × √144 = 9 × 12 = 108 knots groundspeed (rotating tire)."
+    },
+    {
+      "id": 198,
+      "section": 3,
+      "question": "What is the primary cause of \"reverted rubber hydroplaning\"?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Using nitrogen instead of air in the tires"
+        },
+        {
+          "value": "B",
+          "label": "Over-inflation of nosewheel tires"
+        },
+        {
+          "value": "C",
+          "label": "Landing with the parking brake set on a dry runway"
+        },
+        {
+          "value": "D",
+          "label": "A locked wheel skidding on a wet/damp runway generates frictional heat that turns water into steam, melting the tire tread rubber and trapping steam under the footprint"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A locked tire skidding on a damp runway vaporizes surface water into superheated steam, reverting the tread rubber to a soft gummy state that traps steam pressure."
+    },
+    {
+      "id": 199,
+      "section": 3,
+      "question": "When encountering severe low-level windshear (a sudden tailwind increase or headwind loss) on final approach, how do IAS and flight path initially respond?",
+      "options": [
+        {
+          "value": "A",
+          "label": "IAS suddenly drops, lift decreases, and the aircraft sinks rapidly below the glideslope"
+        },
+        {
+          "value": "B",
+          "label": "IAS remains constant while groundspeed drops"
+        },
+        {
+          "value": "C",
+          "label": "The aircraft pitches violently nose-up without losing altitude"
+        },
+        {
+          "value": "D",
+          "label": "IAS suddenly increases and the aircraft balloons above the glideslope"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A sudden loss of headwind (or increase in tailwind) causes an immediate drop in IAS and lift, resulting in a rapid sink below the intended flight path."
+    },
+    {
+      "id": 200,
+      "section": 3,
+      "question": "Which aircraft generates the strongest wake turbulence vortices?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Twin-turboprop aircraft during ground taxi"
+        },
+        {
+          "value": "B",
+          "label": "Heavy, slow, clean-configuration aircraft (flying at high Angle of Attack)"
+        },
+        {
+          "value": "C",
+          "label": "Heavy, high-speed aircraft at FL390"
+        },
+        {
+          "value": "D",
+          "label": "Light, fast, flaps-extended aircraft"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wake vortex strength is directly proportional to aircraft weight and inversely proportional to wingspan and airspeed—making heavy, slow, clean aircraft strongest."
+    }
+  ]
+}
