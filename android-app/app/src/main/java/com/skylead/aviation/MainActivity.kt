@@ -14,6 +14,7 @@ import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
+import android.webkit.MimeTypeMap
 import android.webkit.WebView
 import android.widget.FrameLayout
 import android.widget.TextView
@@ -129,27 +130,45 @@ class MainActivity : Activity() {
      */
     private class VerifiedContentPathHandler(context: Context) : WebViewAssetLoader.PathHandler {
         private val activeDirectory = File(context.filesDir, "verified-content/active")
-        private val bundledFallback = WebViewAssetLoader.AssetsPathHandler(context, "site")
+        private val assets = context.assets
 
         override fun handle(path: String): WebResourceResponse? {
-            if (!path.matches(Regex("[a-z0-9][a-z0-9._-]{0,63}\\.json"))) {
-                return bundledFallback.handle(path)
-            }
-            val id = path.removeSuffix(".json")
-            val downloaded = File(activeDirectory, "$id.json")
-            if (!downloaded.isFile) return bundledFallback.handle(path)
+            if (!path.matches(Regex("[a-z0-9][a-z0-9._-]{0,127}"))) return null
 
-            return WebResourceResponse(
-                "application/json",
-                "UTF-8",
-                200,
-                "OK",
-                mapOf(
-                    "Cache-Control" to "no-store",
-                    "X-Content-Type-Options" to "nosniff"
-                ),
-                downloaded.inputStream()
-            )
+            if (path.matches(Regex("[a-z0-9][a-z0-9._-]{0,63}\\.json"))) {
+                val id = path.removeSuffix(".json")
+                val downloaded = File(activeDirectory, "$id.json")
+                if (downloaded.isFile) {
+                    return WebResourceResponse(
+                        "application/json",
+                        "UTF-8",
+                        200,
+                        "OK",
+                        mapOf(
+                            "Cache-Control" to "no-store",
+                            "X-Content-Type-Options" to "nosniff"
+                        ),
+                        downloaded.inputStream()
+                    )
+                }
+            }
+
+            // Fallback to immutable APK assets using the supported AssetManager API.
+            return try {
+                val extension = path.substringAfterLast('.', "")
+                val mime = MimeTypeMap.getSingleton().getMimeTypeFromExtension(extension)
+                    ?: "application/octet-stream"
+                WebResourceResponse(
+                    mime,
+                    "UTF-8",
+                    200,
+                    "OK",
+                    mapOf("X-Content-Type-Options" to "nosniff"),
+                    assets.open("site/$path")
+                )
+            } catch (_: java.io.IOException) {
+                null
+            }
         }
     }
 
