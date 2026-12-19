@@ -357,7 +357,27 @@ class MainActivity : Activity() {
             if (path.matches(Regex("[a-z0-9][a-z0-9._-]{0,63}\\.json"))) {
                 val id = path.removeSuffix(".json")
                 val downloaded = File(activeDirectory, "$id.json")
-                if (downloaded.isFile) {
+                val expectedHash = context.getSharedPreferences(
+                    "verified-content-hashes", Context.MODE_PRIVATE
+                ).getString(id, null)
+                val actualHash = if (downloaded.isFile && expectedHash != null) {
+                    try {
+                        downloaded.inputStream().use { input ->
+                            val digest = MessageDigest.getInstance("SHA-256")
+                            val buffer = ByteArray(16 * 1024)
+                            while (true) {
+                                val count = input.read(buffer)
+                                if (count < 0) break
+                                digest.update(buffer, 0, count)
+                            }
+                            digest.digest().joinToString("") { "%02x".format(it) }
+                        }
+                    } catch (_: Exception) {
+                        null
+                    }
+                } else null
+
+                if (downloaded.isFile && actualHash == expectedHash) {
                     return WebResourceResponse(
                         "application/json",
                         "UTF-8",
@@ -370,6 +390,11 @@ class MainActivity : Activity() {
                         downloaded.inputStream()
                     )
                 }
+
+                // Never serve a damaged, untracked, or hash-mismatched downloaded bank.
+                // Remove the bad override and transparently fall back to the APK's
+                // immutable copy, so a failed update cannot break offline practice.
+                if (downloaded.exists()) downloaded.delete()
             }
 
             // Fallback to immutable APK assets using the supported AssetManager API.
