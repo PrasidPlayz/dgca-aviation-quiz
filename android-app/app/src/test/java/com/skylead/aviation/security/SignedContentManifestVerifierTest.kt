@@ -27,25 +27,45 @@ class SignedContentManifestVerifierTest {
     }
 
     private fun validPayload(): ByteArray {
-        val asset = JSONObject()
-            .put("id", "cpl-navigation")
-            .put("version", 2)
-            .put("sizeBytes", 2048)
-            .put("sha256", "a".repeat(64))
-            .put("mimeType", "application/json")
+        val ids = listOf(
+            "cpl-general-navigation-question-bank",
+            "cpl-aviation-meteorology-question-bank",
+            "cpl-technical-general-question-bank",
+            "atpl-air-navigation-question-bank",
+            "atpl-aviation-meteorology-question-bank",
+            "atpl-air-regulations-question-bank",
+            "atpl-radio-aids-and-instruments-question-bank",
+            "atpl-aircraft-and-engines-question-bank",
+            "atpl-technical-performance-question-bank",
+            "atpl-rtr-a-question-bank",
+            "atpl-specific-a320",
+            "atpl-specific-b737",
+            "atpl-specific-atr72"
+        )
+        val assets = org.json.JSONArray()
+        ids.forEach { id ->
+            assets.put(
+                JSONObject()
+                    .put("id", id)
+                    .put("version", 2)
+                    .put("sizeBytes", 2048)
+                    .put("sha256", "a".repeat(64))
+                    .put("mimeType", "application/json")
+            )
+        }
         return JSONObject()
             .put("schemaVersion", 1)
             .put("contentVersion", 2)
             .put("issuedAt", now - 60)
             .put("expiresAt", now + 86400)
-            .put("assets", org.json.JSONArray().put(asset))
+            .put("assets", assets)
             .toString().toByteArray(StandardCharsets.UTF_8)
     }
 
     @Test fun acceptsValidSignedManifest() {
         val result = SignedContentManifestVerifier.verify(envelope(validPayload()), keys, now)
         assertEquals(2L, result.contentVersion)
-        assertEquals("cpl-navigation", result.assets.single().id)
+        assertEquals(13, result.assets.size)
     }
 
     @Test fun rejectsUnknownSigningKey() {
