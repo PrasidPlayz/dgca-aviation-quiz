@@ -90,7 +90,9 @@ try{
   await page.locator('#reviewBtn').click();
   if(!await page.locator('#review').isVisible())throw Error('Review did not open');
   await page.locator('#resultsHome').click();await page.locator('#home').waitFor({state:'visible'});
-  await page.locator('#examHistoryTab').click();
+  await page.locator('[data-open-utilities]:visible').first().click();
+  await page.locator('#slUtilitiesDrawer').waitFor({state:'visible'});
+  await page.locator('#slUtilitiesDrawer [data-utility-action="history"]').click();
   await page.locator('#examHistoryPanel').waitFor({state:'visible'});
   if(await page.locator('.exam-history-card').count()!==1)throw Error('Completed attempt was not saved in exam history');
   await page.locator('[data-history-review]').first().click();
