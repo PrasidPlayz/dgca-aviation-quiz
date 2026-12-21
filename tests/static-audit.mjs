@@ -102,7 +102,7 @@ const unguardedStorage=[...js.matchAll(/(?<!window\.)\blocalStorage\.(?:getItem|
 if(unguardedStorage.length)fail('Guarded browser storage',unguardedStorage.length+' direct storage call(s) bypass the safe wrappers');
 else pass('Guarded browser storage','All reads and writes use safe wrappers');
 for(const [name,needle] of [
- ['Lazy question-bank initialization','window.skyleadEnsureAppReady'],['Race-safe bank loading','bankLoadRequest'],['Validated saved-attempt restore','function readSavedAttempt()'],['Incremental question navigator','function updateQuestionNavigator()'],['Throttled exam timer persistence','if(left%10===0)save()'],['Elapsed exam timer restore','Date.now()-saved.savedAt'],['Deep history import validation','Some records are invalid or duplicated. Nothing was imported.'],
+ ['Lazy question-bank initialization','window.skyleadEnsureAppReady'],['Race-safe bank loading','bankLoadRequest'],['Validated saved-attempt restore','function readSavedAttempt()'],['Incremental question navigator','function updateQuestionNavigator()'],['Throttled exam timer persistence','if(left%10===0)save()'],['Elapsed exam timer restore','Date.now()-saved.savedAt'],['Paused exam timer restore','saved.page===\'quiz\''],['Deep history import validation','Some records are invalid or duplicated. Nothing was imported.'],
  ['Welcome gate','id="welcomeGate"'],['Terms acceptance','id="welcomeTermsAccepted"'],['Versioned Terms acceptance','skyleadTermsAcceptedVersion'],['Hidden welcome-screen navigation','body:has(#welcomeGate:not([hidden])) .sl-menu-open'],['Launch hub','id="launchHub"'],
  ['Question Banks destination','id="openQuestionBanks"'],['Resources destination','id="openResources"'],
  ['Reduced motion','prefers-reduced-motion:reduce'],
