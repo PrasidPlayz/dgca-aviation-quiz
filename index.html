@@ -1980,6 +1980,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   }
   window.scrollTo(0,0);
  }
+ window.skyleadOpenCredits=()=>{openApp('banks');requestAnimationFrame(()=>{const target=document.getElementById('attributionTitle');if(target){target.scrollIntoView({behavior:document.documentElement.dataset.performanceMode==='performance'?'auto':'smooth',block:'start'});}});};
  document.getElementById('openQuestionBanks')?.addEventListener('click',()=>openApp('banks'));
  document.getElementById('openResources')?.addEventListener('click',()=>openApp('resources'));
  returnButton?.addEventListener('click',showHub);
@@ -2180,6 +2181,6 @@ async function skyleadTransition(title,tone,phase,onCovered){
  document.querySelectorAll("[data-open-settings]").forEach(b=>b.addEventListener("click",openSettings));document.querySelectorAll("[data-close-settings]").forEach(b=>b.addEventListener("click",closeSettings));
  settings.addEventListener("click",e=>{if(e.target===settings)closeSettings();});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!settings.hidden)closeSettings();else if(!backdrop.hidden)closeDrawer();}});
- document.querySelectorAll("[data-utility-action]").forEach(b=>b.addEventListener("click",()=>{const action=b.dataset.utilityAction;closeDrawer();if(action==="history")document.getElementById("examHistoryTab")?.click();if(action==="updates")window.skyleadOpenUpdates?.();if(action==="patches")window.skyleadOpenPatchNotes?.();if(action==="credits"){const target=document.getElementById("attributionTitle");target?.scrollIntoView({behavior:"smooth",block:"start"});}if(action==="support"){const target=document.querySelector(".support");target?.scrollIntoView({behavior:"smooth",block:"center"});}}));
+ document.querySelectorAll("[data-utility-action]").forEach(b=>b.addEventListener("click",()=>{const action=b.dataset.utilityAction;closeDrawer();if(action==="history")document.getElementById("examHistoryTab")?.click();if(action==="updates")window.skyleadOpenUpdates?.();if(action==="patches")window.skyleadOpenPatchNotes?.();if(action==="credits")window.skyleadOpenCredits?.();if(action==="support"){const target=document.querySelector(".support");target?.scrollIntoView({behavior:"smooth",block:"center"});}}));
 })();
 </script></body></html>
