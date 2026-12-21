@@ -93,6 +93,11 @@ try{
  if(patch.version!==version)fail('Release version sync','HTML '+version+', notes '+patch.version);else pass('Release version sync',version);
  if(!Array.isArray(patch.notes)||patch.notes.length>20)fail('Patch-note count','Expected <= 20, found '+patch.notes?.length);else pass('Patch-note count',patch.notes.length+' major entries');
 }catch(e){fail('Patch notes JSON',e.message);}
+const insecureBlankLinks=[...html.matchAll(/<a\\b(?=[^>]*\\btarget=["']_blank["'])(?![^>]*\\brel=["'][^"']*\\bnoopener\\b)([^>]*)>/gi)];
+if(insecureBlankLinks.length)fail('External blank-link isolation',insecureBlankLinks.length+' target=_blank link(s) missing rel=noopener');
+else pass('External blank-link isolation','All new-tab links use opener isolation');
+if(/\\b(?:TODO|FIXME|HACK|XXX)\\b|\\bdebugger\\s*;|console\\.(?:log|debug|info)\\s*\\(/i.test(js))fail('Development residue','Debug markers or console logging remain in application scripts');
+else pass('Development residue','No TODO/FIXME/HACK markers, debugger statements or debug logging');
 const unguardedStorage=[...js.matchAll(/(?<!window\.)\blocalStorage\.(?:getItem|setItem|removeItem)\(/g)];
 if(unguardedStorage.length)fail('Guarded browser storage',unguardedStorage.length+' direct storage call(s) bypass the safe wrappers');
 else pass('Guarded browser storage','All reads and writes use safe wrappers');
