@@ -38,6 +38,9 @@ try{
   await page.reload({waitUntil:'domcontentloaded'});
   await page.locator('#welcomeGate').waitFor({state:'visible'});
   if(await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance should be requested again after stored consent is cleared');
+  await page.locator('.welcome-checkmark').click();
+  await page.locator('#welcomeEnter').click();
+  await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
  });
  await check('CPL practice, feedback, finish and review',async()=>{
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
