@@ -1980,7 +1980,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   }
   window.scrollTo(0,0);
  }
- window.skyleadOpenCredits=()=>{openApp('banks');requestAnimationFrame(()=>{const target=document.getElementById('attributionTitle');if(target){target.scrollIntoView({behavior:document.documentElement.dataset.performanceMode==='performance'?'auto':'smooth',block:'start'});}});};
+ window.skyleadOpenCredits=()=>{showHub();requestAnimationFrame(()=>{const target=document.getElementById('attributionTitle');if(target){target.scrollIntoView({behavior:document.documentElement.dataset.performanceMode==='performance'?'auto':'smooth',block:'start'});}});};
  document.getElementById('openQuestionBanks')?.addEventListener('click',()=>openApp('banks'));
  document.getElementById('openResources')?.addEventListener('click',()=>openApp('resources'));
  returnButton?.addEventListener('click',showHub);
