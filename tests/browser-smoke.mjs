@@ -80,7 +80,7 @@ try{
   await page.evaluate(()=>{
    const key='dgcaQuizAttemptV2_navigation',saved=JSON.parse(localStorage.getItem(key)||'null');
    if(!saved)throw new Error('Exam attempt was not saved before reload');
-   saved.left=10800;saved.savedAt=Date.now()-30000;localStorage.setItem(key,JSON.stringify(saved));
+   saved.left=10800;saved.page='quiz';saved.savedAt=Date.now()-30000;localStorage.setItem(key,JSON.stringify(saved));
   });
   await page.reload({waitUntil:'domcontentloaded'});
   await page.locator('#welcomeGate').waitFor({state:'visible'});
