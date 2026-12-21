@@ -175,6 +175,15 @@ try{
   await page.locator('#welcomeGate').waitFor({state:'visible'});
   await page.locator('#welcomeEnter').click();await page.locator('#launchHub').waitFor({state:'visible'});
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
+  if(await page.locator('#subject').inputValue()!=='navigation')throw Error('CPL subject was overridden by a saved ATPL attempt');
+  await page.locator('[data-mode="practice"]').click();
+  await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  await page.locator('#opts .option').first().click();
+  await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  await page.locator('#welcomeEnter').click();await page.locator('#launchHub').waitFor({state:'visible'});
+  await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
   await page.locator('#resume').waitFor({state:'visible',timeout:12000});
   if(await page.locator('#subject').inputValue()!=='navigation')throw Error('CPL resume was overridden by a saved ATPL attempt');
   await page.locator('#resume').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
