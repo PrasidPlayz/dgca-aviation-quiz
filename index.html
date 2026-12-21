@@ -1868,7 +1868,9 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const identityInput=document.getElementById('identityName');
  const identitySubmit=identityForm&&identityForm.querySelector('.identity-submit');
  const hub=document.getElementById('launchHub');
- function showIdentityGate(){
+ let identityReturnToHistory=false;
+ function showIdentityGate(returnToHistory){
+  identityReturnToHistory=!!returnToHistory;
   if(!identityGate||!identityInput)return;
   identityInput.value=getActiveUserName();
   identityGate.hidden=false;
@@ -1878,7 +1880,9 @@ async function skyleadTransition(title,tone,phase,onCovered){
  function hideIdentityGate(){
   if(identityGate)identityGate.hidden=true;
   document.body.style.overflow='';
-  if(hub)hub.classList.remove('hidden');
+  if(identityReturnToHistory){renderExamHistory();}
+  else if(hub)hub.classList.remove('hidden');
+  identityReturnToHistory=false;
   window.scrollTo(0,0);
  }
  if(identityForm)identityForm.addEventListener('submit',event=>{
@@ -1888,7 +1892,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   localStorage.setItem('skyleadActiveUserName',name);
   hideIdentityGate();
  });
- document.getElementById('changeHistoryUser')?.addEventListener('click',showIdentityGate);
+ document.getElementById('changeHistoryUser')?.addEventListener('click',()=>showIdentityGate(true));
  enter.addEventListener('click',()=>{
   if(enter.disabled||!accepted.checked)return;
   enter.disabled=true;
@@ -1899,7 +1903,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',unlock,{once:true});
  });
- const hub=document.getElementById('launchHub'),returnButton=document.getElementById('returnLaunchHub');
+ const returnButton=document.getElementById('returnLaunchHub');
  const home=document.getElementById('home'),resources=document.getElementById('cplResourcesView'),results=document.getElementById('results'),quiz=document.getElementById('quiz');
  const quizHome=document.getElementById('headerQuizHome');
  function hideAllAppViews(){
