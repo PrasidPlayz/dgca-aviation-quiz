@@ -1626,7 +1626,7 @@ body:has(#welcomeGate:not([hidden])) #slReleaseTab{display:none!important}
 
 </main>
 <script>
-let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
+let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,lastNavigatorIndex=-1,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function syncTrainingDashboard(level){const atpl=level==='atpl';document.getElementById('cplDashboard')?.classList.toggle('atpl-hidden',atpl);document.getElementById('atplDashboard')?.classList.toggle('atpl-hidden',!atpl);}
 async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'3/6 banks live · 600 MCQs';syncTrainingDashboard(selected);if(selected==='cpl'&&String(subject).startsWith('atpl-')){document.getElementById('subject').value='navigation';subject='navigation';if(typeof syncSubjectCards==='function')syncSubjectCards();loadBank().catch(()=>{});}if(save)storageSet('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
@@ -1708,13 +1708,24 @@ async function begin(resume=false){
 }
 function clock(){let h=Math.floor(left/3600),m=Math.floor(left%3600/60),s=left%60;$('timer').textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':');if(left<=0){finish();return}left--;save()}
 function renderQuestionNavigator(){
- const nav=$('nav'),fragment=document.createDocumentFragment();
- items.forEach((question,index)=>{const button=document.createElement('button');button.type='button';button.textContent=String(index+1);button.setAttribute('aria-label','Go to question '+(index+1));button.addEventListener('click',()=>{i=index;save();draw()});fragment.append(button)});
+ const nav=$('nav'),fragment=document.createDocumentFragment();lastNavigatorIndex=-1;
+ items.forEach((question,index)=>{
+  const button=document.createElement('button');button.type='button';button.textContent=String(index+1);
+  button.className=[a[question.id]?'done':'',f[question.id]?'flag':''].filter(Boolean).join(' ');
+  button.setAttribute('aria-label','Go to question '+(index+1));button.setAttribute('aria-current','false');
+  button.addEventListener('click',()=>{i=index;save();draw()});fragment.append(button);
+ });
  nav.replaceChildren(fragment);updateQuestionNavigator();
 }
 function updateQuestionNavigator(){
  const buttons=$('nav').children;
- for(let index=0;index<buttons.length;index++){const question=items[index],button=buttons[index];if(!question)continue;button.className=[a[question.id]?'done':'',f[question.id]?'flag':'',index===i?'current':''].filter(Boolean).join(' ');button.setAttribute('aria-current',index===i?'step':'false')}
+ const updateButton=index=>{
+  const question=items[index],button=buttons[index];if(!question||!button)return;
+  button.classList.toggle('done',!!a[question.id]);button.classList.toggle('flag',!!f[question.id]);
+  button.classList.toggle('current',index===i);button.setAttribute('aria-current',index===i?'step':'false');
+ };
+ if(lastNavigatorIndex>=0&&lastNavigatorIndex!==i)updateButton(lastNavigatorIndex);
+ updateButton(i);lastNavigatorIndex=i;
 }
 function draw(){
  const q=items[i],section=bank.sections.find(entry=>entry.id===q.section);
