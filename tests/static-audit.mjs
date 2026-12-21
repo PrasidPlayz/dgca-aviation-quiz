@@ -86,7 +86,7 @@ try{
  if(!Array.isArray(patch.notes)||patch.notes.length>15)fail('Patch-note count','Expected <= 15, found '+patch.notes?.length);else pass('Patch-note count',patch.notes.length+' major entries');
 }catch(e){fail('Patch notes JSON',e.message);}
 for(const [name,needle] of [
- ['Welcome gate','id="welcomeGate"'],['Terms acceptance','id="welcomeTermsAccepted"'],['Launch hub','id="launchHub"'],
+ ['Welcome gate','id="welcomeGate"'],['Terms acceptance','id="welcomeTermsAccepted"'],['Versioned Terms acceptance','skyleadTermsAcceptedVersion'],['Hidden welcome-screen navigation','body:has(#welcomeGate:not([hidden])) .sl-menu-open'],['Launch hub','id="launchHub"'],
  ['Question Banks destination','id="openQuestionBanks"'],['Resources destination','id="openResources"'],
  ['Reduced motion','prefers-reduced-motion:reduce'],
  ['Performance and quality controls','data-experience-toggle'],['Persistent experience preference','skyleadExperienceMode'],['Performance rendering profile','data-performance-mode="performance"'],
