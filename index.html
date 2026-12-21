@@ -1210,6 +1210,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 }
 
 /* Exam history */
+.exam-history-transfer{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 0 18px;padding:14px;border:1px solid #29415d;border-radius:14px;background:rgba(7,17,29,.55)}.exam-history-transfer p{flex:1 1 100%;margin:0;color:#9aacc2;font-size:12px}.exam-history-transfer-status{flex:1 1 100%;min-height:18px;color:#8ee3c0;font-size:12px}.exam-history-import-input{display:none}@media(max-width:520px){.exam-history-transfer button{flex:1 1 100%}}
 .exam-history-toolbar{display:flex;justify-content:flex-end;margin:0 0 16px}
 .exam-history-tab{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid #315b7c;background:linear-gradient(135deg,#122b43,#102034);color:#dff3ff}
 .exam-history-count{display:inline-grid;place-items:center;min-width:23px;height:23px;padding:0 6px;border-radius:99px;background:#1c5275;color:#dff5ff;font-size:11px}
@@ -1529,6 +1530,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 </section>
 <section id="examHistoryPanel" class="panel exam-history-panel hidden" aria-labelledby="examHistoryTitle">
  <div class="exam-history-heading"><div><div class="eyebrow">YOUR TRAINING RECORD</div><h2 id="examHistoryTitle">Exam history</h2><p class="muted">Completed attempts saved on this device. Open an attempt to review every question you missed or left unanswered.</p></div><button type="button" id="examHistoryBack">← Dashboard</button></div>
+ <div class="exam-history-transfer" aria-label="Transfer exam history"><p>Move your exam history between devices with a backup file. Importing merges records and keeps existing attempts.</p><button type="button" id="exportExamHistory" class="primary">↓ Export history</button><button type="button" id="importExamHistory">↑ Import backup</button><input class="exam-history-import-input" id="examHistoryFile" type="file" accept=".json,application/json"><div class="exam-history-transfer-status" id="examHistoryTransferStatus" role="status" aria-live="polite"></div></div>
  <div id="examHistoryList" class="exam-history-list"></div>
  <div id="examHistoryReview" class="exam-history-detail hidden"><div class="exam-history-detail-head"><div><div class="eyebrow">ATTEMPT REVIEW</div><h3 id="examHistoryReviewTitle">Review attempt</h3><p class="small" id="examHistoryReviewMeta"></p></div><button type="button" id="examHistoryReviewBack">← All attempts</button></div><div id="examHistoryQuestions"></div></div>
  </section>
@@ -1592,6 +1594,40 @@ function saveExamHistory(correct,wrong,skipped,percentage){
  updateExamHistoryCount();
 }
 function updateExamHistoryCount(){const count=readExamHistory().length;const badge=$('examHistoryCount');if(badge)badge.textContent=String(count);}
+function setExamHistoryTransferStatus(message,isError){const status=$('examHistoryTransferStatus');if(status){status.textContent=message;status.style.color=isError?'#ff9da4':'#8ee3c0';}}
+function exportExamHistory(){
+ const history=readExamHistory();
+ const backup={format:'skylead-exam-history',version:1,exportedAt:new Date().toISOString(),attempts:history};
+ const blob=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);const link=document.createElement('a');
+ link.href=url;link.download='skylead-exam-history-'+new Date().toISOString().slice(0,10)+'.json';
+ document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ setExamHistoryTransferStatus(history.length+' attempt(s) exported. Keep this file somewhere safe.');
+}
+function importExamHistoryFile(file){
+ if(!file)return;
+ if(file.size>5*1024*1024){setExamHistoryTransferStatus('That backup is too large. Choose a file under 5 MB.',true);return;}
+ const reader=new FileReader();
+ reader.onload=()=>{
+  try{
+   const backup=JSON.parse(String(reader.result||''));
+   if(!backup||backup.format!=='skylead-exam-history'||backup.version!==1||!Array.isArray(backup.attempts))throw new Error('This is not a valid SkyLead history backup.');
+   if(backup.attempts.length>10000)throw new Error('This backup contains too many records.');
+   const valid=backup.attempts.filter(record=>record&&typeof record==='object'&&typeof record.id==='string'&&typeof record.completedAt==='string'&&typeof record.subject==='string'&&Array.isArray(record.missedQuestions)&&Number.isFinite(Number(record.percentage)));
+   if(valid.length!==backup.attempts.length)throw new Error('Some records are invalid. Nothing was imported.');
+   const current=readExamHistory();const existing=new Set(current.map(record=>record.id));
+   const incoming=valid.filter(record=>!existing.has(record.id));
+   const merged=[...incoming,...current];
+   try{localStorage.setItem('skyleadExamHistoryV1',JSON.stringify(merged));}
+   catch(storageError){throw new Error('There is not enough browser storage to import this backup.');}
+   renderExamHistory();
+   setExamHistoryTransferStatus(incoming.length+' new attempt(s) imported. '+(valid.length-incoming.length)+' duplicate(s) skipped.');
+  }catch(error){setExamHistoryTransferStatus(error&&error.message?error.message:'Could not read this backup file.',true);}
+  $('examHistoryFile').value='';
+ };
+ reader.onerror=()=>{setExamHistoryTransferStatus('Could not read this file. Try again.',true);$('examHistoryFile').value='';};
+ reader.readAsText(file);
+}
 function openExamHistory(){
  $('cplDashboard').classList.add('hidden');$('atplDashboard').classList.add('atpl-hidden');$('examHistoryPanel').classList.remove('hidden');
  $('examHistoryReview').classList.add('hidden');$('examHistoryList').classList.remove('hidden');renderExamHistory();window.scrollTo(0,0);
@@ -1640,7 +1676,7 @@ function syncModeCards(){document.querySelectorAll('[data-mode]').forEach(b=>{co
 document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{$('mode').value=b.dataset.mode;syncModeCards()}));
 function syncSubjectCards(){const v=$('subject').value;document.querySelectorAll('[data-card]').forEach(card=>{const active=card.dataset.card===v;card.classList.toggle('is-selected',active);card.setAttribute('aria-current',active?'true':'false')});$('selectedSubjectName').textContent=v==='meteorology'?'Aviation Meteorology':v==='technical-general'?'Technical General':'General Navigation & Aviation Instruments';$('selectedSubjectMeta').textContent=v==='meteorology'?'9 sections · 200 questions':v==='technical-general'?'3 sections · 200 questions':'10 sections · 200 questions'}
 document.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',()=>{$('subject').value=btn.dataset.subject;syncSubjectCards();clearInterval(timer);$('resume').classList.add('hidden');loadBank();$('launchTitle').textContent='Ready for takeoff?';$('launchPanel')?.scrollIntoView({behavior:'smooth',block:'center'})}));
-$('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',document.documentElement.dataset.level||'cpl','Returning to training dashboard');save('home');clearInterval(timer);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()));window.scrollTo(0,0)};$('resultsHome').onclick=async()=>{await skyleadTransition('FLIGHT DECK READY',document.documentElement.dataset.level||'cpl','Returning to training dashboard');$('results').classList.add('hidden');$('home').classList.remove('hidden');window.scrollTo(0,0)};$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>{begin(true);save('quiz')};$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=async()=>{await skyleadTransition('NEW FLIGHT PLAN',document.documentElement.dataset.level||'cpl','Preparing a fresh attempt');localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{const qr=$("supportQr"),button=$("showSupportQr"),open=qr.classList.toggle("show");button.textContent=open?"Hide QR code":"Show UPI QR code";button.setAttribute("aria-expanded",String(open));};$('examHistoryTab').addEventListener('click',openExamHistory);$('examHistoryBack').addEventListener('click',closeExamHistory);$('examHistoryReviewBack').addEventListener('click',()=>{$('examHistoryReview').classList.add('hidden');$('examHistoryList').classList.remove('hidden');window.scrollTo(0,0)});$('examHistoryList').addEventListener('click',event=>{const reviewButton=event.target.closest('[data-history-review]'),deleteButton=event.target.closest('[data-history-delete]');if(reviewButton)showExamHistoryReview(reviewButton.dataset.historyReview);if(deleteButton)deleteExamHistoryAttempt(deleteButton.dataset.historyDelete)});updateExamHistoryCount();syncSubjectCards();syncModeCards();initAtplChoices();init();
+$('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',document.documentElement.dataset.level||'cpl','Returning to training dashboard');save('home');clearInterval(timer);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()));window.scrollTo(0,0)};$('resultsHome').onclick=async()=>{await skyleadTransition('FLIGHT DECK READY',document.documentElement.dataset.level||'cpl','Returning to training dashboard');$('results').classList.add('hidden');$('home').classList.remove('hidden');window.scrollTo(0,0)};$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>{begin(true);save('quiz')};$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=async()=>{await skyleadTransition('NEW FLIGHT PLAN',document.documentElement.dataset.level||'cpl','Preparing a fresh attempt');localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{const qr=$("supportQr"),button=$("showSupportQr"),open=qr.classList.toggle("show");button.textContent=open?"Hide QR code":"Show UPI QR code";button.setAttribute("aria-expanded",String(open));};$('exportExamHistory').addEventListener('click',exportExamHistory);$('importExamHistory').addEventListener('click',()=>$('examHistoryFile').click());$('examHistoryFile').addEventListener('change',event=>importExamHistoryFile(event.target.files&&event.target.files[0]));$('examHistoryTab').addEventListener('click',openExamHistory);$('examHistoryBack').addEventListener('click',closeExamHistory);$('examHistoryReviewBack').addEventListener('click',()=>{$('examHistoryReview').classList.add('hidden');$('examHistoryList').classList.remove('hidden');window.scrollTo(0,0)});$('examHistoryList').addEventListener('click',event=>{const reviewButton=event.target.closest('[data-history-review]'),deleteButton=event.target.closest('[data-history-delete]');if(reviewButton)showExamHistoryReview(reviewButton.dataset.historyReview);if(deleteButton)deleteExamHistoryAttempt(deleteButton.dataset.historyDelete)});updateExamHistoryCount();syncSubjectCards();syncModeCards();initAtplChoices();init();
 /* Resources are a separate destination on the launch hub. */
  
  
