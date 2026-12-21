@@ -103,6 +103,10 @@ try{
  });
  await check('Patch notes and update checker',async()=>{
   await page.locator('[data-open-utilities]:visible').first().click();
+  await page.locator('#slUtilitiesDrawer').waitFor({state:'visible'});
+  const utilityPanel=await page.locator('#slUtilitiesDrawer').boundingBox();
+  const viewport=page.viewportSize();
+  if(!utilityPanel||Math.abs((utilityPanel.x+utilityPanel.width/2)-viewport.width/2)>3)throw Error('Utility panel is not centred in the viewport');
   await page.locator('#slUtilitiesDrawer [data-utility-action="patches"]').click();
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
   await page.locator('.sl-patch-entry').nth(13).waitFor({state:'attached',timeout:15000});
