@@ -6,7 +6,7 @@ const check=async(name,fn)=>{try{await fn();console.log('PASS',name);}catch(e){f
 const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
 page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
 page.on('pageerror',e=>pageErrors.push(e.message));
-page.on('request',request=>{try{const file=new URL(request.url()).pathname.split('/').pop();if(/^(?:cpl-|atpl-).+\\.json$/.test(file))bankRequests.push(file);}catch(e){}});
+page.on('request',request=>{try{const file=new URL(request.url()).pathname.split('/').pop();if((file.startsWith('cpl-')||file.startsWith('atpl-'))&&file.endsWith('.json'))bankRequests.push(file);}catch(e){}});
 page.on('requestfailed',r=>failedRequests.push(r.url()+' '+(r.failure()?.errorText||'')));
 try{
  await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(400);
