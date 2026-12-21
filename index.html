@@ -1743,12 +1743,14 @@ async function begin(resume=false){
  if(beginInProgress)return false;
  beginInProgress=true;
  const requestedSubject=subject,sourceBank=bank,dailyId=dailyQuestionId;
+ let resumeWasRead=false,resumeValidated=!resume;
  try{
   if(!sourceBank||!Array.isArray(sourceBank.questions)||!sourceBank.questions.length||!Array.isArray(sourceBank.sections))throw new Error('The selected question bank is not ready.');
   let nextItems=[],nextAnswers={},nextFlags={},nextIndex=0,nextMode=$('mode').value,nextLeft=10800;
   if(resume){
    const raw=skyleadStorage.getItem(storeKey());
    if(!raw)throw new Error('No saved attempt was found for this subject.');
+   resumeWasRead=true;
    const saved=JSON.parse(raw);
    if(!saved||!Array.isArray(saved.ids)||!saved.ids.length||saved.ids.length>sourceBank.questions.length)throw new Error('The saved attempt has an invalid question list.');
    const questionsById=new Map(sourceBank.questions.map(question=>[String(question.id),question]));
@@ -1762,6 +1764,7 @@ async function begin(resume=false){
    nextIndex=Number.isInteger(saved.i)?Math.max(0,Math.min(saved.i,nextItems.length-1)):0;
    nextMode=['exam','practice','randomizer'].includes(saved.mode)?saved.mode:'exam';
    nextLeft=Number.isFinite(Number(saved.left))?Math.max(0,Math.min(10800,Math.floor(Number(saved.left)))):10800;
+   resumeValidated=true;
   }else{
    nextMode=$('mode').value;
    const selectedScope=$('scope').value;
@@ -1799,7 +1802,7 @@ async function begin(resume=false){
   if(mode==='exam'){clock();timer=setInterval(clock,1000);}
   return true;
  }catch(error){
-  if(resume)skyleadStorage.removeItem(storeKey());
+  if(resume&&resumeWasRead&&!resumeValidated)skyleadStorage.removeItem(storeKey());
   showBankLoadMessage(resume?'The saved attempt could not be restored. It may be incomplete or from an older question bank. Start a fresh session.':'The session could not be started. Please select a valid question set and try again.',true);
   return false;
  }finally{
@@ -1892,7 +1895,7 @@ function draw(){
   button.setAttribute('aria-pressed',String(index===i));
  });
 }
-function missionIcon(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return '◉';if(/navigation|earth|direction|chart|formula/.test(t))return '⌖';if(/mass|balance|payload/.test(t))return '⚖';if(/cloud|thunder|fog|visibility/.test(t))return '☁';if(/wind|front|air mass/.test(t))return '≋';if(/icing/.test(t))return '❄';if(/pressure/.test(t))return '◷';if(/temperature|heating|atmosphere|humidity/.test(t))return '⌁';return '✈';}function missionTitle(title){return 'Training mission · '+title;}function missionBrief(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return 'Instrument interpretation and system knowledge. Work methodically through each question.';if(/navigation|earth|direction|chart|formula|mass|balance/.test(t))return 'Apply navigation principles, calculations and operational reasoning with care.';if(/atmosphere|heating|pressure|temperature|humidity|cloud|thunder|fog|visibility|wind|icing|front|air mass/.test(t))return 'Read the atmospheric conditions carefully and connect each concept to its aviation application.';return 'Build subject knowledge through accurate recall and careful application.';}function updateHud(){if(!items.length)return;let answered=0,correct=0,attempted=0;for(const question of items){if(a[question.id]){answered++;attempted++;if(a[question.id]===question.answer)correct++;}}const remaining=items.length-answered,accuracy=attempted?Math.round(correct/attempted*100):null,pct=Math.round(answered/items.length*100);$('hudAnswered').textContent=answered;$('hudRemaining').textContent=remaining;$('hudAccuracyMetric').classList.toggle('hidden',mode!=='practice');$('hudAccuracy').textContent=mode==='practice'?(accuracy===null?'--':accuracy+'%'):'--';$('hudTrack').style.width=pct+'%';$('hudRing').style.setProperty('--progress',pct+'%');$('hudPercent').textContent=pct+'%';}async function renderDailyQuestion(){const update=()=>{const istNow=Date.now()+330*60*1000,day=Math.floor(istNow/86400000),remaining=86400000-(istNow%86400000),hours=Math.floor(remaining/3600000),minutes=Math.floor(remaining%3600000/60000),seconds=Math.floor(remaining%60000/1000),countdown='Next question in: '+[hours,minutes,seconds].map(v=>String(v).padStart(2,'0')).join(':');$('dailyCountdownNav').textContent=countdown;$('dailyCountdownMet').textContent=countdown;if(day===dailyDay)return;dailyDay=day;for(const [key,questions,metaId,questionId,buttonId] of [['navigation',dailyBanks.navigation,'dailyMetaNav','dailyQuestionNav','dailyStartNav'],['meteorology',dailyBanks.meteorology,'dailyMetaMet','dailyQuestionMet','dailyStartMet']]){const list=questions.questions,q=list[day%list.length];$(''+questionId).textContent=q.question;$(''+metaId).textContent=(key==='meteorology'?'AVIATION METEOROLOGY':'GENERAL NAVIGATION')+' · SECTION '+q.section+' · QUESTION '+q.id;$(buttonId).onclick=async()=>{dailyQuestionId=q.id;$('subject').value=key;await loadBank();$('mode').value='practice';syncModeCards();begin();};}};try{if(!dailyBanks)dailyBanks={navigation:await fetch('cpl-general-navigation-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('navigation bank');return r.json()}),meteorology:await fetch('cpl-aviation-meteorology-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('meteorology bank');return r.json()})};update();clearInterval(dailyTimer);dailyTimer=setInterval(update,1000);}catch(e){$('dailyQuestionNav').textContent='Daily questions could not be loaded.';$('dailyQuestionMet').textContent='Daily questions could not be loaded.';}}function renderAchievements(c,total){
+function missionIcon(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return '◉';if(/navigation|earth|direction|chart|formula/.test(t))return '⌖';if(/mass|balance|payload/.test(t))return '⚖';if(/cloud|thunder|fog|visibility/.test(t))return '☁';if(/wind|front|air mass/.test(t))return '≋';if(/icing/.test(t))return '❄';if(/pressure/.test(t))return '◷';if(/temperature|heating|atmosphere|humidity/.test(t))return '⌁';return '✈';}function missionTitle(title){return 'Training mission · '+title;}function missionBrief(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return 'Instrument interpretation and system knowledge. Work methodically through each question.';if(/navigation|earth|direction|chart|formula|mass|balance/.test(t))return 'Apply navigation principles, calculations and operational reasoning with care.';if(/atmosphere|heating|pressure|temperature|humidity|cloud|thunder|fog|visibility|wind|icing|front|air mass/.test(t))return 'Read the atmospheric conditions carefully and connect each concept to its aviation application.';return 'Build subject knowledge through accurate recall and careful application.';}function updateHud(){if(!items.length)return;let answered=0,correct=0,attempted=0;for(const question of items){if(a[question.id]){answered++;attempted++;if(a[question.id]===question.answer)correct++;}}const remaining=items.length-answered,accuracy=attempted?Math.round(correct/attempted*100):null,pct=Math.round(answered/items.length*100);$('hudAnswered').textContent=answered;$('hudRemaining').textContent=remaining;$('hudAccuracyMetric').classList.toggle('hidden',mode!=='practice');$('hudAccuracy').textContent=mode==='practice'?(accuracy===null?'--':accuracy+'%'):'--';$('hudTrack').style.width=pct+'%';$('hudRing').style.setProperty('--progress',pct+'%');$('hudPercent').textContent=pct+'%';}async function renderDailyQuestion(){const update=()=>{const istNow=Date.now()+330*60*1000,day=Math.floor(istNow/86400000),remaining=86400000-(istNow%86400000),hours=Math.floor(remaining/3600000),minutes=Math.floor(remaining%3600000/60000),seconds=Math.floor(remaining%60000/1000),countdown='Next question in: '+[hours,minutes,seconds].map(v=>String(v).padStart(2,'0')).join(':');$('dailyCountdownNav').textContent=countdown;$('dailyCountdownMet').textContent=countdown;if(day===dailyDay)return;dailyDay=day;for(const [key,questions,metaId,questionId,buttonId] of [['navigation',dailyBanks.navigation,'dailyMetaNav','dailyQuestionNav','dailyStartNav'],['meteorology',dailyBanks.meteorology,'dailyMetaMet','dailyQuestionMet','dailyStartMet']]){const list=questions.questions,q=list[day%list.length];$(''+questionId).textContent=q.question;$(''+metaId).textContent=(key==='meteorology'?'AVIATION METEOROLOGY':'GENERAL NAVIGATION')+' · SECTION '+q.section+' · QUESTION '+q.id;$(buttonId).onclick=async()=>{dailyQuestionId=q.id;$('subject').value=key;const loaded=await loadBank();if(!loaded)return;$('mode').value='practice';syncModeCards();await begin();};}};try{if(!dailyBanks)dailyBanks={navigation:await fetch('cpl-general-navigation-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('navigation bank');return r.json()}),meteorology:await fetch('cpl-aviation-meteorology-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('meteorology bank');return r.json()})};update();clearInterval(dailyTimer);dailyTimer=setInterval(update,1000);}catch(e){$('dailyQuestionNav').textContent='Daily questions could not be loaded.';$('dailyQuestionMet').textContent='Daily questions could not be loaded.';}}function renderAchievements(c,total){
  const key='dgcaQuizMilestonesV1';
  const defaults={attempts:0,qualifiedAttempts:0,bestQualified:0,questionsAnswered:0};
  let prior=defaults;
@@ -2037,8 +2040,9 @@ $('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=asyn
   }
   return false;
  }
+ function motionDisabled(){return reduce||document.documentElement.dataset.performanceMode==='performance';}
  function reveal(root){
-  if(reduce)return;
+  if(motionDisabled())return;
   const nodes=[];
   if(root.nodeType===1&&root.matches&&root.matches(revealSelector))nodes.push(root);
   if(root.querySelectorAll)nodes.push(...root.querySelectorAll(revealSelector));
@@ -2055,7 +2059,7 @@ $('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=asyn
   });
  }
  function enterScreen(el){
-  if(reduce||!el||el.classList.contains('hidden')||el.classList.contains('atpl-hidden')||el.dataset.slScreenAnimating==='1')return;
+  if(motionDisabled()||!el||el.classList.contains('hidden')||el.classList.contains('atpl-hidden')||el.dataset.slScreenAnimating==='1')return;
   el.dataset.slScreenAnimating='1';
   el.classList.remove('sl-screen-enter');
   void el.offsetWidth;
@@ -2064,7 +2068,7 @@ $('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=asyn
   reveal(el);
  }
  function animateQuestion(){
-  if(reduce)return;
+  if(motionDisabled())return;
   const stem=document.getElementById('stem'),opts=document.getElementById('opts');
   if(stem){stem.classList.remove('sl-question-enter');void stem.offsetWidth;stem.classList.add('sl-question-enter')}
   if(opts){
@@ -2140,6 +2144,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const selector='.subject-card,.atpl-subject-card,.atpl-aircraft-card';
  let active=null;
  function move(event){
+  if(document.documentElement.dataset.performanceMode==='performance'){if(active){active.style.removeProperty('--sl-art-x');active.style.removeProperty('--sl-art-y');active=null;}return;}
   const card=event.target.closest(selector);
   if(!card)return;
   if(active!==card){if(active)active.style.removeProperty('--sl-art-x');if(active)active.style.removeProperty('--sl-art-y');active=card}
