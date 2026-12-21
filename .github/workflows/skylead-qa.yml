@@ -20,15 +20,15 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout source under test
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 24
       - name: Install browser test runtime
-        run: npm install --no-save --package-lock=false playwright
+        run: npm install --no-save --package-lock=false playwright@1.66.1
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Run static code and question-bank audit
