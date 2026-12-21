@@ -1664,6 +1664,7 @@ function closeExamHistory(){
 }
 function renderExamHistory(){
  const list=$('examHistoryList');list.replaceChildren();const history=readExamHistory();updateExamHistoryCount();
+ const changeUserButton=$('changeHistoryUser');if(changeUserButton)changeUserButton.textContent='Active user: '+(getActiveUserName()||'Not set')+' · Change';
  if(!history.length){const empty=document.createElement('div');empty.className='exam-history-empty';empty.innerHTML='<strong>No completed attempts yet</strong><p>Finish a practice session or mock exam and it will appear here.</p>';list.append(empty);return;}
  history.forEach(record=>{
   const card=document.createElement('article');card.className='exam-history-card';
