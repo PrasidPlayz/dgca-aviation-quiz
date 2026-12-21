@@ -4,7 +4,7 @@ on:
   push:
     branches: [production, main]
   pull_request:
-    branches: [main]
+    branches: [production, main]
   workflow_dispatch:
 
 concurrency:
