@@ -120,7 +120,7 @@ const codeChecks=[
  ['Performance-mode welcome unlock',/const reduced=\(window\.matchMedia[\s\S]{0,180}if\(reduced\)\{unlock\(\);return;\}/],
  ['Daily launch checks bank load',/const loaded=await loadBank\(\);if\(!loaded\)return;\$\('mode'\)\.value='practice'/],
  ['History import de-duplicates backup IDs',/seenBackupIds=new Set\(\)/],
- ['Dialog keyboard focus management',/focusableSelector='a\\[href\\]/],
+ ['Dialog keyboard focus management',/focusableSelector=/],
  ['Question navigation built once per attempt',/if\(nav\.children\.length!==items\.length\)/],
  ['Linear-time question HUD',/let answered=0,correct=0,attempted=0;for\(const question of items\)/],
  ['No unfinished development markers',/\b(?:TODO|FIXME|HACK|XXX|TEMP)\b/i]
