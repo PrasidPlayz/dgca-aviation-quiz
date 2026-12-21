@@ -54,7 +54,12 @@ try{
   await page.locator('[data-mode="practice"]').click();
   await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
   if(await page.locator('#opts .option').count()!==4)throw Error('Expected four options');
+  const navigatorCount=await page.evaluate(()=>{window.__qaNavigatorNodes=[...document.querySelectorAll('#nav button')];return window.__qaNavigatorNodes.length;});
+  if(navigatorCount!==200)throw Error('Expected 200 navigator buttons, found '+navigatorCount);
   await page.locator('#opts .option').first().click();
+  const navigatorReused=await page.evaluate(()=>window.__qaNavigatorNodes.every((node,index)=>node===document.querySelectorAll('#nav button')[index]));
+  if(!navigatorReused)throw Error('Question navigator rebuilt its buttons after an answer');
+  if(await page.locator('#nav button[aria-current="step"]').count()!==1)throw Error('Navigator does not expose one active question to assistive technology');
   if(!await page.locator('#feedback').isVisible())throw Error('Practice feedback missing');
   if(!(await page.locator('#feedback').innerText()).trim())throw Error('Feedback empty');
   await page.locator('#next').click();
@@ -175,9 +180,11 @@ try{
   if(!utilityPanel||Math.abs((utilityPanel.x+utilityPanel.width/2)-viewport.width/2)>3)throw Error('Utility panel is not centred in the viewport');
   await page.locator('#slUtilitiesDrawer [data-utility-action="patches"]').click();
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
-  await page.locator('.sl-patch-entry').nth(14).waitFor({state:'attached',timeout:15000});
+  const expectedNotes=await page.evaluate(async()=>{const response=await fetch('patch-notes.json');if(!response.ok)throw Error('Patch-notes manifest could not be read');return (await response.json()).notes.length;});
+  if(!Number.isInteger(expectedNotes)||expectedNotes<1)throw Error('Patch-notes manifest has no entries');
+  await page.locator('.sl-patch-entry').nth(expectedNotes-1).waitFor({state:'attached',timeout:15000});
   const renderedNotes=await page.locator('.sl-patch-entry').count();
-  if(renderedNotes!==15)throw Error('Expected fifteen major release notes, found '+renderedNotes);
+  if(renderedNotes!==expectedNotes)throw Error('Expected '+expectedNotes+' major release notes, found '+renderedNotes);
   if(!await page.locator('.sl-patch-entry h3').filter({hasText:'History backup and restore'}).count())throw Error('Latest history release note is missing');
   await page.locator('#slPatchClose').click();
   await page.locator('[data-open-utilities]:visible').first().click();
