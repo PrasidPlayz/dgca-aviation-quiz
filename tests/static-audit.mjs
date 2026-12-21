@@ -37,6 +37,7 @@ const missingFiles=unique(localRefs.filter(file=>!fs.existsSync(path.join(root,f
 if(missingFiles.length)fail('Local asset references',missingFiles.join(', '));else pass('Local asset references',unique(localRefs).length+' unique files');
 
 let total=0,cpl=0,atpl=0;
+const crossBankStems=new Map(),repeatedExplanationBanks=[];
 for(const file of banks){
  const full=path.join(root,file);
  if(!fs.existsSync(full)){fail('Question bank '+file,'File missing');continue;}
@@ -44,14 +45,15 @@ for(const file of banks){
  const qs=bank.questions;
  if(!Array.isArray(qs)||!qs.length){fail('Question bank '+file,'questions must be a non-empty array');continue;}
  total+=qs.length;if(file.startsWith('cpl-'))cpl+=qs.length;else atpl+=qs.length;
- const problems=[],seen=new Set(),qids=new Set(qs.map(q=>q.id)),sectionIds=new Set(),coveredIds=new Map(),stems=new Map(),answerCounts={A:0,B:0,C:0,D:0};
+ const problems=[],seen=new Set(),qids=new Set(qs.map(q=>q.id)),sectionIds=new Set(),coveredIds=new Map(),stems=new Map(),explanations=new Map(),answerCounts={A:0,B:0,C:0,D:0};
  const normalize=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  for(let i=0;i<qs.length;i++){
   const q=qs[i],label='Q'+(q.id??i+1),stem=normalize(q.question);
   if(!Number.isInteger(q.id)||seen.has(q.id))problems.push(label+': missing/duplicate ID');seen.add(q.id);
   if(q.id!==i+1)problems.push(label+': ID sequence gap');
   if(typeof q.question!=='string'||!q.question.trim())problems.push(label+': empty question');
-  if(stem){if(stems.has(stem))problems.push(label+': duplicate question stem with Q'+stems.get(stem));else stems.set(stem,q.id);}
+  if(stem){if(stems.has(stem))problems.push(label+': duplicate question stem with Q'+stems.get(stem));else stems.set(stem,q.id);const matches=crossBankStems.get(stem)||[];matches.push(file+':Q'+q.id);crossBankStems.set(stem,matches);}
+  const explanation=normalize(q.explanation);if(explanation){const ids=explanations.get(explanation)||[];ids.push(q.id);explanations.set(explanation,ids);}
   if(!Array.isArray(q.options)||q.options.length!==4)problems.push(label+': not four options');
   else{const vals=q.options.map(o=>o&&o.value);if(new Set(vals).size!==4)problems.push(label+': duplicate option keys');if(!['A','B','C','D'].every(key=>vals.includes(key)))problems.push(label+': option keys must be A/B/C/D');if(!vals.includes(q.answer))problems.push(label+': invalid answer key');if(q.options.some(o=>!o||typeof o.label!=='string'||!o.label.trim()))problems.push(label+': empty option label');}
   if(answerCounts[q.answer]!==undefined)answerCounts[q.answer]++;
@@ -83,6 +85,15 @@ for(const file of banks){
 if(cpl!==600)fail('CPL total','Expected 600, found '+cpl);else pass('CPL total',String(cpl));
 if(atpl!==1550)fail('ATPL total','Expected 1550, found '+atpl);else pass('ATPL total',String(atpl));
 if(total!==2150)fail('Overall total','Expected 2150, found '+total);else pass('Overall total',String(total));
+const crossBankDuplicates=[...crossBankStems].filter(([,matches])=>matches.length>1);
+if(crossBankDuplicates.length)console.warn('REVIEW Cross-bank question-stem overlap ('+crossBankDuplicates.length+' groups): '+crossBankDuplicates.map(([stem,matches])=>stem+' ['+matches.join(', ')+']').join(' | '));
+if(repeatedExplanationBanks.length)console.warn('REVIEW Repeated explanations: '+repeatedExplanationBanks.join(' | '));
+try{
+ const readme=fs.readFileSync(path.join(root,'README.md'),'utf8');
+ const missingFromReadme=banks.filter(file=>!readme.includes('`'+file+'`'));
+ if(missingFromReadme.length)fail('README bank inventory',missingFromReadme.join(', '));else pass('README bank inventory',banks.length+' question-bank files documented');
+}catch(error){fail('README bank inventory',error.message);}
+
 try{
  const index=JSON.parse(fs.readFileSync(path.join(root,'atpl-question-bank-index.json'),'utf8'));
  for(const subject of index.subjects||[]){
