@@ -1,4 +1,4 @@
-name: SkyLead QA
+name: SkyLead QA (PR head)
 
 on:
   push:
