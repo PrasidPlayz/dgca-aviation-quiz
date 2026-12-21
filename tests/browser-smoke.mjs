@@ -15,6 +15,15 @@ try{
   if(!await page.locator('#welcomeEnter').isDisabled())throw Error('Enter should be disabled before acceptance');
   await page.locator('#openWelcomeTerms').click();
   if(!await page.locator('#welcomeTermsDialog').isVisible())throw Error('Terms modal did not open');
+  const focusTargets=await page.evaluate(()=>{
+   const layer=document.querySelector('#welcomeTermsDialog'),selector='a[href],area[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+   return Array.from(layer.querySelectorAll(selector)).filter(element=>element.getClientRects().length>0&&element.getAttribute('aria-hidden')!=='true').map(element=>element.id);
+  });
+  if(focusTargets.length<2)throw Error('Terms modal does not expose enough keyboard controls to test focus trapping');
+  await page.keyboard.press('Shift+Tab');
+  if(await page.evaluate(()=>document.activeElement.id)!==focusTargets[focusTargets.length-1])throw Error('Shift+Tab escaped the modal from its initial dialog focus');
+  await page.keyboard.press('Tab');
+  if(await page.evaluate(()=>document.activeElement.id)!==focusTargets[0])throw Error('Tab did not wrap to the first modal control');
   await page.locator('#closeWelcomeTerms').click();
   await page.locator('.welcome-checkmark').click();
   if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Visible terms checkbox did not toggle');
