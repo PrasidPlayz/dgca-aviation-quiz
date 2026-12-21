@@ -1975,9 +1975,9 @@ async function skyleadTransition(title,tone,phase,onCovered){
  </section>
 </div>
 <script>
-/* Static release checker. Update this version alongside patch-notes.json for each release. */
+/* Release checker: patch-notes.json is the release manifest. Bump both versions for every production release. */
 (function(){
- const CURRENT_VERSION='2026.12.16.20';
+ const CURRENT_VERSION='2026.12.21.01';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
@@ -1999,7 +1999,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   status.textContent=message||'';
   status.classList.toggle('is-error',!!error);
  }
- function showDot(show){dot.hidden=!show}
+ function showDot(show){if(dot)dot.hidden=!show}
  function openPopover(){
   pop.classList.add('is-open');pop.setAttribute('aria-hidden','false');tab.setAttribute('aria-expanded','true');
  }
@@ -2008,11 +2008,11 @@ async function skyleadTransition(title,tone,phase,onCovered){
  }
  async function loadRelease(force){
   const url=new URL(releaseUrl.href);
-  if(force)url.searchParams.set('check',String(Date.now()));
-  const response=await fetch(url.href,{cache:'no-store',headers:{'Accept':'application/json'}});
-  if(!response.ok)throw new Error('Release information could not be reached.');
+  if(force)url.searchParams.set('refresh',String(Date.now()));
+  const response=await fetch(url.href,{cache:'no-store',headers:{'Accept':'application/json','Cache-Control':'no-cache'}});
+  if(!response.ok)throw new Error('Release notes could not be reached (HTTP '+response.status+').');
   const data=await response.json();
-  if(!data||typeof data.version!=='string'||!Array.isArray(data.notes))throw new Error('Release information is invalid.');
+  if(!data||typeof data.version!=='string'||!Array.isArray(data.notes)||!data.notes.every(n=>n&&typeof n.title==='string'&&typeof n.description==='string'))throw new Error('Release notes file is invalid.');
   releaseData=data;
   const seen=localStorage.getItem('skylead-release-seen')||'';
   showDot(data.version!==seen);
@@ -2035,11 +2035,24 @@ async function skyleadTransition(title,tone,phase,onCovered){
  async function openPatchNotes(){
   closePopover();patchOverlay.hidden=false;document.body.style.overflow='hidden';
   patchDialog&&patchDialog.focus();
-  try{const data=releaseData||await loadRelease(false);renderPatchNotes(data);localStorage.setItem('skylead-release-seen',data.version);showDot(false);}
-  catch(error){patchList.replaceChildren();const empty=document.createElement('div');empty.className='sl-patch-empty';empty.textContent='Patch notes are temporarily unavailable. Please try again later.';patchList.append(empty);}
+  patchList.replaceChildren();
+  const loading=document.createElement('div');loading.className='sl-patch-empty';loading.textContent='Loading the latest patch notes…';patchList.append(loading);
+  try{
+   const data=await loadRelease(true);
+   renderPatchNotes(data);
+   localStorage.setItem('skylead-release-seen',data.version);
+   showDot(false);
+  }catch(error){
+   patchList.replaceChildren();const empty=document.createElement('div');empty.className='sl-patch-empty';empty.textContent='Patch notes could not be refreshed. '+(error&&error.message?error.message:'Check your connection and try again.');patchList.append(empty);
+  }
  }
  function closePatchNotes(){
   patchOverlay.hidden=true;document.body.style.overflow='';tab.focus();
+ }
+ function refreshHostedPage(){
+  const url=new URL(location.href);
+  url.searchParams.set('skylead-refresh',String(Date.now()));
+  location.replace(url.href);
  }
  tab.addEventListener('click',()=>pop.classList.contains('is-open')?closePopover():openPopover());
  document.getElementById('slReleaseClose')?.addEventListener('click',closePopover);
@@ -2047,33 +2060,35 @@ async function skyleadTransition(title,tone,phase,onCovered){
  document.getElementById('slPatchClose')?.addEventListener('click',closePatchNotes);
  patchOverlay.addEventListener('click',event=>{if(event.target===patchOverlay)closePatchNotes()});
  check.addEventListener('click',async()=>{
-  if(check.dataset.action==='refresh'){location.reload();return;}
-  check.disabled=true;check.dataset.action='check';check.querySelector('span').textContent='Checking…';setStatus('Checking the release manifest…');
+  if(check.dataset.action==='refresh'){refreshHostedPage();return;}
+  check.disabled=true;check.dataset.action='check';check.querySelector('span').textContent='Checking…';setStatus('Checking the live website and release notes…');
   try{
    const data=await loadRelease(true);
    const liveUrl=new URL('index.html',document.baseURI);
    liveUrl.searchParams.set('version-check',String(Date.now()));
-   const liveResponse=await fetch(liveUrl.href,{cache:'no-store',headers:{'Accept':'text/html'}});
-   if(!liveResponse.ok)throw new Error('The live website version could not be reached.');
+   const liveResponse=await fetch(liveUrl.href,{cache:'no-store',headers:{'Accept':'text/html','Cache-Control':'no-cache'}});
+   if(!liveResponse.ok)throw new Error('The live website could not be reached (HTTP '+liveResponse.status+').');
    const liveHtml=await liveResponse.text();
-   const liveMatch=liveHtml.match(/CURRENT_VERSION\s*=\s*['"]([^'"]+)['"]/);
+   const liveMatch=liveHtml.match(/const CURRENT_VERSION\s*=\s*['"]([^'"]+)['"]/);
    if(!liveMatch)throw new Error('The live website version could not be read.');
    const liveVersion=liveMatch[1];
    if(liveVersion!==CURRENT_VERSION){
-    setStatus('Update available: live version '+liveVersion+' · this page '+CURRENT_VERSION+'. Refresh to load the latest site.');
-    check.querySelector('span').textContent='Refresh page';
+    setStatus('A newer website is available (v'+liveVersion+'). Refresh to load it.');
+    check.querySelector('span').textContent='Refresh website';
     check.dataset.action='refresh';
    }else if(data.version!==CURRENT_VERSION){
-    setStatus('Release notes show '+data.version+', but the live website is still '+liveVersion+'. The update has not reached the site yet.');
+    setStatus('The release notes and website version do not match. A new deployment may be pending. Try again shortly.',true);
     check.querySelector('span').textContent='Check again';
     check.dataset.action='check';
    }else{
-    setStatus('You’re up to date.');
+    setStatus('You’re up to date. Website and release notes are both v'+CURRENT_VERSION+'.');
     check.querySelector('span').textContent='Check again';
     check.dataset.action='check';
    }
-  }catch(error){setStatus('Update check failed: '+(error&&error.message?error.message:'Please check your connection and try again.'),true);check.querySelector('span').textContent='Try again';check.dataset.action='check';}
-  finally{check.disabled=false}
+  }catch(error){
+   setStatus('Update check failed: '+(error&&error.message?error.message:'Please check your connection and try again.'),true);
+   check.querySelector('span').textContent='Try again';check.dataset.action='check';
+  }finally{check.disabled=false}
  });
  document.addEventListener('keydown',event=>{
   if(event.key==='Escape'){
@@ -2085,5 +2100,4 @@ async function skyleadTransition(title,tone,phase,onCovered){
   if(pop.classList.contains('is-open')&&!pop.contains(event.target)&&!tab.contains(event.target))closePopover();
  });
  loadRelease(false).catch(()=>{});
-})();
-</script></body></html>
+})();</script></body></html>
