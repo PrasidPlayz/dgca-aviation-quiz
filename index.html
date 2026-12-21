@@ -1945,7 +1945,7 @@ function missionIcon(title){const t=title.toLowerCase();if(/airspeed|altimeter|m
   $('dailyQuestionMet').textContent='Daily questions could not be loaded.';
  }
 }
-function renderAchievements(c,total){function renderAchievements(c,total){
+function renderAchievements(c,total){
  const key='dgcaQuizMilestonesV1';
  const defaults={attempts:0,qualifiedAttempts:0,bestQualified:0,questionsAnswered:0};
  let prior=defaults;
@@ -2003,7 +2003,25 @@ function importExamHistoryFile(file){
    const backup=JSON.parse(String(reader.result||''));
    if(!backup||backup.format!=='skylead-exam-history'||backup.version!==1||!Array.isArray(backup.attempts))throw new Error('This is not a valid SkyLead history backup.');
    if(backup.attempts.length>10000)throw new Error('This backup contains too many records.');
-   const seenBackupIds=new Set();const valid=backup.attempts.filter(record=>{if(!record||typeof record!=='object'||Array.isArray(record)||typeof record.id!=='string'||!record.id.trim()||record.id.length>128||typeof record.completedAt!=='string'||Number.isNaN(Date.parse(record.completedAt))||typeof record.subject!=='string'||record.subject.length>64||!Array.isArray(record.missedQuestions)||!Number.isFinite(Number(record.percentage))||Number(record.percentage)<0||Number(record.percentage)>100||!Number.isInteger(record.questionCount)||record.questionCount<1||record.questionCount>250||![record.correct,record.wrong,record.skipped].every(value=>Number.isInteger(value)&&value>=0)||record.correct+record.wrong+record.skipped!==record.questionCount||record.missedQuestions.length!==record.wrong+record.skipped||seenBackupIds.has(record.id))return false;seenBackupIds.add(record.id);return true;});
+   const seenBackupIds=new Set();
+   const isValidMissedQuestion=question=>{
+    if(!question||typeof question!=='object'||Array.isArray(question)||!Number.isInteger(question.id)||!Number.isInteger(question.section)||typeof question.question!=='string'||!question.question.trim()||question.question.length>3000||typeof question.answer!=='string'||typeof question.explanation!=='string'||!Array.isArray(question.options)||question.options.length!==4)return false;
+    const values=question.options.map(option=>option&&option.value);
+    if(values.some(value=>typeof value!=='string'||!value)||new Set(values).size!==4||values.some(value=>!['A','B','C','D'].includes(value))||!values.includes(question.answer))return false;
+    if(question.options.some(option=>!option||typeof option.label!=='string'||!option.label.trim()||option.label.length>2000))return false;
+    if(question.selectedAnswer!==null&&(typeof question.selectedAnswer!=='string'||!values.includes(question.selectedAnswer)||question.selectedAnswer===question.answer))return false;
+    return question.sectionTitle===undefined||typeof question.sectionTitle==='string';
+   };
+   const valid=backup.attempts.filter(record=>{
+    if(!record||typeof record!=='object'||Array.isArray(record)||typeof record.id!=='string'||!record.id.trim()||record.id.length>128||seenBackupIds.has(record.id)||typeof record.completedAt!=='string'||Number.isNaN(Date.parse(record.completedAt))||typeof record.subject!=='string'||!record.subject.trim()||record.subject.length>64||!Array.isArray(record.missedQuestions)||!Number.isFinite(Number(record.percentage))||Number(record.percentage)<0||Number(record.percentage)>100||!Number.isInteger(record.questionCount)||record.questionCount<1||record.questionCount>250||![record.correct,record.wrong,record.skipped].every(value=>Number.isInteger(value)&&value>=0)||record.correct+record.wrong+record.skipped!==record.questionCount||record.missedQuestions.length!==record.wrong+record.skipped)return false;
+    if(record.level!==undefined&&!['cpl','atpl'].includes(record.level))return false;
+    if(record.mode!==undefined&&!['exam','practice','randomizer'].includes(record.mode))return false;
+    if(record.userName!==undefined&&(typeof record.userName!=='string'||record.userName.length>40))return false;
+    const missedIds=new Set();
+    if(!record.missedQuestions.every(question=>{if(!isValidMissedQuestion(question)||missedIds.has(question.id))return false;missedIds.add(question.id);return true;}))return false;
+    seenBackupIds.add(record.id);
+    return true;
+   });
    if(valid.length!==backup.attempts.length)throw new Error('Some records are invalid. Nothing was imported.');
    const current=readExamHistory();const existing=new Set(current.map(record=>record.id));
    const incoming=[];for(const record of valid){if(!existing.has(record.id)){existing.add(record.id);incoming.push(record);}}
@@ -2035,7 +2053,7 @@ function renderExamHistory(){
   const card=document.createElement('article');card.className='exam-history-card';
   const copy=document.createElement('div');const title=document.createElement('h3');title.textContent=record.subjectName||record.subject||'Training attempt';
   const meta=document.createElement('div');meta.className='exam-history-meta';const date=new Date(record.completedAt);const dateText=Number.isNaN(date.getTime())?'Date unavailable':new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short'}).format(date);
-  [('BY · '+(record.userName||'Name not recorded')) ,dateText,(record.level||'cpl').toUpperCase(),(record.mode||'exam').toUpperCase(),record.questionCount+' questions',record.wrong+' incorrect · '+record.skipped+' unanswered'].forEach((value,index)=>{const span=document.createElement('span');span.textContent=value;if(index===0)span.className='exam-history-user';meta.append(span)});
+  [('BY · '+(record.userName||'Name not recorded')) ,dateText,String(record.level||'cpl').toUpperCase(),String(record.mode||'exam').toUpperCase(),record.questionCount+' questions',record.wrong+' incorrect · '+record.skipped+' unanswered'].forEach((value,index)=>{const span=document.createElement('span');span.textContent=value;if(index===0)span.className='exam-history-user';meta.append(span)});
   copy.append(title,meta);const side=document.createElement('div');side.className='exam-history-actions';const score=document.createElement('div');score.className='exam-history-score';score.textContent=Number(record.percentage||0).toFixed(1)+'%';side.append(score);
   const reviewButton=document.createElement('button');reviewButton.type='button';reviewButton.textContent='Review mistakes';reviewButton.dataset.historyReview=record.id;
   const deleteButton=document.createElement('button');deleteButton.type='button';deleteButton.className='exam-history-delete';deleteButton.textContent='Delete';deleteButton.dataset.historyDelete=record.id;
@@ -2045,8 +2063,8 @@ function renderExamHistory(){
 function showExamHistoryReview(id){
  const record=readExamHistory().find(item=>item.id===id);if(!record)return;
  $('examHistoryReviewTitle').textContent=(record.subjectName||record.subject||'Attempt')+' · '+Number(record.percentage||0).toFixed(1)+'%';
- $('examHistoryReviewMeta').textContent='Taken by '+(record.userName||'Name not recorded')+' · '+(record.level||'cpl').toUpperCase()+' · '+(record.mode||'exam').toUpperCase()+' · '+record.correct+' correct · '+record.wrong+' incorrect · '+record.skipped+' unanswered';
- const container=$('examHistoryQuestions');container.replaceChildren();const missed=Array.isArray(record.missedQuestions)?record.missedQuestions:[];
+ $('examHistoryReviewMeta').textContent='Taken by '+(record.userName||'Name not recorded')+' · '+String(record.level||'cpl').toUpperCase()+' · '+String(record.mode||'exam').toUpperCase()+' · '+record.correct+' correct · '+record.wrong+' incorrect · '+record.skipped+' unanswered';
+ const container=$('examHistoryQuestions');container.replaceChildren();const missed=Array.isArray(record.missedQuestions)?record.missedQuestions.filter(question=>question&&typeof question==='object'&&!Array.isArray(question)):[];
  if(!missed.length){const perfect=document.createElement('div');perfect.className='exam-history-empty';perfect.textContent='Perfect attempt. No incorrect or unanswered questions to review.';container.append(perfect);}
  missed.forEach((q,index)=>{
   const row=document.createElement('article');row.className='exam-history-question';const status=document.createElement('div');const skipped=!q.selectedAnswer;status.className='missed-status '+(skipped?'skipped':'wrong');status.textContent=skipped?'Unanswered':'Incorrect';
@@ -2054,7 +2072,7 @@ function showExamHistoryReview(id){
   const picked=document.createElement('p');picked.className='answer-line';picked.textContent='Your answer: '+(q.selectedAnswer||'Not answered');
   const correct=document.createElement('p');correct.className='answer-line correct';correct.textContent='Correct answer: '+q.answer;
   row.append(status,heading,picked,correct);
-  (q.options||[]).forEach(option=>{const line=document.createElement('div');line.className='history-option'+(option.value===q.answer?' is-correct':'')+(option.value===q.selectedAnswer&&option.value!==q.answer?' is-picked-wrong':'');line.textContent=option.value+'. '+option.label;row.append(line)});
+  (Array.isArray(q.options)?q.options:[]).filter(option=>option&&typeof option==='object').forEach(option=>{const line=document.createElement('div');line.className='history-option'+(option.value===q.answer?' is-correct':'')+(option.value===q.selectedAnswer&&option.value!==q.answer?' is-picked-wrong':'');line.textContent=String(option.value||'')+'. '+String(option.label||'');row.append(line)});
   if(q.explanation){const explanation=document.createElement('p');explanation.className='small';explanation.textContent='Explanation: '+q.explanation;row.append(explanation)}
   container.append(row);
  });
