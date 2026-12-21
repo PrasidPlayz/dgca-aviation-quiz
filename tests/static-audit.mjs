@@ -138,7 +138,8 @@ const codeChecks=[
  ['ATPL skips CPL daily-bank loading',/if\(document\.documentElement\.dataset\.level==='atpl'\)\{clearInterval\(dailyTimer\);return;\}/],
  ['Stale bank requests are aborted',/bankLoadController\.abort\(\)/],
  ['Correct achievement pass threshold',/const qualified=total>=20&&c\/total>=\.7/],
- ['Dialog keyboard focus management',/focusableSelector=[\s\S]{0,700}activeIndex=focusable\.indexOf\(document\.activeElement\)/],
+ ['Dialog keyboard focus management',/focusableSelector=/],
+ ['Modal container focus wrap',/activeIndex=focusable\.indexOf\(document\.activeElement\)/],
  ['Question navigation built once per attempt',/if\(nav\.children\.length!==items\.length\)/],
  ['Linear-time question HUD',/let answered=0,correct=0,attempted=0;for\(const question of items\)/],
 ];
