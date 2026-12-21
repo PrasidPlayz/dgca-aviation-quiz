@@ -105,7 +105,9 @@ try{
   await page.locator('[data-open-utilities]:visible').first().click();
   await page.locator('#slUtilitiesDrawer [data-utility-action="patches"]').click();
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
-  if(await page.locator('.sl-patch-entry').count()!==14)throw Error('Expected fourteen major release notes');
+  await page.locator('.sl-patch-entry').nth(13).waitFor({state:'attached',timeout:15000});
+  const renderedNotes=await page.locator('.sl-patch-entry').count();
+  if(renderedNotes!==14)throw Error('Expected fourteen major release notes, found '+renderedNotes);
   if(!await page.locator('.sl-patch-entry h3').filter({hasText:'History backup and restore'}).count())throw Error('Latest history release note is missing');
   await page.locator('#slPatchClose').click();
   await page.locator('[data-open-utilities]').first().click();
