@@ -1278,6 +1278,14 @@ html[data-level="atpl"] .sl-menu-open{border-color:#79434a;background:rgba(51,23
 @media(max-width:650px){.sl-menu-open{min-height:37px;padding:8px 10px}.sl-utilities-drawer{padding:20px 15px 16px}.sl-settings-dialog{padding:19px}.sl-mode-options{grid-template-columns:1fr}.sl-mode-options button{min-height:70px}.sl-settings-foot{align-items:flex-start}.launch-hub-actions{gap:9px}}
 @media(prefers-reduced-motion:reduce){.sl-utilities-drawer{transition:none}.sl-utilities-backdrop,.sl-settings-overlay{-webkit-backdrop-filter:none;backdrop-filter:none}}
 .sl-release-tab,.exam-history-toolbar{display:none!important}
+/* Utility centre: compact centred panel, not a side drawer. */
+.sl-utilities-drawer{top:50%;left:50%;right:auto;width:min(620px,calc(100vw - 32px));height:auto;max-height:min(760px,88dvh);padding:26px;background:linear-gradient(155deg,#12253a,#091522 72%);border:1px solid #31516e;border-radius:24px;box-shadow:0 28px 100px #000b;transform:translate(-50%,-47%) scale(.98);opacity:0;visibility:hidden;transition:opacity .2s ease,transform .24s cubic-bezier(.2,.75,.25,1),visibility .2s;}
+.sl-utilities-drawer.is-open{transform:translate(-50%,-50%) scale(1);opacity:1;visibility:visible}
+.sl-utilities-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}
+.sl-utilities-nav button,.sl-utilities-nav a{min-height:72px;padding:12px}
+.sl-utilities-bottom{margin-top:0}
+@media(max-width:560px){.sl-utilities-drawer{width:calc(100vw - 24px);max-height:88dvh;padding:20px 15px 16px;border-radius:19px}.sl-utilities-nav{grid-template-columns:1fr;gap:8px;margin:18px 0}.sl-utilities-nav button,.sl-utilities-nav a{min-height:62px}}
+@media(prefers-reduced-motion:reduce){.sl-utilities-drawer{transition:none}}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -2146,6 +2154,8 @@ async function skyleadTransition(title,tone,phase,onCovered){
  document.addEventListener('click',event=>{
   if(pop.classList.contains('is-open')&&!pop.contains(event.target)&&!tab.contains(event.target))closePopover();
  });
+ window.skyleadOpenUpdates=openPopover;
+ window.skyleadOpenPatchNotes=openPatchNotes;
  loadRelease(false).catch(()=>{});
 })();</script><script>
 /* Settings controls use the same device-level preference as the performance profile. */
@@ -2168,6 +2178,6 @@ async function skyleadTransition(title,tone,phase,onCovered){
  document.querySelectorAll("[data-open-settings]").forEach(b=>b.addEventListener("click",openSettings));document.querySelectorAll("[data-close-settings]").forEach(b=>b.addEventListener("click",closeSettings));
  settings.addEventListener("click",e=>{if(e.target===settings)closeSettings();});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!settings.hidden)closeSettings();else if(!backdrop.hidden)closeDrawer();}});
- document.querySelectorAll("[data-utility-action]").forEach(b=>b.addEventListener("click",()=>{const action=b.dataset.utilityAction;closeDrawer();if(action==="history")document.getElementById("examHistoryTab")?.click();if(action==="updates")document.getElementById("slReleaseTab")?.click();if(action==="patches"){document.getElementById("slReleaseTab")?.click();setTimeout(()=>document.getElementById("slOpenPatchNotes")?.click(),0);}if(action==="credits"){const target=document.getElementById("attributionTitle");target?.scrollIntoView({behavior:"smooth",block:"start"});}if(action==="support"){const target=document.querySelector(".support");target?.scrollIntoView({behavior:"smooth",block:"center"});}}));
+ document.querySelectorAll("[data-utility-action]").forEach(b=>b.addEventListener("click",()=>{const action=b.dataset.utilityAction;closeDrawer();if(action==="history")document.getElementById("examHistoryTab")?.click();if(action==="updates")window.skyleadOpenUpdates?.();if(action==="patches")window.skyleadOpenPatchNotes?.();if(action==="credits"){const target=document.getElementById("attributionTitle");target?.scrollIntoView({behavior:"smooth",block:"start"});}if(action==="support"){const target=document.querySelector(".support");target?.scrollIntoView({behavior:"smooth",block:"center"});}}));
 })();
 </script></body></html>
