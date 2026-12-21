@@ -172,11 +172,11 @@ try{
   await page.locator('#welcomeGate').waitFor({state:'visible'});
   await page.locator('#welcomeEnter').click();await page.locator('#launchHub').waitFor({state:'visible'});
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
-  const atplResumeVisible=await page.locator('#resume').isVisible();
-  if(!atplResumeVisible){const state=await page.evaluate(()=>({level:document.documentElement.dataset.level,subject:document.getElementById('subject').value,storedLevel:localStorage.getItem('dgcaTrainingLevel'),lastAtplSubject:localStorage.getItem('dgcaLastSubject_atpl'),savedAtplAttempt:localStorage.getItem('dgcaQuizAttemptV2_atpl-navigation')}));throw Error('ATPL resume button hidden after reload: '+JSON.stringify(state));}
-  if(await page.locator('#subject').inputValue()!=='atpl-navigation')throw Error('ATPL resume loaded the wrong subject after reload');
-  await page.locator('#resume').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
-  if(!await page.locator('#opts .option.selected').count())throw Error('ATPL saved answer was not restored');
+  if(await page.locator('#subject').inputValue()!=='atpl-navigation')throw Error('ATPL startup selected the wrong subject after reload');
+  await page.locator('[data-atpl-subject="Air Navigation"]').click();
+  await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  if(!(await page.locator('#count').innerText()).includes('200'))throw Error('ATPL saved subject did not reopen its 200-question bank');
+  if(!await page.locator('#opts .option.selected').count())throw Error('ATPL saved answer was not restored from its subject card');
   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
   await page.locator('[data-level-choice="cpl"]').click();
   await page.waitForFunction(()=>document.documentElement.dataset.level==='cpl');
