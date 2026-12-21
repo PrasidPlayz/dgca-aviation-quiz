@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.21.02",
+  "version": "2026.12.21.03",
   "publishedAt": "2026-12-21",
   "notes": [
+    {
+      "type": "Navigation",
+      "publishedAt": "2026-12-21",
+      "title": "Utility drawer and central settings",
+      "description": "Extra actions such as exam history, updates, patch notes, About, credits and creator support are grouped in one side drawer. Appearance preferences, including Performance and Quality Mode, now live in Settings."
+    },
     {
       "type": "Performance",
       "publishedAt": "2026-12-21",
