@@ -27,6 +27,22 @@ try{
   }
   await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
   if(await page.locator('#home').isVisible())throw Error('Question banks should remain hidden behind hub');
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance was not remembered after reload');
+  if(await page.locator('#welcomeEnter').isDisabled())throw Error('Remembered acceptance did not unlock Continue');
+  const visibleMenus=await page.locator('[data-open-utilities]:visible').count();
+  if(visibleMenus)throw Error('App menu must be hidden on the welcome / Terms screen ('+visibleMenus+' visible)');
+  if(await page.locator('#slReleaseTab:visible').count())throw Error('Release menu must be hidden on the welcome / Terms screen');
+  await page.locator('#welcomeEnter').click();
+  await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
+  await page.evaluate(()=>localStorage.removeItem('skyleadTermsAcceptedVersion'));
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  if(await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance should be requested again after stored consent is cleared');
+  await page.locator('.welcome-checkmark').click();
+  await page.locator('#welcomeEnter').click();
+  await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
  });
  await check('CPL practice, feedback, finish and review',async()=>{
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
@@ -109,9 +125,9 @@ try{
   if(!utilityPanel||Math.abs((utilityPanel.x+utilityPanel.width/2)-viewport.width/2)>3)throw Error('Utility panel is not centred in the viewport');
   await page.locator('#slUtilitiesDrawer [data-utility-action="patches"]').click();
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
-  await page.locator('.sl-patch-entry').nth(13).waitFor({state:'attached',timeout:15000});
+  await page.locator('.sl-patch-entry').nth(14).waitFor({state:'attached',timeout:15000});
   const renderedNotes=await page.locator('.sl-patch-entry').count();
-  if(renderedNotes!==14)throw Error('Expected fourteen major release notes, found '+renderedNotes);
+  if(renderedNotes!==15)throw Error('Expected fifteen major release notes, found '+renderedNotes);
   if(!await page.locator('.sl-patch-entry h3').filter({hasText:'History backup and restore'}).count())throw Error('Latest history release note is missing');
   await page.locator('#slPatchClose').click();
   await page.locator('[data-open-utilities]:visible').first().click();
@@ -139,6 +155,8 @@ try{
  await check('Mobile launch hub transparency and credit layout',async()=>{
   for(const width of [320,360,390,430]){
    await page.setViewportSize({width,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
+   await page.evaluate(()=>localStorage.removeItem('skyleadTermsAcceptedVersion'));
+   await page.reload({waitUntil:'domcontentloaded'});
    await page.locator('.welcome-checkmark').click();await page.locator('#welcomeEnter').click();
    if(await page.locator('#identityGate').isVisible()){
     await page.locator('#identityName').fill('SkyLead QA');

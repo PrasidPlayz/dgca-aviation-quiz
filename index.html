@@ -1288,6 +1288,11 @@ html[data-level="atpl"] .sl-menu-open{border-color:#79434a;background:rgba(51,23
 .sl-utilities-bottom{margin-top:0}
 @media(max-width:560px){.sl-utilities-drawer{width:calc(100vw - 24px);max-height:88dvh;padding:20px 15px 16px;border-radius:19px}.sl-utilities-nav{grid-template-columns:1fr;gap:8px;margin:18px 0}.sl-utilities-nav button,.sl-utilities-nav a{min-height:62px}}
 @media(prefers-reduced-motion:reduce){.sl-utilities-drawer{transition:none}}
+/* Keep app navigation out of the welcome / Terms screen until consent is complete. */
+body:has(#welcomeGate:not([hidden])) .sl-menu-open,
+body:has(#welcomeGate:not([hidden])) .app-menu-open,
+body:has(#welcomeGate:not([hidden])) [data-open-utilities],
+body:has(#welcomeGate:not([hidden])) #slReleaseTab{display:none!important}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1881,8 +1886,10 @@ async function skyleadTransition(title,tone,phase,onCovered){
 })();
 
 
-/* Welcome gate: require explicit Terms of Service acceptance before unlocking the app. */
+/* Welcome gate: remember Terms acceptance per published terms version. */
 (function(){
+ const TERMS_VERSION='2026-12-21';
+ const TERMS_STORAGE_KEY='skyleadTermsAcceptedVersion';
  const gate=document.getElementById('welcomeGate');
  const app=document.querySelector('main.wrap');
  const enter=document.getElementById('welcomeEnter');
@@ -1893,7 +1900,19 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const closeTerms=document.getElementById('closeWelcomeTerms');
  const termsDone=document.getElementById('termsDone');
  if(!gate||!app||!enter||!accepted)return;
- accepted.addEventListener('change',()=>{enter.disabled=!accepted.checked});
+ const consentLabel=accepted.closest('.welcome-consent');
+ const consentCopy=consentLabel&&consentLabel.querySelectorAll('span')[1];
+ const enterCopy=enter.querySelector('span');
+ let previouslyAccepted=false;
+ try{previouslyAccepted=localStorage.getItem(TERMS_STORAGE_KEY)===TERMS_VERSION;}catch(e){}
+ function syncConsent(){
+  enter.disabled=!accepted.checked;
+  if(consentCopy&&openTerms)consentCopy.firstChild.nodeValue=accepted.checked&&previouslyAccepted?'You have accepted the current ':'I have read and agree to the ';
+  if(enterCopy)enterCopy.textContent=accepted.checked&&previouslyAccepted?'CONTINUE':'AGREE & CONTINUE';
+ }
+ if(previouslyAccepted)accepted.checked=true;
+ accepted.addEventListener('change',syncConsent);
+ syncConsent();
  function showTerms(){if(!dialog)return;dialog.hidden=false;document.body.style.overflow='hidden';if(panel)panel.focus()}
  function hideTerms(){if(!dialog)return;dialog.hidden=true;document.body.style.overflow='hidden';if(openTerms)openTerms.focus()}
  if(openTerms)openTerms.addEventListener('click',showTerms);
@@ -1932,6 +1951,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
  document.getElementById('changeHistoryUser')?.addEventListener('click',()=>showIdentityGate(true));
  enter.addEventListener('click',()=>{
   if(enter.disabled||!accepted.checked)return;
+  try{localStorage.setItem(TERMS_STORAGE_KEY,TERMS_VERSION);previouslyAccepted=true;}catch(e){}
   enter.disabled=true;
   gate.setAttribute('aria-hidden','true');
   const unlock=()=>{gate.hidden=true;app.setAttribute('inert','');app.classList.add('hidden');document.body.style.overflow='';window.scrollTo(0,0);if(getActiveUserName()){if(hub)hub.classList.remove('hidden');}else showIdentityGate();};
@@ -2035,7 +2055,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Release checker: patch-notes.json is the release manifest. Bump both versions for every production release. */
 (function(){
- const CURRENT_VERSION='2026.12.21.03';
+ const CURRENT_VERSION='2026.12.21.04';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
