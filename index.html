@@ -1875,16 +1875,28 @@ async function skyleadTransition(title,tone,phase,onCovered){
   check.disabled=true;check.dataset.action='check';check.querySelector('span').textContent='Checking…';setStatus('Checking the release manifest…');
   try{
    const data=await loadRelease(true);
-   if(data.version!==CURRENT_VERSION){
-    setStatus('A newer release manifest is available. Refresh this page to load it.');
+   const liveUrl=new URL('index.html',document.baseURI);
+   liveUrl.searchParams.set('version-check',String(Date.now()));
+   const liveResponse=await fetch(liveUrl.href,{cache:'no-store',headers:{'Accept':'text/html'}});
+   if(!liveResponse.ok)throw new Error('The live website version could not be reached.');
+   const liveHtml=await liveResponse.text();
+   const liveMatch=liveHtml.match(/CURRENT_VERSION\s*=\s*['"]([^'"]+)['"]/);
+   if(!liveMatch)throw new Error('The live website version could not be read.');
+   const liveVersion=liveMatch[1];
+   if(liveVersion!==CURRENT_VERSION){
+    setStatus('Update available: live version '+liveVersion+' · this page '+CURRENT_VERSION+'. Refresh to load the latest site.');
     check.querySelector('span').textContent='Refresh page';
     check.dataset.action='refresh';
+   }else if(data.version!==CURRENT_VERSION){
+    setStatus('Release notes show '+data.version+', but the live website is still '+liveVersion+'. The update has not reached the site yet.');
+    check.querySelector('span').textContent='Check again';
+    check.dataset.action='check';
    }else{
-    setStatus('The release manifest matches this page version. Hosting deployment status is not verified by this check.');
+    setStatus('You’re up to date. Live website and release notes are both on version '+liveVersion+'.');
     check.querySelector('span').textContent='Check again';
     check.dataset.action='check';
    }
-  }catch(error){setStatus('Could not check right now. Check your connection and try again.',true);check.querySelector('span').textContent='Try again';check.dataset.action='check';}
+  }catch(error){setStatus('Update check failed: '+(error&&error.message?error.message:'Please check your connection and try again.'),true);check.querySelector('span').textContent='Try again';check.dataset.action='check';}
   finally{check.disabled=false}
  });
  document.addEventListener('keydown',event=>{
