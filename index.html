@@ -1238,6 +1238,19 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 .exam-history-question .history-option.is-correct{border:1px solid #286a55;color:#8ee3c0;background:#10271f}
 .exam-history-question .history-option.is-picked-wrong{border:1px solid #75414a;color:#ffb1b7;background:#2a1820}
 @media(max-width:650px){.exam-history-card{grid-template-columns:1fr}.exam-history-actions{justify-content:flex-start}.exam-history-score{font-size:23px}}
+</style><style>
+.identity-gate[hidden]{display:none!important}
+.identity-gate{position:fixed;inset:0;z-index:100001;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 75% 20%,rgba(24,112,169,.2),transparent 38%),rgba(4,9,16,.97);color:#eff8ff}
+.identity-card{width:min(480px,100%);padding:clamp(24px,5vw,38px);border:1px solid #31516e;border-radius:22px;background:linear-gradient(145deg,#12243a,#0a1422);box-shadow:0 28px 90px #0009}
+.identity-kicker{color:#75cfff;font-size:10px;font-weight:850;letter-spacing:.19em}
+.identity-card h2{margin:12px 0 8px;font-size:clamp(27px,5vw,36px);letter-spacing:-.04em}
+.identity-card p{color:#a9bacb;line-height:1.7;margin:0 0 22px}
+.identity-card label{display:block;margin-bottom:8px;color:#c8d9e9;font-size:12px;font-weight:750}
+.identity-card input{width:100%;min-height:49px;padding:12px 14px;border:1px solid #385572;border-radius:11px;background:#081522;color:#f2f8ff;font:inherit;outline:none}
+.identity-card input:focus{border-color:#59bdf3;box-shadow:0 0 0 3px #49b7ef22}
+.identity-card .identity-submit{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:14px;padding:13px 16px;border:1px solid #369bd4;border-radius:11px;background:linear-gradient(135deg,#167bb5,#2364a6);color:#fff;font-weight:800}
+.identity-note{display:block;margin-top:14px;color:#7892a9;font-size:11px;line-height:1.6}
+.exam-history-user{font-weight:800;color:#b9e5ff}
 </style></head><body><section class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
  <div class="welcome-grain"></div><div class="welcome-orbit welcome-orbit-a"></div><div class="welcome-orbit welcome-orbit-b"></div>
  <header class="welcome-top">
@@ -1265,6 +1278,17 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
   </div>
  </div>
  <footer class="welcome-bottom"><span>INDEPENDENT DGCA EXAM PRACTICE</span><span>PREPARE WITH PURPOSE. FLY WITH CONFIDENCE.</span><span>© SKYLEAD GLOBAL</span></footer>
+</section>
+<section class="identity-gate" id="identityGate" hidden aria-labelledby="identityTitle">
+ <form class="identity-card" id="identityForm">
+  <div class="identity-kicker">SKYLEAD · PERSONAL TRAINING RECORD</div>
+  <h2 id="identityTitle">Who’s flying today?</h2>
+  <p>Enter your name so every exam attempt is labelled correctly. When you import history from another device, each attempt keeps the name it was originally saved with.</p>
+  <label for="identityName">Your name</label>
+  <input id="identityName" name="name" type="text" maxlength="40" autocomplete="name" placeholder="Enter your name" required>
+  <button class="identity-submit" type="submit"><span>CONTINUE TO SKYLEAD</span><b>→</b></button>
+  <small class="identity-note">This is a local display name, not an account or password. You can change the active name later without changing older records.</small>
+ </form>
 </section>
 <div class="welcome-terms-backdrop" id="welcomeTermsDialog" hidden>
  <section class="welcome-terms-panel" role="dialog" aria-modal="true" aria-labelledby="welcomeTermsTitle" tabindex="-1">
@@ -1530,7 +1554,7 @@ body:has(#welcomeGate:not([hidden])){overflow:hidden}
 </section>
 <section id="examHistoryPanel" class="panel exam-history-panel hidden" aria-labelledby="examHistoryTitle">
  <div class="exam-history-heading"><div><div class="eyebrow">YOUR TRAINING RECORD</div><h2 id="examHistoryTitle">Exam history</h2><p class="muted">Completed attempts saved on this device. Open an attempt to review every question you missed or left unanswered.</p></div><button type="button" id="examHistoryBack">← Dashboard</button></div>
- <div class="exam-history-transfer" aria-label="Transfer exam history"><p>Move your exam history between devices with a backup file. Importing merges records and keeps existing attempts.</p><button type="button" id="exportExamHistory" class="primary">↓ Export history</button><button type="button" id="importExamHistory">↑ Import backup</button><input class="exam-history-import-input" id="examHistoryFile" type="file" accept=".json,application/json"><div class="exam-history-transfer-status" id="examHistoryTransferStatus" role="status" aria-live="polite"></div></div>
+ <div class="exam-history-transfer" aria-label="Transfer exam history"><p>Move your exam history between devices with a backup file. Importing merges records and keeps existing attempts. Each attempt keeps its original owner name.</p><button type="button" id="changeHistoryUser">Change active user</button><button type="button" id="exportExamHistory" class="primary">↓ Export history</button><button type="button" id="importExamHistory">↑ Import backup</button><input class="exam-history-import-input" id="examHistoryFile" type="file" accept=".json,application/json"><div class="exam-history-transfer-status" id="examHistoryTransferStatus" role="status" aria-live="polite"></div></div>
  <div id="examHistoryList" class="exam-history-list"></div>
  <div id="examHistoryReview" class="exam-history-detail hidden"><div class="exam-history-detail-head"><div><div class="eyebrow">ATTEMPT REVIEW</div><h3 id="examHistoryReviewTitle">Review attempt</h3><p class="small" id="examHistoryReviewMeta"></p></div><button type="button" id="examHistoryReviewBack">← All attempts</button></div><div id="examHistoryQuestions"></div></div>
  </section>
@@ -1585,10 +1609,11 @@ function draw(){let q=items[i],s=bank.sections.find(x=>x.id===q.section);if(last
 function missionIcon(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return '◉';if(/navigation|earth|direction|chart|formula/.test(t))return '⌖';if(/mass|balance|payload/.test(t))return '⚖';if(/cloud|thunder|fog|visibility/.test(t))return '☁';if(/wind|front|air mass/.test(t))return '≋';if(/icing/.test(t))return '❄';if(/pressure/.test(t))return '◷';if(/temperature|heating|atmosphere|humidity/.test(t))return '⌁';return '✈';}function missionTitle(title){return 'Training mission · '+title;}function missionBrief(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return 'Instrument interpretation and system knowledge. Work methodically through each question.';if(/navigation|earth|direction|chart|formula|mass|balance/.test(t))return 'Apply navigation principles, calculations and operational reasoning with care.';if(/atmosphere|heating|pressure|temperature|humidity|cloud|thunder|fog|visibility|wind|icing|front|air mass/.test(t))return 'Read the atmospheric conditions carefully and connect each concept to its aviation application.';return 'Build subject knowledge through accurate recall and careful application.';}function updateHud(){if(!items.length)return;const answered=Object.keys(a).filter(id=>items.some(q=>String(q.id)===String(id))).length,remaining=items.length-answered,correct=items.filter(q=>a[q.id]&&a[q.id]===q.answer).length,attempted=items.filter(q=>a[q.id]).length,accuracy=attempted?Math.round(correct/attempted*100):null,pct=Math.round(answered/items.length*100);$('hudAnswered').textContent=answered;$('hudRemaining').textContent=remaining;$('hudAccuracyMetric').classList.toggle('hidden',mode!=='practice');$('hudAccuracy').textContent=mode==='practice'?(accuracy===null?'--':accuracy+'%'):'--';$('hudTrack').style.width=pct+'%';$('hudRing').style.setProperty('--progress',pct+'%');$('hudPercent').textContent=pct+'%';}async function renderDailyQuestion(){const update=()=>{const istNow=Date.now()+330*60*1000,day=Math.floor(istNow/86400000),remaining=86400000-(istNow%86400000),hours=Math.floor(remaining/3600000),minutes=Math.floor(remaining%3600000/60000),seconds=Math.floor(remaining%60000/1000),countdown='Next question in: '+[hours,minutes,seconds].map(v=>String(v).padStart(2,'0')).join(':');$('dailyCountdownNav').textContent=countdown;$('dailyCountdownMet').textContent=countdown;if(day===dailyDay)return;dailyDay=day;for(const [key,questions,metaId,questionId,buttonId] of [['navigation',dailyBanks.navigation,'dailyMetaNav','dailyQuestionNav','dailyStartNav'],['meteorology',dailyBanks.meteorology,'dailyMetaMet','dailyQuestionMet','dailyStartMet']]){const list=questions.questions,q=list[day%list.length];$(''+questionId).textContent=q.question;$(''+metaId).textContent=(key==='meteorology'?'AVIATION METEOROLOGY':'GENERAL NAVIGATION')+' · SECTION '+q.section+' · QUESTION '+q.id;$(buttonId).onclick=async()=>{dailyQuestionId=q.id;$('subject').value=key;await loadBank();$('mode').value='practice';syncModeCards();begin();};}};try{if(!dailyBanks)dailyBanks={navigation:await fetch('cpl-general-navigation-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('navigation bank');return r.json()}),meteorology:await fetch('cpl-aviation-meteorology-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('meteorology bank');return r.json()})};update();clearInterval(dailyTimer);dailyTimer=setInterval(update,1000);}catch(e){$('dailyQuestionNav').textContent='Daily questions could not be loaded.';$('dailyQuestionMet').textContent='Daily questions could not be loaded.';}}function renderAchievements(c,total){const key='dgcaQuizMilestonesV1',prior=JSON.parse(localStorage.getItem(key)||'{"attempts":0,"qualifiedAttempts":0,"bestQualified":0,"questionsAnswered":0}'),attempts=(prior.attempts||0)+1,answered=Object.keys(a).length,questionsAnswered=(prior.questionsAnswered||0)+answered,qualified=total>=20,qualifiedAttempts=(prior.qualifiedAttempts||0)+(qualified?1:0),bestQualified=qualified?Math.max(prior.bestQualified||0,c/total):(prior.bestQualified||0);localStorage.setItem(key,JSON.stringify({attempts,qualifiedAttempts,bestQualified,questionsAnswered}));const earned=[attempts>=1,questionsAnswered>=50,bestQualified>=.7,bestQualified>=.9,qualifiedAttempts>=5];const labels=['First Solo','50 Questions Answered','DGCA Pass Standard','90% Precision','Consistent Trainee'];$('achievementList').innerHTML='';labels.forEach((label,n)=>{const el=document.createElement('span');el.className='achievement'+(earned[n]?'':' locked');el.textContent=(earned[n]?'✓ ':'○ ')+label;$('achievementList').append(el)});}function showSectionFlight(title){const el=$('flightTransition');$('flightLabel').textContent='Now entering · '+title;el.classList.remove('active');void el.offsetWidth;el.classList.add('active');clearTimeout(flightTimer);flightTimer=setTimeout(()=>el.classList.remove('active'),1600)}
 async function finish(){if(ended)return;ended=true;clearInterval(timer);await skyleadTransition('MISSION COMPLETE',document.documentElement.dataset.level||'cpl','Compiling your flight report');let c=items.filter(q=>a[q.id]===q.answer).length,w=items.filter(q=>a[q.id]&&a[q.id]!==q.answer).length,sk=items.length-c-w,p=(c/items.length*100).toFixed(1);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('results').classList.remove('hidden');$('score').textContent=p+'%';$('pass').textContent=c+'/'+items.length+' marks · '+(c>=Math.ceil(items.length*0.7)?'Pass mark achieved':'Below the 70% pass mark');$('correct').textContent=c;$('wrong').textContent=w;$('skip').textContent=sk;$('sections').innerHTML='';bank.sections.filter(s=>items.some(q=>q.section===s.id)).forEach(s=>{let sub=items.filter(q=>q.section===s.id),n=sub.filter(q=>a[q.id]===q.answer).length,d=document.createElement('div');d.className='stat';const heading=document.createElement('b');heading.textContent='Section '+s.id;const name=document.createElement('span');name.textContent=s.title;const score=document.createElement('strong');score.textContent=n+'/'+sub.length;d.append(heading,document.createElement('br'),name,document.createElement('br'),score);$('sections').append(d)});$('review').classList.add('hidden');renderAchievements(c,items.length);saveExamHistory(c,w,sk,p);localStorage.removeItem(storeKey());window.scrollTo(0,0)}
 function review(){let r=$('review');r.classList.remove('hidden');r.innerHTML='';items.forEach(q=>{let d=document.createElement('div');d.className='reviewrow';let status=a[q.id]===q.answer?'Correct':a[q.id]?'Incorrect':'Skipped';let h=document.createElement('b');h.textContent=(mode==='randomizer'?'':('Q'+q.id+'. '))+q.question;d.append(h);let p=document.createElement('p');p.className='small '+(status==='Correct'?'good':status==='Incorrect'?'bad':'');p.textContent=status+' · Your answer: '+(a[q.id]||'Not answered')+' · Correct: '+q.answer;d.append(p);q.options.forEach(o=>{let x=document.createElement('div');x.className='small '+(o.value===q.answer?'good':'');x.textContent=o.value+'. '+o.label;d.append(x)});if(q.explanation){let e=document.createElement('div');e.className='feedback-rationale';e.textContent=q.explanation;d.append(e)}r.append(d)});r.scrollIntoView({behavior:'smooth'})}
+function getActiveUserName(){return String(localStorage.getItem('skyleadActiveUserName')||'').trim().slice(0,40);}
 function readExamHistory(){try{const value=JSON.parse(localStorage.getItem('skyleadExamHistoryV1')||'[]');return Array.isArray(value)?value:[]}catch(e){return[]}}
 function saveExamHistory(correct,wrong,skipped,percentage){
  const missed=items.filter(q=>a[q.id]!==q.answer).map(q=>({id:q.id,section:q.section,sectionTitle:bank.sections.find(section=>section.id===q.section)?.title||('Section '+q.section),question:q.question,options:q.options,answer:q.answer,selectedAnswer:a[q.id]||null,explanation:q.explanation||''}));
- const record={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),completedAt:new Date().toISOString(),level:document.documentElement.dataset.level||'cpl',subject:subject,subjectName:bank.title||subject.replace(/^atpl-/,'ATPL ').replace(/-/g,' ').toUpperCase(),mode:mode,questionCount:items.length,correct:correct,wrong:wrong,skipped:skipped,percentage:Number(percentage),missedQuestions:missed};
+ const record={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),completedAt:new Date().toISOString(),userName:getActiveUserName(),level:document.documentElement.dataset.level||'cpl',subject:subject,subjectName:bank.title||subject.replace(/^atpl-/,'ATPL ').replace(/-/g,' ').toUpperCase(),mode:mode,questionCount:items.length,correct:correct,wrong:wrong,skipped:skipped,percentage:Number(percentage),missedQuestions:missed};
  const history=readExamHistory();history.unshift(record);
  try{localStorage.setItem('skyleadExamHistoryV1',JSON.stringify(history));}catch(error){console.warn('SkyLead could not save this attempt to local history.',error);alert('This attempt is complete, but browser storage is full. Some older website data may need to be cleared before saving more history.');}
  updateExamHistoryCount();
@@ -1639,12 +1664,13 @@ function closeExamHistory(){
 }
 function renderExamHistory(){
  const list=$('examHistoryList');list.replaceChildren();const history=readExamHistory();updateExamHistoryCount();
+ const changeUserButton=$('changeHistoryUser');if(changeUserButton)changeUserButton.textContent='Active user: '+(getActiveUserName()||'Not set')+' · Change';
  if(!history.length){const empty=document.createElement('div');empty.className='exam-history-empty';empty.innerHTML='<strong>No completed attempts yet</strong><p>Finish a practice session or mock exam and it will appear here.</p>';list.append(empty);return;}
  history.forEach(record=>{
   const card=document.createElement('article');card.className='exam-history-card';
   const copy=document.createElement('div');const title=document.createElement('h3');title.textContent=record.subjectName||record.subject||'Training attempt';
   const meta=document.createElement('div');meta.className='exam-history-meta';const date=new Date(record.completedAt);const dateText=Number.isNaN(date.getTime())?'Date unavailable':new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short'}).format(date);
-  [dateText,(record.level||'cpl').toUpperCase(),(record.mode||'exam').toUpperCase(),record.questionCount+' questions',record.wrong+' incorrect · '+record.skipped+' unanswered'].forEach(value=>{const span=document.createElement('span');span.textContent=value;meta.append(span)});
+  [('BY · '+(record.userName||'Name not recorded')) ,dateText,(record.level||'cpl').toUpperCase(),(record.mode||'exam').toUpperCase(),record.questionCount+' questions',record.wrong+' incorrect · '+record.skipped+' unanswered'].forEach((value,index)=>{const span=document.createElement('span');span.textContent=value;if(index===0)span.className='exam-history-user';meta.append(span)});
   copy.append(title,meta);const side=document.createElement('div');side.className='exam-history-actions';const score=document.createElement('div');score.className='exam-history-score';score.textContent=Number(record.percentage||0).toFixed(1)+'%';side.append(score);
   const reviewButton=document.createElement('button');reviewButton.type='button';reviewButton.textContent='Review mistakes';reviewButton.dataset.historyReview=record.id;
   const deleteButton=document.createElement('button');deleteButton.type='button';deleteButton.className='exam-history-delete';deleteButton.textContent='Delete';deleteButton.dataset.historyDelete=record.id;
@@ -1654,7 +1680,7 @@ function renderExamHistory(){
 function showExamHistoryReview(id){
  const record=readExamHistory().find(item=>item.id===id);if(!record)return;
  $('examHistoryReviewTitle').textContent=(record.subjectName||record.subject||'Attempt')+' · '+Number(record.percentage||0).toFixed(1)+'%';
- $('examHistoryReviewMeta').textContent=(record.level||'cpl').toUpperCase()+' · '+(record.mode||'exam').toUpperCase()+' · '+record.correct+' correct · '+record.wrong+' incorrect · '+record.skipped+' unanswered';
+ $('examHistoryReviewMeta').textContent='Taken by '+(record.userName||'Name not recorded')+' · '+(record.level||'cpl').toUpperCase()+' · '+(record.mode||'exam').toUpperCase()+' · '+record.correct+' correct · '+record.wrong+' incorrect · '+record.skipped+' unanswered';
  const container=$('examHistoryQuestions');container.replaceChildren();const missed=Array.isArray(record.missedQuestions)?record.missedQuestions:[];
  if(!missed.length){const perfect=document.createElement('div');perfect.className='exam-history-empty';perfect.textContent='Perfect attempt. No incorrect or unanswered questions to review.';container.append(perfect);}
  missed.forEach((q,index)=>{
@@ -1838,18 +1864,46 @@ async function skyleadTransition(title,tone,phase,onCovered){
  if(termsDone)termsDone.addEventListener('click',hideTerms);
  if(dialog)dialog.addEventListener('click',e=>{if(e.target===dialog)hideTerms()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog&&!dialog.hidden)hideTerms()});
+ const identityGate=document.getElementById('identityGate');
+ const identityForm=document.getElementById('identityForm');
+ const identityInput=document.getElementById('identityName');
+ const hub=document.getElementById('launchHub');
+ let identityReturnToHistory=false;
+ function showIdentityGate(returnToHistory){
+  identityReturnToHistory=!!returnToHistory;
+  if(!identityGate||!identityInput)return;
+  identityInput.value=getActiveUserName();
+  identityGate.hidden=false;
+  document.body.style.overflow='hidden';
+  setTimeout(()=>identityInput.focus(),0);
+ }
+ function hideIdentityGate(){
+  if(identityGate)identityGate.hidden=true;
+  document.body.style.overflow='';
+  if(identityReturnToHistory){renderExamHistory();}
+  else if(hub)hub.classList.remove('hidden');
+  identityReturnToHistory=false;
+  window.scrollTo(0,0);
+ }
+ if(identityForm)identityForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  const name=String(identityInput.value||'').trim().replace(/\s+/g,' ').slice(0,40);
+  if(!name){identityInput.focus();return;}
+  localStorage.setItem('skyleadActiveUserName',name);
+  hideIdentityGate();
+ });
+ document.getElementById('changeHistoryUser')?.addEventListener('click',()=>showIdentityGate(true));
  enter.addEventListener('click',()=>{
   if(enter.disabled||!accepted.checked)return;
   enter.disabled=true;
   gate.setAttribute('aria-hidden','true');
-  const hub=document.getElementById('launchHub');
-  const unlock=()=>{gate.hidden=true;if(hub)hub.classList.remove('hidden');app.setAttribute('inert','');app.classList.add('hidden');document.body.style.overflow='';window.scrollTo(0,0);};
+  const unlock=()=>{gate.hidden=true;app.setAttribute('inert','');app.classList.add('hidden');document.body.style.overflow='';window.scrollTo(0,0);if(getActiveUserName()){if(hub)hub.classList.remove('hidden');}else showIdentityGate();};
   const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(reduced){unlock();return;}
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',unlock,{once:true});
  });
- const hub=document.getElementById('launchHub'),returnButton=document.getElementById('returnLaunchHub');
+ const returnButton=document.getElementById('returnLaunchHub');
  const home=document.getElementById('home'),resources=document.getElementById('cplResourcesView'),results=document.getElementById('results'),quiz=document.getElementById('quiz');
  const quizHome=document.getElementById('headerQuizHome');
  function hideAllAppViews(){
