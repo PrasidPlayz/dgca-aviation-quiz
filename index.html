@@ -1677,7 +1677,7 @@ async function init(){
  for(const key of candidates){const raw=storageGet('dgcaQuizAttemptV2_'+key);if(!raw)continue;try{const saved=JSON.parse(raw);if(saved&&saved.subject===key&&Array.isArray(saved.ids)&&saved.ids.length){initial=key;break}}catch(error){}}
  $('subject').value=initial;return await loadBank();
 }
-function save(page='quiz'){if(!Array.isArray(items)||!items.length)return false;const saved=storageSet(storeKey(),JSON.stringify({ids:items.map(q=>q.id),a,f,i,mode,left,subject,page}));const status=$('quizSaveStatus');if(status){status.textContent=saved?'':'Progress could not be saved because browser storage is unavailable or full.';status.hidden=saved;status.style.color=saved?'':'#ff9da4';}return saved}
+function save(page='quiz'){if(!Array.isArray(items)||!items.length)return false;const saved=storageSet(storeKey(),JSON.stringify({ids:items.map(q=>q.id),a,f,i,mode,left,savedAt:Date.now(),subject,page}));const status=$('quizSaveStatus');if(status){status.textContent=saved?'':'Progress could not be saved because browser storage is unavailable or full.';status.hidden=saved;status.style.color=saved?'':'#ff9da4';}return saved}
 function shuffleQuestions(list){const shuffled=list.slice();for(let n=shuffled.length-1;n>0;n--){const j=Math.floor(Math.random()*(n+1));[shuffled[n],shuffled[j]]=[shuffled[j],shuffled[n]]}return shuffled}
 function readSavedAttempt(){
  const raw=storageGet(storeKey());if(!raw)throw Error('No saved attempt exists for this subject.');
@@ -1689,10 +1689,12 @@ function readSavedAttempt(){
  const index=saved.i===undefined?0:saved.i,leftValue=saved.left===undefined?10800:saved.left;
  if(!Number.isInteger(index)||index<0||index>=restored.length)throw Error('The saved attempt has an invalid question position.');
  if(!Number.isInteger(leftValue)||leftValue<0||leftValue>10800)throw Error('The saved attempt has an invalid timer value.');
+ if(saved.savedAt!==undefined&&(!Number.isFinite(saved.savedAt)||saved.savedAt<0))throw Error('The saved attempt has an invalid save timestamp.');
+ const elapsed=saved.mode==='exam'&&Number.isFinite(saved.savedAt)?Math.max(0,Math.floor((Date.now()-saved.savedAt)/1000)):0;
  const answers=saved.a&&typeof saved.a==='object'&&!Array.isArray(saved.a)?saved.a:{},flags=saved.f&&typeof saved.f==='object'&&!Array.isArray(saved.f)?saved.f:{};
  for(const [id,value] of Object.entries(answers)){const question=byId.get(Number(id));if(!question||!question.options.some(option=>option.value===value))throw Error('The saved attempt contains an invalid answer.')}
  for(const [id,value] of Object.entries(flags)){if(!byId.has(Number(id))||typeof value!=='boolean')throw Error('The saved attempt contains an invalid marked-question state.')}
- return{items:restored,answers:{...answers},flags:{...flags},index,mode:saved.mode||'exam',left:leftValue};
+ return{items:restored,answers:{...answers},flags:{...flags},index,mode:saved.mode||'exam',left:Math.max(0,leftValue-elapsed)};
 }
 async function begin(resume=false){
  if(!bank||!Array.isArray(bank.questions)){setBankLoadStatus('The question bank is not ready. Reopen Question Banks and try again.',true);return}
@@ -1706,7 +1708,7 @@ async function begin(resume=false){
  $('home').classList.add('hidden');$('results').classList.add('hidden');$('quiz').classList.remove('hidden');document.body.classList.add('quiz-active');$('headerQuizHome').classList.remove('hidden');$('modeTag').textContent=mode.toUpperCase();$('timer').classList.toggle('hidden',mode!=='exam');document.documentElement.scrollTop=0;document.body.scrollTop=0;
  renderQuestionNavigator();draw();if(mode==='exam'){clock();timer=setInterval(clock,1000)}
 }
-function clock(){let h=Math.floor(left/3600),m=Math.floor(left%3600/60),s=left%60;$('timer').textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':');if(left<=0){finish();return}left--;save()}
+function clock(){let h=Math.floor(left/3600),m=Math.floor(left%3600/60),s=left%60;$('timer').textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':');if(left<=0){finish();return}left--;if(left%10===0)save()}
 function renderQuestionNavigator(){
  const nav=$('nav'),fragment=document.createDocumentFragment();lastNavigatorIndex=-1;
  items.forEach((question,index)=>{
