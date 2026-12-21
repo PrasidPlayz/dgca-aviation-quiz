@@ -24,8 +24,8 @@ for (let i=0;i<scripts.length;i++) {
 }
 const js = scripts.map(m => m[1]).join('\n');
 const earlyScript=scripts[0]?.[1]||'';
-if(/\\bstorage(?:Get|Set|Remove)\\(/.test(earlyScript))fail('Early preference bootstrap','The head script must not call helpers declared later in the document');
-else if(/window\\.localStorage\\.getItem/.test(earlyScript)&&!earlyScript.includes('catch'))fail('Early preference bootstrap','The head storage read must be protected');
+if(/\bstorage(?:Get|Set|Remove)\\(/.test(earlyScript))fail('Early preference bootstrap','The head script must not call helpers declared later in the document');
+else if(/window\.localStorage\.getItem/.test(earlyScript)&&!earlyScript.includes('catch'))fail('Early preference bootstrap','The head storage read must be protected');
 else pass('Early preference bootstrap','Runs before the application without relying on later helpers');
 const refs = [
  ...[...js.matchAll(/\$\(['"]([^'"]+)['"]\)/g)].map(m=>m[1]),
