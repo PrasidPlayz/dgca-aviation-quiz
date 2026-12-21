@@ -27,6 +27,17 @@ try{
   }
   await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
   if(await page.locator('#home').isVisible())throw Error('Question banks should remain hidden behind hub');
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance was not remembered after reload');
+  if(await page.locator('#welcomeEnter').isDisabled())throw Error('Remembered acceptance did not unlock Continue');
+  if(await page.locator('[data-open-utilities]').isVisible())throw Error('App menu must be hidden on the welcome / Terms screen');
+  await page.locator('#welcomeEnter').click();
+  await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
+  await page.evaluate(()=>localStorage.removeItem('skyleadTermsAcceptedVersion'));
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  if(await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance should be requested again after stored consent is cleared');
  });
  await check('CPL practice, feedback, finish and review',async()=>{
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
@@ -139,6 +150,8 @@ try{
  await check('Mobile launch hub transparency and credit layout',async()=>{
   for(const width of [320,360,390,430]){
    await page.setViewportSize({width,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
+   await page.evaluate(()=>localStorage.removeItem('skyleadTermsAcceptedVersion'));
+   await page.reload({waitUntil:'domcontentloaded'});
    await page.locator('.welcome-checkmark').click();await page.locator('#welcomeEnter').click();
    if(await page.locator('#identityGate').isVisible()){
     await page.locator('#identityName').fill('SkyLead QA');
