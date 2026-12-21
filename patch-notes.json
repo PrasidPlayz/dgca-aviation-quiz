@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.16.20",
-  "publishedAt": "2026-12-16",
+  "version": "2026.12.21.01",
+  "publishedAt": "2026-12-21",
   "notes": [
     {
       "type": "Navigation",
@@ -43,6 +43,36 @@
       "publishedAt": "2026-12-16",
       "title": "Welcome screen and Terms of Service",
       "description": "A dedicated welcome and Terms of Service step explains the independent student-created nature of SkyLead before users enter the site."
+    },
+    {
+      "type": "History",
+      "publishedAt": "2026-12-21",
+      "title": "Exam history and mistake review",
+      "description": "Completed practice and exam attempts are saved with scores and question-level answers. Reopen an attempt to review mistakes, then delete individual records you no longer need."
+    },
+    {
+      "type": "History",
+      "publishedAt": "2026-12-21",
+      "title": "History backup and restore",
+      "description": "Export exam history to a portable JSON backup and import it on another device. Imports are validated, merged with existing records and deduplicated."
+    },
+    {
+      "type": "Profiles",
+      "publishedAt": "2026-12-21",
+      "title": "Names for shared-device exam history",
+      "description": "Choose a display name before entering the hub. New attempts carry that name, older records keep their original ownership, and switching names affects future attempts only."
+    },
+    {
+      "type": "Interface",
+      "publishedAt": "2026-12-21",
+      "title": "Sources and acknowledgements panel layout",
+      "description": "The launch-hub credit panel now keeps its full content height so its heading, description and creator, instructor and source cards remain visible."
+    },
+    {
+      "type": "Reliability",
+      "publishedAt": "2026-12-21",
+      "title": "Patch notes and update checker repaired",
+      "description": "Opening patch notes now fetches the latest release file instead of reusing stale data. Update checks compare the live website version with the release manifest, report mismatches clearly and refresh the hosted page with a cache-busting URL when a newer site is available."
     }
   ]
 }

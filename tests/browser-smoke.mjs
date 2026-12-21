@@ -100,7 +100,8 @@ try{
  await check('Patch notes and update checker',async()=>{
   await page.locator('#slReleaseTab').click();await page.locator('#slOpenPatchNotes').click();
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
-  if(await page.locator('.sl-patch-entry').count()!==7)throw Error('Expected seven major release notes');
+  if(await page.locator('.sl-patch-entry').count()!==12)throw Error('Expected twelve major release notes');
+  if(!await page.locator('.sl-patch-entry h3').filter({hasText:'History backup and restore'}).count())throw Error('Latest history release note is missing');
   await page.locator('#slPatchClose').click();await page.locator('#slReleaseTab').click();await page.locator('#slCheckUpdates').click();
   await page.waitForFunction(()=>{
    const button=document.querySelector('#slCheckUpdates');

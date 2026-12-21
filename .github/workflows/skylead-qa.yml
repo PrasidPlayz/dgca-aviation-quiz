@@ -2,7 +2,7 @@ name: SkyLead QA
 
 on:
   push:
-    branches: [main]
+    branches: [production, main]
   pull_request:
     branches: [main]
   workflow_dispatch:

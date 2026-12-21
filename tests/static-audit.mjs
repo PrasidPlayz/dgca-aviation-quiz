@@ -83,7 +83,7 @@ try{
  const patch=JSON.parse(fs.readFileSync(path.join(root,'patch-notes.json'),'utf8'));
  const version=(js.match(/const CURRENT_VERSION=['"]([^'"]+)['"]/)||[])[1];
  if(patch.version!==version)fail('Release version sync','HTML '+version+', notes '+patch.version);else pass('Release version sync',version);
- if(!Array.isArray(patch.notes)||patch.notes.length>8)fail('Patch-note count','Expected <= 8, found '+patch.notes?.length);else pass('Patch-note count',patch.notes.length+' major entries');
+ if(!Array.isArray(patch.notes)||patch.notes.length>15)fail('Patch-note count','Expected <= 15, found '+patch.notes?.length);else pass('Patch-note count',patch.notes.length+' major entries');
 }catch(e){fail('Patch notes JSON',e.message);}
 for(const [name,needle] of [
  ['Welcome gate','id="welcomeGate"'],['Terms acceptance','id="welcomeTermsAccepted"'],['Launch hub','id="launchHub"'],
