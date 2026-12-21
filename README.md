@@ -42,7 +42,7 @@ The JSON files contain the question-bank title, exam settings, sections and mult
 
 ## Status and accuracy
 
-These are original, independent practice questions. They are not official DGCA examination papers and are not represented as an official DGCA question bank. A bank marked `in_review` or `in_progress` should not be treated as fully validated or released. Aviation students should cross-check technical and regulatory material against current DGCA publications, applicable Indian legislation and approved aircraft documentation.
+These are original, independent practice questions. They are not official DGCA examination papers and are not represented as an official DGCA question bank. A bank marked `in_review` or `in_progress` should not be treated as fully validated or released. A bank marked `available` means it is integrated into the study interface, not that its questions have been independently validated or approved by DGCA. Aviation students should cross-check technical and regulatory material against current DGCA publications, applicable Indian legislation and approved aircraft documentation.
 
 Technical Specific and aircraft-performance material must be matched to the relevant aircraft variant and approved manuals. RTR(A) MCQs do not replace practical aural and visual signal assessments.
 
