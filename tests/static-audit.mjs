@@ -128,9 +128,9 @@ const codeChecks=[
  ['Dialog keyboard focus management',/focusableSelector=/],
  ['Question navigation built once per attempt',/if\(nav\.children\.length!==items\.length\)/],
  ['Linear-time question HUD',/let answered=0,correct=0,attempted=0;for\(const question of items\)/],
- ['No unfinished development markers',/\b(?:TODO|FIXME|HACK|XXX|TEMP)\b/i]
 ];
 for(const [name,pattern] of codeChecks){if(pattern.test(html))pass(name);else fail(name,'Expected implementation marker missing');}
+if(/\b(?:TODO|FIXME|HACK|XXX|TEMP)\b/i.test(html))fail('No unfinished development markers','TODO/FIXME marker remains');else pass('No unfinished development markers','No TODO/FIXME markers');
 const htmlButtons=[...html.matchAll(/<button\b([^>]*)>/gi)];
 const buttonsWithoutType=htmlButtons.filter(match=>!/\btype\s*=/.test(match[1]));
 if(buttonsWithoutType.length)fail('Explicit button types',buttonsWithoutType.length+' button(s) omit type');else pass('Explicit button types',htmlButtons.length+' buttons have a declared type');
