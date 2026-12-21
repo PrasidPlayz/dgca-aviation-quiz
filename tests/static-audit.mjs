@@ -45,7 +45,7 @@ for(const file of banks){
  if(!Array.isArray(qs)||!qs.length){fail('Question bank '+file,'questions must be a non-empty array');continue;}
  total+=qs.length;if(file.startsWith('cpl-'))cpl+=qs.length;else atpl+=qs.length;
  const problems=[],seen=new Set(),qids=new Set(qs.map(q=>q.id)),sectionIds=new Set(),coveredIds=new Map(),stems=new Map(),answerCounts={A:0,B:0,C:0,D:0};
- const normalize=value=>String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ const normalize=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  for(let i=0;i<qs.length;i++){
   const q=qs[i],label='Q'+(q.id??i+1),stem=normalize(q.question);
   if(!Number.isInteger(q.id)||seen.has(q.id))problems.push(label+': missing/duplicate ID');seen.add(q.id);
@@ -123,7 +123,7 @@ const codeChecks=[
  ['Dialog keyboard focus management',/focusableSelector='a\\[href\\]/],
  ['Question navigation built once per attempt',/if\(nav\.children\.length!==items\.length\)/],
  ['Linear-time question HUD',/let answered=0,correct=0,attempted=0;for\(const question of items\)/],
- ['No unfinished development markers',/\\b(?:TODO|FIXME|HACK|XXX|TEMP)\\b/i]
+ ['No unfinished development markers',/\b(?:TODO|FIXME|HACK|XXX|TEMP)\b/i]
 ];
 for(const [name,pattern] of codeChecks){if(pattern.test(html))pass(name);else fail(name,'Expected implementation marker missing');}
 if(errors.length){console.error('\n'+errors.length+' FAILED CHECK(S)');for(const e of errors)console.error('FAIL',e.name,e.detail);process.exitCode=1;}
