@@ -77,6 +77,11 @@ try{
   if(await page.locator('#feedback').isVisible())throw Error('Exam mode exposed correctness feedback before the end');
   if(await page.locator('#opts .correct-option,#opts .wrong-option').count())throw Error('Exam mode revealed a correct or incorrect option');
   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.evaluate(()=>{
+   const key='dgcaQuizAttemptV2_navigation',saved=JSON.parse(localStorage.getItem(key)||'null');
+   if(!saved)throw new Error('Exam attempt was not saved before reload');
+   saved.left=10800;saved.savedAt=Date.now()-30000;localStorage.setItem(key,JSON.stringify(saved));
+  });
   await page.reload({waitUntil:'domcontentloaded'});
   await page.locator('#welcomeGate').waitFor({state:'visible'});
   await page.locator('#welcomeEnter').click();await page.locator('#launchHub').waitFor({state:'visible'});
@@ -84,6 +89,8 @@ try{
   await page.locator('#resume').waitFor({state:'visible',timeout:12000});
   await page.locator('#resume').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
   if(!await page.locator('#opts .option.selected').count())throw Error('Saved exam answer was not restored');
+  const restoredTimer=await page.locator('#timer').innerText(),timerParts=restoredTimer.split(':').map(Number),secondsRemaining=timerParts[0]*3600+timerParts[1]*60+timerParts[2];
+  if(secondsRemaining>10770||secondsRemaining<10745)throw Error('Exam timer did not account for elapsed time while away: '+restoredTimer);
   if(await page.locator('#feedback').isVisible())throw Error('Resumed exam displayed practice feedback');
   await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
   await page.locator('[data-mode="practice"]').click();
