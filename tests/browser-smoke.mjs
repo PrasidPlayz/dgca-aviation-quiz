@@ -102,7 +102,7 @@ try{
   if(await page.locator('#subject').inputValue()!=='navigation')throw Error('CPL did not reset ATPL selection');
  });
  await check('Patch notes and update checker',async()=>{
-  await page.locator('[data-open-utilities]').first().click();
+  await page.locator('[data-open-utilities]:visible').first().click();
   await page.locator('#slUtilitiesDrawer [data-utility-action="patches"]').click();
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
   if(await page.locator('.sl-patch-entry').count()!==14)throw Error('Expected fourteen major release notes');
