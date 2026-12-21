@@ -102,7 +102,13 @@ try{
   await page.locator('#slPatchOverlay').waitFor({state:'visible'});
   if(await page.locator('.sl-patch-entry').count()!==7)throw Error('Expected seven major release notes');
   await page.locator('#slPatchClose').click();await page.locator('#slReleaseTab').click();await page.locator('#slCheckUpdates').click();
-  await page.locator('#slReleaseStatus').filter({hasText:'release manifest'}).waitFor({state:'visible',timeout:12000});
+  await page.waitForFunction(()=>{
+   const button=document.querySelector('#slCheckUpdates');
+   return button&&!button.disabled&&button.querySelector('span')?.textContent.trim()!=='Checking…';
+  },{timeout:15000});
+  const updateStatus=(await page.locator('#slReleaseStatus').innerText()).trim();
+  if(!updateStatus||updateStatus.includes('Checking the release manifest'))throw Error('Update check did not reach a final status: '+updateStatus);
+  if(!/up to date|update available|has not reached the site|failed:/i.test(updateStatus))throw Error('Update checker returned an unexpected status: '+updateStatus);
  });
  await check('Official SkyLead links and takeoff aircraft alignment',async()=>{
   await page.setViewportSize({width:390,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
