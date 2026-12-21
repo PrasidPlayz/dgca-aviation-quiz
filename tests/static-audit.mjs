@@ -88,7 +88,8 @@ try{
 for(const [name,needle] of [
  ['Welcome gate','id="welcomeGate"'],['Terms acceptance','id="welcomeTermsAccepted"'],['Launch hub','id="launchHub"'],
  ['Question Banks destination','id="openQuestionBanks"'],['Resources destination','id="openResources"'],
- ['Reduced motion','prefers-reduced-motion:reduce']
+ ['Reduced motion','prefers-reduced-motion:reduce'],
+ ['Performance and quality controls','data-experience-toggle'],['Persistent experience preference','skyleadExperienceMode'],['Performance rendering profile','data-performance-mode="performance"']
 ]){if(html.includes(needle))pass(name);else fail(name,'Required marker missing');}
 const resourceCards=[...html.matchAll(/class="resource-card" href="https:\/\/drive\.google\.com\/drive\/folders\/([^"]+)"/g)];
 if(resourceCards.length!==6)fail('CPL resource folders','Expected 6, found '+resourceCards.length);
