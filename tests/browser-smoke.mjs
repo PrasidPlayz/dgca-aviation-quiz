@@ -31,7 +31,9 @@ try{
   await page.locator('#welcomeGate').waitFor({state:'visible'});
   if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance was not remembered after reload');
   if(await page.locator('#welcomeEnter').isDisabled())throw Error('Remembered acceptance did not unlock Continue');
-  if(await page.locator('[data-open-utilities]').isVisible())throw Error('App menu must be hidden on the welcome / Terms screen');
+  const visibleMenus=await page.locator('[data-open-utilities]:visible').count();
+  if(visibleMenus)throw Error('App menu must be hidden on the welcome / Terms screen ('+visibleMenus+' visible)');
+  if(await page.locator('#slReleaseTab:visible').count())throw Error('Release menu must be hidden on the welcome / Terms screen');
   await page.locator('#welcomeEnter').click();
   await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
   await page.evaluate(()=>localStorage.removeItem('skyleadTermsAcceptedVersion'));
