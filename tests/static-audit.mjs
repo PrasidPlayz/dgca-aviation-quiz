@@ -81,6 +81,8 @@ for(const file of banks){
  if(Math.max(...answerValues)-Math.min(...answerValues)>2)problems.push('Answer positions are materially imbalanced: '+JSON.stringify(answerCounts));
  if(problems.length)fail('Question bank '+file,problems.length+' issue(s): '+problems.slice(0,10).join('; '));
  else pass('Question bank '+file,qs.length+' questions / '+bank.sections.length+' sections');
+ const repeated=[...explanations.values()].filter(ids=>ids.length>1).reduce((count,ids)=>count+ids.length,0);
+ if(repeated>0)repeatedExplanationBanks.push(file+': '+repeated+' questions reuse identical explanation text');
 }
 if(cpl!==600)fail('CPL total','Expected 600, found '+cpl);else pass('CPL total',String(cpl));
 if(atpl!==1550)fail('ATPL total','Expected 1550, found '+atpl);else pass('ATPL total',String(atpl));
