@@ -1866,7 +1866,6 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const identityGate=document.getElementById('identityGate');
  const identityForm=document.getElementById('identityForm');
  const identityInput=document.getElementById('identityName');
- const identitySubmit=identityForm&&identityForm.querySelector('.identity-submit');
  const hub=document.getElementById('launchHub');
  let identityReturnToHistory=false;
  function showIdentityGate(returnToHistory){
@@ -1887,7 +1886,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
  }
  if(identityForm)identityForm.addEventListener('submit',event=>{
   event.preventDefault();
-  const name=String(identityInput.value||'').trim().replace(/\\s+/g,' ').slice(0,40);
+  const name=String(identityInput.value||'').trim().replace(/\s+/g,' ').slice(0,40);
   if(!name){identityInput.focus();return;}
   localStorage.setItem('skyleadActiveUserName',name);
   hideIdentityGate();
