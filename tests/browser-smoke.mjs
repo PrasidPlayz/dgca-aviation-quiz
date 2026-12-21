@@ -1,16 +1,18 @@
 import { chromium } from 'playwright';
 const baseURL=process.env.BASE_URL||'http://127.0.0.1:4173';
 const browser=await chromium.launch({headless:true});
-const failures=[],pageErrors=[],failedRequests=[];
+const failures=[],pageErrors=[],failedRequests=[],questionBankRequests=[];
 const check=async(name,fn)=>{try{await fn();console.log('PASS',name);}catch(e){failures.push({name,message:e.message});console.error('FAIL',name,e.message);}};
 const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
 page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
 page.on('pageerror',e=>pageErrors.push(e.message));
+page.on('request',request=>{if(/question-bank\.json$/.test(new URL(request.url()).pathname))questionBankRequests.push(request.url());});
 page.on('requestfailed',r=>failedRequests.push(r.url()+' '+(r.failure()?.errorText||'')));
 try{
  await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(400);
  await check('Welcome and Terms gate',async()=>{
   if(!await page.locator('#welcomeGate').isVisible())throw Error('Welcome gate not visible');
+  if(questionBankRequests.length)throw Error('Question banks loaded before the student opened Question Banks: '+questionBankRequests.join(', '));
   if(!await page.locator('#welcomeEnter').isDisabled())throw Error('Enter should be disabled before acceptance');
   await page.locator('#openWelcomeTerms').click();
   if(!await page.locator('#welcomeTermsDialog').isVisible())throw Error('Terms modal did not open');
@@ -26,6 +28,7 @@ try{
    await page.locator('#identityForm button[type="submit"]').click();
   }
   await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
+  if(questionBankRequests.length)throw Error('Question banks loaded while the student was still on the launch hub');
   if(await page.locator('#home').isVisible())throw Error('Question banks should remain hidden behind hub');
   await page.reload({waitUntil:'domcontentloaded'});
   await page.locator('#welcomeGate').waitFor({state:'visible'});
@@ -61,6 +64,22 @@ try{
   await page.locator('#reviewBtn').click();
   if(!await page.locator('#review').isVisible())throw Error('Review did not open');
   await page.locator('#resultsHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('[data-mode="exam"]').click();
+  await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  await page.locator('#opts .option').first().click();
+  if(await page.locator('#feedback').isVisible())throw Error('Exam mode exposed correctness feedback before the end');
+  if(await page.locator('#opts .correct-option,#opts .wrong-option').count())throw Error('Exam mode revealed a correct or incorrect option');
+  await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  await page.locator('#welcomeEnter').click();await page.locator('#launchHub').waitFor({state:'visible'});
+  await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('#resume').waitFor({state:'visible',timeout:12000});
+  await page.locator('#resume').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  if(!await page.locator('#opts .option.selected').count())throw Error('Saved exam answer was not restored');
+  if(await page.locator('#feedback').isVisible())throw Error('Resumed exam displayed practice feedback');
+  await page.locator('#headerQuizHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('[data-mode="practice"]').click();
   await page.locator('[data-subject="meteorology"]').click();
   await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
   if(!(await page.locator('#count').innerText()).includes('200'))throw Error('CPL Meteorology bank did not load');
@@ -86,6 +105,37 @@ try{
   if(!await page.locator('#supportQr').isVisible())throw Error('UPI QR did not open');
   await page.locator('#showSupportQr').click();
   if(await page.locator('#supportQr').isVisible())throw Error('UPI QR did not close');
+ });
+ await check('Exam history backup validation and deletion',async()=>{
+  await page.locator('[data-open-utilities]:visible').first().click();
+  await page.locator('#slUtilitiesDrawer [data-utility-action="history"]').click();
+  await page.locator('#examHistoryPanel').waitFor({state:'visible'});
+  const baseRecord=await page.evaluate(()=>JSON.parse(localStorage.getItem('skyleadExamHistoryV1')||'[]')[0]||null);
+  if(!baseRecord)throw Error('The completed practice attempt was not saved to history');
+  const invalid=structuredClone(baseRecord);invalid.id='qa-invalid-import';invalid.missedQuestions[0].options=[];
+  await page.locator('#examHistoryFile').setInputFiles({name:'invalid-history.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'skylead-exam-history',version:1,attempts:[invalid]}))});
+  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('invalid or duplicated'));
+  if(await page.locator('.exam-history-card').count()!==1)throw Error('Invalid backup changed existing history');
+  const valid=structuredClone(baseRecord);valid.id='qa-valid-import';
+  await page.locator('#examHistoryFile').setInputFiles({name:'valid-history.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'skylead-exam-history',version:1,attempts:[valid]}))});
+  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('1 new attempt(s) imported'));
+  if(await page.locator('.exam-history-card').count()!==2)throw Error('Valid history backup was not imported');
+  page.once('dialog',dialog=>dialog.accept());await page.locator('[data-history-delete="qa-valid-import"]').click();
+  if(await page.locator('.exam-history-card').count()!==1)throw Error('Imported history record was not deleted');
+  await page.locator('#examHistoryBack').click();await page.locator('#cplDashboard').waitFor({state:'visible'});
+ });
+ await check('Browser storage unavailable does not crash study flow',async()=>{
+  const isolated=await browser.newPage({viewport:{width:1280,height:900},reducedMotion:'reduce'}),errors=[];
+  isolated.on('pageerror',error=>errors.push(error.message));
+  await isolated.addInitScript(()=>{for(const method of ['getItem','setItem','removeItem'])Object.defineProperty(Storage.prototype,method,{configurable:true,value(){throw new DOMException('Storage blocked','SecurityError')}})});
+  await isolated.goto(baseURL,{waitUntil:'domcontentloaded'});
+  await isolated.locator('.welcome-checkmark').click();await isolated.locator('#welcomeEnter').click();
+  if(await isolated.locator('#identityGate').isVisible()){await isolated.locator('#identityName').fill('Storage QA');await isolated.locator('#identityForm button[type="submit"]').click()}
+  await isolated.locator('#launchHub').waitFor({state:'visible'});await isolated.locator('#openQuestionBanks').click();await isolated.locator('#home').waitFor({state:'visible'});
+  await isolated.locator('[data-mode="practice"]').click();await isolated.locator('#start').click();await isolated.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  await isolated.locator('#opts .option').first().click();
+  if(!await isolated.locator('#feedback').isVisible())throw Error('Practice mode failed with storage blocked');
+  if(errors.length)throw Error(errors.join(' | '));await isolated.close();
  });
  await check('Launch hub and CPL resources',async()=>{
   await page.locator('#returnLaunchHub').click();await page.locator('#launchHub').waitFor({state:'visible'});
