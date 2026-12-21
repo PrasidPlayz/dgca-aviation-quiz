@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 const baseURL=process.env.BASE_URL||'http://127.0.0.1:4173';
 const browser=await chromium.launch({headless:true});
-const failures=[],pageErrors=[],failedRequests=[],bankRequests=[];
+const failures=[],pageErrors=[],failedRequests=[],bankRequests=[],expectedFailedRequests=new Set();
 const check=async(name,fn)=>{try{await fn();console.log('PASS',name);}catch(e){failures.push({name,message:e.message});console.error('FAIL',name,e.message);}};
 const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
 page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
@@ -48,7 +48,7 @@ try{
  });
  await check('CPL practice, feedback, finish and review',async()=>{
   let failedFirstBankRequest=false;
-  const failFirstBankRequest=async route=>{if(!failedFirstBankRequest){failedFirstBankRequest=true;await route.abort();}else await route.continue();};
+  const failFirstBankRequest=async route=>{if(!failedFirstBankRequest){failedFirstBankRequest=true;expectedFailedRequests.add(route.request().url());await route.abort();}else await route.continue();};
   await page.route('**/cpl-general-navigation-question-bank.json*',failFirstBankRequest);
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
   await page.locator('#bankLoadError').waitFor({state:'visible',timeout:10000});
@@ -255,7 +255,7 @@ try{
  });
  await check('No uncaught JS errors or failed local requests',async()=>{
   if(pageErrors.length)throw Error(pageErrors.join(' | '));
-  const local=failedRequests.filter(x=>x.includes('127.0.0.1'));if(local.length)throw Error(local.join(' | '));
+  const local=failedRequests.filter(x=>x.includes('127.0.0.1')&&![...expectedFailedRequests].some(url=>x.startsWith(url)));if(local.length)throw Error(local.join(' | '));
  });
 }finally{await browser.close();}
 if(failures.length){console.error('\n'+failures.length+' BROWSER CHECK(S) FAILED');process.exitCode=1;}
