@@ -11,6 +11,7 @@ https://prasidplayz.github.io/dgca-aviation-quiz/
 ### CPL question banks
 - `cpl-general-navigation-question-bank.json` — CPL General Navigation and Aviation Instruments.
 - `cpl-aviation-meteorology-question-bank.json` — CPL Aviation Meteorology.
+- `cpl-technical-general-question-bank.json` — CPL Technical General.
 
 ### ATPL question banks
 - `atpl-air-navigation-question-bank.json` — Air Navigation (DGCA Appendix A).
@@ -21,9 +22,19 @@ https://prasidplayz.github.io/dgca-aviation-quiz/
 - `atpl-technical-performance-question-bank.json` — Technical Performance.
 - `atpl-rtr-a-question-bank.json` — Radio Telephony Restricted (Aeronautical).
 
+### Aircraft-specific practice banks
+- `atpl-specific-a320.json` — Airbus A320-200 technical-specific practice.
+- `atpl-specific-b737.json` — Boeing 737-800 NG technical-specific practice.
+- `atpl-specific-atr72.json` — ATR 72-600 technical-specific practice.
+
+These are independent student practice questions, not approved aircraft operating guidance. The variant and engine baseline is stated in the ATPL index; validate aircraft-specific material against the applicable approved manuals and type-rated instruction.
+
 ### Index and website
 - `atpl-question-bank-index.json` — ATPL bank inventory, completion counts, release status and syllabus notes.
 - `index.html` — Website, user interface and quiz application.
+- `tests/static-audit.mjs` — Static code, repository and question-bank checks.
+- `tests/browser-smoke.mjs` — Chromium desktop/mobile regression checks.
+- `.github/workflows/skylead-qa.yml` — Pull-request and branch QA workflow.
 
 ## Question bank format
 
