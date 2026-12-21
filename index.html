@@ -1645,7 +1645,7 @@ const $=x=>document.getElementById(x),storeKey=()=> 'dgcaQuizAttemptV2_'+subject
 function storageGet(key){try{return window.localStorage.getItem(key)}catch(error){return null}}
 function storageSet(key,value){try{window.localStorage.setItem(key,value);return true}catch(error){return false}}
 function storageRemove(key){try{window.localStorage.removeItem(key);return true}catch(error){return false}}
-function setBankLoadStatus(message,isError=false){const status=$('bankLoadStatus');if(!status)return;status.textContent=message||'';status.hidden=!message;status.classList.toggle('is-error',!!isError);}
+function setBankLoadStatus(message,isError=false){const status=$('bankLoadStatus');if(!status)return;status.textContent=message||'';status.hidden=!message;status.classList.toggle('is-error',!!isError);status.style.color=isError?'#ff9da4':'';}
 
 let bankLoadRequest=0;
 async function loadBank(){
@@ -1743,7 +1743,7 @@ function saveExamHistory(correct,wrong,skipped,percentage){
  const missed=items.filter(q=>a[q.id]!==q.answer).map(q=>({id:q.id,section:q.section,sectionTitle:bank.sections.find(section=>section.id===q.section)?.title||('Section '+q.section),question:q.question,options:q.options,answer:q.answer,selectedAnswer:a[q.id]||null,explanation:q.explanation||''}));
  const record={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),completedAt:new Date().toISOString(),userName:getActiveUserName(),level:document.documentElement.dataset.level||'cpl',subject:subject,subjectName:bank.title||subject.replace(/^atpl-/,'ATPL ').replace(/-/g,' ').toUpperCase(),mode:mode,questionCount:items.length,correct:correct,wrong:wrong,skipped:skipped,percentage:Number(percentage),missedQuestions:missed};
  const history=readExamHistory();history.unshift(record);
- try{storageSet('skyleadExamHistoryV1',JSON.stringify(history));}catch(error){console.warn('SkyLead could not save this attempt to local history.',error);alert('This attempt is complete, but browser storage is full. Some older website data may need to be cleared before saving more history.');}
+ if(!storageSet('skyleadExamHistoryV1',JSON.stringify(history))){console.warn('SkyLead could not save this attempt to local history.');alert('This attempt is complete, but browser storage is unavailable or full. Your result may not be saved in Exam History.');}
  updateExamHistoryCount();
 }
 function updateExamHistoryCount(){const count=readExamHistory().length;const badge=$('examHistoryCount');if(badge)badge.textContent=String(count);}
@@ -1789,8 +1789,7 @@ function importExamHistoryFile(file){
    if(valid.length!==backup.attempts.length)throw new Error('Some records are invalid or duplicated. Nothing was imported.');
    const current=readExamHistory();const existing=new Set(current.map(record=>record.id));   const incoming=valid.filter(record=>!existing.has(record.id));
    const merged=[...incoming,...current];
-   try{storageSet('skyleadExamHistoryV1',JSON.stringify(merged));}
-   catch(storageError){throw new Error('There is not enough browser storage to import this backup.');}
+   if(!storageSet('skyleadExamHistoryV1',JSON.stringify(merged)))throw new Error('There is not enough browser storage to import this backup.');
    renderExamHistory();
    setExamHistoryTransferStatus(incoming.length+' new attempt(s) imported. '+(valid.length-incoming.length)+' duplicate(s) skipped.');
   }catch(error){setExamHistoryTransferStatus(error&&error.message?error.message:'Could not read this backup file.',true);}
@@ -1841,7 +1840,7 @@ function showExamHistoryReview(id){
  });
  $('examHistoryList').classList.add('hidden');$('examHistoryReview').classList.remove('hidden');window.scrollTo(0,0);
 }
-function deleteExamHistoryAttempt(id){if(!confirm('Delete this exam-history record? This cannot be undone.'))return;const history=readExamHistory().filter(record=>record.id!==id);storageSet('skyleadExamHistoryV1',JSON.stringify(history));renderExamHistory();}
+function deleteExamHistoryAttempt(id){if(!confirm('Delete this exam-history record? This cannot be undone.'))return;const history=readExamHistory().filter(record=>record.id!==id);if(!storageSet('skyleadExamHistoryV1',JSON.stringify(history))){setExamHistoryTransferStatus('This record could not be deleted because browser storage is unavailable or full.',true);return;}renderExamHistory();}
 function renderQuestionSets(){const grid=$('questionSetCards');grid.innerHTML='';const total=bank.questions.length;const sets=[{id:'all',title:'Full question bank',count:total,detail:'All sections'}].concat(bank.sections.map(s=>({id:String(s.id),title:'Section '+s.id+' · '+s.title,count:s.end-s.start+1,detail:'Focused practice'})));$('questionSetCount').textContent=total+' QUESTIONS';sets.forEach(set=>{const b=document.createElement('button');b.type='button';b.className='question-set-card'+($('scope').value===set.id?' is-selected':'');b.dataset.scope=set.id;b.setAttribute('aria-pressed',$('scope').value===set.id?'true':'false');const t=document.createElement('strong');t.textContent=set.title;const d=document.createElement('small');d.textContent=set.count+' questions · '+set.detail;const k=document.createElement('span');k.className='set-check';k.textContent='✓';b.append(t,d,k);b.onclick=()=>{$('scope').value=set.id;syncQuestionSets()};grid.append(b)})}
 function syncQuestionSets(){document.querySelectorAll('[data-scope]').forEach(b=>{const active=b.dataset.scope===$('scope').value;b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',active?'true':'false')})}
 function syncModeCards(){document.querySelectorAll('[data-mode]').forEach(b=>{const active=b.dataset.mode===$('mode').value;b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',active?'true':'false')})}
