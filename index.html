@@ -1278,6 +1278,8 @@ html[data-level="atpl"] .sl-menu-open{border-color:#79434a;background:rgba(51,23
 @media(max-width:650px){.sl-menu-open{min-height:37px;padding:8px 10px}.sl-utilities-drawer{padding:20px 15px 16px}.sl-settings-dialog{padding:19px}.sl-mode-options{grid-template-columns:1fr}.sl-mode-options button{min-height:70px}.sl-settings-foot{align-items:flex-start}.launch-hub-actions{gap:9px}}
 @media(prefers-reduced-motion:reduce){.sl-utilities-drawer{transition:none}.sl-utilities-backdrop,.sl-settings-overlay{-webkit-backdrop-filter:none;backdrop-filter:none}}
 .sl-release-tab,.exam-history-toolbar{display:none!important}
+.sl-release-popover{left:50%;right:auto;top:50%;width:min(360px,calc(100vw - 32px));transform:translate(-50%,-47%) scale(.98)}
+.sl-release-popover.is-open{transform:translate(-50%,-50%) scale(1)}
 /* Utility centre: compact centred panel, not a side drawer. */
 .sl-utilities-drawer{top:50%;left:50%;right:auto;width:min(620px,calc(100vw - 32px));height:auto;max-height:min(760px,88dvh);padding:26px;background:linear-gradient(155deg,#12253a,#091522 72%);border:1px solid #31516e;border-radius:24px;box-shadow:0 28px 100px #000b;transform:translate(-50%,-47%) scale(.98);opacity:0;visibility:hidden;transition:opacity .2s ease,transform .24s cubic-bezier(.2,.75,.25,1),visibility .2s;}
 .sl-utilities-drawer.is-open{transform:translate(-50%,-50%) scale(1);opacity:1;visibility:visible}
@@ -2152,7 +2154,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   }
  });
  document.addEventListener('click',event=>{
-  if(pop.classList.contains('is-open')&&!pop.contains(event.target)&&!tab.contains(event.target))closePopover();
+  if(pop.classList.contains('is-open')&&!pop.contains(event.target)&&!tab.contains(event.target)&&!event.target.closest('[data-utility-action="updates"]'))closePopover();
  });
  window.skyleadOpenUpdates=openPopover;
  window.skyleadOpenPatchNotes=openPatchNotes;
