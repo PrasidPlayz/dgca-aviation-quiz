@@ -44,27 +44,39 @@ for(const file of banks){
  const qs=bank.questions;
  if(!Array.isArray(qs)||!qs.length){fail('Question bank '+file,'questions must be a non-empty array');continue;}
  total+=qs.length;if(file.startsWith('cpl-'))cpl+=qs.length;else atpl+=qs.length;
- const problems=[],seen=new Set(),qids=new Set(qs.map(q=>q.id));
+ const problems=[],seen=new Set(),qids=new Set(qs.map(q=>q.id)),sectionIds=new Set(),coveredIds=new Map(),stems=new Map(),answerCounts={A:0,B:0,C:0,D:0};
+ const normalize=value=>String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  for(let i=0;i<qs.length;i++){
-  const q=qs[i],label='Q'+(q.id??i+1);
+  const q=qs[i],label='Q'+(q.id??i+1),stem=normalize(q.question);
   if(!Number.isInteger(q.id)||seen.has(q.id))problems.push(label+': missing/duplicate ID');seen.add(q.id);
   if(q.id!==i+1)problems.push(label+': ID sequence gap');
   if(typeof q.question!=='string'||!q.question.trim())problems.push(label+': empty question');
+  if(stem){if(stems.has(stem))problems.push(label+': duplicate question stem with Q'+stems.get(stem));else stems.set(stem,q.id);}
   if(!Array.isArray(q.options)||q.options.length!==4)problems.push(label+': not four options');
-  else{const vals=q.options.map(o=>o.value);if(new Set(vals).size!==4)problems.push(label+': duplicate option keys');if(!vals.includes(q.answer))problems.push(label+': invalid answer key');if(q.options.some(o=>typeof o.label!=='string'||!o.label.trim()))problems.push(label+': empty option label');}
+  else{const vals=q.options.map(o=>o&&o.value);if(new Set(vals).size!==4)problems.push(label+': duplicate option keys');if(!['A','B','C','D'].every(key=>vals.includes(key)))problems.push(label+': option keys must be A/B/C/D');if(!vals.includes(q.answer))problems.push(label+': invalid answer key');if(q.options.some(o=>!o||typeof o.label!=='string'||!o.label.trim()))problems.push(label+': empty option label');}
+  if(answerCounts[q.answer]!==undefined)answerCounts[q.answer]++;
   if(typeof q.explanation!=='string'||!q.explanation.trim())problems.push(label+': empty explanation');
   if(!Number.isInteger(q.section))problems.push(label+': invalid section ID');
  }
  if(!Array.isArray(bank.sections)||!bank.sections.length)problems.push('No sections');
  else{
   for(const sec of bank.sections){
+   if(!Number.isInteger(sec.id)||sectionIds.has(sec.id))problems.push('Section '+sec.id+': missing/duplicate section ID');
+   sectionIds.add(sec.id);
    if(!Number.isInteger(sec.start)||!Number.isInteger(sec.end)||sec.end<sec.start){problems.push('Section '+sec.id+': invalid range');continue;}
    const actual=qs.filter(q=>q.section===sec.id);
    if(actual.length!==sec.end-sec.start+1)problems.push('Section '+sec.id+': range/count mismatch');
-   for(let id=sec.start;id<=sec.end;id++)if(!qids.has(id))problems.push('Section '+sec.id+': missing Q'+id);
+   for(let id=sec.start;id<=sec.end;id++){
+    if(coveredIds.has(id))problems.push('Section ranges overlap at Q'+id+' (sections '+coveredIds.get(id)+' and '+sec.id+')');
+    else coveredIds.set(id,sec.id);
+    if(!qids.has(id))problems.push('Section '+sec.id+': missing Q'+id);
+   }
   }
   for(const q of qs)if(!bank.sections.some(sec=>sec.id===q.section))problems.push('Q'+q.id+': unknown section');
+  for(const q of qs)if(!coveredIds.has(q.id))problems.push('Q'+q.id+': not covered by a section range');
  }
+ const answerValues=Object.values(answerCounts);
+ if(Math.max(...answerValues)-Math.min(...answerValues)>2)problems.push('Answer positions are materially imbalanced: '+JSON.stringify(answerCounts));
  if(problems.length)fail('Question bank '+file,problems.length+' issue(s): '+problems.slice(0,10).join('; '));
  else pass('Question bank '+file,qs.length+' questions / '+bank.sections.length+' sections');
 }
@@ -96,5 +108,23 @@ const resourceCards=[...html.matchAll(/class="resource-card" href="https:\/\/dri
 if(resourceCards.length!==6)fail('CPL resource folders','Expected 6, found '+resourceCards.length);
 else if(new Set(resourceCards.map(m=>m[1])).size!==6)fail('CPL resource folders','Folder IDs duplicated');
 else pass('CPL resource folders','Six unique subject folders');
+const codeChecks=[
+ ['Safe storage fallback',/const skyleadStorage=\(\(\)=>/],
+ ['Resume does not overwrite saved state',/\$\('resume'\)\.onclick=\(\)=>begin\(true\);/],
+ ['Lazy question-bank initialization',/function ensureAppInitialized\(\)/],
+ ['Lazy initialization is not called during boot',/initAtplChoices\(\);\s*\/\* Resources/],
+ ['Race-safe bank loading',/let bankLoadRequest=0/],
+ ['HTTP and JSON bank validation',/if\(!response\.ok\)throw new Error\('HTTP '\+response\.status\)/],
+ ['Bank load recovery message',/question bank could not be loaded[\s\S]{0,100}retry/],
+ ['Performance-mode transition bypass',/if\(performanceMode\)\{if\(typeof onCovered==='function'\)onCovered\(\)/],
+ ['Performance-mode welcome unlock',/const reduced=\(window\.matchMedia[\s\S]{0,180}if\(reduced\)\{unlock\(\);return;\}/],
+ ['Daily launch checks bank load',/const loaded=await loadBank\(\);if\(!loaded\)return;\$\('mode'\)\.value='practice'/],
+ ['History import de-duplicates backup IDs',/seenBackupIds=new Set\(\)/],
+ ['Dialog keyboard focus management',/focusableSelector='a\\[href\\]/],
+ ['Question navigation built once per attempt',/if\(nav\.children\.length!==items\.length\)/],
+ ['Linear-time question HUD',/let answered=0,correct=0,attempted=0;for\(const question of items\)/],
+ ['No unfinished development markers',/\\b(?:TODO|FIXME|HACK|XXX|TEMP)\\b/i]
+];
+for(const [name,pattern] of codeChecks){if(pattern.test(html))pass(name);else fail(name,'Expected implementation marker missing');}
 if(errors.length){console.error('\n'+errors.length+' FAILED CHECK(S)');for(const e of errors)console.error('FAIL',e.name,e.detail);process.exitCode=1;}
 else console.log('\nALL STATIC QA CHECKS PASSED');
