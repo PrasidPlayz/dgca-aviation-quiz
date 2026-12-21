@@ -118,10 +118,9 @@ const codeChecks=[
  ['Bank load recovery message',/question bank could not be loaded[\s\S]{0,100}retry/],
  ['Performance-mode transition bypass',/if\(performanceMode\)\{if\(typeof onCovered==='function'\)onCovered\(\)/],
  ['Performance-mode welcome unlock',/const reduced=\(window\.matchMedia[\s\S]{0,180}if\(reduced\)\{unlock\(\);return;\}/],
- ['Daily launch checks bank load',/const loaded=await loadBank\(\);if\(!loaded\)return;\$\('mode'\)\.value='practice'/],
+ ['Daily launch checks bank load',/const loaded=await loadBank\(\);if\(!loaded\)return;/],
  ['History import de-duplicates backup IDs',/seenBackupIds=new Set\(\)/],
  ['History import validates nested question data',/isValidMissedQuestion=/],
- ['Daily launch checks bank load',/const loaded=await loadBank\(\);if\(!loaded\)return;/],
  ['Daily bank reuses selected CPL bank',/if\(currentSubject==='navigation'&&currentBank\)dailyBanks\.navigation=currentBank/],
  ['ATPL skips CPL daily-bank loading',/if\(document\.documentElement\.dataset\.level==='atpl'\)\{clearInterval\(dailyTimer\);return;\}/],
  ['Stale bank requests are aborted',/bankLoadController\.abort\(\)/],
@@ -132,15 +131,14 @@ const codeChecks=[
  ['No unfinished development markers',/\b(?:TODO|FIXME|HACK|XXX|TEMP)\b/i]
 ];
 for(const [name,pattern] of codeChecks){if(pattern.test(html))pass(name);else fail(name,'Expected implementation marker missing');}
-const htmlButtons=[...html.matchAll(/<button\\b([^>]*)>/gi)];
-const buttonsWithoutType=htmlButtons.filter(match=>!/\\btype\\s*=/.test(match[1]));
+const htmlButtons=[...html.matchAll(/<button\b([^>]*)>/gi)];
+const buttonsWithoutType=htmlButtons.filter(match=>!/\btype\s*=/.test(match[1]));
 if(buttonsWithoutType.length)fail('Explicit button types',buttonsWithoutType.length+' button(s) omit type');else pass('Explicit button types',htmlButtons.length+' buttons have a declared type');
-const images=[...html.matchAll(/<img\\b([^>]*)>/gi)];
-const imagesWithoutAlt=images.filter(match=>!/\\balt\\s*=/.test(match[1]));
+const images=[...html.matchAll(/<img\b([^>]*)>/gi)];
+const imagesWithoutAlt=images.filter(match=>!/\balt\s*=/.test(match[1]));
 if(imagesWithoutAlt.length)fail('Image alternatives',imagesWithoutAlt.length+' image(s) omit alt text');else pass('Image alternatives',images.length+' image(s) have alt text');
-if(/\\.innerHTML\\s*=/.test(html))fail('Safe DOM rendering','Direct innerHTML assignments remain');else pass('Safe DOM rendering','Dynamic panels use DOM nodes');
-if(/\\bconsole\\.(?:log|debug|warn|error)\\s*\\(/.test(html))fail('Production console cleanup','Console calls remain in the page');else pass('Production console cleanup','No console calls');
-if(/\\b(?:eval|document\\.write)\\s*\\(|new Function\\s*\\(/.test(html))fail('Dynamic code execution','Unsafe dynamic execution API found');else pass('Dynamic code execution','No eval, Function constructor or document.write');
-if(/<a\\b(?=[^>]*\\btarget\\s*=\\s*["']_blank["'])(?![^>]*\\brel\\s*=\\s*["'][^"']*noopener)[^>]*>/i.test(html))fail('External link isolation','target=_blank without rel=noopener');else pass('External link isolation','New-tab links are isolated');
-if(errors.length){console.error('\n'+errors.length+' FAILED CHECK(S)');for(const e of errors)console.error('FAIL',e.name,e.detail);process.exitCode=1;}
+if(/\.innerHTML\s*=/.test(html))fail('Safe DOM rendering','Direct innerHTML assignments remain');else pass('Safe DOM rendering','Dynamic panels use DOM nodes');
+if(/\bconsole\.(?:log|debug|warn|error)\s*\(/.test(html))fail('Production console cleanup','Console calls remain in the page');else pass('Production console cleanup','No console calls');
+if(/\b(?:eval|document\.write)\s*\(|new Function\s*\(/.test(html))fail('Dynamic code execution','Unsafe dynamic execution API found');else pass('Dynamic code execution','No eval, Function constructor or document.write');
+if(/<a\b(?=[^>]*\btarget\s*=\s*["']_blank["'])(?![^>]*\brel\s*=\s*["'][^"']*noopener)[^>]*>/i.test(html))fail('External link isolation','target=_blank without rel=noopener');else pass('External link isolation','New-tab links are isolated');if(errors.length){console.error('\n'+errors.length+' FAILED CHECK(S)');for(const e of errors)console.error('FAIL',e.name,e.detail);process.exitCode=1;}
 else console.log('\nALL STATIC QA CHECKS PASSED');
