@@ -60,10 +60,12 @@ try{
   const navigatorReused=await page.evaluate(()=>window.__qaNavigatorNodes.every((node,index)=>node===document.querySelectorAll('#nav button')[index]));
   if(!navigatorReused)throw Error('Question navigator rebuilt its buttons after an answer');
   if(await page.locator('#nav button[aria-current="step"]').count()!==1)throw Error('Navigator does not expose one active question to assistive technology');
+  if(!await page.locator('#nav button').first().evaluate(button=>button.classList.contains('done')))throw Error('Answered question is not marked as complete in the navigator');
   if(!await page.locator('#feedback').isVisible())throw Error('Practice feedback missing');
   if(!(await page.locator('#feedback').innerText()).trim())throw Error('Feedback empty');
   await page.locator('#next').click();
   if(!(await page.locator('#count').innerText()).includes('Question 2'))throw Error('Next question failed');
+  if(await page.locator('#nav button[aria-current="step"]').count()!==1||!await page.locator('#nav button').nth(1).evaluate(button=>button.getAttribute('aria-current')==='step'))throw Error('Navigator active position did not move to question 2');
   page.once('dialog',d=>d.accept());await page.locator('#finish').click();
   await page.locator('#results').waitFor({state:'visible',timeout:12000});
   await page.locator('#reviewBtn').click();
