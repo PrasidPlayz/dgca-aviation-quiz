@@ -1689,8 +1689,9 @@ function readSavedAttempt(){
  const index=saved.i===undefined?0:saved.i,leftValue=saved.left===undefined?10800:saved.left;
  if(!Number.isInteger(index)||index<0||index>=restored.length)throw Error('The saved attempt has an invalid question position.');
  if(!Number.isInteger(leftValue)||leftValue<0||leftValue>10800)throw Error('The saved attempt has an invalid timer value.');
+ if(saved.page!==undefined&&!['quiz','home'].includes(saved.page))throw Error('The saved attempt has an invalid page state.');
  if(saved.savedAt!==undefined&&(!Number.isFinite(saved.savedAt)||saved.savedAt<0))throw Error('The saved attempt has an invalid save timestamp.');
- const elapsed=saved.mode==='exam'&&Number.isFinite(saved.savedAt)?Math.max(0,Math.floor((Date.now()-saved.savedAt)/1000)):0;
+ const elapsed=saved.mode==='exam'&&saved.page==='quiz'&&Number.isFinite(saved.savedAt)?Math.max(0,Math.floor((Date.now()-saved.savedAt)/1000)):0;
  const answers=saved.a&&typeof saved.a==='object'&&!Array.isArray(saved.a)?saved.a:{},flags=saved.f&&typeof saved.f==='object'&&!Array.isArray(saved.f)?saved.f:{};
  for(const [id,value] of Object.entries(answers)){const question=byId.get(Number(id));if(!question||!question.options.some(option=>option.value===value))throw Error('The saved attempt contains an invalid answer.')}
  for(const [id,value] of Object.entries(flags)){if(!byId.has(Number(id))||typeof value!=='boolean')throw Error('The saved attempt contains an invalid marked-question state.')}
@@ -2113,7 +2114,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
  }
  function showHub(){
   if(quiz&&!quiz.classList.contains('hidden')){
-   save('quiz');
+   save('home');
    clearInterval(timer);
   }
   hideAllAppViews();
