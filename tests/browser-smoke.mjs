@@ -283,6 +283,38 @@ try{
    if(storageErrors.length)throw Error(storageErrors.join(' | '));
   }finally{await storagePage.close();}
  });
+
+ await check('Browser Back, Forward and direct Question Banks route',async()=>{
+  const routePage=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  const routeErrors=[];routePage.on('pageerror',error=>routeErrors.push(error.message));
+  try{
+   await routePage.goto(baseURL,{waitUntil:'domcontentloaded'});
+   if(await routePage.locator('#welcomeGate').isVisible()){
+    if(!await routePage.locator('#welcomeTermsAccepted').isChecked())await routePage.locator('.welcome-checkmark').click();
+    await routePage.locator('#welcomeEnter').click();
+   }
+   if(await routePage.locator('#identityGate').isVisible()){
+    await routePage.locator('#identityName').fill('Routing QA');
+    await routePage.locator('#identityForm button[type="submit"]').click();
+   }
+   await routePage.locator('#launchHub').waitFor({state:'visible'});
+   await routePage.locator('#openQuestionBanks').click();
+   await routePage.waitForFunction(()=>location.pathname.endsWith('/question-banks/'));
+   await routePage.locator('#home').waitFor({state:'visible'});
+   await routePage.goBack();
+   await routePage.waitForFunction(()=>!location.pathname.endsWith('/question-banks/'));
+   await routePage.locator('#launchHub').waitFor({state:'visible'});
+   await routePage.goForward();
+   await routePage.waitForFunction(()=>location.pathname.endsWith('/question-banks/'));
+   await routePage.locator('#home').waitFor({state:'visible'});
+   await routePage.goto(new URL('question-banks/',baseURL).href,{waitUntil:'domcontentloaded'});
+   await routePage.locator('#welcomeGate').waitFor({state:'visible'});
+   await routePage.locator('#welcomeEnter').click();
+   await routePage.locator('#home').waitFor({state:'visible',timeout:10000});
+   if(!routePage.url().includes('/question-banks/'))throw Error('Direct route did not survive its first load');
+   if(routeErrors.length)throw Error(routeErrors.join(' | '));
+  }finally{await routePage.close();}
+ });
  await check('No uncaught JS errors or failed local requests',async()=>{
   if(pageErrors.length)throw Error(pageErrors.join(' | '));
   const local=failedRequests.filter(x=>x.includes('127.0.0.1')&&![...expectedFailedRequests].some(url=>x.startsWith(url)));if(local.length)throw Error(local.join(' | '));
