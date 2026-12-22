@@ -107,6 +107,9 @@
     "Aircraft & Engines has 200 structurally valid questions, but its topic distribution needs subject-matter review to ensure Appendix E breadth and depth.",
     "RTR(A) is a written practice bank only. It does not replace the separate DGCA practical radiotelephony examination.",
     "Technical Specific baselines: A320-214/CFM56-5B; Boeing 737-800 NG/CFM56-7B; ATR 72-600/PW127M. These are study baselines, not assumptions that all aircraft of each model share identical fit or modifications.",
-    "Do not invent or infer aircraft limitations, memory items, switch positions, ECAM/EICAS actions, performance figures, dispatch criteria or operator procedures. Use current approved FCOM/AFM/QRH and applicable operator documentation."
+    "Do not invent or infer aircraft limitations, memory items, switch positions, ECAM/EICAS actions, performance figures, dispatch criteria or operator procedures. Use current approved FCOM/AFM/QRH and applicable operator documentation.",
+    "Cross-bank review found a small number of repeated foundational question stems across CPL/ATPL and aircraft-specific banks. The stems are not necessarily identical questions: option wording, context and explanations may differ. Keep this as a review list and avoid replacing aviation content without instructor verification.",
+    "Radio Aids & Instruments also contains repeated explanation text across 183 questions. This is a known content-quality issue, not a structural code error; question-specific rationales need instructor review.",
+    "A structural cross-bank stem scan flagged these overlaps for review: occluded-front formation (CPL/ATPL Meteorology), detonation in spark-ignition piston engines (CPL Technical General/ATPL Aircraft & Engines), density altitude (ATPL Navigation/Technical Performance), SID purpose and STAR purpose (ATPL Navigation/Air Regulations), and elevator/rudder primary functions (B737/ATR 72). These are foundational concepts and the question context/options differ; they are retained pending instructor review."
   ]
 }

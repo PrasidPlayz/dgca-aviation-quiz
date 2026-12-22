@@ -1,11 +1,12 @@
 import { chromium } from 'playwright';
 const baseURL=process.env.BASE_URL||'http://127.0.0.1:4173';
 const browser=await chromium.launch({headless:true});
-const failures=[],pageErrors=[],failedRequests=[];
+const failures=[],pageErrors=[],failedRequests=[],bankRequests=[],expectedFailedRequests=new Set();
 const check=async(name,fn)=>{try{await fn();console.log('PASS',name);}catch(e){failures.push({name,message:e.message});console.error('FAIL',name,e.message);}};
 const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
 page.setDefaultTimeout(10000);page.setDefaultNavigationTimeout(15000);
 page.on('pageerror',e=>pageErrors.push(e.message));
+page.on('request',request=>{try{const file=new URL(request.url()).pathname.split('/').pop();if((file.startsWith('cpl-')||file.startsWith('atpl-'))&&file.endsWith('.json'))bankRequests.push(file);}catch(e){}});
 page.on('requestfailed',r=>failedRequests.push(r.url()+' '+(r.failure()?.errorText||'')));
 try{
  await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(400);
@@ -14,6 +15,15 @@ try{
   if(!await page.locator('#welcomeEnter').isDisabled())throw Error('Enter should be disabled before acceptance');
   await page.locator('#openWelcomeTerms').click();
   if(!await page.locator('#welcomeTermsDialog').isVisible())throw Error('Terms modal did not open');
+  const focusTargets=await page.evaluate(()=>{
+   const layer=document.querySelector('#welcomeTermsDialog'),selector='a[href],area[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+   return Array.from(layer.querySelectorAll(selector)).filter(element=>element.getClientRects().length>0&&element.getAttribute('aria-hidden')!=='true').map(element=>element.id);
+  });
+  if(focusTargets.length<2)throw Error('Terms modal does not expose enough keyboard controls to test focus trapping');
+  await page.keyboard.press('Shift+Tab');
+  if(await page.evaluate(()=>document.activeElement.id)!==focusTargets[focusTargets.length-1])throw Error('Shift+Tab escaped the modal from its initial dialog focus');
+  await page.keyboard.press('Tab');
+  if(await page.evaluate(()=>document.activeElement.id)!==focusTargets[0])throw Error('Tab did not wrap to the first modal control');
   await page.locator('#closeWelcomeTerms').click();
   await page.locator('.welcome-checkmark').click();
   if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Visible terms checkbox did not toggle');
@@ -27,6 +37,7 @@ try{
   }
   await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
   if(await page.locator('#home').isVisible())throw Error('Question banks should remain hidden behind hub');
+  if(bankRequests.length)throw Error('Question banks loaded before the user opened the study area: '+bankRequests.join(', '));
   await page.reload({waitUntil:'domcontentloaded'});
   await page.locator('#welcomeGate').waitFor({state:'visible'});
   if(!await page.locator('#welcomeTermsAccepted').isChecked())throw Error('Terms acceptance was not remembered after reload');
@@ -45,7 +56,17 @@ try{
   await page.locator('#launchHub').waitFor({state:'visible',timeout:7000});
  });
  await check('CPL practice, feedback, finish and review',async()=>{
+  let failedFirstBankRequest=false;
+  const failFirstBankRequest=async route=>{if(!failedFirstBankRequest){failedFirstBankRequest=true;expectedFailedRequests.add(route.request().url());await route.abort();}else await route.continue();};
+  await page.route('**/cpl-general-navigation-question-bank.json*',failFirstBankRequest);
   await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('#bankLoadError').waitFor({state:'visible',timeout:10000});
+  if(!failedFirstBankRequest)throw Error('The controlled bank-load failure was not triggered');
+  if(!await page.locator('#start').isDisabled())throw Error('Start must remain disabled while the bank is unavailable');
+  await page.unroute('**/cpl-general-navigation-question-bank.json*',failFirstBankRequest);
+  await page.locator('[data-subject="navigation"]').click();
+  await page.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},{timeout:15000});
+  if(!await page.locator('#bankLoadError').isHidden())throw Error('Bank-load error did not clear after a successful retry');
    if((await page.locator('#home .dashboard-stats .dash-stat').first().locator('strong').innerText()).trim()!=='600')throw Error('CPL dashboard must display 600 practice questions');
   await page.locator('[data-subject="navigation"]').click();
   await page.locator('[data-mode="practice"]').click();
@@ -56,11 +77,49 @@ try{
   if(!(await page.locator('#feedback').innerText()).trim())throw Error('Feedback empty');
   await page.locator('#next').click();
   if(!(await page.locator('#count').innerText()).includes('Question 2'))throw Error('Next question failed');
+  await page.locator('#returnLaunchHub').click();
+  await page.locator('#launchHub').waitFor({state:'visible'});
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#welcomeGate').waitFor({state:'visible'});
+  if(await page.locator('#welcomeEnter').isDisabled())throw Error('Remembered Terms acceptance did not unlock after reload');
+  await page.locator('#welcomeEnter').click();
+  await page.locator('#launchHub').waitFor({state:'visible'});
+  await page.locator('#openQuestionBanks').click();
+  await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('#resume').waitFor({state:'visible',timeout:15000});
+  await page.locator('#resume').click();
+  await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
+  if(!(await page.locator('#count').innerText()).includes('Question 2'))throw Error('Saved attempt did not restore its question index after reload');
+  await page.locator('#prev').click();
+  if(await page.locator('#opts .option.selected').count()!==1)throw Error('Saved answer was not restored after reload');
+  await page.locator('#next').click();
+  if(!(await page.locator('#count').innerText()).includes('Question 2'))throw Error('Restored attempt could not continue');
   page.once('dialog',d=>d.accept());await page.locator('#finish').click();
   await page.locator('#results').waitFor({state:'visible',timeout:12000});
   await page.locator('#reviewBtn').click();
   if(!await page.locator('#review').isVisible())throw Error('Review did not open');
   await page.locator('#resultsHome').click();await page.locator('#home').waitFor({state:'visible'});
+  await page.locator('[data-open-utilities]:visible').first().click();
+  await page.locator('#slUtilitiesDrawer').waitFor({state:'visible'});
+  await page.locator('#slUtilitiesDrawer [data-utility-action="history"]').click();
+  await page.locator('#examHistoryPanel').waitFor({state:'visible'});
+  if(await page.locator('.exam-history-card').count()!==1)throw Error('Completed attempt was not saved in exam history');
+  await page.locator('[data-history-review]').first().click();
+  await page.locator('#examHistoryReview').waitFor({state:'visible'});
+  if(await page.locator('#examHistoryQuestions .exam-history-question').count()===0)throw Error('Saved mistakes were not available for review');
+  await page.locator('#examHistoryReviewBack').click();
+  const savedHistory=await page.evaluate(()=>JSON.parse(localStorage.getItem('skyleadExamHistoryV1')||'[]'));
+  const backup={format:'skylead-exam-history',version:1,exportedAt:new Date().toISOString(),attempts:savedHistory};
+  await page.locator('#examHistoryFile').setInputFiles({name:'history-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});
+  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('0 new attempt(s) imported'),{timeout:10000});
+  if(await page.locator('.exam-history-card').count()!==1)throw Error('Importing a duplicate backup duplicated the history record');
+  const malformed=structuredClone(backup);
+  malformed.attempts[0].missedQuestions[0].options='not-an-option-array';
+  await page.locator('#examHistoryFile').setInputFiles({name:'malformed-history-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(malformed))});
+  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('Some records are invalid'),{timeout:10000});
+  if(await page.locator('.exam-history-card').count()!==1)throw Error('Malformed history import changed saved history');
+  await page.locator('#examHistoryBack').click();
+  await page.locator('#home').waitFor({state:'visible'});
   await page.locator('[data-subject="meteorology"]').click();
   await page.locator('#start').click();await page.locator('#quiz').waitFor({state:'visible',timeout:12000});
   if(!(await page.locator('#count').innerText()).includes('200'))throw Error('CPL Meteorology bank did not load');
@@ -184,9 +243,81 @@ try{
   const d=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
   if(d.scroll>d.width+1)throw Error('Horizontal overflow '+d.scroll+'px > '+d.width+'px');
  });
+ await check('Performance Mode welcome and quiz flow',async()=>{
+  const perfPage=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'no-preference'});
+  const perfErrors=[];perfPage.on('pageerror',error=>perfErrors.push(error.message));
+  try{
+   await perfPage.addInitScript(()=>{try{localStorage.setItem('skyleadExperienceMode','performance')}catch(e){}});
+   await perfPage.goto(baseURL,{waitUntil:'domcontentloaded'});
+   if(await perfPage.evaluate(()=>document.documentElement.dataset.performanceMode)!=='performance')throw Error('Performance preference was not applied before rendering');
+   await perfPage.locator('.welcome-checkmark').click();
+   await perfPage.locator('#welcomeEnter').click();
+   if(await perfPage.locator('#identityGate').isVisible()){
+    await perfPage.locator('#identityName').fill('Performance QA');
+    await perfPage.locator('#identityForm button[type="submit"]').click();
+   }
+   await perfPage.locator('#launchHub').waitFor({state:'visible',timeout:3000});
+   await perfPage.locator('#openQuestionBanks').click();
+   await perfPage.locator('#home').waitFor({state:'visible'});
+   await perfPage.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},{timeout:15000});
+   await perfPage.locator('#start').click();
+   await perfPage.locator('#quiz').waitFor({state:'visible',timeout:5000});
+   if(perfErrors.length)throw Error(perfErrors.join(' | '));
+  }finally{await perfPage.close();}
+ });
+ await check('Blocked browser storage does not prevent study access',async()=>{
+  const storagePage=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  const storageErrors=[];storagePage.on('pageerror',error=>storageErrors.push(error.message));
+  try{
+   await storagePage.addInitScript(()=>{Object.defineProperty(window,'localStorage',{configurable:true,get(){throw new Error('Storage blocked by test')}});});
+   await storagePage.goto(baseURL,{waitUntil:'domcontentloaded'});
+   await storagePage.locator('.welcome-checkmark').click();
+   await storagePage.locator('#welcomeEnter').click();
+   if(await storagePage.locator('#identityGate').isVisible()){
+    await storagePage.locator('#identityName').fill('Storage QA');
+    await storagePage.locator('#identityForm button[type="submit"]').click();
+   }
+   await storagePage.locator('#launchHub').waitFor({state:'visible',timeout:5000});
+   await storagePage.locator('#openQuestionBanks').click();
+   await storagePage.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},{timeout:15000});
+   if(storageErrors.length)throw Error(storageErrors.join(' | '));
+  }finally{await storagePage.close();}
+ });
+
+ await check('Browser Back, Forward and direct Question Banks route',async()=>{
+  const routePage=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  const routeErrors=[];routePage.on('pageerror',error=>routeErrors.push(error.message));
+  try{
+   await routePage.goto(baseURL,{waitUntil:'domcontentloaded'});
+   if(await routePage.locator('#welcomeGate').isVisible()){
+    if(!await routePage.locator('#welcomeTermsAccepted').isChecked())await routePage.locator('.welcome-checkmark').click();
+    await routePage.locator('#welcomeEnter').click();
+   }
+   if(await routePage.locator('#identityGate').isVisible()){
+    await routePage.locator('#identityName').fill('Routing QA');
+    await routePage.locator('#identityForm button[type="submit"]').click();
+   }
+   await routePage.locator('#launchHub').waitFor({state:'visible'});
+   await routePage.locator('#openQuestionBanks').click();
+   await routePage.waitForFunction(()=>location.pathname.endsWith('/question-banks/'));
+   await routePage.locator('#home').waitFor({state:'visible'});
+   await routePage.goBack();
+   await routePage.waitForFunction(()=>!location.pathname.endsWith('/question-banks/'));
+   await routePage.locator('#launchHub').waitFor({state:'visible'});
+   await routePage.goForward();
+   await routePage.waitForFunction(()=>location.pathname.endsWith('/question-banks/'));
+   await routePage.locator('#home').waitFor({state:'visible'});
+   await routePage.goto(new URL('question-banks/',baseURL).href,{waitUntil:'domcontentloaded'});
+   await routePage.locator('#welcomeGate').waitFor({state:'visible'});
+   await routePage.locator('#welcomeEnter').click();
+   await routePage.locator('#home').waitFor({state:'visible',timeout:10000});
+   if(!routePage.url().includes('/question-banks/'))throw Error('Direct route did not survive its first load');
+   if(routeErrors.length)throw Error(routeErrors.join(' | '));
+  }finally{await routePage.close();}
+ });
  await check('No uncaught JS errors or failed local requests',async()=>{
   if(pageErrors.length)throw Error(pageErrors.join(' | '));
-  const local=failedRequests.filter(x=>x.includes('127.0.0.1'));if(local.length)throw Error(local.join(' | '));
+  const local=failedRequests.filter(x=>x.includes('127.0.0.1')&&![...expectedFailedRequests].some(url=>x.startsWith(url)));if(local.length)throw Error(local.join(' | '));
  });
 }finally{await browser.close();}
 if(failures.length){console.error('\n'+failures.length+' BROWSER CHECK(S) FAILED');process.exitCode=1;}
