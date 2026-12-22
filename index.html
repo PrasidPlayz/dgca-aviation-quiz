@@ -2571,4 +2571,50 @@ async function skyleadTransition(title,tone,phase,onCovered){
   else if(!event.shiftKey&&(activeIndex===focusable.length-1||activeIndex<0)){event.preventDefault();first.focus();}
  });
 })();
+</script><script>
+/* Browser navigation: keep the launch hub and question banks in the browser history. */
+(function(){
+ 'use strict';
+ const marker='/dgca-aviation-quiz';
+ const appBase=location.pathname.includes(marker)?marker+'/':'/';
+ const questionBanksPath=appBase+'question-banks/';
+ const hubPath=appBase;
+ let applyingHistory=false;
+ let pendingRoute='';
+ const requested=new URLSearchParams(location.search).get('__skylead_route');
+ if(requested==='question-banks'){
+  pendingRoute='question-banks';
+  history.replaceState({skyleadRoute:'question-banks'},'',questionBanksPath);
+ }
+ function currentRoute(){return location.pathname.replace(/\\/+$/,'/')===questionBanksPath?'question-banks':'hub';}
+ function setRoute(route){
+  const path=route==='question-banks'?questionBanksPath:hubPath;
+  if(location.pathname!==path)history.pushState({skyleadRoute:route},'',path);
+ }
+ function applyRoute(route){
+  applyingHistory=true;
+  if(route==='question-banks')document.getElementById('openQuestionBanks')?.click();
+  else document.getElementById('returnLaunchHub')?.click();
+  applyingHistory=false;
+ }
+ document.addEventListener('click',event=>{
+  if(applyingHistory)return;
+  const target=event.target instanceof Element?event.target:null;
+  if(!target)return;
+  if(target.closest('#openQuestionBanks'))setRoute('question-banks');
+  else if(target.closest('#returnLaunchHub'))setRoute('hub');
+ },true);
+ window.addEventListener('popstate',()=>applyRoute(currentRoute()));
+ if(pendingRoute){
+  const hub=document.getElementById('launchHub');
+  const enterWhenReady=()=>{
+   if(!pendingRoute||!hub||hub.classList.contains('hidden'))return;
+   pendingRoute='';
+   document.getElementById('openQuestionBanks')?.click();
+  };
+  const observer=new MutationObserver(enterWhenReady);
+  if(hub)observer.observe(hub,{attributes:true,attributeFilter:['class']});
+  enterWhenReady();
+ }
+})();
 </script></body></html>
