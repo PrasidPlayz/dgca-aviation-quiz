@@ -2586,7 +2586,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   pendingRoute='question-banks';
   history.replaceState({skyleadRoute:'question-banks'},'',questionBanksPath);
  }
- function currentRoute(){return location.pathname.replace(/\\/+$/,'/')===questionBanksPath?'question-banks':'hub';}
+ function currentRoute(){return location.pathname.endsWith('/question-banks/')?'question-banks':'hub';}
  function setRoute(route){
   const path=route==='question-banks'?questionBanksPath:hubPath;
   if(location.pathname!==path)history.pushState({skyleadRoute:route},'',path);
