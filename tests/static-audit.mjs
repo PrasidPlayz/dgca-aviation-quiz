@@ -121,6 +121,10 @@ const resourceCards=[...html.matchAll(/class="resource-card" href="https:\/\/dri
 if(resourceCards.length!==6)fail('CPL resource folders','Expected 6, found '+resourceCards.length);
 else if(new Set(resourceCards.map(m=>m[1])).size!==6)fail('CPL resource folders','Folder IDs duplicated');
 else pass('CPL resource folders','Six unique subject folders');
+
+const routePage=path.join(root,'question-banks','index.html');
+if(fs.existsSync(routePage)&&/__skylead_route=question-banks/.test(fs.readFileSync(routePage,'utf8')))pass('Direct Question Banks route fallback','GitHub Pages folder entry redirects into the app router');else fail('Direct Question Banks route fallback','question-banks/index.html route entry missing');
+if(/window\.addEventListener\('popstate'/.test(html)&&/history\.pushState\(\{skyleadRoute:route\}/.test(html))pass('Browser history navigation','Question Banks and launch hub use History API');else fail('Browser history navigation','History API routing markers missing');
 const codeChecks=[
  ['Safe storage fallback',/const skyleadStorage=\(\(\)=>/],
  ['Resume does not overwrite saved state',/\$\('resume'\)\.onclick=\(\)=>begin\(true\);/],
