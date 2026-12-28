@@ -1,7 +1,13 @@
 {
-  "version": "2026.12.21.04",
-  "publishedAt": "2026-12-21",
+  "version": "2026.12.22.01",
+  "publishedAt": "2026-12-22",
   "notes": [
+    {
+      "type": "Reliability",
+      "publishedAt": "2026-12-22",
+      "title": "Safer resume, faster startup and stronger recovery",
+      "description": "Question banks now load only when the study area is opened. Saved attempts restore without overwriting progress, failed bank downloads can be retried, browser storage failures are handled more safely, and Performance Mode completes the welcome and navigation flows without waiting for animations."
+    },
     {
       "type": "Welcome",
       "publishedAt": "2026-12-21",
@@ -55,12 +61,6 @@
       "publishedAt": "2026-12-16",
       "title": "CPL and ATPL practice libraries",
       "description": "Three CPL banks now provide 600 questions, and the CPL dashboard total reflects all three live banks. Ten supplementary ATPL banks provide 1,550 questions, including three aircraft-specific sets. These are independent practice questions; instructor and subject-matter validation remains outstanding."
-    },
-    {
-      "type": "Welcome",
-      "publishedAt": "2026-12-16",
-      "title": "Welcome screen and Terms of Service",
-      "description": "A dedicated welcome and Terms of Service step explains the independent student-created nature of SkyLead before users enter the site."
     },
     {
       "type": "History",

@@ -1565,7 +1565,7 @@ body:has(#welcomeGate:not([hidden])) #slReleaseTab{display:none!important}
   </div>
   <select id="mode" class="hidden" aria-hidden="true" tabindex="-1"><option value="exam">Exam mode</option><option value="practice">Practice mode</option><option value="randomizer">Randomizer</option></select>
   <select id="scope" class="hidden" aria-hidden="true" tabindex="-1"><option value="all">All questions</option></select>
-  <div class="launch-actions"><div class="launch-note">1 mark per question · No negative marking · Progress saves on this device.</div><div class="actions"><button class="primary" id="start">Start quiz <span aria-hidden="true">→</span></button><button id="resume" class="hidden">Resume saved attempt</button><button id="clear">Reset saved progress</button></div></div>
+  <div class="launch-actions"><div class="launch-note">1 mark per question · No negative marking · Progress saves on this device.</div><div class="actions"><button type="button" class="primary" id="start">Start quiz <span aria-hidden="true">→</span></button><button type="button" id="resume" class="hidden">Resume saved attempt</button><button type="button" id="clear">Reset saved progress</button></div></div>
  </section>
  
  <select id="subject" class="hidden" aria-hidden="true" tabindex="-1"><option value="navigation">General Navigation &amp; Aviation Instruments</option><option value="meteorology">Aviation Meteorology</option><option value="technical-general">Technical General</option><option value="atpl-navigation">ATPL Air Navigation</option><option value="atpl-meteorology">ATPL Aviation Meteorology</option><option value="atpl-regulations">ATPL Air Regulations</option><option value="atpl-radio">ATPL Radio Aids &amp; Instruments</option><option value="atpl-aircraft-engines">ATPL Aircraft &amp; Engines</option><option value="atpl-performance">ATPL Technical Performance</option><option value="atpl-rtr">ATPL RTR (A)</option><option value="atpl-a320">ATPL Technical Specific A320</option><option value="atpl-b737">ATPL Technical Specific Boeing 737</option><option value="atpl-atr72">ATPL Technical Specific ATR 72</option></select>
@@ -1620,15 +1620,16 @@ body:has(#welcomeGate:not([hidden])) #slReleaseTab{display:none!important}
  </section>
 
 
-<section id="quiz" class="hidden"><button type="button" id="quizHome" class="hidden" aria-hidden="true">← Back to home</button><div id="flightTransition" class="flight-transition" aria-live="polite"><span class="flight-cloud" style="left:24%">☁</span><span class="flight-cloud" style="left:68%;animation-delay:.15s">☁</span><span class="flight-plane">✈</span><span class="flight-label" id="flightLabel">Entering next section</span></div><div class="head"><div><div class="eyebrow" id="section"></div><div class="small" id="count"></div></div><div class="timer" id="timer">03:00:00</div></div><div class="progress"><i id="bar"></i></div><div class="training-hud" id="trainingHud"><div class="hud-main"><div class="mission-emblem" id="missionEmblem" aria-hidden="true">✈</div><div class="hud-kicker" id="missionKicker">FLIGHT TRAINING · SECTION</div><div class="hud-title" id="missionTitle">Mission briefing</div><div class="hud-brief" id="missionBrief">Complete the section with accuracy and consistency.</div><div class="hud-track"><span id="hudTrack"></span></div></div><div class="hud-metrics"><div class="hud-metric"><strong id="hudAnswered">0</strong><small>Answered</small></div><div class="hud-metric"><strong id="hudRemaining">0</strong><small>Remaining</small></div><div class="hud-metric" id="hudAccuracyMetric"><strong id="hudAccuracy">--</strong><small>Accuracy</small></div><div class="hud-ring" id="hudRing" style="--progress:0%"><span id="hudPercent">0%</span></div></div></div><article class="panel"><div class="question-visual" aria-hidden="true"></div><div class="actions" style="justify-content:flex-start"><span class="pill" id="num"></span><span class="pill" id="sec"></span><span class="pill" id="modeTag"></span></div><h2 class="q" id="stem"></h2><div id="opts"></div><div id="feedback" class="explain hidden"></div><div class="foot"><button id="prev">← Previous</button><div class="actions"><button id="mark">☆ Mark</button><button class="primary" id="next">Next →</button></div></div></article><div class="head" style="margin-top:20px"><span class="small">QUESTION NAVIGATOR</span><span class="small" id="answered"></span></div><div class="nav" id="nav"></div><div class="actions" style="justify-content:flex-end;margin-top:18px"><button class="primary" id="finish">Finish quiz</button></div></section>
-<section id="results" class="panel hidden"><div style="text-align:center;padding:24px 10px"><div class="eyebrow">Attempt complete</div><h2>Your results</h2><div class="score" id="score"></div><div class="muted" id="pass"></div><div class="grid"><div class="stat"><strong id="correct"></strong><span>Correct</span></div><div class="stat"><strong id="wrong"></strong><span>Incorrect</span></div><div class="stat"><strong id="skip"></strong><span>Unanswered</span></div></div><div id="sections" class="settings"></div><div class="achievement-strip" id="achievementStrip"><h3>Training milestones</h3><div class="achievement-list" id="achievementList"></div></div><div class="actions" style="justify-content:center"><button class="primary" id="reviewBtn">Review answers</button><button id="retry">Try again</button><button id="resultsHome">← Home</button></div></div><div id="review" class="hidden"></div></section><section class="support"><div class="eyebrow">A LITTLE APPRECIATION GOES A LONG WAY</div><h2>❤️ Support the Creator</h2><p>Enjoying the quizzes? If you appreciate the work behind this project, you can optionally support the creator. Every contribution is appreciated. All quizzes remain completely free, and no payment is required.</p><div class="support-actions"><button class="primary" id="showSupportQr" type="button">Show UPI QR code</button><a href="upi://pay?pa=prasid8d%40okicici&amp;pn=Skylead%20Creator&amp;cu=INR">Open payment app ↗</a></div><div class="support-qr" id="supportQr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&amp;data=upi%3A%2F%2Fpay%3Fpa%3Dprasid8d%40okicici%26pn%3DSkylead%20Creator%26cu%3DINR" alt="UPI payment QR code for prasid8d@okicici" loading="lazy" decoding="async" referrerpolicy="no-referrer"><strong>Scan to support the creator</strong><small>UPI ID: prasid8d@okicici</small><small>Choose any amount in your payment app.</small></div><p class="support-note">Completely optional · No locked features · No payment required</p></section><div class="footer">Personal DGCA exam practice · Attempts remain in this browser.</div>
+<section id="quiz" class="hidden"><button type="button" id="quizHome" class="hidden" aria-hidden="true">← Back to home</button><div id="flightTransition" class="flight-transition" aria-live="polite"><span class="flight-cloud" style="left:24%">☁</span><span class="flight-cloud" style="left:68%;animation-delay:.15s">☁</span><span class="flight-plane">✈</span><span class="flight-label" id="flightLabel">Entering next section</span></div><div class="head"><div><div class="eyebrow" id="section"></div><div class="small" id="count"></div></div><div class="timer" id="timer">03:00:00</div></div><div class="progress"><i id="bar"></i></div><div class="training-hud" id="trainingHud"><div class="hud-main"><div class="mission-emblem" id="missionEmblem" aria-hidden="true">✈</div><div class="hud-kicker" id="missionKicker">FLIGHT TRAINING · SECTION</div><div class="hud-title" id="missionTitle">Mission briefing</div><div class="hud-brief" id="missionBrief">Complete the section with accuracy and consistency.</div><div class="hud-track"><span id="hudTrack"></span></div></div><div class="hud-metrics"><div class="hud-metric"><strong id="hudAnswered">0</strong><small>Answered</small></div><div class="hud-metric"><strong id="hudRemaining">0</strong><small>Remaining</small></div><div class="hud-metric" id="hudAccuracyMetric"><strong id="hudAccuracy">--</strong><small>Accuracy</small></div><div class="hud-ring" id="hudRing" style="--progress:0%"><span id="hudPercent">0%</span></div></div></div><article class="panel"><div class="question-visual" aria-hidden="true"></div><div class="actions" style="justify-content:flex-start"><span class="pill" id="num"></span><span class="pill" id="sec"></span><span class="pill" id="modeTag"></span></div><h2 class="q" id="stem"></h2><div id="opts"></div><div id="feedback" class="explain hidden"></div><div class="foot"><button type="button" id="prev">← Previous</button><div class="actions"><button type="button" id="mark">☆ Mark</button><button type="button" class="primary" id="next">Next →</button></div></div></article><div class="head" style="margin-top:20px"><span class="small">QUESTION NAVIGATOR</span><span class="small" id="answered"></span></div><div class="nav" id="nav"></div><div class="actions" style="justify-content:flex-end;margin-top:18px"><button type="button" class="primary" id="finish">Finish quiz</button></div></section>
+<section id="results" class="panel hidden"><div style="text-align:center;padding:24px 10px"><div class="eyebrow">Attempt complete</div><h2>Your results</h2><div class="score" id="score"></div><div class="muted" id="pass"></div><div class="grid"><div class="stat"><strong id="correct"></strong><span>Correct</span></div><div class="stat"><strong id="wrong"></strong><span>Incorrect</span></div><div class="stat"><strong id="skip"></strong><span>Unanswered</span></div></div><div id="sections" class="settings"></div><div class="achievement-strip" id="achievementStrip"><h3>Training milestones</h3><div class="achievement-list" id="achievementList"></div></div><div class="actions" style="justify-content:center"><button type="button" class="primary" id="reviewBtn">Review answers</button><button type="button" id="retry">Try again</button><button type="button" id="resultsHome">← Home</button></div></div><div id="review" class="hidden"></div></section><section class="support"><div class="eyebrow">A LITTLE APPRECIATION GOES A LONG WAY</div><h2>❤️ Support the Creator</h2><p>Enjoying the quizzes? If you appreciate the work behind this project, you can optionally support the creator. Every contribution is appreciated. All quizzes remain completely free, and no payment is required.</p><div class="support-actions"><button class="primary" id="showSupportQr" type="button">Show UPI QR code</button><a href="upi://pay?pa=prasid8d%40okicici&amp;pn=Skylead%20Creator&amp;cu=INR">Open payment app ↗</a></div><div class="support-qr" id="supportQr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&amp;data=upi%3A%2F%2Fpay%3Fpa%3Dprasid8d%40okicici%26pn%3DSkylead%20Creator%26cu%3DINR" alt="UPI payment QR code for prasid8d@okicici" loading="lazy" decoding="async" referrerpolicy="no-referrer"><strong>Scan to support the creator</strong><small>UPI ID: prasid8d@okicici</small><small>Choose any amount in your payment app.</small></div><p class="support-note">Completely optional · No locked features · No payment required</p></section><div class="footer">Personal DGCA exam practice · Attempts remain in this browser.</div>
 
 </main>
 <script>
+const skyleadStorage=(()=>{const fallback=new Map();const keyOf=key=>String(key);return Object.freeze({getItem(key){const k=keyOf(key);if(fallback.has(k))return fallback.get(k);try{return window.localStorage.getItem(k);}catch(error){return null;}},setItem(key,value){const k=keyOf(key),serialized=String(value);try{window.localStorage.setItem(k,serialized);fallback.delete(k);return true;}catch(error){fallback.set(k,serialized);return false;}},removeItem(key){const k=keyOf(key);try{window.localStorage.removeItem(k);fallback.delete(k);return true;}catch(error){fallback.set(k,null);return false;}}});})();
 let bank,items=[],i=0,a={},f={},mode='exam',left=10800,timer,ended=false,subject='navigation',lastSection=null,flightTimer,dailyQuestionId=null,dailyTimer=null,dailyDay=null,dailyBanks=null;
 
 function syncTrainingDashboard(level){const atpl=level==='atpl';document.getElementById('cplDashboard')?.classList.toggle('atpl-hidden',atpl);document.getElementById('atplDashboard')?.classList.toggle('atpl-hidden',!atpl);}
-async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'3/6 banks live · 600 MCQs';syncTrainingDashboard(selected);if(selected==='cpl'&&String(subject).startsWith('atpl-')){document.getElementById('subject').value='navigation';subject='navigation';if(typeof syncSubjectCards==='function')syncSubjectCards();loadBank().catch(()=>{});}if(save)localStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
+async function setTrainingLevel(level,save=true){const selected=level==='atpl'?'atpl':'cpl';const apply=()=>{document.documentElement.dataset.level=selected;document.querySelectorAll('[data-level-choice]').forEach(button=>{const active=button.dataset.levelChoice===selected;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',active?'true':'false')});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',selected==='atpl'?'#10090d':'#081321');const headerMeta=document.querySelector('.brand .small');if(headerMeta)headerMeta.textContent=selected==='atpl'?'ATPL · 1,550 questions available':'3/6 banks live · 600 MCQs';syncTrainingDashboard(selected);if(selected==='cpl'&&String(subject).startsWith('atpl-')){document.getElementById('subject').value='navigation';subject='navigation';if(typeof syncSubjectCards==='function')syncSubjectCards();loadBank().catch(()=>{});}if(save)skyleadStorage.setItem('dgcaTrainingLevel',selected);};if(save)await skyleadTransition('LEVEL CHANGE',selected,'Reconfiguring training environment',apply);else apply();}
 const atplModal=document.getElementById('atplConfirmModal');
 let atplPreviousFocus=null;
 function closeAtplConfirm(){if(!atplModal)return;atplModal.classList.remove('is-open');atplModal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(atplPreviousFocus&&typeof atplPreviousFocus.focus==='function')atplPreviousFocus.focus();}
@@ -1638,26 +1639,348 @@ document.getElementById('atplConfirmYes').addEventListener('click',()=>{setTrain
 document.getElementById('atplConfirmNo').addEventListener('click',closeAtplConfirm);
 atplModal.addEventListener('click',event=>{if(event.target===atplModal)closeAtplConfirm();});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&atplModal.classList.contains('is-open'))closeAtplConfirm();});
-function initAtplChoices(){const savedSubject=localStorage.getItem('dgcaAtplSubject')||'';const savedAircraft=localStorage.getItem('dgcaAtplAircraft')||'';const savedMode=localStorage.getItem('dgcaAtplMode')||'exam';document.getElementById('mode').value=savedMode;document.querySelectorAll('[data-atpl-mode]').forEach(btn=>{const active=btn.dataset.atplMode===savedMode;btn.classList.toggle('is-selected',active);btn.setAttribute('aria-pressed',active?'true':'false');btn.addEventListener('click',()=>{document.getElementById('mode').value=btn.dataset.atplMode;localStorage.setItem('dgcaAtplMode',btn.dataset.atplMode);document.querySelectorAll('[data-atpl-mode]').forEach(b=>{const selected=b===btn;b.classList.toggle('is-selected',selected);b.setAttribute('aria-pressed',selected?'true':'false');});});});const bankSubjects={'Air Navigation':'atpl-navigation','Aviation Meteorology':'atpl-meteorology','Air Regulations':'atpl-regulations','Radio Aids & Instruments':'atpl-radio','Aircraft & Engines':'atpl-aircraft-engines','Technical Performance':'atpl-performance','RTR (A)':'atpl-rtr'};async function launchBank(bankKey,label){document.getElementById('subject').value=bankKey;document.getElementById('scope').value='all';try{await loadBank();const saved=localStorage.getItem('dgcaQuizAttemptV2_'+bankKey);if(saved){begin(true);}else{begin();}}catch(error){document.getElementById('atplSubjectState').textContent=label+' could not be loaded. Please refresh and try again.';}}function chooseSubject(value,scroll=true){localStorage.setItem('dgcaAtplSubject',value);document.querySelectorAll('[data-atpl-subject]').forEach(card=>{const active=card.dataset.atplSubject===value;card.classList.toggle('is-selected',active);card.setAttribute('aria-pressed',active?'true':'false')});document.getElementById('atplSubjectSelected').textContent=value+' selected';const bankKey=bankSubjects[value];document.getElementById('atplSubjectState').textContent=bankKey?'200-question bank available · select to launch':value==='Technical Specific'?'Three aircraft banks available · choose an aircraft below':'Select a subject';if(scroll&&value==='Technical Specific')document.getElementById('atplAircraftSection').scrollIntoView({behavior:'smooth',block:'center'});}async function chooseAircraft(value,launch=true){localStorage.setItem('dgcaAtplAircraft',value);document.querySelectorAll('[data-aircraft]').forEach(card=>{const active=card.dataset.aircraft===value;card.classList.toggle('is-selected',active);card.setAttribute('aria-pressed',active?'true':'false')});const names={a320:'Airbus A320',b737:'Boeing 737-800 NG',atr72:'ATR 72-600'};const keys={a320:'atpl-a320',b737:'atpl-b737',atr72:'atpl-atr72'};document.getElementById('atplAircraftSelected').textContent=names[value]+' selected · 50 questions';document.getElementById('atplAircraftState').textContent='Published 50-question practice bank · baseline configuration shown on this card. Independent type-rated instructor validation remains outstanding.';if(launch)await launchBank(keys[value],names[value]);}document.querySelectorAll('[data-atpl-subject]').forEach(card=>card.addEventListener('click',async()=>{const value=card.dataset.atplSubject;chooseSubject(value,false);if(value==='Technical Specific'){document.getElementById('atplAircraftSection').scrollIntoView({behavior:'smooth',block:'center'});return;}const bankKey=bankSubjects[value];if(bankKey)await launchBank(bankKey,value);}));document.querySelectorAll('[data-aircraft]').forEach(card=>card.addEventListener('click',()=>chooseAircraft(card.dataset.aircraft)));if(savedSubject)chooseSubject(savedSubject,false);if(savedAircraft)chooseAircraft(savedAircraft,false);}
-document.documentElement.dataset.level=localStorage.getItem('dgcaTrainingLevel')==='atpl'?'atpl':'cpl';setTrainingLevel(localStorage.getItem('dgcaTrainingLevel')||'cpl',false);
+function initAtplChoices(){const savedSubject=skyleadStorage.getItem('dgcaAtplSubject')||'';const savedAircraft=skyleadStorage.getItem('dgcaAtplAircraft')||'';const storedMode=skyleadStorage.getItem('dgcaAtplMode')||'exam',savedMode=['exam','practice','randomizer'].includes(storedMode)?storedMode:'exam';document.getElementById('mode').value=savedMode;document.querySelectorAll('[data-atpl-mode]').forEach(btn=>{const active=btn.dataset.atplMode===savedMode;btn.classList.toggle('is-selected',active);btn.setAttribute('aria-pressed',active?'true':'false');btn.addEventListener('click',()=>{document.getElementById('mode').value=btn.dataset.atplMode;skyleadStorage.setItem('dgcaAtplMode',btn.dataset.atplMode);document.querySelectorAll('[data-atpl-mode]').forEach(b=>{const selected=b===btn;b.classList.toggle('is-selected',selected);b.setAttribute('aria-pressed',selected?'true':'false');});});});const bankSubjects={'Air Navigation':'atpl-navigation','Aviation Meteorology':'atpl-meteorology','Air Regulations':'atpl-regulations','Radio Aids & Instruments':'atpl-radio','Aircraft & Engines':'atpl-aircraft-engines','Technical Performance':'atpl-performance','RTR (A)':'atpl-rtr'};async function launchBank(bankKey,label){document.getElementById('subject').value=bankKey;document.getElementById('scope').value='all';const loaded=await loadBank();if(!loaded){document.getElementById('atplSubjectState').textContent=label+' could not be loaded. Select the subject again to retry.';return;}const saved=skyleadStorage.getItem('dgcaQuizAttemptV2_'+bankKey);await begin(Boolean(saved));}function chooseSubject(value,scroll=true){skyleadStorage.setItem('dgcaAtplSubject',value);document.querySelectorAll('[data-atpl-subject]').forEach(card=>{const active=card.dataset.atplSubject===value;card.classList.toggle('is-selected',active);card.setAttribute('aria-pressed',active?'true':'false')});document.getElementById('atplSubjectSelected').textContent=value+' selected';const bankKey=bankSubjects[value];document.getElementById('atplSubjectState').textContent=bankKey?'200-question bank available · select to launch':value==='Technical Specific'?'Three aircraft banks available · choose an aircraft below':'Select a subject';if(scroll&&value==='Technical Specific')document.getElementById('atplAircraftSection').scrollIntoView({behavior:'smooth',block:'center'});}async function chooseAircraft(value,launch=true){skyleadStorage.setItem('dgcaAtplAircraft',value);document.querySelectorAll('[data-aircraft]').forEach(card=>{const active=card.dataset.aircraft===value;card.classList.toggle('is-selected',active);card.setAttribute('aria-pressed',active?'true':'false')});const names={a320:'Airbus A320',b737:'Boeing 737-800 NG',atr72:'ATR 72-600'};const keys={a320:'atpl-a320',b737:'atpl-b737',atr72:'atpl-atr72'};document.getElementById('atplAircraftSelected').textContent=names[value]+' selected · 50 questions';document.getElementById('atplAircraftState').textContent='Published 50-question practice bank · baseline configuration shown on this card. Independent type-rated instructor validation remains outstanding.';if(launch)await launchBank(keys[value],names[value]);}document.querySelectorAll('[data-atpl-subject]').forEach(card=>card.addEventListener('click',async()=>{const value=card.dataset.atplSubject;chooseSubject(value,false);if(value==='Technical Specific'){document.getElementById('atplAircraftSection').scrollIntoView({behavior:'smooth',block:'center'});return;}const bankKey=bankSubjects[value];if(bankKey)await launchBank(bankKey,value);}));document.querySelectorAll('[data-aircraft]').forEach(card=>card.addEventListener('click',()=>chooseAircraft(card.dataset.aircraft)));if(['Air Navigation','Aviation Meteorology','Air Regulations','Radio Aids & Instruments','Aircraft & Engines','Technical Performance','RTR (A)','Technical Specific'].includes(savedSubject))chooseSubject(savedSubject,false);if(['a320','b737','atr72'].includes(savedAircraft))chooseAircraft(savedAircraft,false);}
+document.documentElement.dataset.level=skyleadStorage.getItem('dgcaTrainingLevel')==='atpl'?'atpl':'cpl';setTrainingLevel(skyleadStorage.getItem('dgcaTrainingLevel')||'cpl',false);
 const $=x=>document.getElementById(x),storeKey=()=> 'dgcaQuizAttemptV2_'+subject;
-async function loadBank(){const startButton=$('start');if(startButton)startButton.disabled=true;subject=$('subject').value;const bankFiles={'technical-general':'cpl-technical-general-question-bank.json','atpl-navigation':'atpl-air-navigation-question-bank.json','atpl-meteorology':'atpl-aviation-meteorology-question-bank.json','atpl-regulations':'atpl-air-regulations-question-bank.json','atpl-radio':'atpl-radio-aids-and-instruments-question-bank.json','atpl-aircraft-engines':'atpl-aircraft-and-engines-question-bank.json','atpl-performance':'atpl-technical-performance-question-bank.json','atpl-rtr':'atpl-rtr-a-question-bank.json','atpl-a320':'atpl-specific-a320.json','atpl-b737':'atpl-specific-b737.json','atpl-atr72':'atpl-specific-atr72.json'};const bankPath=bankFiles[subject]||(subject==='meteorology'?'cpl-aviation-meteorology-question-bank.json':'cpl-general-navigation-question-bank.json');bank=await fetch(bankPath+'?v=20261216-atpl-subject-release',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('load');return r.json()});$('sectionTotal').textContent=bank.sections.length;$('scope').innerHTML='<option value="all">All '+bank.questions.length+' questions</option>';bank.sections.forEach(s=>{let o=document.createElement('option');o.value=s.id;o.textContent='Section '+s.id+': '+s.title+' ('+(s.end-s.start+1)+')';$('scope').append(o)});renderQuestionSets();syncModeCards();renderDailyQuestion();$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()));if(startButton)startButton.disabled=false}
-async function init(){try{let active=null;for(const key of ['dgcaQuizAttemptV2_atpl-navigation','dgcaQuizAttemptV2_atpl-meteorology','dgcaQuizAttemptV2_atpl-regulations','dgcaQuizAttemptV2_atpl-radio','dgcaQuizAttemptV2_atpl-aircraft-engines','dgcaQuizAttemptV2_atpl-performance','dgcaQuizAttemptV2_atpl-rtr','dgcaQuizAttemptV2_atpl-a320','dgcaQuizAttemptV2_atpl-b737','dgcaQuizAttemptV2_atpl-atr72','dgcaQuizAttemptV2_navigation','dgcaQuizAttemptV2_meteorology']){const raw=localStorage.getItem(key);if(raw){try{const candidate=JSON.parse(raw);if(candidate&&candidate.page!=='home'){active=candidate;break}}catch(e){}}}if(active){$('subject').value=active.subject||'navigation';await loadBank();$('resume').classList.remove('hidden')}else await loadBank()}catch(e){$('home').innerHTML='Question bank could not be loaded. Please refresh and try again.'}}
-function save(page='quiz'){localStorage.setItem(storeKey(),JSON.stringify({ids:items.map(q=>q.id),a,f,i,mode,left,subject,page}))}
+let bankLoadRequest=0,bankLoadController=null;
+function showBankLoadMessage(message,isError=false){
+ let output=$('bankLoadError');
+ const host=$('launchPanel')||$('home');
+ if(!host)return;
+ if(!output){output=document.createElement('p');output.id='bankLoadError';output.className='small bank-load-message';output.setAttribute('role','status');host.append(output);}
+ output.textContent=message||'';
+ output.hidden=!message;
+ output.setAttribute('role',isError?'alert':'status');
+}
+async function loadBank(){
+ if(bankLoadController)bankLoadController.abort();
+ const controller=new AbortController();
+ bankLoadController=controller;
+ const request=++bankLoadRequest;
+ const requestedSubject=$('subject').value||'navigation';
+ const startButton=$('start');
+ if(startButton)startButton.disabled=true;
+ subject=requestedSubject;
+ bank=null;
+ showBankLoadMessage('Loading the selected question bank…');
+ const bankFiles={
+  'technical-general':'cpl-technical-general-question-bank.json',
+  'atpl-navigation':'atpl-air-navigation-question-bank.json',
+  'atpl-meteorology':'atpl-aviation-meteorology-question-bank.json',
+  'atpl-regulations':'atpl-air-regulations-question-bank.json',
+  'atpl-radio':'atpl-radio-aids-and-instruments-question-bank.json',
+  'atpl-aircraft-engines':'atpl-aircraft-and-engines-question-bank.json',
+  'atpl-performance':'atpl-technical-performance-question-bank.json',
+  'atpl-rtr':'atpl-rtr-a-question-bank.json',
+  'atpl-a320':'atpl-specific-a320.json',
+  'atpl-b737':'atpl-specific-b737.json',
+  'atpl-atr72':'atpl-specific-atr72.json'
+ };
+ const bankPath=bankFiles[requestedSubject]||(requestedSubject==='meteorology'?'cpl-aviation-meteorology-question-bank.json':'cpl-general-navigation-question-bank.json');
+ try{
+  const response=await fetch(bankPath+'?v=20261216-atpl-subject-release',{cache:'no-store',signal:controller.signal});
+  if(!response.ok)throw new Error('HTTP '+response.status);
+  const loadedBank=await response.json();
+  if(!loadedBank||!Array.isArray(loadedBank.questions)||!loadedBank.questions.length||!Array.isArray(loadedBank.sections)||!loadedBank.sections.length)throw new Error('The question-bank file has an invalid structure.');
+  if(request!==bankLoadRequest)return false;
+  bank=loadedBank;
+  $('sectionTotal').textContent=bank.sections.length;
+  $('scope').replaceChildren();
+  const allOption=document.createElement('option');
+  allOption.value='all';
+  allOption.textContent='All '+bank.questions.length+' questions';
+  $('scope').append(allOption);
+  bank.sections.forEach(section=>{
+   const option=document.createElement('option');
+   option.value=section.id;
+   option.textContent='Section '+section.id+': '+section.title+' ('+(section.end-section.start+1)+')';
+   $('scope').append(option);
+  });
+  renderQuestionSets();
+  syncModeCards();
+  renderDailyQuestion(bank,requestedSubject);
+  $('resume').classList.toggle('hidden',!skyleadStorage.getItem(storeKey()));
+  showBankLoadMessage('');
+  return true;
+ }catch(error){
+  if(request!==bankLoadRequest)return false;
+  bank=null;
+  showBankLoadMessage('The question bank could not be loaded. Check your connection and select the subject again to retry.',true);
+  return false;
+ }finally{
+  if(request===bankLoadRequest){if(startButton)startButton.disabled=!bank;if(bankLoadController===controller)bankLoadController=null;}
+ }
+}
+async function init(){
+ try{
+  const savedLevel=skyleadStorage.getItem('dgcaTrainingLevel')==='atpl'?'atpl':'cpl';
+  const cplKeys=['dgcaQuizAttemptV2_navigation','dgcaQuizAttemptV2_meteorology','dgcaQuizAttemptV2_technical-general'];
+  const atplKeys=['dgcaQuizAttemptV2_atpl-navigation','dgcaQuizAttemptV2_atpl-meteorology','dgcaQuizAttemptV2_atpl-regulations','dgcaQuizAttemptV2_atpl-radio','dgcaQuizAttemptV2_atpl-aircraft-engines','dgcaQuizAttemptV2_atpl-performance','dgcaQuizAttemptV2_atpl-rtr','dgcaQuizAttemptV2_atpl-a320','dgcaQuizAttemptV2_atpl-b737','dgcaQuizAttemptV2_atpl-atr72'];
+  let active=null;
+  for(const key of (savedLevel==='atpl'?[...atplKeys,...cplKeys]:[...cplKeys,...atplKeys])){
+   const raw=skyleadStorage.getItem(key);
+   if(!raw)continue;
+   try{
+    const candidate=JSON.parse(raw);
+    if(candidate&&candidate.page!=='home'&&typeof candidate.subject==='string'){active=candidate;break;}
+   }catch(error){skyleadStorage.removeItem(key);}
+  }
+  if(active){
+   $('subject').value=active.subject;
+   syncSubjectCards();
+  }
+  await loadBank();
+ }catch(error){
+  showBankLoadMessage('SkyLead could not prepare the question bank. Check your connection and try again.',true);
+ }
+}
+let appInitializationPromise=null;
+function ensureAppInitialized(){
+ if(!appInitializationPromise)appInitializationPromise=init();
+ return appInitializationPromise;
+}
+function save(page='quiz'){if(!Array.isArray(items)||!items.length)return;skyleadStorage.setItem(storeKey(),JSON.stringify({ids:items.map(q=>q.id),a,f,i,mode,left,subject,page}))}
 function shuffleQuestions(list){const shuffled=list.slice();for(let n=shuffled.length-1;n>0;n--){const j=Math.floor(Math.random()*(n+1));[shuffled[n],shuffled[j]]=[shuffled[j],shuffled[n]]}return shuffled}
-async function begin(resume=false){await skyleadTransition('ROUTE ESTABLISHED',document.documentElement.dataset.level||'cpl','Preparing your training session');clearInterval(timer);clearTimeout(flightTimer);lastSection=null;$('flightTransition').classList.remove('active');ended=false;if(resume){let s=JSON.parse(localStorage.getItem(storeKey()));items=s.ids.map(id=>bank.questions.find(q=>q.id===id));({a={},f={},i=0,mode='exam',left=10800}=s)}else{mode=$('mode').value;let sc=$('scope').value;items=dailyQuestionId!==null?bank.questions.filter(q=>q.id===dailyQuestionId):bank.questions.filter(q=>sc==='all'||q.section==sc);dailyQuestionId=null;if(mode==='randomizer'&&items.length>1)items=shuffleQuestions(items);a={};f={};i=0;left=10800;save()}$('home').classList.add('hidden');$('results').classList.add('hidden');$('quiz').classList.remove('hidden');document.body.classList.add('quiz-active');$('headerQuizHome').classList.remove('hidden');$('modeTag').textContent=mode.toUpperCase();$('timer').classList.toggle('hidden',mode!=='exam');document.documentElement.scrollTop=0;document.body.scrollTop=0;draw();if(mode==='exam'){clock();timer=setInterval(clock,1000)}}
+let beginInProgress=false;
+async function begin(resume=false){
+ if(beginInProgress)return false;
+ beginInProgress=true;
+ const requestedSubject=subject,sourceBank=bank,dailyId=dailyQuestionId;
+ let resumeWasRead=false,resumeValidated=!resume;
+ try{
+  if(!sourceBank||!Array.isArray(sourceBank.questions)||!sourceBank.questions.length||!Array.isArray(sourceBank.sections))throw new Error('The selected question bank is not ready.');
+  let nextItems=[],nextAnswers={},nextFlags={},nextIndex=0,nextMode=$('mode').value,nextLeft=10800;
+  if(resume){
+   const raw=skyleadStorage.getItem(storeKey());
+   if(!raw)throw new Error('No saved attempt was found for this subject.');
+   resumeWasRead=true;
+   const saved=JSON.parse(raw);
+   if(!saved||!Array.isArray(saved.ids)||!saved.ids.length||saved.ids.length>sourceBank.questions.length||new Set(saved.ids.map(String)).size!==saved.ids.length)throw new Error('The saved attempt has an invalid or duplicated question list.');
+   const questionsById=new Map(sourceBank.questions.map(question=>[String(question.id),question]));
+   nextItems=saved.ids.map(id=>questionsById.get(String(id)));
+   if(nextItems.some(question=>!question))throw new Error('The saved attempt refers to questions that are no longer available.');
+   const validIds=new Set(nextItems.map(question=>String(question.id)));
+   const rawAnswers=saved.a&&typeof saved.a==='object'&&!Array.isArray(saved.a)?saved.a:{};
+   const rawFlags=saved.f&&typeof saved.f==='object'&&!Array.isArray(saved.f)?saved.f:{};
+   nextAnswers=Object.fromEntries(Object.entries(rawAnswers).filter(([id,value])=>validIds.has(id)&&nextItems.some(question=>String(question.id)===id&&question.options.some(option=>option.value===value))));
+   nextFlags=Object.fromEntries(Object.entries(rawFlags).filter(([id,value])=>validIds.has(id)&&Boolean(value)).map(([id])=>[id,true]));
+   nextIndex=Number.isInteger(saved.i)?Math.max(0,Math.min(saved.i,nextItems.length-1)):0;
+   nextMode=['exam','practice','randomizer'].includes(saved.mode)?saved.mode:'exam';
+   nextLeft=Number.isFinite(Number(saved.left))?Math.max(0,Math.min(10800,Math.floor(Number(saved.left)))):10800;
+   resumeValidated=true;
+  }else{
+   nextMode=$('mode').value;
+   const selectedScope=$('scope').value;
+   nextItems=dailyId!==null?sourceBank.questions.filter(question=>String(question.id)===String(dailyId)):sourceBank.questions.filter(question=>selectedScope==='all'||String(question.section)===String(selectedScope));
+   if(nextMode==='randomizer'&&nextItems.length>1)nextItems=shuffleQuestions(nextItems);
+  }
+  if(!nextItems.length)throw new Error('No questions are available in this selection. Choose another section.');
+  await skyleadTransition(resume?'RESUME FLIGHT':'ROUTE ESTABLISHED',document.documentElement.dataset.level||'cpl','Preparing your training session');
+  if(subject!==requestedSubject||bank!==sourceBank)return false;
+  clearInterval(timer);
+  clearTimeout(flightTimer);
+  lastSection=null;
+  $('flightTransition').classList.remove('active');
+  ended=false;
+  items=nextItems;
+  a=nextAnswers;
+  f=nextFlags;
+  i=nextIndex;
+  mode=nextMode;
+  left=nextLeft;
+  dailyQuestionId=null;
+  if(resume){$('mode').value=mode;syncModeCards();}
+  else save();
+  $('home').classList.add('hidden');
+  $('results').classList.add('hidden');
+  $('quiz').classList.remove('hidden');
+  document.body.classList.add('quiz-active');
+  $('headerQuizHome').classList.remove('hidden');
+  $('modeTag').textContent=mode.toUpperCase();
+  $('timer').classList.toggle('hidden',mode!=='exam');
+  document.documentElement.scrollTop=0;
+  document.body.scrollTop=0;
+  $('nav').replaceChildren();
+  draw();
+  if(mode==='exam'){clock();timer=setInterval(clock,1000);}
+  return true;
+ }catch(error){
+  if(resume&&resumeWasRead&&!resumeValidated)skyleadStorage.removeItem(storeKey());
+  showBankLoadMessage(resume?'The saved attempt could not be restored. It may be incomplete or from an older question bank. Start a fresh session.':'The session could not be started. Please select a valid question set and try again.',true);
+  return false;
+ }finally{
+  beginInProgress=false;
+ }
+}
 function clock(){let h=Math.floor(left/3600),m=Math.floor(left%3600/60),s=left%60;$('timer').textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':');if(left<=0){finish();return}left--;save()}
-function draw(){let q=items[i],s=bank.sections.find(x=>x.id===q.section);if(lastSection!==null&&lastSection!==q.section)showSectionFlight(s.title);lastSection=q.section;$('section').textContent=s.title;$('count').textContent='Question '+(i+1)+' of '+items.length;$('missionKicker').textContent='FLIGHT TRAINING · SECTION '+s.id;$('missionTitle').textContent=missionTitle(s.title);$('missionBrief').textContent=missionBrief(s.title);$('missionEmblem').textContent=missionIcon(s.title);$('num').textContent=mode==='randomizer'?'':'QUESTION '+String(q.id).padStart(3,'0');$('num').classList.toggle('hidden',mode==='randomizer');$('sec').textContent='SECTION '+q.section;$('stem').textContent=q.question;$('bar').style.width=((i+1)/items.length*100)+'%';$('prev').disabled=i===0;$('next').textContent=i===items.length-1?'Finish →':'Next →';$('mark').textContent=f[q.id]?'★ Marked':'☆ Mark';$('opts').innerHTML='';q.options.forEach(o=>{let b=document.createElement('button');b.className='option'+(a[q.id]===o.value?' selected':'');let l=document.createElement('span');l.className='letter';l.textContent=o.value;let t=document.createElement('span');t.textContent=o.label;b.append(l,t);b.onclick=()=>{a[q.id]=o.value;save();draw()};if(mode==='practice'&&a[q.id]){b.disabled=true;if(o.value===q.answer)b.classList.add('correct-option');else if(o.value===a[q.id])b.classList.add('wrong-option')} $('opts').append(b)});let fb=$('feedback');if(mode==='practice'&&a[q.id]){const correct=q.options.find(o=>o.value===q.answer),picked=q.options.find(o=>o.value===a[q.id]);fb.classList.remove('hidden');fb.replaceChildren();const title=document.createElement('div');title.className='feedback-title '+(a[q.id]===q.answer?'good':'bad');title.textContent=a[q.id]===q.answer?'Correct response':'Review this answer';const answer=document.createElement('div');answer.className='feedback-answer';answer.append(document.createTextNode('Your answer: '+(picked?picked.value+'. '+picked.label:'Not answered')),document.createElement('br'),document.createTextNode('Correct answer: '+(correct?correct.value+'. '+correct.label:q.answer)));const rationale=document.createElement('div');rationale.className='feedback-rationale';rationale.textContent=q.explanation||'A written rationale is not included in this question-bank entry. The answer key is shown above. Use your DGCA study notes to review the underlying principle.';fb.append(title,answer,rationale)}else fb.classList.add('hidden');updateHud();$('answered').textContent=Object.keys(a).length+' answered · '+Object.values(f).filter(Boolean).length+' marked';$('nav').innerHTML='';items.forEach((q,j)=>{let b=document.createElement('button');b.textContent=j+1;b.className=(a[q.id]?'done ':'')+(f[q.id]?'flag ':'')+(j===i?'current':'');b.onclick=()=>{i=j;save();draw()};$('nav').append(b)})}
-function missionIcon(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return '◉';if(/navigation|earth|direction|chart|formula/.test(t))return '⌖';if(/mass|balance|payload/.test(t))return '⚖';if(/cloud|thunder|fog|visibility/.test(t))return '☁';if(/wind|front|air mass/.test(t))return '≋';if(/icing/.test(t))return '❄';if(/pressure/.test(t))return '◷';if(/temperature|heating|atmosphere|humidity/.test(t))return '⌁';return '✈';}function missionTitle(title){return 'Training mission · '+title;}function missionBrief(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return 'Instrument interpretation and system knowledge. Work methodically through each question.';if(/navigation|earth|direction|chart|formula|mass|balance/.test(t))return 'Apply navigation principles, calculations and operational reasoning with care.';if(/atmosphere|heating|pressure|temperature|humidity|cloud|thunder|fog|visibility|wind|icing|front|air mass/.test(t))return 'Read the atmospheric conditions carefully and connect each concept to its aviation application.';return 'Build subject knowledge through accurate recall and careful application.';}function updateHud(){if(!items.length)return;const answered=Object.keys(a).filter(id=>items.some(q=>String(q.id)===String(id))).length,remaining=items.length-answered,correct=items.filter(q=>a[q.id]&&a[q.id]===q.answer).length,attempted=items.filter(q=>a[q.id]).length,accuracy=attempted?Math.round(correct/attempted*100):null,pct=Math.round(answered/items.length*100);$('hudAnswered').textContent=answered;$('hudRemaining').textContent=remaining;$('hudAccuracyMetric').classList.toggle('hidden',mode!=='practice');$('hudAccuracy').textContent=mode==='practice'?(accuracy===null?'--':accuracy+'%'):'--';$('hudTrack').style.width=pct+'%';$('hudRing').style.setProperty('--progress',pct+'%');$('hudPercent').textContent=pct+'%';}async function renderDailyQuestion(){const update=()=>{const istNow=Date.now()+330*60*1000,day=Math.floor(istNow/86400000),remaining=86400000-(istNow%86400000),hours=Math.floor(remaining/3600000),minutes=Math.floor(remaining%3600000/60000),seconds=Math.floor(remaining%60000/1000),countdown='Next question in: '+[hours,minutes,seconds].map(v=>String(v).padStart(2,'0')).join(':');$('dailyCountdownNav').textContent=countdown;$('dailyCountdownMet').textContent=countdown;if(day===dailyDay)return;dailyDay=day;for(const [key,questions,metaId,questionId,buttonId] of [['navigation',dailyBanks.navigation,'dailyMetaNav','dailyQuestionNav','dailyStartNav'],['meteorology',dailyBanks.meteorology,'dailyMetaMet','dailyQuestionMet','dailyStartMet']]){const list=questions.questions,q=list[day%list.length];$(''+questionId).textContent=q.question;$(''+metaId).textContent=(key==='meteorology'?'AVIATION METEOROLOGY':'GENERAL NAVIGATION')+' · SECTION '+q.section+' · QUESTION '+q.id;$(buttonId).onclick=async()=>{dailyQuestionId=q.id;$('subject').value=key;await loadBank();$('mode').value='practice';syncModeCards();begin();};}};try{if(!dailyBanks)dailyBanks={navigation:await fetch('cpl-general-navigation-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('navigation bank');return r.json()}),meteorology:await fetch('cpl-aviation-meteorology-question-bank.json?v=20261215-explanations',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('meteorology bank');return r.json()})};update();clearInterval(dailyTimer);dailyTimer=setInterval(update,1000);}catch(e){$('dailyQuestionNav').textContent='Daily questions could not be loaded.';$('dailyQuestionMet').textContent='Daily questions could not be loaded.';}}function renderAchievements(c,total){const key='dgcaQuizMilestonesV1',prior=JSON.parse(localStorage.getItem(key)||'{"attempts":0,"qualifiedAttempts":0,"bestQualified":0,"questionsAnswered":0}'),attempts=(prior.attempts||0)+1,answered=Object.keys(a).length,questionsAnswered=(prior.questionsAnswered||0)+answered,qualified=total>=20,qualifiedAttempts=(prior.qualifiedAttempts||0)+(qualified?1:0),bestQualified=qualified?Math.max(prior.bestQualified||0,c/total):(prior.bestQualified||0);localStorage.setItem(key,JSON.stringify({attempts,qualifiedAttempts,bestQualified,questionsAnswered}));const earned=[attempts>=1,questionsAnswered>=50,bestQualified>=.7,bestQualified>=.9,qualifiedAttempts>=5];const labels=['First Solo','50 Questions Answered','DGCA Pass Standard','90% Precision','Consistent Trainee'];$('achievementList').innerHTML='';labels.forEach((label,n)=>{const el=document.createElement('span');el.className='achievement'+(earned[n]?'':' locked');el.textContent=(earned[n]?'✓ ':'○ ')+label;$('achievementList').append(el)});}function showSectionFlight(title){const el=$('flightTransition');$('flightLabel').textContent='Now entering · '+title;el.classList.remove('active');void el.offsetWidth;el.classList.add('active');clearTimeout(flightTimer);flightTimer=setTimeout(()=>el.classList.remove('active'),1600)}
-async function finish(){if(ended)return;ended=true;clearInterval(timer);await skyleadTransition('MISSION COMPLETE',document.documentElement.dataset.level||'cpl','Compiling your flight report');let c=items.filter(q=>a[q.id]===q.answer).length,w=items.filter(q=>a[q.id]&&a[q.id]!==q.answer).length,sk=items.length-c-w,p=(c/items.length*100).toFixed(1);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('results').classList.remove('hidden');$('score').textContent=p+'%';$('pass').textContent=c+'/'+items.length+' marks · '+(c>=Math.ceil(items.length*0.7)?'Pass mark achieved':'Below the 70% pass mark');$('correct').textContent=c;$('wrong').textContent=w;$('skip').textContent=sk;$('sections').innerHTML='';bank.sections.filter(s=>items.some(q=>q.section===s.id)).forEach(s=>{let sub=items.filter(q=>q.section===s.id),n=sub.filter(q=>a[q.id]===q.answer).length,d=document.createElement('div');d.className='stat';const heading=document.createElement('b');heading.textContent='Section '+s.id;const name=document.createElement('span');name.textContent=s.title;const score=document.createElement('strong');score.textContent=n+'/'+sub.length;d.append(heading,document.createElement('br'),name,document.createElement('br'),score);$('sections').append(d)});$('review').classList.add('hidden');renderAchievements(c,items.length);saveExamHistory(c,w,sk,p);localStorage.removeItem(storeKey());window.scrollTo(0,0)}
-function review(){let r=$('review');r.classList.remove('hidden');r.innerHTML='';items.forEach(q=>{let d=document.createElement('div');d.className='reviewrow';let status=a[q.id]===q.answer?'Correct':a[q.id]?'Incorrect':'Skipped';let h=document.createElement('b');h.textContent=(mode==='randomizer'?'':('Q'+q.id+'. '))+q.question;d.append(h);let p=document.createElement('p');p.className='small '+(status==='Correct'?'good':status==='Incorrect'?'bad':'');p.textContent=status+' · Your answer: '+(a[q.id]||'Not answered')+' · Correct: '+q.answer;d.append(p);q.options.forEach(o=>{let x=document.createElement('div');x.className='small '+(o.value===q.answer?'good':'');x.textContent=o.value+'. '+o.label;d.append(x)});if(q.explanation){let e=document.createElement('div');e.className='feedback-rationale';e.textContent=q.explanation;d.append(e)}r.append(d)});r.scrollIntoView({behavior:'smooth'})}
-function getActiveUserName(){return String(localStorage.getItem('skyleadActiveUserName')||'').trim().slice(0,40);}
-function readExamHistory(){try{const value=JSON.parse(localStorage.getItem('skyleadExamHistoryV1')||'[]');return Array.isArray(value)?value:[]}catch(e){return[]}}
+function draw(){
+ const q=items[i],section=bank.sections.find(entry=>entry.id===q.section);
+ if(lastSection!==null&&lastSection!==q.section)showSectionFlight(section.title);
+ lastSection=q.section;
+ $('section').textContent=section.title;
+ $('count').textContent='Question '+(i+1)+' of '+items.length;
+ $('missionKicker').textContent='FLIGHT TRAINING · SECTION '+section.id;
+ $('missionTitle').textContent=missionTitle(section.title);
+ $('missionBrief').textContent=missionBrief(section.title);
+ $('missionEmblem').textContent=missionIcon(section.title);
+ $('num').textContent=mode==='randomizer'?'':'QUESTION '+String(q.id).padStart(3,'0');
+ $('num').classList.toggle('hidden',mode==='randomizer');
+ $('sec').textContent='SECTION '+q.section;
+ $('stem').textContent=q.question;
+ $('bar').style.width=((i+1)/items.length*100)+'%';
+ $('prev').disabled=i===0;
+ $('next').textContent=i===items.length-1?'Finish →':'Next →';
+ $('mark').textContent=f[q.id]?'★ Marked':'☆ Mark';
+ const options=$('opts');
+ options.replaceChildren();
+ const optionFragment=document.createDocumentFragment();
+ q.options.forEach(option=>{
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='option'+(a[q.id]===option.value?' selected':'');
+  button.setAttribute('aria-pressed',String(a[q.id]===option.value));
+  const letter=document.createElement('span');
+  letter.className='letter';
+  letter.textContent=option.value;
+  const label=document.createElement('span');
+  label.textContent=option.label;
+  button.append(letter,label);
+  button.addEventListener('click',()=>{
+   a[q.id]=option.value;
+   save();
+   draw();
+  });
+  if(mode==='practice'&&a[q.id]){
+   button.disabled=true;
+   if(option.value===q.answer)button.classList.add('correct-option');
+   else if(option.value===a[q.id])button.classList.add('wrong-option');
+  }
+  optionFragment.append(button);
+ });
+ options.append(optionFragment);
+ const feedback=$('feedback');
+ if(mode==='practice'&&a[q.id]){
+  const correct=q.options.find(option=>option.value===q.answer);
+  const picked=q.options.find(option=>option.value===a[q.id]);
+  feedback.classList.remove('hidden');
+  feedback.replaceChildren();
+  const title=document.createElement('div');
+  title.className='feedback-title '+(a[q.id]===q.answer?'good':'bad');
+  title.textContent=a[q.id]===q.answer?'Correct response':'Review this answer';
+  const answer=document.createElement('div');
+  answer.className='feedback-answer';
+  answer.append(document.createTextNode('Your answer: '+(picked?picked.value+'. '+picked.label:'Not answered')),document.createElement('br'),document.createTextNode('Correct answer: '+(correct?correct.value+'. '+correct.label:q.answer)));
+  const rationale=document.createElement('div');
+  rationale.className='feedback-rationale';
+  rationale.textContent=q.explanation||'A written rationale is not included in this question-bank entry. The answer key is shown above. Use your DGCA study notes to review the underlying principle.';
+  feedback.append(title,answer,rationale);
+ }else feedback.classList.add('hidden');
+ updateHud();
+ $('answered').textContent=Object.keys(a).length+' answered · '+Object.values(f).filter(Boolean).length+' marked';
+ const nav=$('nav');
+ if(nav.children.length!==items.length){
+  nav.replaceChildren();
+  const navFragment=document.createDocumentFragment();
+  items.forEach((question,index)=>{
+   const button=document.createElement('button');
+   button.type='button';
+   button.textContent=String(index+1);
+   button.setAttribute('aria-label','Go to question '+(index+1));
+   button.addEventListener('click',()=>{i=index;save();draw();});
+   navFragment.append(button);
+  });
+  nav.append(navFragment);
+ }
+ Array.from(nav.children).forEach((button,index)=>{
+  const question=items[index];
+  button.className=(a[question.id]?'done ':'')+(f[question.id]?'flag ':'')+(index===i?'current':'');
+  if(index===i)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');
+  button.setAttribute('aria-pressed',String(index===i));
+ });
+}
+function missionIcon(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return '◉';if(/navigation|earth|direction|chart|formula/.test(t))return '⌖';if(/mass|balance|payload/.test(t))return '⚖';if(/cloud|thunder|fog|visibility/.test(t))return '☁';if(/wind|front|air mass/.test(t))return '≋';if(/icing/.test(t))return '❄';if(/pressure/.test(t))return '◷';if(/temperature|heating|atmosphere|humidity/.test(t))return '⌁';return '✈';}function missionTitle(title){return 'Training mission · '+title;}function missionBrief(title){const t=title.toLowerCase();if(/airspeed|altimeter|mach|vertical speed|gyro|instrument|inertial|vor/.test(t))return 'Instrument interpretation and system knowledge. Work methodically through each question.';if(/navigation|earth|direction|chart|formula|mass|balance/.test(t))return 'Apply navigation principles, calculations and operational reasoning with care.';if(/atmosphere|heating|pressure|temperature|humidity|cloud|thunder|fog|visibility|wind|icing|front|air mass/.test(t))return 'Read the atmospheric conditions carefully and connect each concept to its aviation application.';return 'Build subject knowledge through accurate recall and careful application.';}function updateHud(){if(!items.length)return;let answered=0,correct=0,attempted=0;for(const question of items){if(a[question.id]){answered++;attempted++;if(a[question.id]===question.answer)correct++;}}const remaining=items.length-answered,accuracy=attempted?Math.round(correct/attempted*100):null,pct=Math.round(answered/items.length*100);$('hudAnswered').textContent=answered;$('hudRemaining').textContent=remaining;$('hudAccuracyMetric').classList.toggle('hidden',mode!=='practice');$('hudAccuracy').textContent=mode==='practice'?(accuracy===null?'--':accuracy+'%'):'--';$('hudTrack').style.width=pct+'%';$('hudRing').style.setProperty('--progress',pct+'%');$('hudPercent').textContent=pct+'%';}async function renderDailyQuestion(currentBank=bank,currentSubject=subject){
+ if(document.documentElement.dataset.level==='atpl'){clearInterval(dailyTimer);return;}
+ const update=()=>{
+  const istNow=Date.now()+330*60*1000,day=Math.floor(istNow/86400000),remaining=86400000-(istNow%86400000);
+  const hours=Math.floor(remaining/3600000),minutes=Math.floor(remaining%3600000/60000),seconds=Math.floor(remaining%60000/1000);
+  const countdown='Next question in: '+[hours,minutes,seconds].map(value=>String(value).padStart(2,'0')).join(':');
+  $('dailyCountdownNav').textContent=countdown;
+  $('dailyCountdownMet').textContent=countdown;
+  if(day===dailyDay)return;
+  dailyDay=day;
+  for(const [key,questions,metaId,questionId,buttonId] of [['navigation',dailyBanks.navigation,'dailyMetaNav','dailyQuestionNav','dailyStartNav'],['meteorology',dailyBanks.meteorology,'dailyMetaMet','dailyQuestionMet','dailyStartMet']]){
+   const list=questions.questions,q=list[day%list.length];
+   $(''+questionId).textContent=q.question;
+   $(''+metaId).textContent=(key==='meteorology'?'AVIATION METEOROLOGY':'GENERAL NAVIGATION')+' · SECTION '+q.section+' · QUESTION '+q.id;
+   $(buttonId).onclick=async()=>{
+    dailyQuestionId=q.id;
+    $('subject').value=key;
+    const loaded=await loadBank();
+    if(!loaded)return;
+    $('mode').value='practice';
+    syncModeCards();
+    await begin();
+   };
+  }
+ };
+ try{
+  if(!dailyBanks)dailyBanks={};
+  if(currentSubject==='navigation'&&currentBank)dailyBanks.navigation=currentBank;
+  if(currentSubject==='meteorology'&&currentBank)dailyBanks.meteorology=currentBank;
+  const missing=[];
+  if(!dailyBanks.navigation)missing.push(['navigation','cpl-general-navigation-question-bank.json']);
+  if(!dailyBanks.meteorology)missing.push(['meteorology','cpl-aviation-meteorology-question-bank.json']);
+  const loaded=await Promise.all(missing.map(async([key,path])=>{
+   const response=await fetch(path+'?v=20261215-explanations',{cache:'no-store'});
+   if(!response.ok)throw new Error(key+' bank');
+   return [key,await response.json()];
+  }));
+  loaded.forEach(([key,data])=>{dailyBanks[key]=data;});
+  if(document.documentElement.dataset.level==='atpl')return;
+  update();
+  clearInterval(dailyTimer);
+  dailyTimer=setInterval(update,1000);
+ }catch(error){
+  $('dailyQuestionNav').textContent='Daily questions could not be loaded.';
+  $('dailyQuestionMet').textContent='Daily questions could not be loaded.';
+ }
+}
+function renderAchievements(c,total){
+ const key='dgcaQuizMilestonesV1';
+ const defaults={attempts:0,qualifiedAttempts:0,bestQualified:0,questionsAnswered:0};
+ let prior=defaults;
+ try{
+  const stored=JSON.parse(skyleadStorage.getItem(key)||'null');
+  if(stored&&typeof stored==='object'&&!Array.isArray(stored))prior={...defaults,...stored};
+ }catch(error){}
+ const attempts=(Number(prior.attempts)||0)+1;
+ const answered=items.reduce((count,question)=>count+(a[question.id]?1:0),0);
+ const questionsAnswered=(Number(prior.questionsAnswered)||0)+answered;
+ const qualified=total>=20&&c/total>=.7;
+ const qualifiedAttempts=(Number(prior.qualifiedAttempts)||0)+(qualified?1:0);
+ const previousBest=Number(prior.bestQualified)||0;
+ const bestQualified=qualified?Math.max(previousBest,c/total):previousBest;
+ skyleadStorage.setItem(key,JSON.stringify({attempts,qualifiedAttempts,bestQualified,questionsAnswered}));
+ const earned=[attempts>=1,questionsAnswered>=50,bestQualified>=.7,bestQualified>=.9,qualifiedAttempts>=5];
+ const labels=['First Solo','50 Questions Answered','DGCA Pass Standard','90% Precision','Consistent Trainee'];
+ $('achievementList').replaceChildren();
+ labels.forEach((label,index)=>{
+  const element=document.createElement('span');
+  element.className='achievement'+(earned[index]?'':' locked');
+  element.textContent=(earned[index]?'✓ ':'○ ')+label;
+  $('achievementList').append(element);
+ });
+}
+function showSectionFlight(title){const el=$('flightTransition');$('flightLabel').textContent='Now entering · '+title;el.classList.remove('active');void el.offsetWidth;el.classList.add('active');clearTimeout(flightTimer);flightTimer=setTimeout(()=>el.classList.remove('active'),1600)}
+async function finish(){if(ended)return;ended=true;clearInterval(timer);await skyleadTransition('MISSION COMPLETE',document.documentElement.dataset.level||'cpl','Compiling your flight report');let c=items.filter(q=>a[q.id]===q.answer).length,w=items.filter(q=>a[q.id]&&a[q.id]!==q.answer).length,sk=items.length-c-w,p=(c/items.length*100).toFixed(1);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('results').classList.remove('hidden');$('score').textContent=p+'%';$('pass').textContent=c+'/'+items.length+' marks · '+(c>=Math.ceil(items.length*0.7)?'Pass mark achieved':'Below the 70% pass mark');$('correct').textContent=c;$('wrong').textContent=w;$('skip').textContent=sk;$('sections').replaceChildren();bank.sections.filter(s=>items.some(q=>q.section===s.id)).forEach(s=>{let sub=items.filter(q=>q.section===s.id),n=sub.filter(q=>a[q.id]===q.answer).length,d=document.createElement('div');d.className='stat';const heading=document.createElement('b');heading.textContent='Section '+s.id;const name=document.createElement('span');name.textContent=s.title;const score=document.createElement('strong');score.textContent=n+'/'+sub.length;d.append(heading,document.createElement('br'),name,document.createElement('br'),score);$('sections').append(d)});$('review').classList.add('hidden');renderAchievements(c,items.length);saveExamHistory(c,w,sk,p);skyleadStorage.removeItem(storeKey());window.scrollTo(0,0)}
+function review(){let r=$('review');r.classList.remove('hidden');r.replaceChildren();items.forEach(q=>{let d=document.createElement('div');d.className='reviewrow';let status=a[q.id]===q.answer?'Correct':a[q.id]?'Incorrect':'Skipped';let h=document.createElement('b');h.textContent=(mode==='randomizer'?'':('Q'+q.id+'. '))+q.question;d.append(h);let p=document.createElement('p');p.className='small '+(status==='Correct'?'good':status==='Incorrect'?'bad':'');p.textContent=status+' · Your answer: '+(a[q.id]||'Not answered')+' · Correct: '+q.answer;d.append(p);q.options.forEach(o=>{let x=document.createElement('div');x.className='small '+(o.value===q.answer?'good':'');x.textContent=o.value+'. '+o.label;d.append(x)});if(q.explanation){let e=document.createElement('div');e.className='feedback-rationale';e.textContent=q.explanation;d.append(e)}r.append(d)});r.scrollIntoView({behavior:'smooth'})}
+function getActiveUserName(){return String(skyleadStorage.getItem('skyleadActiveUserName')||'').trim().slice(0,40);}
+function readExamHistory(){try{const value=JSON.parse(skyleadStorage.getItem('skyleadExamHistoryV1')||'[]');return Array.isArray(value)?value.filter(record=>record&&typeof record==='object'&&!Array.isArray(record)):[]}catch(e){return[]}}
 function saveExamHistory(correct,wrong,skipped,percentage){
  const missed=items.filter(q=>a[q.id]!==q.answer).map(q=>({id:q.id,section:q.section,sectionTitle:bank.sections.find(section=>section.id===q.section)?.title||('Section '+q.section),question:q.question,options:q.options,answer:q.answer,selectedAnswer:a[q.id]||null,explanation:q.explanation||''}));
  const record={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),completedAt:new Date().toISOString(),userName:getActiveUserName(),level:document.documentElement.dataset.level||'cpl',subject:subject,subjectName:bank.title||subject.replace(/^atpl-/,'ATPL ').replace(/-/g,' ').toUpperCase(),mode:mode,questionCount:items.length,correct:correct,wrong:wrong,skipped:skipped,percentage:Number(percentage),missedQuestions:missed};
  const history=readExamHistory();history.unshift(record);
- try{localStorage.setItem('skyleadExamHistoryV1',JSON.stringify(history));}catch(error){console.warn('SkyLead could not save this attempt to local history.',error);alert('This attempt is complete, but browser storage is full. Some older website data may need to be cleared before saving more history.');}
+ const persisted=skyleadStorage.setItem('skyleadExamHistoryV1',JSON.stringify(history));if(!persisted)alert('This attempt is complete, but browser storage is unavailable or full. It is kept only for this open session and may not survive a reload.');
  updateExamHistoryCount();
 }
 function updateExamHistoryCount(){const count=readExamHistory().length;const badge=$('examHistoryCount');if(badge)badge.textContent=String(count);}
@@ -1680,15 +2003,32 @@ function importExamHistoryFile(file){
    const backup=JSON.parse(String(reader.result||''));
    if(!backup||backup.format!=='skylead-exam-history'||backup.version!==1||!Array.isArray(backup.attempts))throw new Error('This is not a valid SkyLead history backup.');
    if(backup.attempts.length>10000)throw new Error('This backup contains too many records.');
-   const valid=backup.attempts.filter(record=>record&&typeof record==='object'&&typeof record.id==='string'&&typeof record.completedAt==='string'&&typeof record.subject==='string'&&Array.isArray(record.missedQuestions)&&Number.isFinite(Number(record.percentage)));
+   const seenBackupIds=new Set();
+   const isValidMissedQuestion=question=>{
+    if(!question||typeof question!=='object'||Array.isArray(question)||!Number.isInteger(question.id)||!Number.isInteger(question.section)||typeof question.question!=='string'||!question.question.trim()||question.question.length>3000||typeof question.answer!=='string'||typeof question.explanation!=='string'||!Array.isArray(question.options)||question.options.length!==4)return false;
+    const values=question.options.map(option=>option&&option.value);
+    if(values.some(value=>typeof value!=='string'||!value)||new Set(values).size!==4||values.some(value=>!['A','B','C','D'].includes(value))||!values.includes(question.answer))return false;
+    if(question.options.some(option=>!option||typeof option.label!=='string'||!option.label.trim()||option.label.length>2000))return false;
+    if(question.selectedAnswer!==null&&(typeof question.selectedAnswer!=='string'||!values.includes(question.selectedAnswer)||question.selectedAnswer===question.answer))return false;
+    return question.sectionTitle===undefined||typeof question.sectionTitle==='string';
+   };
+   const valid=backup.attempts.filter(record=>{
+    if(!record||typeof record!=='object'||Array.isArray(record)||typeof record.id!=='string'||!record.id.trim()||record.id.length>128||seenBackupIds.has(record.id)||typeof record.completedAt!=='string'||Number.isNaN(Date.parse(record.completedAt))||typeof record.subject!=='string'||!record.subject.trim()||record.subject.length>64||!Array.isArray(record.missedQuestions)||!Number.isFinite(Number(record.percentage))||Number(record.percentage)<0||Number(record.percentage)>100||!Number.isInteger(record.questionCount)||record.questionCount<1||record.questionCount>250||![record.correct,record.wrong,record.skipped].every(value=>Number.isInteger(value)&&value>=0)||record.correct+record.wrong+record.skipped!==record.questionCount||record.missedQuestions.length!==record.wrong+record.skipped)return false;
+    if(record.level!==undefined&&!['cpl','atpl'].includes(record.level))return false;
+    if(record.mode!==undefined&&!['exam','practice','randomizer'].includes(record.mode))return false;
+    if(record.userName!==undefined&&(typeof record.userName!=='string'||record.userName.length>40))return false;
+    const missedIds=new Set();
+    if(!record.missedQuestions.every(question=>{if(!isValidMissedQuestion(question)||missedIds.has(question.id))return false;missedIds.add(question.id);return true;}))return false;
+    seenBackupIds.add(record.id);
+    return true;
+   });
    if(valid.length!==backup.attempts.length)throw new Error('Some records are invalid. Nothing was imported.');
    const current=readExamHistory();const existing=new Set(current.map(record=>record.id));
-   const incoming=valid.filter(record=>!existing.has(record.id));
+   const incoming=[];for(const record of valid){if(!existing.has(record.id)){existing.add(record.id);incoming.push(record);}}
    const merged=[...incoming,...current];
-   try{localStorage.setItem('skyleadExamHistoryV1',JSON.stringify(merged));}
-   catch(storageError){throw new Error('There is not enough browser storage to import this backup.');}
+   const persisted=skyleadStorage.setItem('skyleadExamHistoryV1',JSON.stringify(merged));
    renderExamHistory();
-   setExamHistoryTransferStatus(incoming.length+' new attempt(s) imported. '+(valid.length-incoming.length)+' duplicate(s) skipped.');
+   setExamHistoryTransferStatus(incoming.length+' new attempt(s) imported. '+(valid.length-incoming.length)+' duplicate(s) skipped.'+(persisted?'':' Browser storage is unavailable, so these records may not survive a reload.'),!persisted);
   }catch(error){setExamHistoryTransferStatus(error&&error.message?error.message:'Could not read this backup file.',true);}
   $('examHistoryFile').value='';
  };
@@ -1707,12 +2047,12 @@ function closeExamHistory(){
 function renderExamHistory(){
  const list=$('examHistoryList');list.replaceChildren();const history=readExamHistory();updateExamHistoryCount();
  const changeUserButton=$('changeHistoryUser');if(changeUserButton)changeUserButton.textContent='Active user: '+(getActiveUserName()||'Not set')+' · Change';
- if(!history.length){const empty=document.createElement('div');empty.className='exam-history-empty';empty.innerHTML='<strong>No completed attempts yet</strong><p>Finish a practice session or mock exam and it will appear here.</p>';list.append(empty);return;}
+ if(!history.length){const empty=document.createElement('div');empty.className='exam-history-empty';const heading=document.createElement('strong');heading.textContent='No completed attempts yet';const copy=document.createElement('p');copy.textContent='Finish a practice session or mock exam and it will appear here.';empty.append(heading,copy);list.append(empty);return;}
  history.forEach(record=>{
   const card=document.createElement('article');card.className='exam-history-card';
   const copy=document.createElement('div');const title=document.createElement('h3');title.textContent=record.subjectName||record.subject||'Training attempt';
   const meta=document.createElement('div');meta.className='exam-history-meta';const date=new Date(record.completedAt);const dateText=Number.isNaN(date.getTime())?'Date unavailable':new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short'}).format(date);
-  [('BY · '+(record.userName||'Name not recorded')) ,dateText,(record.level||'cpl').toUpperCase(),(record.mode||'exam').toUpperCase(),record.questionCount+' questions',record.wrong+' incorrect · '+record.skipped+' unanswered'].forEach((value,index)=>{const span=document.createElement('span');span.textContent=value;if(index===0)span.className='exam-history-user';meta.append(span)});
+  [('BY · '+(record.userName||'Name not recorded')) ,dateText,String(record.level||'cpl').toUpperCase(),String(record.mode||'exam').toUpperCase(),record.questionCount+' questions',record.wrong+' incorrect · '+record.skipped+' unanswered'].forEach((value,index)=>{const span=document.createElement('span');span.textContent=value;if(index===0)span.className='exam-history-user';meta.append(span)});
   copy.append(title,meta);const side=document.createElement('div');side.className='exam-history-actions';const score=document.createElement('div');score.className='exam-history-score';score.textContent=Number(record.percentage||0).toFixed(1)+'%';side.append(score);
   const reviewButton=document.createElement('button');reviewButton.type='button';reviewButton.textContent='Review mistakes';reviewButton.dataset.historyReview=record.id;
   const deleteButton=document.createElement('button');deleteButton.type='button';deleteButton.className='exam-history-delete';deleteButton.textContent='Delete';deleteButton.dataset.historyDelete=record.id;
@@ -1722,8 +2062,8 @@ function renderExamHistory(){
 function showExamHistoryReview(id){
  const record=readExamHistory().find(item=>item.id===id);if(!record)return;
  $('examHistoryReviewTitle').textContent=(record.subjectName||record.subject||'Attempt')+' · '+Number(record.percentage||0).toFixed(1)+'%';
- $('examHistoryReviewMeta').textContent='Taken by '+(record.userName||'Name not recorded')+' · '+(record.level||'cpl').toUpperCase()+' · '+(record.mode||'exam').toUpperCase()+' · '+record.correct+' correct · '+record.wrong+' incorrect · '+record.skipped+' unanswered';
- const container=$('examHistoryQuestions');container.replaceChildren();const missed=Array.isArray(record.missedQuestions)?record.missedQuestions:[];
+ $('examHistoryReviewMeta').textContent='Taken by '+(record.userName||'Name not recorded')+' · '+String(record.level||'cpl').toUpperCase()+' · '+String(record.mode||'exam').toUpperCase()+' · '+record.correct+' correct · '+record.wrong+' incorrect · '+record.skipped+' unanswered';
+ const container=$('examHistoryQuestions');container.replaceChildren();const missed=Array.isArray(record.missedQuestions)?record.missedQuestions.filter(question=>question&&typeof question==='object'&&!Array.isArray(question)):[];
  if(!missed.length){const perfect=document.createElement('div');perfect.className='exam-history-empty';perfect.textContent='Perfect attempt. No incorrect or unanswered questions to review.';container.append(perfect);}
  missed.forEach((q,index)=>{
   const row=document.createElement('article');row.className='exam-history-question';const status=document.createElement('div');const skipped=!q.selectedAnswer;status.className='missed-status '+(skipped?'skipped':'wrong');status.textContent=skipped?'Unanswered':'Incorrect';
@@ -1731,27 +2071,27 @@ function showExamHistoryReview(id){
   const picked=document.createElement('p');picked.className='answer-line';picked.textContent='Your answer: '+(q.selectedAnswer||'Not answered');
   const correct=document.createElement('p');correct.className='answer-line correct';correct.textContent='Correct answer: '+q.answer;
   row.append(status,heading,picked,correct);
-  (q.options||[]).forEach(option=>{const line=document.createElement('div');line.className='history-option'+(option.value===q.answer?' is-correct':'')+(option.value===q.selectedAnswer&&option.value!==q.answer?' is-picked-wrong':'');line.textContent=option.value+'. '+option.label;row.append(line)});
+  (Array.isArray(q.options)?q.options:[]).filter(option=>option&&typeof option==='object').forEach(option=>{const line=document.createElement('div');line.className='history-option'+(option.value===q.answer?' is-correct':'')+(option.value===q.selectedAnswer&&option.value!==q.answer?' is-picked-wrong':'');line.textContent=String(option.value||'')+'. '+String(option.label||'');row.append(line)});
   if(q.explanation){const explanation=document.createElement('p');explanation.className='small';explanation.textContent='Explanation: '+q.explanation;row.append(explanation)}
   container.append(row);
  });
  $('examHistoryList').classList.add('hidden');$('examHistoryReview').classList.remove('hidden');window.scrollTo(0,0);
 }
-function deleteExamHistoryAttempt(id){if(!confirm('Delete this exam-history record? This cannot be undone.'))return;const history=readExamHistory().filter(record=>record.id!==id);localStorage.setItem('skyleadExamHistoryV1',JSON.stringify(history));renderExamHistory();}
-function renderQuestionSets(){const grid=$('questionSetCards');grid.innerHTML='';const total=bank.questions.length;const sets=[{id:'all',title:'Full question bank',count:total,detail:'All sections'}].concat(bank.sections.map(s=>({id:String(s.id),title:'Section '+s.id+' · '+s.title,count:s.end-s.start+1,detail:'Focused practice'})));$('questionSetCount').textContent=total+' QUESTIONS';sets.forEach(set=>{const b=document.createElement('button');b.type='button';b.className='question-set-card'+($('scope').value===set.id?' is-selected':'');b.dataset.scope=set.id;b.setAttribute('aria-pressed',$('scope').value===set.id?'true':'false');const t=document.createElement('strong');t.textContent=set.title;const d=document.createElement('small');d.textContent=set.count+' questions · '+set.detail;const k=document.createElement('span');k.className='set-check';k.textContent='✓';b.append(t,d,k);b.onclick=()=>{$('scope').value=set.id;syncQuestionSets()};grid.append(b)})}
+function deleteExamHistoryAttempt(id){if(!confirm('Delete this exam-history record? This cannot be undone.'))return;const history=readExamHistory().filter(record=>record.id!==id);skyleadStorage.setItem('skyleadExamHistoryV1',JSON.stringify(history));renderExamHistory();}
+function renderQuestionSets(){const grid=$('questionSetCards');grid.replaceChildren();const total=bank.questions.length;const sets=[{id:'all',title:'Full question bank',count:total,detail:'All sections'}].concat(bank.sections.map(s=>({id:String(s.id),title:'Section '+s.id+' · '+s.title,count:s.end-s.start+1,detail:'Focused practice'})));$('questionSetCount').textContent=total+' QUESTIONS';sets.forEach(set=>{const b=document.createElement('button');b.type='button';b.className='question-set-card'+($('scope').value===set.id?' is-selected':'');b.dataset.scope=set.id;b.setAttribute('aria-pressed',$('scope').value===set.id?'true':'false');const t=document.createElement('strong');t.textContent=set.title;const d=document.createElement('small');d.textContent=set.count+' questions · '+set.detail;const k=document.createElement('span');k.className='set-check';k.textContent='✓';b.append(t,d,k);b.onclick=()=>{$('scope').value=set.id;syncQuestionSets()};grid.append(b)})}
 function syncQuestionSets(){document.querySelectorAll('[data-scope]').forEach(b=>{const active=b.dataset.scope===$('scope').value;b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',active?'true':'false')})}
 function syncModeCards(){document.querySelectorAll('[data-mode]').forEach(b=>{const active=b.dataset.mode===$('mode').value;b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',active?'true':'false')})}
 document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{$('mode').value=b.dataset.mode;syncModeCards()}));
 function syncSubjectCards(){const v=$('subject').value;document.querySelectorAll('[data-card]').forEach(card=>{const active=card.dataset.card===v;card.classList.toggle('is-selected',active);card.setAttribute('aria-current',active?'true':'false')});$('selectedSubjectName').textContent=v==='meteorology'?'Aviation Meteorology':v==='technical-general'?'Technical General':'General Navigation & Aviation Instruments';$('selectedSubjectMeta').textContent=v==='meteorology'?'9 sections · 200 questions':v==='technical-general'?'3 sections · 200 questions':'10 sections · 200 questions'}
-document.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',()=>{$('subject').value=btn.dataset.subject;syncSubjectCards();clearInterval(timer);$('resume').classList.add('hidden');loadBank();$('launchTitle').textContent='Ready for takeoff?';$('launchPanel')?.scrollIntoView({behavior:'smooth',block:'center'})}));
-$('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',document.documentElement.dataset.level||'cpl','Returning to training dashboard');save('home');clearInterval(timer);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.toggle('hidden',!localStorage.getItem(storeKey()));window.scrollTo(0,0)};$('resultsHome').onclick=async()=>{await skyleadTransition('FLIGHT DECK READY',document.documentElement.dataset.level||'cpl','Returning to training dashboard');$('results').classList.add('hidden');$('home').classList.remove('hidden');window.scrollTo(0,0)};$('subject').onchange=()=>{clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>{begin(true);save('quiz')};$('clear').onclick=()=>{localStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=async()=>{await skyleadTransition('NEW FLIGHT PLAN',document.documentElement.dataset.level||'cpl','Preparing a fresh attempt');localStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{const qr=$("supportQr"),button=$("showSupportQr"),open=qr.classList.toggle("show");button.textContent=open?"Hide QR code":"Show UPI QR code";button.setAttribute("aria-expanded",String(open));};$('exportExamHistory').addEventListener('click',exportExamHistory);$('importExamHistory').addEventListener('click',()=>$('examHistoryFile').click());$('examHistoryFile').addEventListener('change',event=>importExamHistoryFile(event.target.files&&event.target.files[0]));$('examHistoryTab').addEventListener('click',openExamHistory);$('examHistoryBack').addEventListener('click',closeExamHistory);$('examHistoryReviewBack').addEventListener('click',()=>{$('examHistoryReview').classList.add('hidden');$('examHistoryList').classList.remove('hidden');window.scrollTo(0,0)});$('examHistoryList').addEventListener('click',event=>{const reviewButton=event.target.closest('[data-history-review]'),deleteButton=event.target.closest('[data-history-delete]');if(reviewButton)showExamHistoryReview(reviewButton.dataset.historyReview);if(deleteButton)deleteExamHistoryAttempt(deleteButton.dataset.historyDelete)});updateExamHistoryCount();syncSubjectCards();syncModeCards();initAtplChoices();init();
+document.querySelectorAll('[data-subject]').forEach(btn=>btn.addEventListener('click',async()=>{await ensureAppInitialized();$('subject').value=btn.dataset.subject;syncSubjectCards();clearInterval(timer);$('resume').classList.add('hidden');const loaded=await loadBank();if(!loaded)return;$('launchTitle').textContent='Ready for takeoff?';$('launchPanel')?.scrollIntoView({behavior:document.documentElement.dataset.performanceMode==='performance'?'auto':'smooth',block:'center'});}));
+$('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=async()=>{await skyleadTransition('RETURN TO BASE',document.documentElement.dataset.level||'cpl','Returning to training dashboard');save('home');clearInterval(timer);$('quiz').classList.add('hidden');document.body.classList.remove('quiz-active');$('headerQuizHome').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.toggle('hidden',!skyleadStorage.getItem(storeKey()));window.scrollTo(0,0)};$('resultsHome').onclick=async()=>{await skyleadTransition('FLIGHT DECK READY',document.documentElement.dataset.level||'cpl','Returning to training dashboard');$('results').classList.add('hidden');$('home').classList.remove('hidden');window.scrollTo(0,0)};$('subject').onchange=async()=>{await ensureAppInitialized();clearInterval(timer);$('resume').classList.add('hidden');syncSubjectCards();await loadBank()};$('start').onclick=()=>begin();$('resume').onclick=()=>begin(true);$('clear').onclick=()=>{skyleadStorage.removeItem(storeKey());$('resume').classList.add('hidden')};$('prev').onclick=()=>{if(i){i--;save();draw()}};$('next').onclick=()=>{if(i<items.length-1){i++;save();draw()}else finish()};$('mark').onclick=()=>{f[items[i].id]=!f[items[i].id];save();draw()};$('finish').onclick=()=>{if(confirm('Finish this attempt and view your score?'))finish()};$('reviewBtn').onclick=review;$('retry').onclick=async()=>{await skyleadTransition('NEW FLIGHT PLAN',document.documentElement.dataset.level||'cpl','Preparing a fresh attempt');skyleadStorage.removeItem(storeKey());$('results').classList.add('hidden');$('home').classList.remove('hidden');$('resume').classList.add('hidden')};$("showSupportQr").onclick=()=>{const qr=$("supportQr"),button=$("showSupportQr"),open=qr.classList.toggle("show");button.textContent=open?"Hide QR code":"Show UPI QR code";button.setAttribute("aria-expanded",String(open));};$('exportExamHistory').addEventListener('click',exportExamHistory);$('importExamHistory').addEventListener('click',()=>$('examHistoryFile').click());$('examHistoryFile').addEventListener('change',event=>importExamHistoryFile(event.target.files&&event.target.files[0]));$('examHistoryTab').addEventListener('click',openExamHistory);$('examHistoryBack').addEventListener('click',closeExamHistory);$('examHistoryReviewBack').addEventListener('click',()=>{$('examHistoryReview').classList.add('hidden');$('examHistoryList').classList.remove('hidden');window.scrollTo(0,0)});$('examHistoryList').addEventListener('click',event=>{const reviewButton=event.target.closest('[data-history-review]'),deleteButton=event.target.closest('[data-history-delete]');if(reviewButton)showExamHistoryReview(reviewButton.dataset.historyReview);if(deleteButton)deleteExamHistoryAttempt(deleteButton.dataset.historyDelete)});updateExamHistoryCount();syncSubjectCards();syncModeCards();initAtplChoices();
 /* Resources are a separate destination on the launch hub. */
  
  
 /* SkyLead motion orchestration: viewport choreography + live quiz states */
 (function(){
  'use strict';
- const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const reduce=(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)||document.documentElement.dataset.performanceMode==='performance';
  const revealSelector=[
   '.home-hero','.dashboard-stats','.daily-section','.daily-brief','.subject-library',
   '.subject-card','.atpl-hero','.atpl-section','.atpl-subject-card','.atpl-aircraft-card',
@@ -1767,8 +2107,9 @@ $('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=asyn
   }
   return false;
  }
+ function motionDisabled(){return reduce||document.documentElement.dataset.performanceMode==='performance';}
  function reveal(root){
-  if(reduce)return;
+  if(motionDisabled())return;
   const nodes=[];
   if(root.nodeType===1&&root.matches&&root.matches(revealSelector))nodes.push(root);
   if(root.querySelectorAll)nodes.push(...root.querySelectorAll(revealSelector));
@@ -1785,7 +2126,7 @@ $('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=asyn
   });
  }
  function enterScreen(el){
-  if(!el||el.classList.contains('hidden')||el.classList.contains('atpl-hidden')||el.dataset.slScreenAnimating==='1')return;
+  if(motionDisabled()||!el||el.classList.contains('hidden')||el.classList.contains('atpl-hidden')||el.dataset.slScreenAnimating==='1')return;
   el.dataset.slScreenAnimating='1';
   el.classList.remove('sl-screen-enter');
   void el.offsetWidth;
@@ -1794,7 +2135,7 @@ $('headerQuizHome').onclick=()=>$('quizHome').click();$('quizHome').onclick=asyn
   reveal(el);
  }
  function animateQuestion(){
-  if(reduce)return;
+  if(motionDisabled())return;
   const stem=document.getElementById('stem'),opts=document.getElementById('opts');
   if(stem){stem.classList.remove('sl-question-enter');void stem.offsetWidth;stem.classList.add('sl-question-enter')}
   if(opts){
@@ -1848,8 +2189,10 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const layer=document.getElementById('slCinematicTransition');
  if(!layer){if(typeof onCovered==='function')onCovered();return;}
  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const performanceMode=document.documentElement.dataset.performanceMode==='performance';
+ if(performanceMode){if(typeof onCovered==='function')onCovered();layer.classList.remove('is-active');return;}
  layer.dataset.tone=tone==='atpl'?'atpl':'cpl';
- layer.querySelector('.sl-transition-title').innerHTML=String(title||'ROUTE ESTABLISHED').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]))+'<span>.</span>';
+ const titleNode=layer.querySelector('.sl-transition-title'),titleText=document.createTextNode(String(title||'ROUTE ESTABLISHED')),titleDot=document.createElement('span');titleDot.textContent='.';titleNode.replaceChildren(titleText,titleDot);
  layer.querySelector('.sl-transition-subtitle').textContent=phase||'Synchronising your flight deck';
  layer.querySelector('.sl-transition-phase').textContent=tone==='atpl'?'ATPL FLIGHT DECK':'CPL FLIGHT DECK';
  layer.classList.remove('is-active');void layer.offsetWidth;layer.classList.add('is-active');
@@ -1864,10 +2207,11 @@ async function skyleadTransition(title,tone,phase,onCovered){
 (function(){
  const fine=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches;
  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- if(!fine||reduced)return;
+ if(!fine||reduced||document.documentElement.dataset.performanceMode==='performance')return;
  const selector='.subject-card,.atpl-subject-card,.atpl-aircraft-card';
  let active=null;
  function move(event){
+  if(document.documentElement.dataset.performanceMode==='performance'){if(active){active.style.removeProperty('--sl-art-x');active.style.removeProperty('--sl-art-y');active=null;}return;}
   const card=event.target.closest(selector);
   if(!card)return;
   if(active!==card){if(active)active.style.removeProperty('--sl-art-x');if(active)active.style.removeProperty('--sl-art-y');active=card}
@@ -1904,7 +2248,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const consentCopy=consentLabel&&consentLabel.querySelectorAll('span')[1];
  const enterCopy=enter.querySelector('span');
  let previouslyAccepted=false;
- try{previouslyAccepted=localStorage.getItem(TERMS_STORAGE_KEY)===TERMS_VERSION;}catch(e){}
+ try{previouslyAccepted=skyleadStorage.getItem(TERMS_STORAGE_KEY)===TERMS_VERSION;}catch(e){}
  function syncConsent(){
   enter.disabled=!accepted.checked;
   if(consentCopy&&openTerms)consentCopy.firstChild.nodeValue=accepted.checked&&previouslyAccepted?'You have accepted the current ':'I have read and agree to the ';
@@ -1945,20 +2289,22 @@ async function skyleadTransition(title,tone,phase,onCovered){
   event.preventDefault();
   const name=String(identityInput.value||'').trim().replace(/\s+/g,' ').slice(0,40);
   if(!name){identityInput.focus();return;}
-  localStorage.setItem('skyleadActiveUserName',name);
+  skyleadStorage.setItem('skyleadActiveUserName',name);
   hideIdentityGate();
  });
  document.getElementById('changeHistoryUser')?.addEventListener('click',()=>showIdentityGate(true));
  enter.addEventListener('click',()=>{
   if(enter.disabled||!accepted.checked)return;
-  try{localStorage.setItem(TERMS_STORAGE_KEY,TERMS_VERSION);previouslyAccepted=true;}catch(e){}
+  try{skyleadStorage.setItem(TERMS_STORAGE_KEY,TERMS_VERSION);previouslyAccepted=true;}catch(e){}
   enter.disabled=true;
   gate.setAttribute('aria-hidden','true');
-  const unlock=()=>{gate.hidden=true;app.setAttribute('inert','');app.classList.add('hidden');document.body.style.overflow='';window.scrollTo(0,0);if(getActiveUserName()){if(hub)hub.classList.remove('hidden');}else showIdentityGate();};
-  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let didUnlock=false;
+  const unlock=()=>{if(didUnlock)return;didUnlock=true;gate.hidden=true;app.setAttribute('inert','');app.classList.add('hidden');document.body.style.overflow='';window.scrollTo(0,0);if(getActiveUserName()){if(hub)hub.classList.remove('hidden');}else showIdentityGate();};
+  const reduced=(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)||document.documentElement.dataset.performanceMode==='performance';
   if(reduced){unlock();return;}
   gate.classList.add('is-leaving');
   gate.addEventListener('animationend',unlock,{once:true});
+  setTimeout(unlock,1200);
  });
  const returnButton=document.getElementById('returnLaunchHub');
  const home=document.getElementById('home'),resources=document.getElementById('cplResourcesView'),results=document.getElementById('results'),quiz=document.getElementById('quiz');
@@ -1984,6 +2330,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   window.scrollTo(0,0);
  }
  function openApp(destination){
+  if(destination!=='resources')void ensureAppInitialized();
   hideAllAppViews();
   hub?.classList.add('hidden');
   app?.classList.remove('hidden');
@@ -1995,7 +2342,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   }else{
    home?.classList.remove('hidden');
    const resumeButton=document.getElementById('resume');
-   if(resumeButton)resumeButton.classList.toggle('hidden',!localStorage.getItem(storeKey()));
+   if(resumeButton)resumeButton.classList.toggle('hidden',!skyleadStorage.getItem(storeKey()));
    window.skyleadResumeMotion?.();
   }
   window.scrollTo(0,0);
@@ -2055,7 +2402,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
 <script>
 /* Release checker: patch-notes.json is the release manifest. Bump both versions for every production release. */
 (function(){
- const CURRENT_VERSION='2026.12.21.04';
+ const CURRENT_VERSION='2026.12.22.01';
  const tab=document.getElementById('slReleaseTab');
  const pop=document.getElementById('slReleasePopover');
  const dot=document.getElementById('slReleaseDot');
@@ -2092,7 +2439,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   const data=await response.json();
   if(!data||typeof data.version!=='string'||!Array.isArray(data.notes)||!data.notes.every(n=>n&&typeof n.title==='string'&&typeof n.description==='string'))throw new Error('Release notes file is invalid.');
   releaseData=data;
-  const seen=localStorage.getItem('skylead-release-seen')||'';
+  const seen=skyleadStorage.getItem('skylead-release-seen')||'';
   showDot(data.version!==seen);
   return data;
  }
@@ -2118,7 +2465,7 @@ async function skyleadTransition(title,tone,phase,onCovered){
   try{
    const data=await loadRelease(true);
    renderPatchNotes(data);
-   localStorage.setItem('skylead-release-seen',data.version);
+   skyleadStorage.setItem('skylead-release-seen',data.version);
    showDot(false);
   }catch(error){
    patchList.replaceChildren();const empty=document.createElement('div');empty.className='sl-patch-empty';empty.textContent='Patch notes could not be refreshed. '+(error&&error.message?error.message:'Check your connection and try again.');patchList.append(empty);
@@ -2186,21 +2533,88 @@ async function skyleadTransition(title,tone,phase,onCovered){
  const root=document.documentElement,buttons=[...document.querySelectorAll("[data-experience-toggle]")],status=document.getElementById("slModeStatus");
  const current=()=>root.dataset.performanceMode==="performance"?"performance":"quality";
  function sync(){const mode=current();buttons.forEach(b=>{const selected=b.dataset.modeChoice===mode;b.setAttribute("aria-pressed",String(selected));b.classList.toggle("is-selected",selected);});if(status)status.textContent=mode==="performance"?"Performance Mode is active. Visual effects are reduced.":"Quality Mode is active. Full visual effects are enabled.";}
- function set(mode){root.dataset.performanceMode=mode==="performance"?"performance":"quality";try{localStorage.setItem("skyleadExperienceMode",root.dataset.performanceMode);}catch(e){}sync();}
+ function set(mode){root.dataset.performanceMode=mode==="performance"?"performance":"quality";try{skyleadStorage.setItem("skyleadExperienceMode",root.dataset.performanceMode);}catch(e){}sync();}
  buttons.forEach(b=>b.addEventListener("click",()=>set(b.dataset.modeChoice|| (current()==="quality"?"performance":"quality"))));sync();
 })();
 /* Accessible utility drawer and settings dialog. */
 (function(){
- const drawer=document.getElementById("slUtilitiesDrawer"),backdrop=document.getElementById("slUtilitiesBackdrop"),settings=document.getElementById("slSettingsOverlay");let returnFocus=null;
+ const drawer=document.getElementById("slUtilitiesDrawer"),backdrop=document.getElementById("slUtilitiesBackdrop"),settings=document.getElementById("slSettingsOverlay");let returnFocus=null,settingsReturnFocus=null;
  function openDrawer(from){returnFocus=from||document.activeElement;drawer.hidden=false;backdrop.hidden=false;drawer.inert=false;drawer.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";requestAnimationFrame(()=>drawer.classList.add("is-open"));document.querySelectorAll("[data-open-utilities]").forEach(b=>b.setAttribute("aria-expanded","true"));drawer.querySelector("[data-close-utilities]")?.focus();}
  function closeDrawer(){drawer.classList.remove("is-open");drawer.inert=true;drawer.setAttribute("aria-hidden","true");backdrop.hidden=true;document.body.style.overflow="";document.querySelectorAll("[data-open-utilities]").forEach(b=>b.setAttribute("aria-expanded","false"));if(returnFocus&&returnFocus.focus)returnFocus.focus();}
- function openSettings(){closeDrawer();settings.hidden=false;document.body.style.overflow="hidden";settings.querySelector(".sl-settings-dialog")?.focus();}
- function closeSettings(){settings.hidden=true;document.body.style.overflow="";document.querySelector("[data-open-utilities]")?.focus();}
+ function openSettings(){settingsReturnFocus=returnFocus||document.activeElement;closeDrawer();settings.hidden=false;document.body.style.overflow="hidden";settings.querySelector(".sl-settings-dialog")?.focus();}
+ function closeSettings(){settings.hidden=true;document.body.style.overflow="";const target=settingsReturnFocus;settingsReturnFocus=null;if(target&&target.isConnected&&typeof target.focus==='function')target.focus();}
  document.querySelectorAll("[data-open-utilities]").forEach(b=>b.addEventListener("click",()=>openDrawer(b)));
  document.querySelectorAll("[data-close-utilities]").forEach(b=>b.addEventListener("click",closeDrawer));backdrop.addEventListener("click",closeDrawer);
  document.querySelectorAll("[data-open-settings]").forEach(b=>b.addEventListener("click",openSettings));document.querySelectorAll("[data-close-settings]").forEach(b=>b.addEventListener("click",closeSettings));
  settings.addEventListener("click",e=>{if(e.target===settings)closeSettings();});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!settings.hidden)closeSettings();else if(!backdrop.hidden)closeDrawer();}});
  document.querySelectorAll("[data-utility-action]").forEach(b=>b.addEventListener("click",()=>{const action=b.dataset.utilityAction;closeDrawer();if(action==="history")document.getElementById("examHistoryTab")?.click();if(action==="updates")window.skyleadOpenUpdates?.();if(action==="patches")window.skyleadOpenPatchNotes?.();if(action==="credits")window.skyleadOpenCredits?.();if(action==="support"){const target=document.querySelector(".support");target?.scrollIntoView({behavior:"smooth",block:"center"});}}));
+})();
+</script><script>
+(function(){
+ const selectors=['#slSettingsOverlay','#slPatchOverlay','#welcomeTermsDialog','#atplConfirmModal','#identityGate','#slUtilitiesDrawer','#welcomeGate'];
+ const focusableSelector='a[href],area[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+ function visible(layer){
+  if(!layer||layer.hidden||layer.getAttribute('aria-hidden')==='true')return false;
+  const style=window.getComputedStyle(layer);
+  const rect=layer.getBoundingClientRect();
+  return style.display!=='none'&&style.visibility!=='hidden'&&rect.width>0&&rect.height>0;
+ }
+ document.addEventListener('keydown',event=>{
+  if(event.key!=='Tab')return;
+  const layer=selectors.map(selector=>document.querySelector(selector)).find(visible);
+  if(!layer)return;
+  const focusable=Array.from(layer.querySelectorAll(focusableSelector)).filter(element=>element.getClientRects().length>0&&element.getAttribute('aria-hidden')!=='true');
+  if(!focusable.length){event.preventDefault();layer.focus();return;}
+  const first=focusable[0],last=focusable[focusable.length-1],activeIndex=focusable.indexOf(document.activeElement);
+  if(event.shiftKey&&activeIndex<=0){event.preventDefault();last.focus();}
+  else if(!event.shiftKey&&(activeIndex===focusable.length-1||activeIndex<0)){event.preventDefault();first.focus();}
+ });
+})();
+</script><script>
+/* Browser navigation: keep the launch hub and question banks in the browser history. */
+(function(){
+ 'use strict';
+ const marker='/dgca-aviation-quiz';
+ const appBase=location.pathname.includes(marker)?marker+'/':'/';
+ const questionBanksPath=appBase+'question-banks/';
+ const hubPath=appBase;
+ let applyingHistory=false;
+ let pendingRoute='';
+ const requested=new URLSearchParams(location.search).get('__skylead_route');
+ if(requested==='question-banks'){
+  pendingRoute='question-banks';
+  history.replaceState({skyleadRoute:'question-banks'},'',questionBanksPath);
+ }
+ function currentRoute(){return location.pathname.endsWith('/question-banks/')?'question-banks':'hub';}
+ function setRoute(route){
+  const path=route==='question-banks'?questionBanksPath:hubPath;
+  if(location.pathname!==path)history.pushState({skyleadRoute:route},'',path);
+ }
+ function applyRoute(route){
+  applyingHistory=true;
+  if(route==='question-banks')document.getElementById('openQuestionBanks')?.click();
+  else document.getElementById('returnLaunchHub')?.click();
+  applyingHistory=false;
+ }
+ document.addEventListener('click',event=>{
+  if(applyingHistory)return;
+  const target=event.target instanceof Element?event.target:null;
+  if(!target)return;
+  if(target.closest('#openQuestionBanks'))setRoute('question-banks');
+  else if(target.closest('#returnLaunchHub'))setRoute('hub');
+ },true);
+ window.addEventListener('popstate',()=>applyRoute(currentRoute()));
+ if(pendingRoute){
+  const hub=document.getElementById('launchHub');
+  const enterWhenReady=()=>{
+   if(!pendingRoute||!hub||hub.classList.contains('hidden'))return;
+   pendingRoute='';
+   document.getElementById('openQuestionBanks')?.click();
+  };
+  const observer=new MutationObserver(enterWhenReady);
+  if(hub)observer.observe(hub,{attributes:true,attributeFilter:['class']});
+  enterWhenReady();
+ }
 })();
 </script></body></html>
