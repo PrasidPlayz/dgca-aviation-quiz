@@ -111,12 +111,12 @@ try{
   const savedHistory=await page.evaluate(()=>JSON.parse(localStorage.getItem('skyleadExamHistoryV1')||'[]'));
   const backup={format:'skylead-exam-history',version:1,exportedAt:new Date().toISOString(),attempts:savedHistory};
   await page.locator('#examHistoryFile').setInputFiles({name:'history-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});
-  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('0 new attempt(s) imported'),{timeout:10000});
+  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('0 new attempt(s) imported'),undefined,{timeout:10000});
   if(await page.locator('.exam-history-card').count()!==1)throw Error('Importing a duplicate backup duplicated the history record');
   const malformed=structuredClone(backup);
   malformed.attempts[0].missedQuestions[0].options='not-an-option-array';
   await page.locator('#examHistoryFile').setInputFiles({name:'malformed-history-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(malformed))});
-  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('Some records are invalid'),{timeout:10000});
+  await page.waitForFunction(()=>document.querySelector('#examHistoryTransferStatus')?.textContent.includes('Some records are invalid'),undefined,{timeout:10000});
   if(await page.locator('.exam-history-card').count()!==1)throw Error('Malformed history import changed saved history');
   await page.locator('#examHistoryBack').click();
   await page.locator('#home').waitFor({state:'visible'});
@@ -279,7 +279,7 @@ try{
    }
    await storagePage.locator('#launchHub').waitFor({state:'visible',timeout:5000});
    await storagePage.locator('#openQuestionBanks').click();
-   await storagePage.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},{timeout:15000});
+   await storagePage.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},undefined,{timeout:15000});
    if(storageErrors.length)throw Error(storageErrors.join(' | '));
   }finally{await storagePage.close();}
  });
