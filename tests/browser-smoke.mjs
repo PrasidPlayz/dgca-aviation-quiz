@@ -65,7 +65,7 @@ try{
   if(!await page.locator('#start').isDisabled())throw Error('Start must remain disabled while the bank is unavailable');
   await page.unroute('**/cpl-general-navigation-question-bank.json*',failFirstBankRequest);
   await page.locator('[data-subject="navigation"]').click();
-  await page.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},{timeout:15000});
+  await page.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},undefined,{timeout:15000});
   if(!await page.locator('#bankLoadError').isHidden())throw Error('Bank-load error did not clear after a successful retry');
    if((await page.locator('#home .dashboard-stats .dash-stat').first().locator('strong').innerText()).trim()!=='600')throw Error('CPL dashboard must display 600 practice questions');
   await page.locator('[data-subject="navigation"]').click();
@@ -195,13 +195,13 @@ try{
   await page.waitForFunction(()=>{
    const button=document.querySelector('#slCheckUpdates');
    return button&&!button.disabled&&button.querySelector('span')?.textContent.trim()!=='Checking…';
-  },{timeout:15000});
+  },undefined,{timeout:15000});
   const updateStatus=(await page.locator('#slReleaseStatus').innerText()).trim();
   if(!updateStatus||updateStatus.includes('Checking the release manifest'))throw Error('Update check did not reach a final status: '+updateStatus);
   if(!/up to date|update available|has not reached the site|failed:/i.test(updateStatus))throw Error('Update checker returned an unexpected status: '+updateStatus);
  });
  await check('Official SkyLead links and takeoff aircraft alignment',async()=>{
-  await page.setViewportSize({width:390,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.waitForTimeout(180);
+  await page.setViewportSize({width:390,height:844});await page.goto(baseURL,{waitUntil:'domcontentloaded'});await page.locator('.welcome-checkmark').click();await page.locator('#welcomeEnter').click();if(await page.locator('#identityGate').isVisible()){await page.locator('#identityName').fill('Layout QA');await page.locator('#identityForm button[type="submit"]').click();}await page.locator('#launchHub').waitFor({state:'visible'});await page.locator('#openQuestionBanks').click();await page.locator('#home').waitFor({state:'visible'});
   const aboutLink=page.locator('#slUtilitiesDrawer a[href="https://www.skyleadglobal.com/"]');
   if(await aboutLink.count()!==1)throw Error('Official About link missing or incorrect');
   const mark=page.locator('.launch-mark svg');
@@ -225,7 +225,7 @@ try{
    const layout=await page.evaluate(()=>{
     const panel=document.querySelector('.launch-hub .attribution-panel'),footer=document.querySelector('.launch-hub .site-footer');
     const cards=[...document.querySelectorAll('.launch-hub .attribution-card')];
-    const content=[...document.querySelectorAll('.launch-hub .attribution-heading,.launch-hub .attribution-card h3,.launch-hub .attribution-card p,.launch-hub .site-footer p,.launch-hub .site-footer li')];
+    const content=[...document.querySelectorAll('.launch-hub .attribution-heading,.launch-hub .attribution-card h3,.launch-hub .attribution-card p,.launch-hub .site-footer p,.launch-hub .site-footer li')].filter(el=>{const r=el.getBoundingClientRect(),s=getComputedStyle(el);return r.width>0&&r.height>0&&s.display!=='none'&&s.visibility!=='hidden'});
     const bounds=el=>{const r=el.getBoundingClientRect();return {left:r.left,right:r.right,width:r.width,scroll:el.scrollWidth,client:el.clientWidth}};
     return {viewport:document.documentElement.clientWidth,doc:document.documentElement.scrollWidth,panel:bounds(panel),footer:bounds(footer),cards:cards.map(bounds),content:content.map(bounds),cardCount:cards.length,visible:!!panel&&!!footer&&getComputedStyle(panel).display!=='none'};
    });
@@ -259,7 +259,7 @@ try{
    await perfPage.locator('#launchHub').waitFor({state:'visible',timeout:3000});
    await perfPage.locator('#openQuestionBanks').click();
    await perfPage.locator('#home').waitFor({state:'visible'});
-   await perfPage.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},{timeout:15000});
+   await perfPage.waitForFunction(()=>{const button=document.querySelector('#start');return button&&!button.disabled;},undefined,{timeout:15000});
    await perfPage.locator('#start').click();
    await perfPage.locator('#quiz').waitFor({state:'visible',timeout:5000});
    if(perfErrors.length)throw Error(perfErrors.join(' | '));
